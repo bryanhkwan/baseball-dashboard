@@ -1,10 +1,10 @@
 window.__BASEBALL_DATASETS__ = window.__BASEBALL_DATASETS__ || {};
 window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
-  "generatedAt": "2026-11-28T10:20:06.425Z",
+  "generatedAt": "2026-11-29T10:20:19.547Z",
   "season": 2026,
   "source": "Generated Sidearm baseball school-site pool",
   "note": "This generated free player pool combines verified public roster and cumulative stats pages from multiple Sidearm baseball programs. It is broader than Toledo alone, but still not a full every-school national directory yet.",
-  "schoolCount": 65,
+  "schoolCount": 64,
   "schools": [
     {
       "slug": "houston",
@@ -18,19 +18,6 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
       "playersWithAnyStats": 0,
       "statsUrl": "https://uhcougars.com/sports/baseball/stats/2026",
       "rosterUrl": "https://uhcougars.com/sports/baseball/roster"
-    },
-    {
-      "slug": "middle-tenn",
-      "name": "Middle Tennessee",
-      "longName": "Middle Tennessee State University",
-      "record": "26-31, 12-18",
-      "totalPlayers": 37,
-      "hitters": 15,
-      "pitchers": 22,
-      "rosterPlayers": 37,
-      "playersWithAnyStats": 0,
-      "statsUrl": "https://goblueraiders.com/sports/baseball/stats/2026",
-      "rosterUrl": "https://goblueraiders.com/sports/baseball/roster"
     },
     {
       "slug": "sam-houston-st",
@@ -161,19 +148,6 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
       "playersWithAnyStats": 0,
       "statsUrl": "https://brownbears.com/sports/baseball/stats/2026",
       "rosterUrl": "https://brownbears.com/sports/baseball/roster"
-    },
-    {
-      "slug": "bucknell",
-      "name": "Bucknell",
-      "longName": "Bucknell University",
-      "record": "27-24, 17-9",
-      "totalPlayers": 37,
-      "hitters": 20,
-      "pitchers": 17,
-      "rosterPlayers": 37,
-      "playersWithAnyStats": 0,
-      "statsUrl": "https://bucknellbison.com/sports/baseball/stats/2026",
-      "rosterUrl": "https://bucknellbison.com/sports/baseball/roster"
     },
     {
       "slug": "cal-poly",
@@ -657,6 +631,19 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
       "rosterUrl": "https://scarletknights.com/sports/baseball/roster"
     },
     {
+      "slug": "sacred-heart",
+      "name": "Sacred Heart",
+      "longName": "Sacred Heart University",
+      "record": "17-32, 13-16",
+      "totalPlayers": 38,
+      "hitters": 19,
+      "pitchers": 19,
+      "rosterPlayers": 38,
+      "playersWithAnyStats": 0,
+      "statsUrl": "https://sacredheartpioneers.com/sports/baseball/stats/2026",
+      "rosterUrl": "https://sacredheartpioneers.com/sports/baseball/roster"
+    },
+    {
       "slug": "san-francisco",
       "name": "San Francisco",
       "longName": "University of San Francisco",
@@ -853,18 +840,18 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
     }
   ],
   "coverage": {
-    "totalPlayers": 2503,
-    "totalHitters": 1145,
-    "totalPitchers": 1358,
-    "schoolsCovered": 65
+    "totalPlayers": 2467,
+    "totalHitters": 1129,
+    "totalPitchers": 1338,
+    "schoolsCovered": 64
   },
   "playerBoard": {
     "source": "Generated Sidearm baseball school-site pool",
     "note": "This free generated pool comes from verified public school-site roster and cumulative stats pages across multiple Sidearm baseball programs.",
-    "totalPlayers": 2503,
+    "totalPlayers": 2467,
     "roleCounts": {
-      "Hitter": 1145,
-      "Pitcher": 1358
+      "Hitter": 1129,
+      "Pitcher": 1338
     },
     "players": [
       {
@@ -3789,2522 +3776,6 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
         "schoolSlug": "houston",
         "compositeRole": "Pitcher",
         "profileUrl": "https://uhcougars.com/sports/baseball/roster/quincy-winkler/10464",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "middle-tenn-15458",
-        "name": "Matt DeShiro",
-        "school": "Middle Tennessee",
-        "role": "Hitter",
-        "position": "INF",
-        "classYear": "JR",
-        "handedness": "N/A",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Matt DeShiro gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "JR / N/A",
-        "detailBadges": [
-          "INF",
-          "JR",
-          "N/A",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Middle Tennessee Athletics roster"
-        ],
-        "sourceSummary": "Middle Tennessee Athletics roster",
-        "schoolSlug": "middle-tenn",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://goblueraiders.com/sports/baseball/roster/matt-deshiro/15458",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "middle-tenn-15459",
-        "name": "Sam Winsett",
-        "school": "Middle Tennessee",
-        "role": "Hitter",
-        "position": "INF",
-        "classYear": "JR",
-        "handedness": "N/A",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Sam Winsett gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "JR / N/A",
-        "detailBadges": [
-          "INF",
-          "JR",
-          "N/A",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Middle Tennessee Athletics roster"
-        ],
-        "sourceSummary": "Middle Tennessee Athletics roster",
-        "schoolSlug": "middle-tenn",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://goblueraiders.com/sports/baseball/roster/sam-winsett/15459",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "middle-tenn-15460",
-        "name": "Brooks Craigue",
-        "school": "Middle Tennessee",
-        "role": "Hitter",
-        "position": "INF",
-        "classYear": "SR",
-        "handedness": "N/A",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Brooks Craigue gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "SR / N/A",
-        "detailBadges": [
-          "INF",
-          "SR",
-          "N/A",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Middle Tennessee Athletics roster"
-        ],
-        "sourceSummary": "Middle Tennessee Athletics roster",
-        "schoolSlug": "middle-tenn",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://goblueraiders.com/sports/baseball/roster/brooks-craigue/15460",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "middle-tenn-15457",
-        "name": "Matt Wolfe",
-        "school": "Middle Tennessee",
-        "role": "Hitter",
-        "position": "INF",
-        "classYear": "5TH",
-        "handedness": "N/A",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Matt Wolfe gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "5TH / N/A",
-        "detailBadges": [
-          "INF",
-          "5TH",
-          "N/A",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Middle Tennessee Athletics roster"
-        ],
-        "sourceSummary": "Middle Tennessee Athletics roster",
-        "schoolSlug": "middle-tenn",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://goblueraiders.com/sports/baseball/roster/matt-wolfe/15457",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "middle-tenn-15451",
-        "name": "Keaton Ray",
-        "school": "Middle Tennessee",
-        "role": "Hitter",
-        "position": "OF",
-        "classYear": "GR",
-        "handedness": "N/A",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Keaton Ray gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "GR / N/A",
-        "detailBadges": [
-          "OF",
-          "GR",
-          "N/A",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Middle Tennessee Athletics roster"
-        ],
-        "sourceSummary": "Middle Tennessee Athletics roster",
-        "schoolSlug": "middle-tenn",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://goblueraiders.com/sports/baseball/roster/keaton-ray/15451",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "middle-tenn-15461",
-        "name": "Daniel Bastidas",
-        "school": "Middle Tennessee",
-        "role": "Hitter",
-        "position": "C",
-        "classYear": "JR",
-        "handedness": "N/A",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Daniel Bastidas gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "JR / N/A",
-        "detailBadges": [
-          "C",
-          "JR",
-          "N/A",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Middle Tennessee Athletics roster"
-        ],
-        "sourceSummary": "Middle Tennessee Athletics roster",
-        "schoolSlug": "middle-tenn",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://goblueraiders.com/sports/baseball/roster/daniel-bastidas/15461",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "middle-tenn-15440",
-        "name": "Nathan Brewer",
-        "school": "Middle Tennessee",
-        "role": "Hitter",
-        "position": "OF",
-        "classYear": "5TH",
-        "handedness": "N/A",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Nathan Brewer gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "5TH / N/A",
-        "detailBadges": [
-          "OF",
-          "5TH",
-          "N/A",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Middle Tennessee Athletics roster"
-        ],
-        "sourceSummary": "Middle Tennessee Athletics roster",
-        "schoolSlug": "middle-tenn",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://goblueraiders.com/sports/baseball/roster/nathan-brewer/15440",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "middle-tenn-15462",
-        "name": "Jaxon Walker",
-        "school": "Middle Tennessee",
-        "role": "Hitter",
-        "position": "OF",
-        "classYear": "JR",
-        "handedness": "N/A",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Jaxon Walker gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "JR / N/A",
-        "detailBadges": [
-          "OF",
-          "JR",
-          "N/A",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Middle Tennessee Athletics roster"
-        ],
-        "sourceSummary": "Middle Tennessee Athletics roster",
-        "schoolSlug": "middle-tenn",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://goblueraiders.com/sports/baseball/roster/jaxon-walker/15462",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "middle-tenn-15445",
-        "name": "Jack Fortner",
-        "school": "Middle Tennessee",
-        "role": "Pitcher",
-        "position": "RHP",
-        "classYear": "GR",
-        "handedness": "N/A",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Jack Fortner looks like a RHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "GR / N/A",
-        "detailBadges": [
-          "RHP",
-          "GR",
-          "N/A",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Middle Tennessee Athletics roster"
-        ],
-        "sourceSummary": "Middle Tennessee Athletics roster",
-        "schoolSlug": "middle-tenn",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://goblueraiders.com/sports/baseball/roster/jack-fortner/15445",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "middle-tenn-15438",
-        "name": "Alex Bedford",
-        "school": "Middle Tennessee",
-        "role": "Hitter",
-        "position": "OF",
-        "classYear": "SO",
-        "handedness": "N/A",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Alex Bedford gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "SO / N/A",
-        "detailBadges": [
-          "OF",
-          "SO",
-          "N/A",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Middle Tennessee Athletics roster"
-        ],
-        "sourceSummary": "Middle Tennessee Athletics roster",
-        "schoolSlug": "middle-tenn",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://goblueraiders.com/sports/baseball/roster/alex-bedford/15438",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "middle-tenn-15465",
-        "name": "Chris Brown",
-        "school": "Middle Tennessee",
-        "role": "Hitter",
-        "position": "C",
-        "classYear": "FR",
-        "handedness": "N/A",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Chris Brown gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "FR / N/A",
-        "detailBadges": [
-          "C",
-          "FR",
-          "N/A",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Middle Tennessee Athletics roster"
-        ],
-        "sourceSummary": "Middle Tennessee Athletics roster",
-        "schoolSlug": "middle-tenn",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://goblueraiders.com/sports/baseball/roster/chris-brown/15465",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "middle-tenn-15439",
-        "name": "Konner Bowden",
-        "school": "Middle Tennessee",
-        "role": "Hitter",
-        "position": "OF",
-        "classYear": "JR",
-        "handedness": "N/A",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Konner Bowden gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "JR / N/A",
-        "detailBadges": [
-          "OF",
-          "JR",
-          "N/A",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Middle Tennessee Athletics roster"
-        ],
-        "sourceSummary": "Middle Tennessee Athletics roster",
-        "schoolSlug": "middle-tenn",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://goblueraiders.com/sports/baseball/roster/konner-bowden/15439",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "middle-tenn-15437",
-        "name": "Chandler Alderman",
-        "school": "Middle Tennessee",
-        "role": "Pitcher",
-        "position": "LHP",
-        "classYear": "SR",
-        "handedness": "N/A",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Chandler Alderman looks like a LHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "SR / N/A",
-        "detailBadges": [
-          "LHP",
-          "SR",
-          "N/A",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Middle Tennessee Athletics roster"
-        ],
-        "sourceSummary": "Middle Tennessee Athletics roster",
-        "schoolSlug": "middle-tenn",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://goblueraiders.com/sports/baseball/roster/chandler-alderman/15437",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "middle-tenn-15444",
-        "name": "Matthew Driver",
-        "school": "Middle Tennessee",
-        "role": "Pitcher",
-        "position": "RHP",
-        "classYear": "GR",
-        "handedness": "N/A",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Matthew Driver looks like a RHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "GR / N/A",
-        "detailBadges": [
-          "RHP",
-          "GR",
-          "N/A",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Middle Tennessee Athletics roster"
-        ],
-        "sourceSummary": "Middle Tennessee Athletics roster",
-        "schoolSlug": "middle-tenn",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://goblueraiders.com/sports/baseball/roster/matthew-driver/15444",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "middle-tenn-15469",
-        "name": "Jack Jones",
-        "school": "Middle Tennessee",
-        "role": "Pitcher",
-        "position": "INF/RHP",
-        "classYear": "JR",
-        "handedness": "N/A",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Jack Jones looks like a INF/RHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "JR / N/A",
-        "detailBadges": [
-          "INF/RHP",
-          "JR",
-          "N/A",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Middle Tennessee Athletics roster"
-        ],
-        "sourceSummary": "Middle Tennessee Athletics roster",
-        "schoolSlug": "middle-tenn",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://goblueraiders.com/sports/baseball/roster/jack-jones/15469",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "middle-tenn-15452",
-        "name": "Ethan Robinson",
-        "school": "Middle Tennessee",
-        "role": "Pitcher",
-        "position": "RHP",
-        "classYear": "JR",
-        "handedness": "N/A",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Ethan Robinson looks like a RHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "JR / N/A",
-        "detailBadges": [
-          "RHP",
-          "JR",
-          "N/A",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Middle Tennessee Athletics roster"
-        ],
-        "sourceSummary": "Middle Tennessee Athletics roster",
-        "schoolSlug": "middle-tenn",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://goblueraiders.com/sports/baseball/roster/ethan-robinson/15452",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "middle-tenn-15456",
-        "name": "Brett Vondohlen",
-        "school": "Middle Tennessee",
-        "role": "Hitter",
-        "position": "INF",
-        "classYear": "5TH",
-        "handedness": "N/A",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Brett Vondohlen gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "5TH / N/A",
-        "detailBadges": [
-          "INF",
-          "5TH",
-          "N/A",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Middle Tennessee Athletics roster"
-        ],
-        "sourceSummary": "Middle Tennessee Athletics roster",
-        "schoolSlug": "middle-tenn",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://goblueraiders.com/sports/baseball/roster/brett-vondohlen/15456",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "middle-tenn-15463",
-        "name": "Clay Gadbois",
-        "school": "Middle Tennessee",
-        "role": "Pitcher",
-        "position": "RHP",
-        "classYear": "JR",
-        "handedness": "N/A",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Clay Gadbois looks like a RHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "JR / N/A",
-        "detailBadges": [
-          "RHP",
-          "JR",
-          "N/A",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Middle Tennessee Athletics roster"
-        ],
-        "sourceSummary": "Middle Tennessee Athletics roster",
-        "schoolSlug": "middle-tenn",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://goblueraiders.com/sports/baseball/roster/clay-gadbois/15463",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "middle-tenn-15447",
-        "name": "Jaxon Junnila",
-        "school": "Middle Tennessee",
-        "role": "Hitter",
-        "position": "C",
-        "classYear": "5TH",
-        "handedness": "N/A",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Jaxon Junnila gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "5TH / N/A",
-        "detailBadges": [
-          "C",
-          "5TH",
-          "N/A",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Middle Tennessee Athletics roster"
-        ],
-        "sourceSummary": "Middle Tennessee Athletics roster",
-        "schoolSlug": "middle-tenn",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://goblueraiders.com/sports/baseball/roster/jaxon-junnila/15447",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "middle-tenn-15464",
-        "name": "Kyle Manship",
-        "school": "Middle Tennessee",
-        "role": "Pitcher",
-        "position": "RHP",
-        "classYear": "SR",
-        "handedness": "N/A",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Kyle Manship looks like a RHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "SR / N/A",
-        "detailBadges": [
-          "RHP",
-          "SR",
-          "N/A",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Middle Tennessee Athletics roster"
-        ],
-        "sourceSummary": "Middle Tennessee Athletics roster",
-        "schoolSlug": "middle-tenn",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://goblueraiders.com/sports/baseball/roster/kyle-manship/15464",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "middle-tenn-15466",
-        "name": "Braden Suggs",
-        "school": "Middle Tennessee",
-        "role": "Pitcher",
-        "position": "RHP",
-        "classYear": "JR",
-        "handedness": "N/A",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Braden Suggs looks like a RHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "JR / N/A",
-        "detailBadges": [
-          "RHP",
-          "JR",
-          "N/A",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Middle Tennessee Athletics roster"
-        ],
-        "sourceSummary": "Middle Tennessee Athletics roster",
-        "schoolSlug": "middle-tenn",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://goblueraiders.com/sports/baseball/roster/braden-suggs/15466",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "middle-tenn-15467",
-        "name": "Tommy Baker",
-        "school": "Middle Tennessee",
-        "role": "Hitter",
-        "position": "INF",
-        "classYear": "FR",
-        "handedness": "N/A",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Tommy Baker gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "FR / N/A",
-        "detailBadges": [
-          "INF",
-          "FR",
-          "N/A",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Middle Tennessee Athletics roster"
-        ],
-        "sourceSummary": "Middle Tennessee Athletics roster",
-        "schoolSlug": "middle-tenn",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://goblueraiders.com/sports/baseball/roster/tommy-baker/15467",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "middle-tenn-15443",
-        "name": "Mason Dobbs",
-        "school": "Middle Tennessee",
-        "role": "Pitcher",
-        "position": "RHP",
-        "classYear": "SR",
-        "handedness": "N/A",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Mason Dobbs looks like a RHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "SR / N/A",
-        "detailBadges": [
-          "RHP",
-          "SR",
-          "N/A",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Middle Tennessee Athletics roster"
-        ],
-        "sourceSummary": "Middle Tennessee Athletics roster",
-        "schoolSlug": "middle-tenn",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://goblueraiders.com/sports/baseball/roster/mason-dobbs/15443",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "middle-tenn-15468",
-        "name": "Josh Cone",
-        "school": "Middle Tennessee",
-        "role": "Pitcher",
-        "position": "LHP",
-        "classYear": "SR",
-        "handedness": "N/A",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Josh Cone looks like a LHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "SR / N/A",
-        "detailBadges": [
-          "LHP",
-          "SR",
-          "N/A",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Middle Tennessee Athletics roster"
-        ],
-        "sourceSummary": "Middle Tennessee Athletics roster",
-        "schoolSlug": "middle-tenn",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://goblueraiders.com/sports/baseball/roster/josh-cone/15468",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "middle-tenn-15470",
-        "name": "Ryan Apaliski",
-        "school": "Middle Tennessee",
-        "role": "Pitcher",
-        "position": "LHP",
-        "classYear": "SR",
-        "handedness": "N/A",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Ryan Apaliski looks like a LHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "SR / N/A",
-        "detailBadges": [
-          "LHP",
-          "SR",
-          "N/A",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Middle Tennessee Athletics roster"
-        ],
-        "sourceSummary": "Middle Tennessee Athletics roster",
-        "schoolSlug": "middle-tenn",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://goblueraiders.com/sports/baseball/roster/ryan-apaliski/15470",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "middle-tenn-15448",
-        "name": "Colin Kerrigan",
-        "school": "Middle Tennessee",
-        "role": "Pitcher",
-        "position": "LHP",
-        "classYear": "SR",
-        "handedness": "N/A",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Colin Kerrigan looks like a LHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "SR / N/A",
-        "detailBadges": [
-          "LHP",
-          "SR",
-          "N/A",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Middle Tennessee Athletics roster"
-        ],
-        "sourceSummary": "Middle Tennessee Athletics roster",
-        "schoolSlug": "middle-tenn",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://goblueraiders.com/sports/baseball/roster/colin-kerrigan/15448",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "middle-tenn-15453",
-        "name": "Walker Shaw",
-        "school": "Middle Tennessee",
-        "role": "Pitcher",
-        "position": "LHP",
-        "classYear": "SR",
-        "handedness": "N/A",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Walker Shaw looks like a LHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "SR / N/A",
-        "detailBadges": [
-          "LHP",
-          "SR",
-          "N/A",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Middle Tennessee Athletics roster"
-        ],
-        "sourceSummary": "Middle Tennessee Athletics roster",
-        "schoolSlug": "middle-tenn",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://goblueraiders.com/sports/baseball/roster/walker-shaw/15453",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "middle-tenn-15471",
-        "name": "Jacob Pino",
-        "school": "Middle Tennessee",
-        "role": "Pitcher",
-        "position": "RHP",
-        "classYear": "5TH",
-        "handedness": "N/A",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Jacob Pino looks like a RHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "5TH / N/A",
-        "detailBadges": [
-          "RHP",
-          "5TH",
-          "N/A",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Middle Tennessee Athletics roster"
-        ],
-        "sourceSummary": "Middle Tennessee Athletics roster",
-        "schoolSlug": "middle-tenn",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://goblueraiders.com/sports/baseball/roster/jacob-pino/15471",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "middle-tenn-15442",
-        "name": "Cole Cates",
-        "school": "Middle Tennessee",
-        "role": "Pitcher",
-        "position": "RHP",
-        "classYear": "SR",
-        "handedness": "N/A",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Cole Cates looks like a RHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "SR / N/A",
-        "detailBadges": [
-          "RHP",
-          "SR",
-          "N/A",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Middle Tennessee Athletics roster"
-        ],
-        "sourceSummary": "Middle Tennessee Athletics roster",
-        "schoolSlug": "middle-tenn",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://goblueraiders.com/sports/baseball/roster/cole-cates/15442",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "middle-tenn-15472",
-        "name": "Owen Fogle",
-        "school": "Middle Tennessee",
-        "role": "Hitter",
-        "position": "OF",
-        "classYear": "FR",
-        "handedness": "N/A",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Owen Fogle gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "FR / N/A",
-        "detailBadges": [
-          "OF",
-          "FR",
-          "N/A",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Middle Tennessee Athletics roster"
-        ],
-        "sourceSummary": "Middle Tennessee Athletics roster",
-        "schoolSlug": "middle-tenn",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://goblueraiders.com/sports/baseball/roster/owen-fogle/15472",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "middle-tenn-15455",
-        "name": "Cole Torbett",
-        "school": "Middle Tennessee",
-        "role": "Pitcher",
-        "position": "LHP",
-        "classYear": "5TH",
-        "handedness": "N/A",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Cole Torbett looks like a LHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "5TH / N/A",
-        "detailBadges": [
-          "LHP",
-          "5TH",
-          "N/A",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Middle Tennessee Athletics roster"
-        ],
-        "sourceSummary": "Middle Tennessee Athletics roster",
-        "schoolSlug": "middle-tenn",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://goblueraiders.com/sports/baseball/roster/cole-torbett/15455",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "middle-tenn-15473",
-        "name": "Nick Cappello",
-        "school": "Middle Tennessee",
-        "role": "Pitcher",
-        "position": "RHP",
-        "classYear": "SR",
-        "handedness": "N/A",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Nick Cappello looks like a RHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "SR / N/A",
-        "detailBadges": [
-          "RHP",
-          "SR",
-          "N/A",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Middle Tennessee Athletics roster"
-        ],
-        "sourceSummary": "Middle Tennessee Athletics roster",
-        "schoolSlug": "middle-tenn",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://goblueraiders.com/sports/baseball/roster/nick-cappello/15473",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "middle-tenn-15454",
-        "name": "Jonny Stevens",
-        "school": "Middle Tennessee",
-        "role": "Pitcher",
-        "position": "RHP",
-        "classYear": "GR",
-        "handedness": "N/A",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Jonny Stevens looks like a RHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "GR / N/A",
-        "detailBadges": [
-          "RHP",
-          "GR",
-          "N/A",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Middle Tennessee Athletics roster"
-        ],
-        "sourceSummary": "Middle Tennessee Athletics roster",
-        "schoolSlug": "middle-tenn",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://goblueraiders.com/sports/baseball/roster/jonny-stevens/15454",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "middle-tenn-15474",
-        "name": "Jake McGlynn",
-        "school": "Middle Tennessee",
-        "role": "Pitcher",
-        "position": "LHP",
-        "classYear": "SO",
-        "handedness": "N/A",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Jake McGlynn looks like a LHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "SO / N/A",
-        "detailBadges": [
-          "LHP",
-          "SO",
-          "N/A",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Middle Tennessee Athletics roster"
-        ],
-        "sourceSummary": "Middle Tennessee Athletics roster",
-        "schoolSlug": "middle-tenn",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://goblueraiders.com/sports/baseball/roster/jake-mcglynn/15474",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "middle-tenn-15475",
-        "name": "Matthew Meade",
-        "school": "Middle Tennessee",
-        "role": "Pitcher",
-        "position": "RHP",
-        "classYear": "JR",
-        "handedness": "N/A",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Matthew Meade looks like a RHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "JR / N/A",
-        "detailBadges": [
-          "RHP",
-          "JR",
-          "N/A",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Middle Tennessee Athletics roster"
-        ],
-        "sourceSummary": "Middle Tennessee Athletics roster",
-        "schoolSlug": "middle-tenn",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://goblueraiders.com/sports/baseball/roster/matthew-meade/15475",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "middle-tenn-15446",
-        "name": "Ryder Harville",
-        "school": "Middle Tennessee",
-        "role": "Pitcher",
-        "position": "RHP",
-        "classYear": "SO",
-        "handedness": "N/A",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Ryder Harville looks like a RHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "SO / N/A",
-        "detailBadges": [
-          "RHP",
-          "SO",
-          "N/A",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Middle Tennessee Athletics roster"
-        ],
-        "sourceSummary": "Middle Tennessee Athletics roster",
-        "schoolSlug": "middle-tenn",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://goblueraiders.com/sports/baseball/roster/ryder-harville/15446",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "middle-tenn-15450",
-        "name": "John Michael Pickens",
-        "school": "Middle Tennessee",
-        "role": "Pitcher",
-        "position": "LHP",
-        "classYear": "SR",
-        "handedness": "N/A",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "John Michael Pickens looks like a LHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "SR / N/A",
-        "detailBadges": [
-          "LHP",
-          "SR",
-          "N/A",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Middle Tennessee Athletics roster"
-        ],
-        "sourceSummary": "Middle Tennessee Athletics roster",
-        "schoolSlug": "middle-tenn",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://goblueraiders.com/sports/baseball/roster/john-michael-pickens/15450",
         "espnAthleteId": ""
       },
       {
@@ -32211,2522 +29682,6 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
         "schoolSlug": "brown",
         "compositeRole": "Rostered",
         "profileUrl": "https://brownbears.com/sports/baseball/roster/nolan-choquette/24034",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "bucknell-14639",
-        "name": "Andrew Swenson",
-        "school": "Bucknell",
-        "role": "Hitter",
-        "position": "IF/OF",
-        "classYear": "SR",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Andrew Swenson gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "SR / R/R",
-        "detailBadges": [
-          "IF/OF",
-          "SR",
-          "R/R",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Bucknell Athletics roster"
-        ],
-        "sourceSummary": "Bucknell Athletics roster",
-        "schoolSlug": "bucknell",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://bucknellbison.com/sports/baseball/roster/andrew-swenson/14639",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "bucknell-14640",
-        "name": "Ryan Ruggiero",
-        "school": "Bucknell",
-        "role": "Hitter",
-        "position": "OF",
-        "classYear": "FR",
-        "handedness": "L/L",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Ryan Ruggiero gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "FR / L/L",
-        "detailBadges": [
-          "OF",
-          "FR",
-          "L/L",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Bucknell Athletics roster"
-        ],
-        "sourceSummary": "Bucknell Athletics roster",
-        "schoolSlug": "bucknell",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://bucknellbison.com/sports/baseball/roster/ryan-ruggiero/14640",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "bucknell-14617",
-        "name": "Michael Chiaravallo",
-        "school": "Bucknell",
-        "role": "Hitter",
-        "position": "OF",
-        "classYear": "SR",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Michael Chiaravallo gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "SR / R/R",
-        "detailBadges": [
-          "OF",
-          "SR",
-          "R/R",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Bucknell Athletics roster"
-        ],
-        "sourceSummary": "Bucknell Athletics roster",
-        "schoolSlug": "bucknell",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://bucknellbison.com/sports/baseball/roster/michael-chiaravallo/14617",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "bucknell-14615",
-        "name": "Deacon Bowne",
-        "school": "Bucknell",
-        "role": "Hitter",
-        "position": "C",
-        "classYear": "JR",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Deacon Bowne gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "JR / R/R",
-        "detailBadges": [
-          "C",
-          "JR",
-          "R/R",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Bucknell Athletics roster"
-        ],
-        "sourceSummary": "Bucknell Athletics roster",
-        "schoolSlug": "bucknell",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://bucknellbison.com/sports/baseball/roster/deacon-bowne/14615",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "bucknell-14618",
-        "name": "Lleyton Coupe",
-        "school": "Bucknell",
-        "role": "Hitter",
-        "position": "1B/3B",
-        "classYear": "JR",
-        "handedness": "L/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Lleyton Coupe gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "JR / L/R",
-        "detailBadges": [
-          "1B/3B",
-          "JR",
-          "L/R",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Bucknell Athletics roster"
-        ],
-        "sourceSummary": "Bucknell Athletics roster",
-        "schoolSlug": "bucknell",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://bucknellbison.com/sports/baseball/roster/lleyton-coupe/14618",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "bucknell-14632",
-        "name": "Luke Nascimento",
-        "school": "Bucknell",
-        "role": "Hitter",
-        "position": "C",
-        "classYear": "SR",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Luke Nascimento gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "SR / R/R",
-        "detailBadges": [
-          "C",
-          "SR",
-          "R/R",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Bucknell Athletics roster"
-        ],
-        "sourceSummary": "Bucknell Athletics roster",
-        "schoolSlug": "bucknell",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://bucknellbison.com/sports/baseball/roster/luke-nascimento/14632",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "bucknell-14621",
-        "name": "Brady Green",
-        "school": "Bucknell",
-        "role": "Hitter",
-        "position": "IF",
-        "classYear": "SO",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Brady Green gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "SO / R/R",
-        "detailBadges": [
-          "IF",
-          "SO",
-          "R/R",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Bucknell Athletics roster"
-        ],
-        "sourceSummary": "Bucknell Athletics roster",
-        "schoolSlug": "bucknell",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://bucknellbison.com/sports/baseball/roster/brady-green/14621",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "bucknell-14641",
-        "name": "Gordon Cozad",
-        "school": "Bucknell",
-        "role": "Hitter",
-        "position": "IF",
-        "classYear": "FR",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Gordon Cozad gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "FR / R/R",
-        "detailBadges": [
-          "IF",
-          "FR",
-          "R/R",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Bucknell Athletics roster"
-        ],
-        "sourceSummary": "Bucknell Athletics roster",
-        "schoolSlug": "bucknell",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://bucknellbison.com/sports/baseball/roster/gordon-cozad/14641",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "bucknell-14630",
-        "name": "Chris Morabito",
-        "school": "Bucknell",
-        "role": "Hitter",
-        "position": "OF",
-        "classYear": "SR",
-        "handedness": "L/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Chris Morabito gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "SR / L/R",
-        "detailBadges": [
-          "OF",
-          "SR",
-          "L/R",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Bucknell Athletics roster"
-        ],
-        "sourceSummary": "Bucknell Athletics roster",
-        "schoolSlug": "bucknell",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://bucknellbison.com/sports/baseball/roster/chris-morabito/14630",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "bucknell-14619",
-        "name": "Billy Fluharty",
-        "school": "Bucknell",
-        "role": "Hitter",
-        "position": "OF",
-        "classYear": "SR",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Billy Fluharty gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "SR / R/R",
-        "detailBadges": [
-          "OF",
-          "SR",
-          "R/R",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Bucknell Athletics roster"
-        ],
-        "sourceSummary": "Bucknell Athletics roster",
-        "schoolSlug": "bucknell",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://bucknellbison.com/sports/baseball/roster/billy-fluharty/14619",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "bucknell-14613",
-        "name": "Jaxon Beiswenger",
-        "school": "Bucknell",
-        "role": "Hitter",
-        "position": "IF",
-        "classYear": "JR",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Jaxon Beiswenger gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "JR / R/R",
-        "detailBadges": [
-          "IF",
-          "JR",
-          "R/R",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Bucknell Athletics roster"
-        ],
-        "sourceSummary": "Bucknell Athletics roster",
-        "schoolSlug": "bucknell",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://bucknellbison.com/sports/baseball/roster/jaxon-beiswenger/14613",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "bucknell-14638",
-        "name": "Zach Selfon",
-        "school": "Bucknell",
-        "role": "Hitter",
-        "position": "IF",
-        "classYear": "SR",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Zach Selfon gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "SR / R/R",
-        "detailBadges": [
-          "IF",
-          "SR",
-          "R/R",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Bucknell Athletics roster"
-        ],
-        "sourceSummary": "Bucknell Athletics roster",
-        "schoolSlug": "bucknell",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://bucknellbison.com/sports/baseball/roster/zach-selfon/14638",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "bucknell-14642",
-        "name": "Mason Miles",
-        "school": "Bucknell",
-        "role": "Hitter",
-        "position": "IF/OF",
-        "classYear": "FR",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Mason Miles gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "FR / R/R",
-        "detailBadges": [
-          "IF/OF",
-          "FR",
-          "R/R",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Bucknell Athletics roster"
-        ],
-        "sourceSummary": "Bucknell Athletics roster",
-        "schoolSlug": "bucknell",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://bucknellbison.com/sports/baseball/roster/mason-miles/14642",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "bucknell-14634",
-        "name": "Dante Pavone",
-        "school": "Bucknell",
-        "role": "Pitcher",
-        "position": "RHP",
-        "classYear": "SR",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Dante Pavone looks like a RHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "SR / R/R",
-        "detailBadges": [
-          "RHP",
-          "SR",
-          "R/R",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Bucknell Athletics roster"
-        ],
-        "sourceSummary": "Bucknell Athletics roster",
-        "schoolSlug": "bucknell",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://bucknellbison.com/sports/baseball/roster/dante-pavone/14634",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "bucknell-14612",
-        "name": "Jonathan Adelmann",
-        "school": "Bucknell",
-        "role": "Pitcher",
-        "position": "RHP",
-        "classYear": "SR",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Jonathan Adelmann looks like a RHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "SR / R/R",
-        "detailBadges": [
-          "RHP",
-          "SR",
-          "R/R",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Bucknell Athletics roster"
-        ],
-        "sourceSummary": "Bucknell Athletics roster",
-        "schoolSlug": "bucknell",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://bucknellbison.com/sports/baseball/roster/jonathan-adelmann/14612",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "bucknell-14643",
-        "name": "Hudson Novodor",
-        "school": "Bucknell",
-        "role": "Pitcher",
-        "position": "LHP/OF",
-        "classYear": "FR",
-        "handedness": "L/L",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Hudson Novodor looks like a LHP/OF option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "FR / L/L",
-        "detailBadges": [
-          "LHP/OF",
-          "FR",
-          "L/L",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Bucknell Athletics roster"
-        ],
-        "sourceSummary": "Bucknell Athletics roster",
-        "schoolSlug": "bucknell",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://bucknellbison.com/sports/baseball/roster/hudson-novodor/14643",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "bucknell-14644",
-        "name": "Carson Pettyjohn",
-        "school": "Bucknell",
-        "role": "Pitcher",
-        "position": "RHP",
-        "classYear": "FR",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Carson Pettyjohn looks like a RHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "FR / R/R",
-        "detailBadges": [
-          "RHP",
-          "FR",
-          "R/R",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Bucknell Athletics roster"
-        ],
-        "sourceSummary": "Bucknell Athletics roster",
-        "schoolSlug": "bucknell",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://bucknellbison.com/sports/baseball/roster/carson-pettyjohn/14644",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "bucknell-14631",
-        "name": "AJ Murray",
-        "school": "Bucknell",
-        "role": "Pitcher",
-        "position": "RHP",
-        "classYear": "JR",
-        "handedness": "L/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "AJ Murray looks like a RHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "JR / L/R",
-        "detailBadges": [
-          "RHP",
-          "JR",
-          "L/R",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Bucknell Athletics roster"
-        ],
-        "sourceSummary": "Bucknell Athletics roster",
-        "schoolSlug": "bucknell",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://bucknellbison.com/sports/baseball/roster/aj-murray/14631",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "bucknell-14636",
-        "name": "Jake Schultz",
-        "school": "Bucknell",
-        "role": "Pitcher",
-        "position": "RHP",
-        "classYear": "SR",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Jake Schultz looks like a RHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "SR / R/R",
-        "detailBadges": [
-          "RHP",
-          "SR",
-          "R/R",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Bucknell Athletics roster"
-        ],
-        "sourceSummary": "Bucknell Athletics roster",
-        "schoolSlug": "bucknell",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://bucknellbison.com/sports/baseball/roster/jake-schultz/14636",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "bucknell-14637",
-        "name": "Tyler Seidman",
-        "school": "Bucknell",
-        "role": "Pitcher",
-        "position": "LHP",
-        "classYear": "SO",
-        "handedness": "R/L",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Tyler Seidman looks like a LHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "SO / R/L",
-        "detailBadges": [
-          "LHP",
-          "SO",
-          "R/L",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Bucknell Athletics roster"
-        ],
-        "sourceSummary": "Bucknell Athletics roster",
-        "schoolSlug": "bucknell",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://bucknellbison.com/sports/baseball/roster/tyler-seidman/14637",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "bucknell-14620",
-        "name": "Everett Garber",
-        "school": "Bucknell",
-        "role": "Pitcher",
-        "position": "RHP",
-        "classYear": "JR",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Everett Garber looks like a RHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "JR / R/R",
-        "detailBadges": [
-          "RHP",
-          "JR",
-          "R/R",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Bucknell Athletics roster"
-        ],
-        "sourceSummary": "Bucknell Athletics roster",
-        "schoolSlug": "bucknell",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://bucknellbison.com/sports/baseball/roster/everett-garber/14620",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "bucknell-14645",
-        "name": "Adam Williams",
-        "school": "Bucknell",
-        "role": "Hitter",
-        "position": "IF",
-        "classYear": "FR",
-        "handedness": "L/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Adam Williams gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "FR / L/R",
-        "detailBadges": [
-          "IF",
-          "FR",
-          "L/R",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Bucknell Athletics roster"
-        ],
-        "sourceSummary": "Bucknell Athletics roster",
-        "schoolSlug": "bucknell",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://bucknellbison.com/sports/baseball/roster/adam-williams/14645",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "bucknell-14635",
-        "name": "Dylan Radtke",
-        "school": "Bucknell",
-        "role": "Pitcher",
-        "position": "RHP",
-        "classYear": "SR",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Dylan Radtke looks like a RHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "SR / R/R",
-        "detailBadges": [
-          "RHP",
-          "SR",
-          "R/R",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Bucknell Athletics roster"
-        ],
-        "sourceSummary": "Bucknell Athletics roster",
-        "schoolSlug": "bucknell",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://bucknellbison.com/sports/baseball/roster/dylan-radtke/14635",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "bucknell-14646",
-        "name": "Brycen Clarke",
-        "school": "Bucknell",
-        "role": "Hitter",
-        "position": "IF/OF",
-        "classYear": "FR",
-        "handedness": "L/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Brycen Clarke gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "FR / L/R",
-        "detailBadges": [
-          "IF/OF",
-          "FR",
-          "L/R",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Bucknell Athletics roster"
-        ],
-        "sourceSummary": "Bucknell Athletics roster",
-        "schoolSlug": "bucknell",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://bucknellbison.com/sports/baseball/roster/brycen-clarke/14646",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "bucknell-14625",
-        "name": "Liam Jones",
-        "school": "Bucknell",
-        "role": "Pitcher",
-        "position": "RHP",
-        "classYear": "SO",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Liam Jones looks like a RHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "SO / R/R",
-        "detailBadges": [
-          "RHP",
-          "SO",
-          "R/R",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Bucknell Athletics roster"
-        ],
-        "sourceSummary": "Bucknell Athletics roster",
-        "schoolSlug": "bucknell",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://bucknellbison.com/sports/baseball/roster/liam-jones/14625",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "bucknell-14626",
-        "name": "Jack Keane",
-        "school": "Bucknell",
-        "role": "Pitcher",
-        "position": "RHP",
-        "classYear": "SO",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Jack Keane looks like a RHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "SO / R/R",
-        "detailBadges": [
-          "RHP",
-          "SO",
-          "R/R",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Bucknell Athletics roster"
-        ],
-        "sourceSummary": "Bucknell Athletics roster",
-        "schoolSlug": "bucknell",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://bucknellbison.com/sports/baseball/roster/jack-keane/14626",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "bucknell-14614",
-        "name": "Frankie Bilecki",
-        "school": "Bucknell",
-        "role": "Pitcher",
-        "position": "LHP",
-        "classYear": "JR",
-        "handedness": "L/L",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Frankie Bilecki looks like a LHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "JR / L/L",
-        "detailBadges": [
-          "LHP",
-          "JR",
-          "L/L",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Bucknell Athletics roster"
-        ],
-        "sourceSummary": "Bucknell Athletics roster",
-        "schoolSlug": "bucknell",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://bucknellbison.com/sports/baseball/roster/frankie-bilecki/14614",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "bucknell-14622",
-        "name": "Tyler Hawkins",
-        "school": "Bucknell",
-        "role": "Pitcher",
-        "position": "RHP",
-        "classYear": "JR",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Tyler Hawkins looks like a RHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "JR / R/R",
-        "detailBadges": [
-          "RHP",
-          "JR",
-          "R/R",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Bucknell Athletics roster"
-        ],
-        "sourceSummary": "Bucknell Athletics roster",
-        "schoolSlug": "bucknell",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://bucknellbison.com/sports/baseball/roster/tyler-hawkins/14622",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "bucknell-14623",
-        "name": "Brady Hoar",
-        "school": "Bucknell",
-        "role": "Pitcher",
-        "position": "RHP",
-        "classYear": "SO",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Brady Hoar looks like a RHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "SO / R/R",
-        "detailBadges": [
-          "RHP",
-          "SO",
-          "R/R",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Bucknell Athletics roster"
-        ],
-        "sourceSummary": "Bucknell Athletics roster",
-        "schoolSlug": "bucknell",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://bucknellbison.com/sports/baseball/roster/brady-hoar/14623",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "bucknell-14647",
-        "name": "Ryan McCabe",
-        "school": "Bucknell",
-        "role": "Hitter",
-        "position": "C/IF",
-        "classYear": "FR",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Ryan McCabe gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "FR / R/R",
-        "detailBadges": [
-          "C/IF",
-          "FR",
-          "R/R",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Bucknell Athletics roster"
-        ],
-        "sourceSummary": "Bucknell Athletics roster",
-        "schoolSlug": "bucknell",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://bucknellbison.com/sports/baseball/roster/ryan-mccabe/14647",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "bucknell-14648",
-        "name": "Owen Hauser",
-        "school": "Bucknell",
-        "role": "Pitcher",
-        "position": "RHP",
-        "classYear": "FR",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Owen Hauser looks like a RHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "FR / R/R",
-        "detailBadges": [
-          "RHP",
-          "FR",
-          "R/R",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Bucknell Athletics roster"
-        ],
-        "sourceSummary": "Bucknell Athletics roster",
-        "schoolSlug": "bucknell",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://bucknellbison.com/sports/baseball/roster/owen-hauser/14648",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "bucknell-14624",
-        "name": "Samuel Janik",
-        "school": "Bucknell",
-        "role": "Pitcher",
-        "position": "RHP",
-        "classYear": "JR",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Samuel Janik looks like a RHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "JR / R/R",
-        "detailBadges": [
-          "RHP",
-          "JR",
-          "R/R",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Bucknell Athletics roster"
-        ],
-        "sourceSummary": "Bucknell Athletics roster",
-        "schoolSlug": "bucknell",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://bucknellbison.com/sports/baseball/roster/samuel-janik/14624",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "bucknell-14649",
-        "name": "Jack Redpath",
-        "school": "Bucknell",
-        "role": "Hitter",
-        "position": "C",
-        "classYear": "FR",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Jack Redpath gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "FR / R/R",
-        "detailBadges": [
-          "C",
-          "FR",
-          "R/R",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Bucknell Athletics roster"
-        ],
-        "sourceSummary": "Bucknell Athletics roster",
-        "schoolSlug": "bucknell",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://bucknellbison.com/sports/baseball/roster/jack-redpath/14649",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "bucknell-14627",
-        "name": "Garrett Mathias",
-        "school": "Bucknell",
-        "role": "Hitter",
-        "position": "1B",
-        "classYear": "SO",
-        "handedness": "L/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Garrett Mathias gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "SO / L/R",
-        "detailBadges": [
-          "1B",
-          "SO",
-          "L/R",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Bucknell Athletics roster"
-        ],
-        "sourceSummary": "Bucknell Athletics roster",
-        "schoolSlug": "bucknell",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://bucknellbison.com/sports/baseball/roster/garrett-mathias/14627",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "bucknell-14616",
-        "name": "John Calabrese",
-        "school": "Bucknell",
-        "role": "Hitter",
-        "position": "OF",
-        "classYear": "JR",
-        "handedness": "L/L",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "John Calabrese gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "JR / L/L",
-        "detailBadges": [
-          "OF",
-          "JR",
-          "L/L",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Bucknell Athletics roster"
-        ],
-        "sourceSummary": "Bucknell Athletics roster",
-        "schoolSlug": "bucknell",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://bucknellbison.com/sports/baseball/roster/john-calabrese/14616",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "bucknell-14629",
-        "name": "Bryce Mitchell",
-        "school": "Bucknell",
-        "role": "Pitcher",
-        "position": "RHP",
-        "classYear": "JR",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Bryce Mitchell looks like a RHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "JR / R/R",
-        "detailBadges": [
-          "RHP",
-          "JR",
-          "R/R",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Bucknell Athletics roster"
-        ],
-        "sourceSummary": "Bucknell Athletics roster",
-        "schoolSlug": "bucknell",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://bucknellbison.com/sports/baseball/roster/bryce-mitchell/14629",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "bucknell-14650",
-        "name": "Lucien Saint Cyr",
-        "school": "Bucknell",
-        "role": "Hitter",
-        "position": "IF",
-        "classYear": "FR",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Lucien Saint Cyr gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "FR / R/R",
-        "detailBadges": [
-          "IF",
-          "FR",
-          "R/R",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Bucknell Athletics roster"
-        ],
-        "sourceSummary": "Bucknell Athletics roster",
-        "schoolSlug": "bucknell",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://bucknellbison.com/sports/baseball/roster/lucien-saint-cyr/14650",
         "espnAthleteId": ""
       },
       {
@@ -133331,6 +128286,2590 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
         "schoolSlug": "rutgers",
         "compositeRole": "Pitcher",
         "profileUrl": "https://scarletknights.com/sports/baseball/roster/patrick-cassels/17309",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "sacred-heart-19407",
+        "name": "Drew Martin",
+        "school": "Sacred Heart",
+        "role": "Hitter",
+        "position": "OF",
+        "classYear": "SR",
+        "handedness": "N/A",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Drew Martin gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "SR / N/A",
+        "detailBadges": [
+          "OF",
+          "SR",
+          "N/A",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Sacred Heart Athletics roster"
+        ],
+        "sourceSummary": "Sacred Heart Athletics roster",
+        "schoolSlug": "sacred-heart",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://sacredheartpioneers.com/sports/baseball/roster/drew-martin/19407",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "sacred-heart-19423",
+        "name": "Maxx Corradi",
+        "school": "Sacred Heart",
+        "role": "Hitter",
+        "position": "INF",
+        "classYear": "FY",
+        "handedness": "N/A",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Maxx Corradi gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "FY / N/A",
+        "detailBadges": [
+          "INF",
+          "FY",
+          "N/A",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Sacred Heart Athletics roster"
+        ],
+        "sourceSummary": "Sacred Heart Athletics roster",
+        "schoolSlug": "sacred-heart",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://sacredheartpioneers.com/sports/baseball/roster/maxx-corradi/19423",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "sacred-heart-19404",
+        "name": "Jack Kidwell",
+        "school": "Sacred Heart",
+        "role": "Hitter",
+        "position": "INF/OF",
+        "classYear": "JR",
+        "handedness": "N/A",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Jack Kidwell gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "JR / N/A",
+        "detailBadges": [
+          "INF/OF",
+          "JR",
+          "N/A",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Sacred Heart Athletics roster"
+        ],
+        "sourceSummary": "Sacred Heart Athletics roster",
+        "schoolSlug": "sacred-heart",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://sacredheartpioneers.com/sports/baseball/roster/jack-kidwell/19404",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "sacred-heart-19409",
+        "name": "CJ Nolan",
+        "school": "Sacred Heart",
+        "role": "Hitter",
+        "position": "INF",
+        "classYear": "JR",
+        "handedness": "N/A",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "CJ Nolan gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "JR / N/A",
+        "detailBadges": [
+          "INF",
+          "JR",
+          "N/A",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Sacred Heart Athletics roster"
+        ],
+        "sourceSummary": "Sacred Heart Athletics roster",
+        "schoolSlug": "sacred-heart",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://sacredheartpioneers.com/sports/baseball/roster/cj-nolan/19409",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "sacred-heart-19410",
+        "name": "Ryan Rey",
+        "school": "Sacred Heart",
+        "role": "Hitter",
+        "position": "INF",
+        "classYear": "SO",
+        "handedness": "N/A",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Ryan Rey gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "SO / N/A",
+        "detailBadges": [
+          "INF",
+          "SO",
+          "N/A",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Sacred Heart Athletics roster"
+        ],
+        "sourceSummary": "Sacred Heart Athletics roster",
+        "schoolSlug": "sacred-heart",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://sacredheartpioneers.com/sports/baseball/roster/ryan-rey/19410",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "sacred-heart-19397",
+        "name": "Gavin Donohue",
+        "school": "Sacred Heart",
+        "role": "Hitter",
+        "position": "UTIL",
+        "classYear": "SR",
+        "handedness": "N/A",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Gavin Donohue gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "SR / N/A",
+        "detailBadges": [
+          "UTIL",
+          "SR",
+          "N/A",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Sacred Heart Athletics roster"
+        ],
+        "sourceSummary": "Sacred Heart Athletics roster",
+        "schoolSlug": "sacred-heart",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://sacredheartpioneers.com/sports/baseball/roster/gavin-donohue/19397",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "sacred-heart-19416",
+        "name": "Jacob Schmutz",
+        "school": "Sacred Heart",
+        "role": "Hitter",
+        "position": "OF",
+        "classYear": "SO",
+        "handedness": "N/A",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Jacob Schmutz gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "SO / N/A",
+        "detailBadges": [
+          "OF",
+          "SO",
+          "N/A",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Sacred Heart Athletics roster"
+        ],
+        "sourceSummary": "Sacred Heart Athletics roster",
+        "schoolSlug": "sacred-heart",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://sacredheartpioneers.com/sports/baseball/roster/jacob-schmutz/19416",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "sacred-heart-19396",
+        "name": "Nathan Bowes",
+        "school": "Sacred Heart",
+        "role": "Hitter",
+        "position": "C",
+        "classYear": "JR",
+        "handedness": "N/A",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Nathan Bowes gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "JR / N/A",
+        "detailBadges": [
+          "C",
+          "JR",
+          "N/A",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Sacred Heart Athletics roster"
+        ],
+        "sourceSummary": "Sacred Heart Athletics roster",
+        "schoolSlug": "sacred-heart",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://sacredheartpioneers.com/sports/baseball/roster/nathan-bowes/19396",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "sacred-heart-19398",
+        "name": "Ronan Donohue",
+        "school": "Sacred Heart",
+        "role": "Hitter",
+        "position": "UTIL",
+        "classYear": "SR",
+        "handedness": "N/A",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Ronan Donohue gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "SR / N/A",
+        "detailBadges": [
+          "UTIL",
+          "SR",
+          "N/A",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Sacred Heart Athletics roster"
+        ],
+        "sourceSummary": "Sacred Heart Athletics roster",
+        "schoolSlug": "sacred-heart",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://sacredheartpioneers.com/sports/baseball/roster/ronan-donohue/19398",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "sacred-heart-19408",
+        "name": "Steak Newman",
+        "school": "Sacred Heart",
+        "role": "Hitter",
+        "position": "C",
+        "classYear": "SR",
+        "handedness": "N/A",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Steak Newman gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "SR / N/A",
+        "detailBadges": [
+          "C",
+          "SR",
+          "N/A",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Sacred Heart Athletics roster"
+        ],
+        "sourceSummary": "Sacred Heart Athletics roster",
+        "schoolSlug": "sacred-heart",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://sacredheartpioneers.com/sports/baseball/roster/steak-newman/19408",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "sacred-heart-19419",
+        "name": "Anakin Underhill",
+        "school": "Sacred Heart",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "SO",
+        "handedness": "N/A",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Anakin Underhill looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "SO / N/A",
+        "detailBadges": [
+          "RHP",
+          "SO",
+          "N/A",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Sacred Heart Athletics roster"
+        ],
+        "sourceSummary": "Sacred Heart Athletics roster",
+        "schoolSlug": "sacred-heart",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://sacredheartpioneers.com/sports/baseball/roster/anakin-underhill/19419",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "sacred-heart-19411",
+        "name": "Daniel Rice III",
+        "school": "Sacred Heart",
+        "role": "Hitter",
+        "position": "INF",
+        "classYear": "SR",
+        "handedness": "N/A",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Daniel Rice III gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "SR / N/A",
+        "detailBadges": [
+          "INF",
+          "SR",
+          "N/A",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Sacred Heart Athletics roster"
+        ],
+        "sourceSummary": "Sacred Heart Athletics roster",
+        "schoolSlug": "sacred-heart",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://sacredheartpioneers.com/sports/baseball/roster/daniel-rice-iii/19411",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "sacred-heart-19424",
+        "name": "Anthony Pass",
+        "school": "Sacred Heart",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "SR",
+        "handedness": "N/A",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Anthony Pass looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "SR / N/A",
+        "detailBadges": [
+          "RHP",
+          "SR",
+          "N/A",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Sacred Heart Athletics roster"
+        ],
+        "sourceSummary": "Sacred Heart Athletics roster",
+        "schoolSlug": "sacred-heart",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://sacredheartpioneers.com/sports/baseball/roster/anthony-pass/19424",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "sacred-heart-19425",
+        "name": "Ryan Buckler",
+        "school": "Sacred Heart",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "SR",
+        "handedness": "N/A",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Ryan Buckler looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "SR / N/A",
+        "detailBadges": [
+          "RHP",
+          "SR",
+          "N/A",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Sacred Heart Athletics roster"
+        ],
+        "sourceSummary": "Sacred Heart Athletics roster",
+        "schoolSlug": "sacred-heart",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://sacredheartpioneers.com/sports/baseball/roster/ryan-buckler/19425",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "sacred-heart-19417",
+        "name": "Chuck Tallman",
+        "school": "Sacred Heart",
+        "role": "Hitter",
+        "position": "INF",
+        "classYear": "SR",
+        "handedness": "N/A",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Chuck Tallman gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "SR / N/A",
+        "detailBadges": [
+          "INF",
+          "SR",
+          "N/A",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Sacred Heart Athletics roster"
+        ],
+        "sourceSummary": "Sacred Heart Athletics roster",
+        "schoolSlug": "sacred-heart",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://sacredheartpioneers.com/sports/baseball/roster/chuck-tallman/19417",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "sacred-heart-19426",
+        "name": "Matt Shea",
+        "school": "Sacred Heart",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "FY",
+        "handedness": "N/A",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Matt Shea looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "FY / N/A",
+        "detailBadges": [
+          "RHP",
+          "FY",
+          "N/A",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Sacred Heart Athletics roster"
+        ],
+        "sourceSummary": "Sacred Heart Athletics roster",
+        "schoolSlug": "sacred-heart",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://sacredheartpioneers.com/sports/baseball/roster/matt-shea/19426",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "sacred-heart-19405",
+        "name": "Peter Link",
+        "school": "Sacred Heart",
+        "role": "Hitter",
+        "position": "1B/OF",
+        "classYear": "SR",
+        "handedness": "N/A",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Peter Link gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "SR / N/A",
+        "detailBadges": [
+          "1B/OF",
+          "SR",
+          "N/A",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Sacred Heart Athletics roster"
+        ],
+        "sourceSummary": "Sacred Heart Athletics roster",
+        "schoolSlug": "sacred-heart",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://sacredheartpioneers.com/sports/baseball/roster/peter-link/19405",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "sacred-heart-19427",
+        "name": "Colin Mont",
+        "school": "Sacred Heart",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "FY",
+        "handedness": "N/A",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Colin Mont looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "FY / N/A",
+        "detailBadges": [
+          "RHP",
+          "FY",
+          "N/A",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Sacred Heart Athletics roster"
+        ],
+        "sourceSummary": "Sacred Heart Athletics roster",
+        "schoolSlug": "sacred-heart",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://sacredheartpioneers.com/sports/baseball/roster/colin-mont/19427",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "sacred-heart-19420",
+        "name": "Graham Willerer",
+        "school": "Sacred Heart",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "SO",
+        "handedness": "N/A",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Graham Willerer looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "SO / N/A",
+        "detailBadges": [
+          "RHP",
+          "SO",
+          "N/A",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Sacred Heart Athletics roster"
+        ],
+        "sourceSummary": "Sacred Heart Athletics roster",
+        "schoolSlug": "sacred-heart",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://sacredheartpioneers.com/sports/baseball/roster/graham-willerer/19420",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "sacred-heart-19428",
+        "name": "Brandon Nadeau",
+        "school": "Sacred Heart",
+        "role": "Hitter",
+        "position": "C",
+        "classYear": "FY",
+        "handedness": "N/A",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Brandon Nadeau gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "FY / N/A",
+        "detailBadges": [
+          "C",
+          "FY",
+          "N/A",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Sacred Heart Athletics roster"
+        ],
+        "sourceSummary": "Sacred Heart Athletics roster",
+        "schoolSlug": "sacred-heart",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://sacredheartpioneers.com/sports/baseball/roster/brandon-nadeau/19428",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "sacred-heart-19429",
+        "name": "T.J. Francis",
+        "school": "Sacred Heart",
+        "role": "Hitter",
+        "position": "OF",
+        "classYear": "FY",
+        "handedness": "N/A",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "T.J. Francis gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "FY / N/A",
+        "detailBadges": [
+          "OF",
+          "FY",
+          "N/A",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Sacred Heart Athletics roster"
+        ],
+        "sourceSummary": "Sacred Heart Athletics roster",
+        "schoolSlug": "sacred-heart",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://sacredheartpioneers.com/sports/baseball/roster/tj-francis/19429",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "sacred-heart-19421",
+        "name": "Chris Wilson",
+        "school": "Sacred Heart",
+        "role": "Hitter",
+        "position": "OF",
+        "classYear": "SO",
+        "handedness": "N/A",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Chris Wilson gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "SO / N/A",
+        "detailBadges": [
+          "OF",
+          "SO",
+          "N/A",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Sacred Heart Athletics roster"
+        ],
+        "sourceSummary": "Sacred Heart Athletics roster",
+        "schoolSlug": "sacred-heart",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://sacredheartpioneers.com/sports/baseball/roster/chris-wilson/19421",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "sacred-heart-19406",
+        "name": "Mike Lorenzetti",
+        "school": "Sacred Heart",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "R-SR",
+        "handedness": "N/A",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Mike Lorenzetti looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "R-SR / N/A",
+        "detailBadges": [
+          "RHP",
+          "R-SR",
+          "N/A",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Sacred Heart Athletics roster"
+        ],
+        "sourceSummary": "Sacred Heart Athletics roster",
+        "schoolSlug": "sacred-heart",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://sacredheartpioneers.com/sports/baseball/roster/mike-lorenzetti/19406",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "sacred-heart-19430",
+        "name": "Brody Barber",
+        "school": "Sacred Heart",
+        "role": "Hitter",
+        "position": "1B/C",
+        "classYear": "FY",
+        "handedness": "N/A",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Brody Barber gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "FY / N/A",
+        "detailBadges": [
+          "1B/C",
+          "FY",
+          "N/A",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Sacred Heart Athletics roster"
+        ],
+        "sourceSummary": "Sacred Heart Athletics roster",
+        "schoolSlug": "sacred-heart",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://sacredheartpioneers.com/sports/baseball/roster/brody-barber/19430",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "sacred-heart-19413",
+        "name": "Will Rudolph",
+        "school": "Sacred Heart",
+        "role": "Hitter",
+        "position": "OF",
+        "classYear": "SO",
+        "handedness": "N/A",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Will Rudolph gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "SO / N/A",
+        "detailBadges": [
+          "OF",
+          "SO",
+          "N/A",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Sacred Heart Athletics roster"
+        ],
+        "sourceSummary": "Sacred Heart Athletics roster",
+        "schoolSlug": "sacred-heart",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://sacredheartpioneers.com/sports/baseball/roster/will-rudolph/19413",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "sacred-heart-19412",
+        "name": "PJ Rogan",
+        "school": "Sacred Heart",
+        "role": "Pitcher",
+        "position": "LHP/RHP",
+        "classYear": "SR",
+        "handedness": "N/A",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "PJ Rogan looks like a LHP/RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "SR / N/A",
+        "detailBadges": [
+          "LHP/RHP",
+          "SR",
+          "N/A",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Sacred Heart Athletics roster"
+        ],
+        "sourceSummary": "Sacred Heart Athletics roster",
+        "schoolSlug": "sacred-heart",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://sacredheartpioneers.com/sports/baseball/roster/pj-rogan/19412",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "sacred-heart-19422",
+        "name": "Dave Yorke",
+        "school": "Sacred Heart",
+        "role": "Hitter",
+        "position": "INF",
+        "classYear": "JR",
+        "handedness": "N/A",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Dave Yorke gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "JR / N/A",
+        "detailBadges": [
+          "INF",
+          "JR",
+          "N/A",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Sacred Heart Athletics roster"
+        ],
+        "sourceSummary": "Sacred Heart Athletics roster",
+        "schoolSlug": "sacred-heart",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://sacredheartpioneers.com/sports/baseball/roster/dave-yorke/19422",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "sacred-heart-19431",
+        "name": "Parker Soule-Parent",
+        "school": "Sacred Heart",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "FY",
+        "handedness": "N/A",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Parker Soule-Parent looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "FY / N/A",
+        "detailBadges": [
+          "RHP",
+          "FY",
+          "N/A",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Sacred Heart Athletics roster"
+        ],
+        "sourceSummary": "Sacred Heart Athletics roster",
+        "schoolSlug": "sacred-heart",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://sacredheartpioneers.com/sports/baseball/roster/parker-souleparent/19431",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "sacred-heart-19400",
+        "name": "Jake Friel",
+        "school": "Sacred Heart",
+        "role": "Pitcher",
+        "position": "LHP",
+        "classYear": "JR",
+        "handedness": "N/A",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Jake Friel looks like a LHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "JR / N/A",
+        "detailBadges": [
+          "LHP",
+          "JR",
+          "N/A",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Sacred Heart Athletics roster"
+        ],
+        "sourceSummary": "Sacred Heart Athletics roster",
+        "schoolSlug": "sacred-heart",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://sacredheartpioneers.com/sports/baseball/roster/jake-friel/19400",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "sacred-heart-19403",
+        "name": "George Katsaros",
+        "school": "Sacred Heart",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "SO",
+        "handedness": "N/A",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "George Katsaros looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "SO / N/A",
+        "detailBadges": [
+          "RHP",
+          "SO",
+          "N/A",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Sacred Heart Athletics roster"
+        ],
+        "sourceSummary": "Sacred Heart Athletics roster",
+        "schoolSlug": "sacred-heart",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://sacredheartpioneers.com/sports/baseball/roster/george-katsaros/19403",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "sacred-heart-19399",
+        "name": "Aiden Emrich",
+        "school": "Sacred Heart",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "SO",
+        "handedness": "N/A",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Aiden Emrich looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "SO / N/A",
+        "detailBadges": [
+          "RHP",
+          "SO",
+          "N/A",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Sacred Heart Athletics roster"
+        ],
+        "sourceSummary": "Sacred Heart Athletics roster",
+        "schoolSlug": "sacred-heart",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://sacredheartpioneers.com/sports/baseball/roster/aiden-emrich/19399",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "sacred-heart-19432",
+        "name": "Rob Durkin",
+        "school": "Sacred Heart",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "SO",
+        "handedness": "N/A",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Rob Durkin looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "SO / N/A",
+        "detailBadges": [
+          "RHP",
+          "SO",
+          "N/A",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Sacred Heart Athletics roster"
+        ],
+        "sourceSummary": "Sacred Heart Athletics roster",
+        "schoolSlug": "sacred-heart",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://sacredheartpioneers.com/sports/baseball/roster/rob-durkin/19432",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "sacred-heart-19395",
+        "name": "James Aselta",
+        "school": "Sacred Heart",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "SR",
+        "handedness": "N/A",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "James Aselta looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "SR / N/A",
+        "detailBadges": [
+          "RHP",
+          "SR",
+          "N/A",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Sacred Heart Athletics roster"
+        ],
+        "sourceSummary": "Sacred Heart Athletics roster",
+        "schoolSlug": "sacred-heart",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://sacredheartpioneers.com/sports/baseball/roster/james-aselta/19395",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "sacred-heart-19418",
+        "name": "Christian Trantino",
+        "school": "Sacred Heart",
+        "role": "Pitcher",
+        "position": "LHP",
+        "classYear": "JR",
+        "handedness": "N/A",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Christian Trantino looks like a LHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "JR / N/A",
+        "detailBadges": [
+          "LHP",
+          "JR",
+          "N/A",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Sacred Heart Athletics roster"
+        ],
+        "sourceSummary": "Sacred Heart Athletics roster",
+        "schoolSlug": "sacred-heart",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://sacredheartpioneers.com/sports/baseball/roster/christian-trantino/19418",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "sacred-heart-19433",
+        "name": "Ty Barber",
+        "school": "Sacred Heart",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "FY",
+        "handedness": "N/A",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Ty Barber looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "FY / N/A",
+        "detailBadges": [
+          "RHP",
+          "FY",
+          "N/A",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Sacred Heart Athletics roster"
+        ],
+        "sourceSummary": "Sacred Heart Athletics roster",
+        "schoolSlug": "sacred-heart",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://sacredheartpioneers.com/sports/baseball/roster/ty-barber/19433",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "sacred-heart-19415",
+        "name": "Will Saxenmeyer",
+        "school": "Sacred Heart",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "GR",
+        "handedness": "N/A",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Will Saxenmeyer looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "GR / N/A",
+        "detailBadges": [
+          "RHP",
+          "GR",
+          "N/A",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Sacred Heart Athletics roster"
+        ],
+        "sourceSummary": "Sacred Heart Athletics roster",
+        "schoolSlug": "sacred-heart",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://sacredheartpioneers.com/sports/baseball/roster/will-saxenmeyer/19415",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "sacred-heart-19401",
+        "name": "Paul Gehan",
+        "school": "Sacred Heart",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "SO",
+        "handedness": "N/A",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Paul Gehan looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "SO / N/A",
+        "detailBadges": [
+          "RHP",
+          "SO",
+          "N/A",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Sacred Heart Athletics roster"
+        ],
+        "sourceSummary": "Sacred Heart Athletics roster",
+        "schoolSlug": "sacred-heart",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://sacredheartpioneers.com/sports/baseball/roster/paul-gehan/19401",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "sacred-heart-19414",
+        "name": "Andrew Sager",
+        "school": "Sacred Heart",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "SO",
+        "handedness": "N/A",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Andrew Sager looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "SO / N/A",
+        "detailBadges": [
+          "RHP",
+          "SO",
+          "N/A",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Sacred Heart Athletics roster"
+        ],
+        "sourceSummary": "Sacred Heart Athletics roster",
+        "schoolSlug": "sacred-heart",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://sacredheartpioneers.com/sports/baseball/roster/andrew-sager/19414",
         "espnAthleteId": ""
       },
       {
