@@ -1,6 +1,6 @@
 window.__BASEBALL_DATASETS__ = window.__BASEBALL_DATASETS__ || {};
 window.__BASEBALL_DATASETS__.rice2026 = {
-  "generatedAt": "2026-11-29T10:19:49.451Z",
+  "generatedAt": "2026-11-30T10:21:56.119Z",
   "season": 2026,
   "school": {
     "slug": "rice",
