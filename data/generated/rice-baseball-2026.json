@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T10:21:56.119Z",
+  "generatedAt": "2026-12-01T10:25:35.060Z",
   "season": 2026,
   "school": {
     "slug": "rice",
@@ -24,21 +24,23 @@
     "ncaa": "NCAA school index"
   },
   "coverage": {
-    "rosterPlayers": 44,
+    "rosterPlayers": 42,
     "espnRosterPlayers": 0,
-    "playersWithHittingStats": 17,
+    "playersWithHittingStats": 16,
     "playersWithPitchingStats": 16,
-    "playersWithFieldingStats": 31,
-    "mergedPlayersWithAnyStats": 33,
+    "playersWithFieldingStats": 30,
+    "mergedPlayersWithAnyStats": 32,
     "matchedEspnPlayers": 0,
     "unmatchedStatRows": {
       "hitting": [
-        "12"
+        "12",
+        "Oliver Minyard"
       ],
       "pitching": [
         "29"
       ],
       "fielding": [
+        "Oliver Minyard",
         "29",
         "12"
       ]
@@ -940,151 +942,6 @@
           "Rostered"
         ],
         "sourceSummary": "Rice Athletics roster"
-      }
-    },
-    {
-      "id": "rice-11382",
-      "schoolSlug": "rice",
-      "school": "Rice",
-      "schoolLongName": "Rice University",
-      "name": "Oliver Minyard",
-      "normalizedName": "oliver minyard",
-      "compositeRole": "Hitter",
-      "role": "Hitter",
-      "position": "C",
-      "positionLong": "",
-      "classYear": "FR",
-      "handedness": "R-R",
-      "jersey": "7",
-      "hometown": "Dallas, Texas",
-      "highSchool": "Wilson",
-      "previousSchool": "",
-      "hometownHighSchool": "Dallas, Texas / Wilson",
-      "profileUrl": "https://riceowls.com/sports/baseball/roster/oliver-minyard/11382",
-      "imageUrl": "https://riceowls.com/images/2026/9/8/MINYARD_OLIVER_BSB_Fall_2026.png",
-      "espnAthleteId": "",
-      "espnSlug": "",
-      "espnDisplayHeight": "",
-      "espnDisplayWeight": "",
-      "espnBats": "",
-      "espnThrows": "",
-      "rosterBioId": "11382",
-      "sources": [
-        "Rice Athletics roster",
-        "Rice cumulative stats"
-      ],
-      "hittingStats": {
-        "rosterBioId": "11382",
-        "name": "Oliver Minyard",
-        "normalizedName": "oliver minyard",
-        "jersey": "7",
-        "profileUrl": "https://riceowls.com/sports/baseball/roster/oliver-minyard/11382",
-        "imageUrl": "https://riceowls.com/images/2026/9/8/MINYARD_OLIVER_BSB_Fall_2026.png",
-        "gamesPlayed": 14,
-        "gamesStarted": 4,
-        "battingAverage": 0.182,
-        "onBasePercentage": 0.308,
-        "sluggingPercentage": 0.182,
-        "ops": 0.49,
-        "atBats": 22,
-        "runs": 2,
-        "hits": 4,
-        "doubles": 0,
-        "triples": 0,
-        "homeRuns": 0,
-        "runsBattedIn": 2,
-        "totalBases": 4,
-        "walks": 3,
-        "hitByPitch": 1,
-        "strikeouts": 6,
-        "intentionalWalks": 0,
-        "groundedIntoDoublePlay": 1,
-        "sacrificeFlies": 0,
-        "sacrificeHits": 0,
-        "stolenBases": 1,
-        "stolenBasesAttempts": 1,
-        "putouts": 1,
-        "assists": 0,
-        "errors": 0,
-        "plateAppearances": 27,
-        "caughtStealing": 0,
-        "pickedOff": 0
-      },
-      "pitchingStats": null,
-      "fieldingStats": {
-        "rosterBioId": "11382",
-        "name": "Oliver Minyard",
-        "normalizedName": "oliver minyard",
-        "jersey": "7",
-        "profileUrl": "https://riceowls.com/sports/baseball/roster/oliver-minyard/11382",
-        "imageUrl": "https://riceowls.com/images/2026/9/8/MINYARD_OLIVER_BSB_Fall_2026.png",
-        "gamesPlayed": 1,
-        "gamesStarted": 0,
-        "putouts": 1,
-        "assists": 0,
-        "errors": 0,
-        "fieldingPercentage": 1,
-        "doublePlays": 0,
-        "stolenBasesAgainst": 0,
-        "caughtStealingBy": 0,
-        "stolenBasesPercentage": null,
-        "passedBalls": 0,
-        "catchersInterference": 0,
-        "totalChances": 1
-      },
-      "evaluation": {
-        "score": 10,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "components": {
-          "On-base": 15.55555555555554,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 33.33333333333333,
-          "Speed": 3.3333333333333335
-        },
-        "summary": "Oliver Minyard gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG .182",
-          "OBP .308",
-          "SLG .182"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": ".182"
-          },
-          {
-            "label": "OBP",
-            "value": ".308"
-          },
-          {
-            "label": "SLG",
-            "value": ".182"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "2"
-          },
-          {
-            "label": "SB",
-            "value": "1"
-          }
-        ],
-        "metaLine": "FR / R-R",
-        "detailBadges": [
-          "C",
-          "FR",
-          "R-R",
-          "Hitter"
-        ],
-        "sourceSummary": "Rice Athletics roster + Rice cumulative stats"
       }
     },
     {
@@ -4466,94 +4323,6 @@
       }
     },
     {
-      "id": "rice-11390",
-      "schoolSlug": "rice",
-      "school": "Rice",
-      "schoolLongName": "Rice University",
-      "name": "Brady Ladusau",
-      "normalizedName": "brady ladusau",
-      "compositeRole": "Rostered",
-      "role": "Hitter",
-      "position": "OF",
-      "positionLong": "",
-      "classYear": "SO",
-      "handedness": "R-R",
-      "jersey": "40",
-      "hometown": "Rockwall, Texas",
-      "highSchool": "Heath",
-      "previousSchool": "Abilene Christian",
-      "hometownHighSchool": "Rockwall, Texas / Heath",
-      "profileUrl": "https://riceowls.com/sports/baseball/roster/brady-ladusau/11390",
-      "imageUrl": "https://riceowls.com/images/2026/9/8/LANDUSAU_BRADY_BSB_Fall_2026.png",
-      "espnAthleteId": "",
-      "espnSlug": "",
-      "espnDisplayHeight": "",
-      "espnDisplayWeight": "",
-      "espnBats": "",
-      "espnThrows": "",
-      "rosterBioId": "11390",
-      "sources": [
-        "Rice Athletics roster"
-      ],
-      "hittingStats": null,
-      "pitchingStats": null,
-      "fieldingStats": null,
-      "evaluation": {
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "summary": "Brady Ladusau gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "metaLine": "SO / R-R",
-        "detailBadges": [
-          "OF",
-          "SO",
-          "R-R",
-          "Rostered"
-        ],
-        "sourceSummary": "Rice Athletics roster"
-      }
-    },
-    {
       "id": "rice-11067",
       "schoolSlug": "rice",
       "school": "Rice",
@@ -5798,9 +5567,9 @@
   "playerBoard": {
     "source": "Rice Athletics roster + cumulative stats / ESPN roster",
     "note": "This Rice-first dataset is built from public school-site roster and cumulative stats pages. ESPN was checked too, but Rice's public ESPN roster feed did not line up cleanly with the current school-site roster.",
-    "totalPlayers": 44,
+    "totalPlayers": 42,
     "roleCounts": {
-      "Hitter": 16,
+      "Hitter": 14,
       "Pitcher": 28
     },
     "players": [
@@ -6215,75 +5984,6 @@
         "schoolSlug": "rice",
         "compositeRole": "Rostered",
         "profileUrl": "https://riceowls.com/sports/baseball/roster/judson-dowell/11381",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "rice-11382",
-        "name": "Oliver Minyard",
-        "school": "Rice",
-        "role": "Hitter",
-        "position": "C",
-        "classYear": "FR",
-        "handedness": "R-R",
-        "score": 10,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Oliver Minyard gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG .182",
-          "OBP .308",
-          "SLG .182"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": ".182"
-          },
-          {
-            "label": "OBP",
-            "value": ".308"
-          },
-          {
-            "label": "SLG",
-            "value": ".182"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "2"
-          },
-          {
-            "label": "SB",
-            "value": "1"
-          }
-        ],
-        "components": {
-          "On-base": 15.55555555555554,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 33.33333333333333,
-          "Speed": 3.3333333333333335
-        },
-        "metaLine": "FR / R-R",
-        "detailBadges": [
-          "C",
-          "FR",
-          "R-R",
-          "Hitter"
-        ],
-        "leaderboards": [
-          "Rice Athletics roster",
-          "Rice cumulative stats"
-        ],
-        "sourceSummary": "Rice Athletics roster + Rice cumulative stats",
-        "schoolSlug": "rice",
-        "compositeRole": "Hitter",
-        "profileUrl": "https://riceowls.com/sports/baseball/roster/oliver-minyard/11382",
         "espnAthleteId": ""
       },
       {
@@ -8006,74 +7706,6 @@
         "schoolSlug": "rice",
         "compositeRole": "Pitcher",
         "profileUrl": "https://riceowls.com/sports/baseball/roster/parker-mitzel/11389",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "rice-11390",
-        "name": "Brady Ladusau",
-        "school": "Rice",
-        "role": "Hitter",
-        "position": "OF",
-        "classYear": "SO",
-        "handedness": "R-R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Brady Ladusau gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "SO / R-R",
-        "detailBadges": [
-          "OF",
-          "SO",
-          "R-R",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Rice Athletics roster"
-        ],
-        "sourceSummary": "Rice Athletics roster",
-        "schoolSlug": "rice",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://riceowls.com/sports/baseball/roster/brady-ladusau/11390",
         "espnAthleteId": ""
       },
       {

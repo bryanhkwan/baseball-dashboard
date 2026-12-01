@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T10:21:28.275Z",
+  "generatedAt": "2026-12-01T10:25:07.562Z",
   "season": 2026,
   "school": {
     "slug": "kansas",
@@ -24,7 +24,7 @@
     "ncaa": "NCAA school index"
   },
   "coverage": {
-    "rosterPlayers": 39,
+    "rosterPlayers": 38,
     "espnRosterPlayers": 0,
     "playersWithHittingStats": 0,
     "playersWithPitchingStats": 0,
@@ -3066,94 +3066,6 @@
       }
     },
     {
-      "id": "kansas-18365",
-      "schoolSlug": "kansas",
-      "school": "Kansas",
-      "schoolLongName": "University of Kansas",
-      "name": "Luke Larson",
-      "normalizedName": "luke larson",
-      "compositeRole": "Rostered",
-      "role": "Hitter",
-      "position": "C",
-      "positionLong": "",
-      "classYear": "R-FR",
-      "handedness": "R/R",
-      "jersey": "41",
-      "hometown": "Lakeville, Minn.",
-      "highSchool": "Lakeville North HS",
-      "previousSchool": "",
-      "hometownHighSchool": "Lakeville, Minn. / Lakeville North HS",
-      "profileUrl": "https://kuathletics.com/sports/baseball/roster/luke-larson/18365",
-      "imageUrl": "https://kuathletics.com/images/2026/11/5/Larson_Luke.JPG",
-      "espnAthleteId": "",
-      "espnSlug": "",
-      "espnDisplayHeight": "",
-      "espnDisplayWeight": "",
-      "espnBats": "",
-      "espnThrows": "",
-      "rosterBioId": "18365",
-      "sources": [
-        "Kansas Athletics roster"
-      ],
-      "hittingStats": null,
-      "pitchingStats": null,
-      "fieldingStats": null,
-      "evaluation": {
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "summary": "Luke Larson gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "metaLine": "R-FR / R/R",
-        "detailBadges": [
-          "C",
-          "R-FR",
-          "R/R",
-          "Rostered"
-        ],
-        "sourceSummary": "Kansas Athletics roster"
-      }
-    },
-    {
       "id": "kansas-18363",
       "schoolSlug": "kansas",
       "school": "Kansas",
@@ -3597,9 +3509,9 @@
   "playerBoard": {
     "source": "Kansas Athletics roster + cumulative stats / ESPN roster",
     "note": "This Kansas-first dataset is built from public school-site roster and cumulative stats pages. ESPN was checked too, but Kansas's public ESPN roster feed did not line up cleanly with the current school-site roster.",
-    "totalPlayers": 39,
+    "totalPlayers": 38,
     "roleCounts": {
-      "Hitter": 20,
+      "Hitter": 19,
       "Pitcher": 19
     },
     "players": [
@@ -5845,74 +5757,6 @@
         "schoolSlug": "kansas",
         "compositeRole": "Rostered",
         "profileUrl": "https://kuathletics.com/sports/baseball/roster/aiden-zagryn/18400",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "kansas-18365",
-        "name": "Luke Larson",
-        "school": "Kansas",
-        "role": "Hitter",
-        "position": "C",
-        "classYear": "R-FR",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Luke Larson gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "R-FR / R/R",
-        "detailBadges": [
-          "C",
-          "R-FR",
-          "R/R",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Kansas Athletics roster"
-        ],
-        "sourceSummary": "Kansas Athletics roster",
-        "schoolSlug": "kansas",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://kuathletics.com/sports/baseball/roster/luke-larson/18365",
         "espnAthleteId": ""
       },
       {

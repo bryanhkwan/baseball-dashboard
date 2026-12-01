@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T10:22:41.600Z",
+  "generatedAt": "2026-12-01T10:26:20.398Z",
   "season": 2026,
   "source": "Generated Sidearm baseball roster pool",
   "note": "This compact roster-only pool captures public school-site baseball rosters so non-appearing players can still enter coverage before they log a reachable NCAA boxscore.",
@@ -163,7 +163,7 @@
       "slug": "indiana",
       "name": "Indiana",
       "longName": "Indiana University, Bloomington",
-      "rosterPlayers": 39,
+      "rosterPlayers": 40,
       "rosterUrl": "https://iuhoosiers.com/sports/baseball/roster"
     },
     {
@@ -177,7 +177,7 @@
       "slug": "kansas",
       "name": "Kansas",
       "longName": "University of Kansas",
-      "rosterPlayers": 39,
+      "rosterPlayers": 38,
       "rosterUrl": "https://kuathletics.com/sports/baseball/roster"
     },
     {
@@ -310,7 +310,7 @@
       "slug": "rice",
       "name": "Rice",
       "longName": "Rice University",
-      "rosterPlayers": 44,
+      "rosterPlayers": 42,
       "rosterUrl": "https://riceowls.com/sports/baseball/roster"
     },
     {
@@ -472,10 +472,10 @@
     "schoolsRequested": 73,
     "schoolsLoaded": 66,
     "schoolsFailed": 7,
-    "totalPlayers": 2541,
+    "totalPlayers": 2539,
     "roleCounts": {
-      "Hitter": 1255,
-      "Pitcher": 1286
+      "Hitter": 1252,
+      "Pitcher": 1287
     },
     "failures": [
       {
@@ -15763,6 +15763,20 @@
       "https://iuhoosiers.com/sports/baseball/roster/nash-wagner/21387"
     ],
     [
+      "indiana-21634",
+      "indiana",
+      "Aiden Choslovsky",
+      "Pitcher",
+      "LHP",
+      "SR",
+      "L/L",
+      "40",
+      "Chicago, Ill.",
+      "Lincoln Park",
+      "",
+      "https://iuhoosiers.com/sports/baseball/roster/aiden-choslovsky/21634"
+    ],
+    [
       "indiana-21410",
       "indiana",
       "Finn Hoeschen",
@@ -16825,20 +16839,6 @@
       "Blessed Trinity",
       "Gulf Coast State",
       "https://kuathletics.com/sports/baseball/roster/aiden-zagryn/18400"
-    ],
-    [
-      "kansas-18365",
-      "kansas",
-      "Luke Larson",
-      "Hitter",
-      "C",
-      "R-FR",
-      "R/R",
-      "41",
-      "Lakeville, Minn.",
-      "Lakeville North HS",
-      "",
-      "https://kuathletics.com/sports/baseball/roster/luke-larson/18365"
     ],
     [
       "kansas-18363",
@@ -26081,20 +26081,6 @@
       "https://riceowls.com/sports/baseball/roster/judson-dowell/11381"
     ],
     [
-      "rice-11382",
-      "rice",
-      "Oliver Minyard",
-      "Hitter",
-      "C",
-      "FR",
-      "R-R",
-      "7",
-      "Dallas, Texas",
-      "Wilson",
-      "",
-      "https://riceowls.com/sports/baseball/roster/oliver-minyard/11382"
-    ],
-    [
       "rice-11093",
       "rice",
       "Kutter-Gage Webb",
@@ -26443,20 +26429,6 @@
       "Berkely Prep",
       "",
       "https://riceowls.com/sports/baseball/roster/parker-mitzel/11389"
-    ],
-    [
-      "rice-11390",
-      "rice",
-      "Brady Ladusau",
-      "Hitter",
-      "OF",
-      "SO",
-      "R-R",
-      "40",
-      "Rockwall, Texas",
-      "Heath",
-      "Abilene Christian",
-      "https://riceowls.com/sports/baseball/roster/brady-ladusau/11390"
     ],
     [
       "rice-11067",

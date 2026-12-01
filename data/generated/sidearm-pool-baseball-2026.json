@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-11-30T10:22:24.140Z",
+  "generatedAt": "2026-12-01T10:26:02.384Z",
   "season": 2026,
   "source": "Generated Sidearm baseball school-site pool",
   "note": "This generated free player pool combines verified public roster and cumulative stats pages from multiple Sidearm baseball programs. It is broader than Toledo alone, but still not a full every-school national directory yet.",
-  "schoolCount": 64,
+  "schoolCount": 65,
   "schools": [
     {
       "slug": "houston",
@@ -147,6 +147,19 @@
       "playersWithAnyStats": 0,
       "statsUrl": "https://brownbears.com/sports/baseball/stats/2026",
       "rosterUrl": "https://brownbears.com/sports/baseball/roster"
+    },
+    {
+      "slug": "bucknell",
+      "name": "Bucknell",
+      "longName": "Bucknell University",
+      "record": "27-24, 17-9",
+      "totalPlayers": 37,
+      "hitters": 20,
+      "pitchers": 17,
+      "rosterPlayers": 37,
+      "playersWithAnyStats": 0,
+      "statsUrl": "https://bucknellbison.com/sports/baseball/stats/2026",
+      "rosterUrl": "https://bucknellbison.com/sports/baseball/roster"
     },
     {
       "slug": "cal-poly",
@@ -335,10 +348,10 @@
       "name": "Indiana",
       "longName": "Indiana University, Bloomington",
       "record": "23-31, 9-21",
-      "totalPlayers": 39,
+      "totalPlayers": 40,
       "hitters": 19,
-      "pitchers": 20,
-      "rosterPlayers": 39,
+      "pitchers": 21,
+      "rosterPlayers": 40,
       "playersWithAnyStats": 0,
       "statsUrl": "https://iuhoosiers.com/sports/baseball/stats/2026",
       "rosterUrl": "https://iuhoosiers.com/sports/baseball/roster"
@@ -361,10 +374,10 @@
       "name": "Kansas",
       "longName": "University of Kansas",
       "record": "45-18, 22-8",
-      "totalPlayers": 39,
-      "hitters": 20,
+      "totalPlayers": 38,
+      "hitters": 19,
       "pitchers": 19,
-      "rosterPlayers": 39,
+      "rosterPlayers": 38,
       "playersWithAnyStats": 0,
       "statsUrl": "https://kuathletics.com/sports/baseball/stats/2026",
       "rosterUrl": "https://kuathletics.com/sports/baseball/roster"
@@ -595,11 +608,11 @@
       "name": "Rice",
       "longName": "Rice University",
       "record": "35-24, 16-11",
-      "totalPlayers": 44,
-      "hitters": 16,
+      "totalPlayers": 42,
+      "hitters": 14,
       "pitchers": 28,
-      "rosterPlayers": 44,
-      "playersWithAnyStats": 33,
+      "rosterPlayers": 42,
+      "playersWithAnyStats": 32,
       "statsUrl": "https://riceowls.com/sports/baseball/stats/2026",
       "rosterUrl": "https://riceowls.com/sports/baseball/roster"
     },
@@ -839,18 +852,18 @@
     }
   ],
   "coverage": {
-    "totalPlayers": 2467,
-    "totalHitters": 1129,
-    "totalPitchers": 1338,
-    "schoolsCovered": 64
+    "totalPlayers": 2502,
+    "totalHitters": 1146,
+    "totalPitchers": 1356,
+    "schoolsCovered": 65
   },
   "playerBoard": {
     "source": "Generated Sidearm baseball school-site pool",
     "note": "This free generated pool comes from verified public school-site roster and cumulative stats pages across multiple Sidearm baseball programs.",
-    "totalPlayers": 2467,
+    "totalPlayers": 2502,
     "roleCounts": {
-      "Hitter": 1129,
-      "Pitcher": 1338
+      "Hitter": 1146,
+      "Pitcher": 1356
     },
     "players": [
       {
@@ -29681,6 +29694,2522 @@
         "schoolSlug": "brown",
         "compositeRole": "Rostered",
         "profileUrl": "https://brownbears.com/sports/baseball/roster/nolan-choquette/24034",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "bucknell-14639",
+        "name": "Andrew Swenson",
+        "school": "Bucknell",
+        "role": "Hitter",
+        "position": "IF/OF",
+        "classYear": "SR",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Andrew Swenson gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "SR / R/R",
+        "detailBadges": [
+          "IF/OF",
+          "SR",
+          "R/R",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Bucknell Athletics roster"
+        ],
+        "sourceSummary": "Bucknell Athletics roster",
+        "schoolSlug": "bucknell",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://bucknellbison.com/sports/baseball/roster/andrew-swenson/14639",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "bucknell-14640",
+        "name": "Ryan Ruggiero",
+        "school": "Bucknell",
+        "role": "Hitter",
+        "position": "OF",
+        "classYear": "FR",
+        "handedness": "L/L",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Ryan Ruggiero gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "FR / L/L",
+        "detailBadges": [
+          "OF",
+          "FR",
+          "L/L",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Bucknell Athletics roster"
+        ],
+        "sourceSummary": "Bucknell Athletics roster",
+        "schoolSlug": "bucknell",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://bucknellbison.com/sports/baseball/roster/ryan-ruggiero/14640",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "bucknell-14617",
+        "name": "Michael Chiaravallo",
+        "school": "Bucknell",
+        "role": "Hitter",
+        "position": "OF",
+        "classYear": "SR",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Michael Chiaravallo gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "SR / R/R",
+        "detailBadges": [
+          "OF",
+          "SR",
+          "R/R",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Bucknell Athletics roster"
+        ],
+        "sourceSummary": "Bucknell Athletics roster",
+        "schoolSlug": "bucknell",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://bucknellbison.com/sports/baseball/roster/michael-chiaravallo/14617",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "bucknell-14615",
+        "name": "Deacon Bowne",
+        "school": "Bucknell",
+        "role": "Hitter",
+        "position": "C",
+        "classYear": "JR",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Deacon Bowne gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "JR / R/R",
+        "detailBadges": [
+          "C",
+          "JR",
+          "R/R",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Bucknell Athletics roster"
+        ],
+        "sourceSummary": "Bucknell Athletics roster",
+        "schoolSlug": "bucknell",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://bucknellbison.com/sports/baseball/roster/deacon-bowne/14615",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "bucknell-14618",
+        "name": "Lleyton Coupe",
+        "school": "Bucknell",
+        "role": "Hitter",
+        "position": "1B/3B",
+        "classYear": "JR",
+        "handedness": "L/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Lleyton Coupe gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "JR / L/R",
+        "detailBadges": [
+          "1B/3B",
+          "JR",
+          "L/R",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Bucknell Athletics roster"
+        ],
+        "sourceSummary": "Bucknell Athletics roster",
+        "schoolSlug": "bucknell",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://bucknellbison.com/sports/baseball/roster/lleyton-coupe/14618",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "bucknell-14632",
+        "name": "Luke Nascimento",
+        "school": "Bucknell",
+        "role": "Hitter",
+        "position": "C",
+        "classYear": "SR",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Luke Nascimento gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "SR / R/R",
+        "detailBadges": [
+          "C",
+          "SR",
+          "R/R",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Bucknell Athletics roster"
+        ],
+        "sourceSummary": "Bucknell Athletics roster",
+        "schoolSlug": "bucknell",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://bucknellbison.com/sports/baseball/roster/luke-nascimento/14632",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "bucknell-14621",
+        "name": "Brady Green",
+        "school": "Bucknell",
+        "role": "Hitter",
+        "position": "IF",
+        "classYear": "SO",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Brady Green gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "SO / R/R",
+        "detailBadges": [
+          "IF",
+          "SO",
+          "R/R",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Bucknell Athletics roster"
+        ],
+        "sourceSummary": "Bucknell Athletics roster",
+        "schoolSlug": "bucknell",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://bucknellbison.com/sports/baseball/roster/brady-green/14621",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "bucknell-14641",
+        "name": "Gordon Cozad",
+        "school": "Bucknell",
+        "role": "Hitter",
+        "position": "IF",
+        "classYear": "FR",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Gordon Cozad gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "FR / R/R",
+        "detailBadges": [
+          "IF",
+          "FR",
+          "R/R",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Bucknell Athletics roster"
+        ],
+        "sourceSummary": "Bucknell Athletics roster",
+        "schoolSlug": "bucknell",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://bucknellbison.com/sports/baseball/roster/gordon-cozad/14641",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "bucknell-14630",
+        "name": "Chris Morabito",
+        "school": "Bucknell",
+        "role": "Hitter",
+        "position": "OF",
+        "classYear": "SR",
+        "handedness": "L/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Chris Morabito gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "SR / L/R",
+        "detailBadges": [
+          "OF",
+          "SR",
+          "L/R",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Bucknell Athletics roster"
+        ],
+        "sourceSummary": "Bucknell Athletics roster",
+        "schoolSlug": "bucknell",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://bucknellbison.com/sports/baseball/roster/chris-morabito/14630",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "bucknell-14619",
+        "name": "Billy Fluharty",
+        "school": "Bucknell",
+        "role": "Hitter",
+        "position": "OF",
+        "classYear": "SR",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Billy Fluharty gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "SR / R/R",
+        "detailBadges": [
+          "OF",
+          "SR",
+          "R/R",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Bucknell Athletics roster"
+        ],
+        "sourceSummary": "Bucknell Athletics roster",
+        "schoolSlug": "bucknell",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://bucknellbison.com/sports/baseball/roster/billy-fluharty/14619",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "bucknell-14613",
+        "name": "Jaxon Beiswenger",
+        "school": "Bucknell",
+        "role": "Hitter",
+        "position": "IF",
+        "classYear": "JR",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Jaxon Beiswenger gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "JR / R/R",
+        "detailBadges": [
+          "IF",
+          "JR",
+          "R/R",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Bucknell Athletics roster"
+        ],
+        "sourceSummary": "Bucknell Athletics roster",
+        "schoolSlug": "bucknell",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://bucknellbison.com/sports/baseball/roster/jaxon-beiswenger/14613",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "bucknell-14638",
+        "name": "Zach Selfon",
+        "school": "Bucknell",
+        "role": "Hitter",
+        "position": "IF",
+        "classYear": "SR",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Zach Selfon gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "SR / R/R",
+        "detailBadges": [
+          "IF",
+          "SR",
+          "R/R",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Bucknell Athletics roster"
+        ],
+        "sourceSummary": "Bucknell Athletics roster",
+        "schoolSlug": "bucknell",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://bucknellbison.com/sports/baseball/roster/zach-selfon/14638",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "bucknell-14642",
+        "name": "Mason Miles",
+        "school": "Bucknell",
+        "role": "Hitter",
+        "position": "IF/OF",
+        "classYear": "FR",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Mason Miles gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "FR / R/R",
+        "detailBadges": [
+          "IF/OF",
+          "FR",
+          "R/R",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Bucknell Athletics roster"
+        ],
+        "sourceSummary": "Bucknell Athletics roster",
+        "schoolSlug": "bucknell",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://bucknellbison.com/sports/baseball/roster/mason-miles/14642",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "bucknell-14634",
+        "name": "Dante Pavone",
+        "school": "Bucknell",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "SR",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Dante Pavone looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "SR / R/R",
+        "detailBadges": [
+          "RHP",
+          "SR",
+          "R/R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Bucknell Athletics roster"
+        ],
+        "sourceSummary": "Bucknell Athletics roster",
+        "schoolSlug": "bucknell",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://bucknellbison.com/sports/baseball/roster/dante-pavone/14634",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "bucknell-14612",
+        "name": "Jonathan Adelmann",
+        "school": "Bucknell",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "SR",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Jonathan Adelmann looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "SR / R/R",
+        "detailBadges": [
+          "RHP",
+          "SR",
+          "R/R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Bucknell Athletics roster"
+        ],
+        "sourceSummary": "Bucknell Athletics roster",
+        "schoolSlug": "bucknell",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://bucknellbison.com/sports/baseball/roster/jonathan-adelmann/14612",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "bucknell-14643",
+        "name": "Hudson Novodor",
+        "school": "Bucknell",
+        "role": "Pitcher",
+        "position": "LHP/OF",
+        "classYear": "FR",
+        "handedness": "L/L",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Hudson Novodor looks like a LHP/OF option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "FR / L/L",
+        "detailBadges": [
+          "LHP/OF",
+          "FR",
+          "L/L",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Bucknell Athletics roster"
+        ],
+        "sourceSummary": "Bucknell Athletics roster",
+        "schoolSlug": "bucknell",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://bucknellbison.com/sports/baseball/roster/hudson-novodor/14643",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "bucknell-14644",
+        "name": "Carson Pettyjohn",
+        "school": "Bucknell",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "FR",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Carson Pettyjohn looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "FR / R/R",
+        "detailBadges": [
+          "RHP",
+          "FR",
+          "R/R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Bucknell Athletics roster"
+        ],
+        "sourceSummary": "Bucknell Athletics roster",
+        "schoolSlug": "bucknell",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://bucknellbison.com/sports/baseball/roster/carson-pettyjohn/14644",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "bucknell-14631",
+        "name": "AJ Murray",
+        "school": "Bucknell",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "JR",
+        "handedness": "L/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "AJ Murray looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "JR / L/R",
+        "detailBadges": [
+          "RHP",
+          "JR",
+          "L/R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Bucknell Athletics roster"
+        ],
+        "sourceSummary": "Bucknell Athletics roster",
+        "schoolSlug": "bucknell",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://bucknellbison.com/sports/baseball/roster/aj-murray/14631",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "bucknell-14636",
+        "name": "Jake Schultz",
+        "school": "Bucknell",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "SR",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Jake Schultz looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "SR / R/R",
+        "detailBadges": [
+          "RHP",
+          "SR",
+          "R/R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Bucknell Athletics roster"
+        ],
+        "sourceSummary": "Bucknell Athletics roster",
+        "schoolSlug": "bucknell",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://bucknellbison.com/sports/baseball/roster/jake-schultz/14636",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "bucknell-14637",
+        "name": "Tyler Seidman",
+        "school": "Bucknell",
+        "role": "Pitcher",
+        "position": "LHP",
+        "classYear": "SO",
+        "handedness": "R/L",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Tyler Seidman looks like a LHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "SO / R/L",
+        "detailBadges": [
+          "LHP",
+          "SO",
+          "R/L",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Bucknell Athletics roster"
+        ],
+        "sourceSummary": "Bucknell Athletics roster",
+        "schoolSlug": "bucknell",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://bucknellbison.com/sports/baseball/roster/tyler-seidman/14637",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "bucknell-14620",
+        "name": "Everett Garber",
+        "school": "Bucknell",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "JR",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Everett Garber looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "JR / R/R",
+        "detailBadges": [
+          "RHP",
+          "JR",
+          "R/R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Bucknell Athletics roster"
+        ],
+        "sourceSummary": "Bucknell Athletics roster",
+        "schoolSlug": "bucknell",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://bucknellbison.com/sports/baseball/roster/everett-garber/14620",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "bucknell-14645",
+        "name": "Adam Williams",
+        "school": "Bucknell",
+        "role": "Hitter",
+        "position": "IF",
+        "classYear": "FR",
+        "handedness": "L/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Adam Williams gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "FR / L/R",
+        "detailBadges": [
+          "IF",
+          "FR",
+          "L/R",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Bucknell Athletics roster"
+        ],
+        "sourceSummary": "Bucknell Athletics roster",
+        "schoolSlug": "bucknell",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://bucknellbison.com/sports/baseball/roster/adam-williams/14645",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "bucknell-14635",
+        "name": "Dylan Radtke",
+        "school": "Bucknell",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "SR",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Dylan Radtke looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "SR / R/R",
+        "detailBadges": [
+          "RHP",
+          "SR",
+          "R/R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Bucknell Athletics roster"
+        ],
+        "sourceSummary": "Bucknell Athletics roster",
+        "schoolSlug": "bucknell",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://bucknellbison.com/sports/baseball/roster/dylan-radtke/14635",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "bucknell-14646",
+        "name": "Brycen Clarke",
+        "school": "Bucknell",
+        "role": "Hitter",
+        "position": "IF/OF",
+        "classYear": "FR",
+        "handedness": "L/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Brycen Clarke gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "FR / L/R",
+        "detailBadges": [
+          "IF/OF",
+          "FR",
+          "L/R",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Bucknell Athletics roster"
+        ],
+        "sourceSummary": "Bucknell Athletics roster",
+        "schoolSlug": "bucknell",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://bucknellbison.com/sports/baseball/roster/brycen-clarke/14646",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "bucknell-14625",
+        "name": "Liam Jones",
+        "school": "Bucknell",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "SO",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Liam Jones looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "SO / R/R",
+        "detailBadges": [
+          "RHP",
+          "SO",
+          "R/R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Bucknell Athletics roster"
+        ],
+        "sourceSummary": "Bucknell Athletics roster",
+        "schoolSlug": "bucknell",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://bucknellbison.com/sports/baseball/roster/liam-jones/14625",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "bucknell-14626",
+        "name": "Jack Keane",
+        "school": "Bucknell",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "SO",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Jack Keane looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "SO / R/R",
+        "detailBadges": [
+          "RHP",
+          "SO",
+          "R/R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Bucknell Athletics roster"
+        ],
+        "sourceSummary": "Bucknell Athletics roster",
+        "schoolSlug": "bucknell",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://bucknellbison.com/sports/baseball/roster/jack-keane/14626",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "bucknell-14614",
+        "name": "Frankie Bilecki",
+        "school": "Bucknell",
+        "role": "Pitcher",
+        "position": "LHP",
+        "classYear": "JR",
+        "handedness": "L/L",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Frankie Bilecki looks like a LHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "JR / L/L",
+        "detailBadges": [
+          "LHP",
+          "JR",
+          "L/L",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Bucknell Athletics roster"
+        ],
+        "sourceSummary": "Bucknell Athletics roster",
+        "schoolSlug": "bucknell",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://bucknellbison.com/sports/baseball/roster/frankie-bilecki/14614",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "bucknell-14622",
+        "name": "Tyler Hawkins",
+        "school": "Bucknell",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "JR",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Tyler Hawkins looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "JR / R/R",
+        "detailBadges": [
+          "RHP",
+          "JR",
+          "R/R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Bucknell Athletics roster"
+        ],
+        "sourceSummary": "Bucknell Athletics roster",
+        "schoolSlug": "bucknell",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://bucknellbison.com/sports/baseball/roster/tyler-hawkins/14622",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "bucknell-14623",
+        "name": "Brady Hoar",
+        "school": "Bucknell",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "SO",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Brady Hoar looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "SO / R/R",
+        "detailBadges": [
+          "RHP",
+          "SO",
+          "R/R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Bucknell Athletics roster"
+        ],
+        "sourceSummary": "Bucknell Athletics roster",
+        "schoolSlug": "bucknell",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://bucknellbison.com/sports/baseball/roster/brady-hoar/14623",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "bucknell-14647",
+        "name": "Ryan McCabe",
+        "school": "Bucknell",
+        "role": "Hitter",
+        "position": "C/IF",
+        "classYear": "FR",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Ryan McCabe gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "FR / R/R",
+        "detailBadges": [
+          "C/IF",
+          "FR",
+          "R/R",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Bucknell Athletics roster"
+        ],
+        "sourceSummary": "Bucknell Athletics roster",
+        "schoolSlug": "bucknell",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://bucknellbison.com/sports/baseball/roster/ryan-mccabe/14647",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "bucknell-14648",
+        "name": "Owen Hauser",
+        "school": "Bucknell",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "FR",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Owen Hauser looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "FR / R/R",
+        "detailBadges": [
+          "RHP",
+          "FR",
+          "R/R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Bucknell Athletics roster"
+        ],
+        "sourceSummary": "Bucknell Athletics roster",
+        "schoolSlug": "bucknell",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://bucknellbison.com/sports/baseball/roster/owen-hauser/14648",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "bucknell-14624",
+        "name": "Samuel Janik",
+        "school": "Bucknell",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "JR",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Samuel Janik looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "JR / R/R",
+        "detailBadges": [
+          "RHP",
+          "JR",
+          "R/R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Bucknell Athletics roster"
+        ],
+        "sourceSummary": "Bucknell Athletics roster",
+        "schoolSlug": "bucknell",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://bucknellbison.com/sports/baseball/roster/samuel-janik/14624",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "bucknell-14649",
+        "name": "Jack Redpath",
+        "school": "Bucknell",
+        "role": "Hitter",
+        "position": "C",
+        "classYear": "FR",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Jack Redpath gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "FR / R/R",
+        "detailBadges": [
+          "C",
+          "FR",
+          "R/R",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Bucknell Athletics roster"
+        ],
+        "sourceSummary": "Bucknell Athletics roster",
+        "schoolSlug": "bucknell",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://bucknellbison.com/sports/baseball/roster/jack-redpath/14649",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "bucknell-14627",
+        "name": "Garrett Mathias",
+        "school": "Bucknell",
+        "role": "Hitter",
+        "position": "1B",
+        "classYear": "SO",
+        "handedness": "L/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Garrett Mathias gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "SO / L/R",
+        "detailBadges": [
+          "1B",
+          "SO",
+          "L/R",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Bucknell Athletics roster"
+        ],
+        "sourceSummary": "Bucknell Athletics roster",
+        "schoolSlug": "bucknell",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://bucknellbison.com/sports/baseball/roster/garrett-mathias/14627",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "bucknell-14616",
+        "name": "John Calabrese",
+        "school": "Bucknell",
+        "role": "Hitter",
+        "position": "OF",
+        "classYear": "JR",
+        "handedness": "L/L",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "John Calabrese gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "JR / L/L",
+        "detailBadges": [
+          "OF",
+          "JR",
+          "L/L",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Bucknell Athletics roster"
+        ],
+        "sourceSummary": "Bucknell Athletics roster",
+        "schoolSlug": "bucknell",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://bucknellbison.com/sports/baseball/roster/john-calabrese/14616",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "bucknell-14629",
+        "name": "Bryce Mitchell",
+        "school": "Bucknell",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "JR",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Bryce Mitchell looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "JR / R/R",
+        "detailBadges": [
+          "RHP",
+          "JR",
+          "R/R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Bucknell Athletics roster"
+        ],
+        "sourceSummary": "Bucknell Athletics roster",
+        "schoolSlug": "bucknell",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://bucknellbison.com/sports/baseball/roster/bryce-mitchell/14629",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "bucknell-14650",
+        "name": "Lucien Saint Cyr",
+        "school": "Bucknell",
+        "role": "Hitter",
+        "position": "IF",
+        "classYear": "FR",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Lucien Saint Cyr gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "FR / R/R",
+        "detailBadges": [
+          "IF",
+          "FR",
+          "R/R",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Bucknell Athletics roster"
+        ],
+        "sourceSummary": "Bucknell Athletics roster",
+        "schoolSlug": "bucknell",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://bucknellbison.com/sports/baseball/roster/lucien-saint-cyr/14650",
         "espnAthleteId": ""
       },
       {
@@ -70002,6 +72531,74 @@
         "espnAthleteId": ""
       },
       {
+        "id": "indiana-21634",
+        "name": "Aiden Choslovsky",
+        "school": "Indiana",
+        "role": "Pitcher",
+        "position": "LHP",
+        "classYear": "SR",
+        "handedness": "L/L",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Aiden Choslovsky looks like a LHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "SR / L/L",
+        "detailBadges": [
+          "LHP",
+          "SR",
+          "L/L",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Indiana Athletics roster"
+        ],
+        "sourceSummary": "Indiana Athletics roster",
+        "schoolSlug": "indiana",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://iuhoosiers.com/sports/baseball/roster/aiden-choslovsky/21634",
+        "espnAthleteId": ""
+      },
+      {
         "id": "indiana-21410",
         "name": "Finn Hoeschen",
         "school": "Indiana",
@@ -75167,74 +77764,6 @@
         "schoolSlug": "kansas",
         "compositeRole": "Rostered",
         "profileUrl": "https://kuathletics.com/sports/baseball/roster/aiden-zagryn/18400",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "kansas-18365",
-        "name": "Luke Larson",
-        "school": "Kansas",
-        "role": "Hitter",
-        "position": "C",
-        "classYear": "R-FR",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Luke Larson gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "R-FR / R/R",
-        "detailBadges": [
-          "C",
-          "R-FR",
-          "R/R",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Kansas Athletics roster"
-        ],
-        "sourceSummary": "Kansas Athletics roster",
-        "schoolSlug": "kansas",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://kuathletics.com/sports/baseball/roster/luke-larson/18365",
         "espnAthleteId": ""
       },
       {
@@ -120199,75 +122728,6 @@
         "espnAthleteId": ""
       },
       {
-        "id": "rice-11382",
-        "name": "Oliver Minyard",
-        "school": "Rice",
-        "role": "Hitter",
-        "position": "C",
-        "classYear": "FR",
-        "handedness": "R-R",
-        "score": 10,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Oliver Minyard gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG .182",
-          "OBP .308",
-          "SLG .182"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": ".182"
-          },
-          {
-            "label": "OBP",
-            "value": ".308"
-          },
-          {
-            "label": "SLG",
-            "value": ".182"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "2"
-          },
-          {
-            "label": "SB",
-            "value": "1"
-          }
-        ],
-        "components": {
-          "On-base": 15.55555555555554,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 33.33333333333333,
-          "Speed": 3.3333333333333335
-        },
-        "metaLine": "FR / R-R",
-        "detailBadges": [
-          "C",
-          "FR",
-          "R-R",
-          "Hitter"
-        ],
-        "leaderboards": [
-          "Rice Athletics roster",
-          "Rice cumulative stats"
-        ],
-        "sourceSummary": "Rice Athletics roster + Rice cumulative stats",
-        "schoolSlug": "rice",
-        "compositeRole": "Hitter",
-        "profileUrl": "https://riceowls.com/sports/baseball/roster/oliver-minyard/11382",
-        "espnAthleteId": ""
-      },
-      {
         "id": "rice-11093",
         "name": "Kutter-Gage Webb",
         "school": "Rice",
@@ -121987,74 +124447,6 @@
         "schoolSlug": "rice",
         "compositeRole": "Pitcher",
         "profileUrl": "https://riceowls.com/sports/baseball/roster/parker-mitzel/11389",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "rice-11390",
-        "name": "Brady Ladusau",
-        "school": "Rice",
-        "role": "Hitter",
-        "position": "OF",
-        "classYear": "SO",
-        "handedness": "R-R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Brady Ladusau gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "SO / R-R",
-        "detailBadges": [
-          "OF",
-          "SO",
-          "R-R",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Rice Athletics roster"
-        ],
-        "sourceSummary": "Rice Athletics roster",
-        "schoolSlug": "rice",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://riceowls.com/sports/baseball/roster/brady-ladusau/11390",
         "espnAthleteId": ""
       },
       {

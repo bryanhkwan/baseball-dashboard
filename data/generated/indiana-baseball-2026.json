@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T10:21:24.453Z",
+  "generatedAt": "2026-12-01T10:25:04.231Z",
   "season": 2026,
   "school": {
     "slug": "indiana",
@@ -24,7 +24,7 @@
     "ncaa": "NCAA school index"
   },
   "coverage": {
-    "rosterPlayers": 39,
+    "rosterPlayers": 40,
     "espnRosterPlayers": 0,
     "playersWithHittingStats": 0,
     "playersWithPitchingStats": 0,
@@ -3159,6 +3159,94 @@
       }
     },
     {
+      "id": "indiana-21634",
+      "schoolSlug": "indiana",
+      "school": "Indiana",
+      "schoolLongName": "Indiana University, Bloomington",
+      "name": "Aiden Choslovsky",
+      "normalizedName": "aiden choslovsky",
+      "compositeRole": "Pitcher",
+      "role": "Pitcher",
+      "position": "LHP",
+      "positionLong": "",
+      "classYear": "SR",
+      "handedness": "L/L",
+      "jersey": "40",
+      "hometown": "Chicago, Ill.",
+      "highSchool": "Lincoln Park",
+      "previousSchool": "",
+      "hometownHighSchool": "Chicago, Ill. / Lincoln Park",
+      "profileUrl": "https://iuhoosiers.com/sports/baseball/roster/aiden-choslovsky/21634",
+      "imageUrl": "",
+      "espnAthleteId": "",
+      "espnSlug": "",
+      "espnDisplayHeight": "",
+      "espnDisplayWeight": "",
+      "espnBats": "",
+      "espnThrows": "",
+      "rosterBioId": "21634",
+      "sources": [
+        "Indiana Athletics roster"
+      ],
+      "hittingStats": null,
+      "pitchingStats": null,
+      "fieldingStats": null,
+      "evaluation": {
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "summary": "Aiden Choslovsky looks like a LHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "metaLine": "SR / L/L",
+        "detailBadges": [
+          "LHP",
+          "SR",
+          "L/L",
+          "Pitcher"
+        ],
+        "sourceSummary": "Indiana Athletics roster"
+      }
+    },
+    {
       "id": "indiana-21410",
       "schoolSlug": "indiana",
       "school": "Indiana",
@@ -3602,10 +3690,10 @@
   "playerBoard": {
     "source": "Indiana Athletics roster + cumulative stats / ESPN roster",
     "note": "This Indiana-first dataset is built from public school-site roster and cumulative stats pages. ESPN was checked too, but Indiana's public ESPN roster feed did not line up cleanly with the current school-site roster.",
-    "totalPlayers": 39,
+    "totalPlayers": 40,
     "roleCounts": {
       "Hitter": 19,
-      "Pitcher": 20
+      "Pitcher": 21
     },
     "players": [
       {
@@ -5918,6 +6006,74 @@
         "schoolSlug": "indiana",
         "compositeRole": "Pitcher",
         "profileUrl": "https://iuhoosiers.com/sports/baseball/roster/nash-wagner/21387",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "indiana-21634",
+        "name": "Aiden Choslovsky",
+        "school": "Indiana",
+        "role": "Pitcher",
+        "position": "LHP",
+        "classYear": "SR",
+        "handedness": "L/L",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Aiden Choslovsky looks like a LHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "SR / L/L",
+        "detailBadges": [
+          "LHP",
+          "SR",
+          "L/L",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Indiana Athletics roster"
+        ],
+        "sourceSummary": "Indiana Athletics roster",
+        "schoolSlug": "indiana",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://iuhoosiers.com/sports/baseball/roster/aiden-choslovsky/21634",
         "espnAthleteId": ""
       },
       {

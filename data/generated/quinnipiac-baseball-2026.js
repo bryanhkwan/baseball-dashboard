@@ -1,6 +1,6 @@
 window.__BASEBALL_DATASETS__ = window.__BASEBALL_DATASETS__ || {};
 window.__BASEBALL_DATASETS__.quinnipiac2026 = {
-  "generatedAt": "2026-11-30T10:21:54.338Z",
+  "generatedAt": "2026-12-01T10:25:33.460Z",
   "season": 2026,
   "school": {
     "slug": "quinnipiac",
