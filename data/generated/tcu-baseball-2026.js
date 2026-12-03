@@ -1,6 +1,6 @@
 window.__BASEBALL_DATASETS__ = window.__BASEBALL_DATASETS__ || {};
 window.__BASEBALL_DATASETS__.tcu2026 = {
-  "generatedAt": "2026-12-01T10:24:27.693Z",
+  "generatedAt": "2026-12-03T12:34:20.029Z",
   "season": 2026,
   "school": {
     "slug": "tcu",
@@ -26,7 +26,7 @@ window.__BASEBALL_DATASETS__.tcu2026 = {
     "ncaa": "NCAA school index"
   },
   "coverage": {
-    "rosterPlayers": 42,
+    "rosterPlayers": 41,
     "espnRosterPlayers": 100,
     "playersWithHittingStats": 0,
     "playersWithPitchingStats": 0,
@@ -42,9 +42,11 @@ window.__BASEBALL_DATASETS__.tcu2026 = {
         "Sawyer Strosnider",
         "Rob Liddington",
         "Lane Hutchinson",
-        "Brady Dallimore",
-        "Kyuss Gargett",
+        "Carson Cormier",
+        "Ben Abeldt",
         "Jack Arthur",
+        "Anthony Silva",
+        "Sam Myers",
         "Colin Blanchard"
       ],
       "pitching": [
@@ -55,24 +57,27 @@ window.__BASEBALL_DATASETS__.tcu2026 = {
         "Trever Baumler",
         "Ethan Thomas",
         "Nolan Johnson",
-        "Tyler Phenow"
+        "Tyler Phenow",
+        "Sam Myers"
       ],
       "fielding": [
         "Lane Hutchinson",
+        "Sam Myers",
         "Tanner Sagouspe",
         "Trever Baumler",
         "Colin Blanchard",
         "Tommy LaPour",
         "Ethan Thomas",
-        "Brady Dallimore",
+        "Carson Cormier",
         "Nolan Traeger",
         "Rob Liddington",
         "Cole Cramer",
         "Chase Brunson",
         "Sawyer Strosnider",
         "Jack Arthur",
-        "Kyuss Gargett",
+        "Ben Abeldt",
         "Jack Bell",
+        "Anthony Silva",
         "Walter Quinn",
         "Tyler Phenow",
         "Kade Durnin",
@@ -702,7 +707,7 @@ window.__BASEBALL_DATASETS__.tcu2026 = {
       "normalizedName": "noah franco",
       "compositeRole": "Pitcher",
       "role": "Pitcher",
-      "position": "LHP/UT",
+      "position": "LHP",
       "positionLong": "",
       "classYear": "JR",
       "handedness": "N/A",
@@ -739,7 +744,7 @@ window.__BASEBALL_DATASETS__.tcu2026 = {
           "Command": 0,
           "Damage suppression": 0
         },
-        "summary": "Noah Franco looks like a LHP/UT option who throws enough strikes.",
+        "summary": "Noah Franco looks like a LHP option who throws enough strikes.",
         "summaryMetrics": [
           "ERA --",
           "WHIP --",
@@ -773,7 +778,7 @@ window.__BASEBALL_DATASETS__.tcu2026 = {
         ],
         "metaLine": "JR / N/A",
         "detailBadges": [
-          "LHP/UT",
+          "LHP",
           "JR",
           "N/A",
           "Pitcher"
@@ -1142,7 +1147,7 @@ window.__BASEBALL_DATASETS__.tcu2026 = {
       "normalizedName": "colton griffin",
       "compositeRole": "Rostered",
       "role": "Hitter",
-      "position": "UT",
+      "position": "OF",
       "positionLong": "",
       "classYear": "SR",
       "handedness": "N/A",
@@ -1213,7 +1218,7 @@ window.__BASEBALL_DATASETS__.tcu2026 = {
         ],
         "metaLine": "SR / N/A",
         "detailBadges": [
-          "UT",
+          "OF",
           "SR",
           "N/A",
           "Rostered"
@@ -1316,9 +1321,9 @@ window.__BASEBALL_DATASETS__.tcu2026 = {
       "schoolLongName": "Texas Christian University",
       "name": "Cole Eaton",
       "normalizedName": "cole eaton",
-      "compositeRole": "Pitcher",
-      "role": "Pitcher",
-      "position": "OF/RHP",
+      "compositeRole": "Rostered",
+      "role": "Hitter",
+      "position": "OF",
       "positionLong": "",
       "classYear": "SR",
       "handedness": "N/A",
@@ -1349,50 +1354,50 @@ window.__BASEBALL_DATASETS__.tcu2026 = {
           "className": "fit-depth"
         },
         "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
         },
-        "summary": "Cole Eaton looks like a OF/RHP option who throws enough strikes.",
+        "summary": "Cole Eaton gives Toledo a live offensive snapshot from the public cumulative stats feed.",
         "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
+          "AVG --",
+          "OBP --",
+          "SLG --"
         ],
         "statCards": [
           {
-            "label": "ERA",
+            "label": "AVG",
             "value": "--"
           },
           {
-            "label": "WHIP",
+            "label": "OBP",
             "value": "--"
           },
           {
-            "label": "K/9",
-            "value": "0.0"
+            "label": "SLG",
+            "value": "--"
           },
           {
-            "label": "BB/9",
-            "value": "0.0"
+            "label": "HR",
+            "value": "0"
           },
           {
-            "label": "HR/9",
-            "value": "0.00"
+            "label": "RBI",
+            "value": "0"
           },
           {
-            "label": "IP",
-            "value": "0.0"
+            "label": "SB",
+            "value": "0"
           }
         ],
         "metaLine": "SR / N/A",
         "detailBadges": [
-          "OF/RHP",
+          "OF",
           "SR",
           "N/A",
-          "Pitcher"
+          "Rostered"
         ],
         "sourceSummary": "TCU Athletics roster"
       }
@@ -2286,7 +2291,7 @@ window.__BASEBALL_DATASETS__.tcu2026 = {
       "normalizedName": "george gilson",
       "compositeRole": "Rostered",
       "role": "Hitter",
-      "position": "UT",
+      "position": "OF",
       "positionLong": "",
       "classYear": "JR",
       "handedness": "N/A",
@@ -2357,7 +2362,7 @@ window.__BASEBALL_DATASETS__.tcu2026 = {
         ],
         "metaLine": "JR / N/A",
         "detailBadges": [
-          "UT",
+          "OF",
           "JR",
           "N/A",
           "Rostered"
@@ -3166,7 +3171,7 @@ window.__BASEBALL_DATASETS__.tcu2026 = {
       "normalizedName": "logan corley",
       "compositeRole": "Pitcher",
       "role": "Pitcher",
-      "position": "LHP/INF",
+      "position": "LHP",
       "positionLong": "",
       "classYear": "FR",
       "handedness": "N/A",
@@ -3203,7 +3208,7 @@ window.__BASEBALL_DATASETS__.tcu2026 = {
           "Command": 0,
           "Damage suppression": 0
         },
-        "summary": "Logan Corley looks like a LHP/INF option who throws enough strikes.",
+        "summary": "Logan Corley looks like a LHP option who throws enough strikes.",
         "summaryMetrics": [
           "ERA --",
           "WHIP --",
@@ -3237,7 +3242,7 @@ window.__BASEBALL_DATASETS__.tcu2026 = {
         ],
         "metaLine": "FR / N/A",
         "detailBadges": [
-          "LHP/INF",
+          "LHP",
           "FR",
           "N/A",
           "Pitcher"
@@ -3686,94 +3691,6 @@ window.__BASEBALL_DATASETS__.tcu2026 = {
       }
     },
     {
-      "id": "tcu-19313",
-      "schoolSlug": "tcu",
-      "school": "TCU",
-      "schoolLongName": "Texas Christian University",
-      "name": "Stevie Jones",
-      "normalizedName": "stevie jones",
-      "compositeRole": "Pitcher",
-      "role": "Pitcher",
-      "position": "LHP",
-      "positionLong": "",
-      "classYear": "FR",
-      "handedness": "N/A",
-      "jersey": "50",
-      "hometown": "Newport Beach, Calif.",
-      "highSchool": "Corona Del Mar HS",
-      "previousSchool": "",
-      "hometownHighSchool": "Newport Beach, Calif. / Corona Del Mar HS",
-      "profileUrl": "https://gofrogs.com/sports/baseball/roster/stevie-jones/19313",
-      "imageUrl": "https://gofrogs.com/images/2026/9/21/_0001_50_-_Stevie_Jones.jpg",
-      "espnAthleteId": "",
-      "espnSlug": "",
-      "espnDisplayHeight": "",
-      "espnDisplayWeight": "",
-      "espnBats": "",
-      "espnThrows": "",
-      "rosterBioId": "19313",
-      "sources": [
-        "TCU Athletics roster"
-      ],
-      "hittingStats": null,
-      "pitchingStats": null,
-      "fieldingStats": null,
-      "evaluation": {
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "summary": "Stevie Jones looks like a LHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "metaLine": "FR / N/A",
-        "detailBadges": [
-          "LHP",
-          "FR",
-          "N/A",
-          "Pitcher"
-        ],
-        "sourceSummary": "TCU Athletics roster"
-      }
-    },
-    {
       "id": "tcu-19314",
       "schoolSlug": "tcu",
       "school": "TCU",
@@ -3865,10 +3782,10 @@ window.__BASEBALL_DATASETS__.tcu2026 = {
   "playerBoard": {
     "source": "TCU Athletics roster + cumulative stats / ESPN roster",
     "note": "This TCU-first dataset is built from public school-site roster and cumulative stats pages. ESPN was checked too, but TCU's public ESPN roster feed did not line up cleanly with the current school-site roster.",
-    "totalPlayers": 42,
+    "totalPlayers": 41,
     "roleCounts": {
-      "Hitter": 17,
-      "Pitcher": 25
+      "Hitter": 18,
+      "Pitcher": 23
     },
     "players": [
       {
@@ -4284,7 +4201,7 @@ window.__BASEBALL_DATASETS__.tcu2026 = {
         "name": "Noah Franco",
         "school": "TCU",
         "role": "Pitcher",
-        "position": "LHP/UT",
+        "position": "LHP",
         "classYear": "JR",
         "handedness": "N/A",
         "score": 0,
@@ -4292,7 +4209,7 @@ window.__BASEBALL_DATASETS__.tcu2026 = {
           "label": "Depth",
           "className": "fit-depth"
         },
-        "summary": "Noah Franco looks like a LHP/UT option who throws enough strikes.",
+        "summary": "Noah Franco looks like a LHP option who throws enough strikes.",
         "summaryMetrics": [
           "ERA --",
           "WHIP --",
@@ -4333,7 +4250,7 @@ window.__BASEBALL_DATASETS__.tcu2026 = {
         },
         "metaLine": "JR / N/A",
         "detailBadges": [
-          "LHP/UT",
+          "LHP",
           "JR",
           "N/A",
           "Pitcher"
@@ -4624,7 +4541,7 @@ window.__BASEBALL_DATASETS__.tcu2026 = {
         "name": "Colton Griffin",
         "school": "TCU",
         "role": "Hitter",
-        "position": "UT",
+        "position": "OF",
         "classYear": "SR",
         "handedness": "N/A",
         "score": 0,
@@ -4673,7 +4590,7 @@ window.__BASEBALL_DATASETS__.tcu2026 = {
         },
         "metaLine": "SR / N/A",
         "detailBadges": [
-          "UT",
+          "OF",
           "SR",
           "N/A",
           "Rostered"
@@ -4759,8 +4676,8 @@ window.__BASEBALL_DATASETS__.tcu2026 = {
         "id": "tcu-18350",
         "name": "Cole Eaton",
         "school": "TCU",
-        "role": "Pitcher",
-        "position": "OF/RHP",
+        "role": "Hitter",
+        "position": "OF",
         "classYear": "SR",
         "handedness": "N/A",
         "score": 0,
@@ -4768,58 +4685,58 @@ window.__BASEBALL_DATASETS__.tcu2026 = {
           "label": "Depth",
           "className": "fit-depth"
         },
-        "summary": "Cole Eaton looks like a OF/RHP option who throws enough strikes.",
+        "summary": "Cole Eaton gives Toledo a live offensive snapshot from the public cumulative stats feed.",
         "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
+          "AVG --",
+          "OBP --",
+          "SLG --"
         ],
         "statCards": [
           {
-            "label": "ERA",
+            "label": "AVG",
             "value": "--"
           },
           {
-            "label": "WHIP",
+            "label": "OBP",
             "value": "--"
           },
           {
-            "label": "K/9",
-            "value": "0.0"
+            "label": "SLG",
+            "value": "--"
           },
           {
-            "label": "BB/9",
-            "value": "0.0"
+            "label": "HR",
+            "value": "0"
           },
           {
-            "label": "HR/9",
-            "value": "0.00"
+            "label": "RBI",
+            "value": "0"
           },
           {
-            "label": "IP",
-            "value": "0.0"
+            "label": "SB",
+            "value": "0"
           }
         ],
         "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
         },
         "metaLine": "SR / N/A",
         "detailBadges": [
-          "OF/RHP",
+          "OF",
           "SR",
           "N/A",
-          "Pitcher"
+          "Rostered"
         ],
         "leaderboards": [
           "TCU Athletics roster"
         ],
         "sourceSummary": "TCU Athletics roster",
         "schoolSlug": "tcu",
-        "compositeRole": "Pitcher",
+        "compositeRole": "Rostered",
         "profileUrl": "https://gofrogs.com/sports/baseball/roster/cole-eaton/18350",
         "espnAthleteId": ""
       },
@@ -5508,7 +5425,7 @@ window.__BASEBALL_DATASETS__.tcu2026 = {
         "name": "George Gilson",
         "school": "TCU",
         "role": "Hitter",
-        "position": "UT",
+        "position": "OF",
         "classYear": "JR",
         "handedness": "N/A",
         "score": 0,
@@ -5557,7 +5474,7 @@ window.__BASEBALL_DATASETS__.tcu2026 = {
         },
         "metaLine": "JR / N/A",
         "detailBadges": [
-          "UT",
+          "OF",
           "JR",
           "N/A",
           "Rostered"
@@ -6188,7 +6105,7 @@ window.__BASEBALL_DATASETS__.tcu2026 = {
         "name": "Logan Corley",
         "school": "TCU",
         "role": "Pitcher",
-        "position": "LHP/INF",
+        "position": "LHP",
         "classYear": "FR",
         "handedness": "N/A",
         "score": 0,
@@ -6196,7 +6113,7 @@ window.__BASEBALL_DATASETS__.tcu2026 = {
           "label": "Depth",
           "className": "fit-depth"
         },
-        "summary": "Logan Corley looks like a LHP/INF option who throws enough strikes.",
+        "summary": "Logan Corley looks like a LHP option who throws enough strikes.",
         "summaryMetrics": [
           "ERA --",
           "WHIP --",
@@ -6237,7 +6154,7 @@ window.__BASEBALL_DATASETS__.tcu2026 = {
         },
         "metaLine": "FR / N/A",
         "detailBadges": [
-          "LHP/INF",
+          "LHP",
           "FR",
           "N/A",
           "Pitcher"
@@ -6589,74 +6506,6 @@ window.__BASEBALL_DATASETS__.tcu2026 = {
         "schoolSlug": "tcu",
         "compositeRole": "Pitcher",
         "profileUrl": "https://gofrogs.com/sports/baseball/roster/nate-stern/18361",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "tcu-19313",
-        "name": "Stevie Jones",
-        "school": "TCU",
-        "role": "Pitcher",
-        "position": "LHP",
-        "classYear": "FR",
-        "handedness": "N/A",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Stevie Jones looks like a LHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "FR / N/A",
-        "detailBadges": [
-          "LHP",
-          "FR",
-          "N/A",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "TCU Athletics roster"
-        ],
-        "sourceSummary": "TCU Athletics roster",
-        "schoolSlug": "tcu",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://gofrogs.com/sports/baseball/roster/stevie-jones/19313",
         "espnAthleteId": ""
       },
       {

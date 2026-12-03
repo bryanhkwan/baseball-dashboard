@@ -1,6 +1,6 @@
 window.__BASEBALL_DATASETS__ = window.__BASEBALL_DATASETS__ || {};
 window.__BASEBALL_DATASETS__.indiana2026 = {
-  "generatedAt": "2026-12-01T10:25:04.231Z",
+  "generatedAt": "2026-12-03T12:34:50.409Z",
   "season": 2026,
   "school": {
     "slug": "indiana",
@@ -25,7 +25,7 @@ window.__BASEBALL_DATASETS__.indiana2026 = {
     "ncaa": "NCAA school index"
   },
   "coverage": {
-    "rosterPlayers": 40,
+    "rosterPlayers": 39,
     "espnRosterPlayers": 0,
     "playersWithHittingStats": 0,
     "playersWithPitchingStats": 0,
@@ -3424,94 +3424,6 @@ window.__BASEBALL_DATASETS__.indiana2026 = {
       }
     },
     {
-      "id": "indiana-21412",
-      "schoolSlug": "indiana",
-      "school": "Indiana",
-      "schoolLongName": "Indiana University, Bloomington",
-      "name": "Luca Sandrella",
-      "normalizedName": "luca sandrella",
-      "compositeRole": "Pitcher",
-      "role": "Pitcher",
-      "position": "RHP",
-      "positionLong": "",
-      "classYear": "JR",
-      "handedness": "R/R",
-      "jersey": "45",
-      "hometown": "Louisville, Ky.",
-      "highSchool": "Christian Education Consortium",
-      "previousSchool": "IU Southeast",
-      "hometownHighSchool": "Louisville, Ky. / Christian Education Consortium",
-      "profileUrl": "https://iuhoosiers.com/sports/baseball/roster/luca-sandrella/21412",
-      "imageUrl": "",
-      "espnAthleteId": "",
-      "espnSlug": "",
-      "espnDisplayHeight": "",
-      "espnDisplayWeight": "",
-      "espnBats": "",
-      "espnThrows": "",
-      "rosterBioId": "21412",
-      "sources": [
-        "Indiana Athletics roster"
-      ],
-      "hittingStats": null,
-      "pitchingStats": null,
-      "fieldingStats": null,
-      "evaluation": {
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "summary": "Luca Sandrella looks like a RHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "metaLine": "JR / R/R",
-        "detailBadges": [
-          "RHP",
-          "JR",
-          "R/R",
-          "Pitcher"
-        ],
-        "sourceSummary": "Indiana Athletics roster"
-      }
-    },
-    {
       "id": "indiana-21413",
       "schoolSlug": "indiana",
       "school": "Indiana",
@@ -3691,10 +3603,10 @@ window.__BASEBALL_DATASETS__.indiana2026 = {
   "playerBoard": {
     "source": "Indiana Athletics roster + cumulative stats / ESPN roster",
     "note": "This Indiana-first dataset is built from public school-site roster and cumulative stats pages. ESPN was checked too, but Indiana's public ESPN roster feed did not line up cleanly with the current school-site roster.",
-    "totalPlayers": 40,
+    "totalPlayers": 39,
     "roleCounts": {
       "Hitter": 19,
-      "Pitcher": 21
+      "Pitcher": 20
     },
     "players": [
       {
@@ -6211,74 +6123,6 @@ window.__BASEBALL_DATASETS__.indiana2026 = {
         "schoolSlug": "indiana",
         "compositeRole": "Pitcher",
         "profileUrl": "https://iuhoosiers.com/sports/baseball/roster/liam-amoriello/21411",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "indiana-21412",
-        "name": "Luca Sandrella",
-        "school": "Indiana",
-        "role": "Pitcher",
-        "position": "RHP",
-        "classYear": "JR",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Luca Sandrella looks like a RHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "JR / R/R",
-        "detailBadges": [
-          "RHP",
-          "JR",
-          "R/R",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Indiana Athletics roster"
-        ],
-        "sourceSummary": "Indiana Athletics roster",
-        "schoolSlug": "indiana",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://iuhoosiers.com/sports/baseball/roster/luca-sandrella/21412",
         "espnAthleteId": ""
       },
       {

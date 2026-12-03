@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T10:24:36.436Z",
+  "generatedAt": "2026-12-03T12:34:30.767Z",
   "season": 2026,
   "school": {
     "slug": "boston-college",
@@ -24,7 +24,7 @@
     "ncaa": "NCAA school index"
   },
   "coverage": {
-    "rosterPlayers": 46,
+    "rosterPlayers": 42,
     "espnRosterPlayers": 0,
     "playersWithHittingStats": 0,
     "playersWithPitchingStats": 0,
@@ -774,94 +774,6 @@
       }
     },
     {
-      "id": "boston-college-27436",
-      "schoolSlug": "boston-college",
-      "school": "Boston College",
-      "schoolLongName": "Boston College",
-      "name": "Gabe Malaret",
-      "normalizedName": "gabe malaret",
-      "compositeRole": "Rostered",
-      "role": "Hitter",
-      "position": "OF",
-      "positionLong": "Outfield",
-      "classYear": "SO",
-      "handedness": "S/R",
-      "jersey": "9",
-      "hometown": "Boston, Mass.",
-      "highSchool": "Dexter Southfield",
-      "previousSchool": "",
-      "hometownHighSchool": "Boston, Mass. / Dexter Southfield",
-      "profileUrl": "https://bceagles.com/sports/baseball/roster/gabe-malaret/27436",
-      "imageUrl": "https://bceagles.com/images/2026/1/23/Malaret_Uncropped.png",
-      "espnAthleteId": "",
-      "espnSlug": "",
-      "espnDisplayHeight": "",
-      "espnDisplayWeight": "",
-      "espnBats": "",
-      "espnThrows": "",
-      "rosterBioId": "27436",
-      "sources": [
-        "Boston College Athletics roster"
-      ],
-      "hittingStats": null,
-      "pitchingStats": null,
-      "fieldingStats": null,
-      "evaluation": {
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "summary": "Gabe Malaret gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "metaLine": "SO / S/R",
-        "detailBadges": [
-          "OF",
-          "SO",
-          "S/R",
-          "Rostered"
-        ],
-        "sourceSummary": "Boston College Athletics roster"
-      }
-    },
-    {
       "id": "boston-college-27434",
       "schoolSlug": "boston-college",
       "school": "Boston College",
@@ -944,94 +856,6 @@
           "OF",
           "JR",
           "L/L",
-          "Rostered"
-        ],
-        "sourceSummary": "Boston College Athletics roster"
-      }
-    },
-    {
-      "id": "boston-college-27475",
-      "schoolSlug": "boston-college",
-      "school": "Boston College",
-      "schoolLongName": "Boston College",
-      "name": "Collin Haug",
-      "normalizedName": "collin haug",
-      "compositeRole": "Rostered",
-      "role": "Hitter",
-      "position": "OF",
-      "positionLong": "Outfield",
-      "classYear": "FR",
-      "handedness": "R/R",
-      "jersey": "11",
-      "hometown": "Islip, N.Y.",
-      "highSchool": "Islip High School",
-      "previousSchool": "",
-      "hometownHighSchool": "Islip, N.Y. / Islip High School",
-      "profileUrl": "https://bceagles.com/sports/baseball/roster/collin-haug/27475",
-      "imageUrl": "",
-      "espnAthleteId": "",
-      "espnSlug": "",
-      "espnDisplayHeight": "",
-      "espnDisplayWeight": "",
-      "espnBats": "",
-      "espnThrows": "",
-      "rosterBioId": "27475",
-      "sources": [
-        "Boston College Athletics roster"
-      ],
-      "hittingStats": null,
-      "pitchingStats": null,
-      "fieldingStats": null,
-      "evaluation": {
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "summary": "Collin Haug gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "metaLine": "FR / R/R",
-        "detailBadges": [
-          "OF",
-          "FR",
-          "R/R",
           "Rostered"
         ],
         "sourceSummary": "Boston College Athletics roster"
@@ -2358,94 +2182,6 @@
       }
     },
     {
-      "id": "boston-college-27426",
-      "schoolSlug": "boston-college",
-      "school": "Boston College",
-      "schoolLongName": "Boston College",
-      "name": "Zach Fronio",
-      "normalizedName": "zach fronio",
-      "compositeRole": "Pitcher",
-      "role": "Pitcher",
-      "position": "LHP",
-      "positionLong": "LHP",
-      "classYear": "SO",
-      "handedness": "R/L",
-      "jersey": "28",
-      "hometown": "Annandale, N.J.",
-      "highSchool": "North Hunterdon Regional High School",
-      "previousSchool": "",
-      "hometownHighSchool": "Annandale, N.J. / North Hunterdon Regional High School",
-      "profileUrl": "https://bceagles.com/sports/baseball/roster/zach-fronio/27426",
-      "imageUrl": "https://bceagles.com/images/2026/1/23/Fronio_Uncropped.png",
-      "espnAthleteId": "",
-      "espnSlug": "",
-      "espnDisplayHeight": "",
-      "espnDisplayWeight": "",
-      "espnBats": "",
-      "espnThrows": "",
-      "rosterBioId": "27426",
-      "sources": [
-        "Boston College Athletics roster"
-      ],
-      "hittingStats": null,
-      "pitchingStats": null,
-      "fieldingStats": null,
-      "evaluation": {
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "summary": "Zach Fronio looks like a LHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "metaLine": "SO / R/L",
-        "detailBadges": [
-          "LHP",
-          "SO",
-          "R/L",
-          "Pitcher"
-        ],
-        "sourceSummary": "Boston College Athletics roster"
-      }
-    },
-    {
       "id": "boston-college-27482",
       "schoolSlug": "boston-college",
       "school": "Boston College",
@@ -3233,94 +2969,6 @@
           "FR",
           "L/L",
           "Pitcher"
-        ],
-        "sourceSummary": "Boston College Athletics roster"
-      }
-    },
-    {
-      "id": "boston-college-27487",
-      "schoolSlug": "boston-college",
-      "school": "Boston College",
-      "schoolLongName": "Boston College",
-      "name": "Ford McCarthy",
-      "normalizedName": "ford mccarthy",
-      "compositeRole": "Rostered",
-      "role": "Hitter",
-      "position": "OF",
-      "positionLong": "Outfield",
-      "classYear": "FR",
-      "handedness": "R/R",
-      "jersey": "40",
-      "hometown": "Jacksonville, Fla.",
-      "highSchool": "The Bolles School",
-      "previousSchool": "",
-      "hometownHighSchool": "Jacksonville, Fla. / The Bolles School",
-      "profileUrl": "https://bceagles.com/sports/baseball/roster/ford-mccarthy/27487",
-      "imageUrl": "",
-      "espnAthleteId": "",
-      "espnSlug": "",
-      "espnDisplayHeight": "",
-      "espnDisplayWeight": "",
-      "espnBats": "",
-      "espnThrows": "",
-      "rosterBioId": "27487",
-      "sources": [
-        "Boston College Athletics roster"
-      ],
-      "hittingStats": null,
-      "pitchingStats": null,
-      "fieldingStats": null,
-      "evaluation": {
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "summary": "Ford McCarthy gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "metaLine": "FR / R/R",
-        "detailBadges": [
-          "OF",
-          "FR",
-          "R/R",
-          "Rostered"
         ],
         "sourceSummary": "Boston College Athletics roster"
       }
@@ -4209,10 +3857,10 @@
   "playerBoard": {
     "source": "Boston College Athletics roster + cumulative stats / ESPN roster",
     "note": "This Boston College-first dataset is built from public school-site roster and cumulative stats pages. ESPN was checked too, but Boston College's public ESPN roster feed did not line up cleanly with the current school-site roster.",
-    "totalPlayers": 46,
+    "totalPlayers": 42,
     "roleCounts": {
-      "Hitter": 22,
-      "Pitcher": 24
+      "Hitter": 19,
+      "Pitcher": 23
     },
     "players": [
       {
@@ -4692,74 +4340,6 @@
         "espnAthleteId": ""
       },
       {
-        "id": "boston-college-27436",
-        "name": "Gabe Malaret",
-        "school": "Boston College",
-        "role": "Hitter",
-        "position": "OF",
-        "classYear": "SO",
-        "handedness": "S/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Gabe Malaret gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "SO / S/R",
-        "detailBadges": [
-          "OF",
-          "SO",
-          "S/R",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Boston College Athletics roster"
-        ],
-        "sourceSummary": "Boston College Athletics roster",
-        "schoolSlug": "boston-college",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://bceagles.com/sports/baseball/roster/gabe-malaret/27436",
-        "espnAthleteId": ""
-      },
-      {
         "id": "boston-college-27434",
         "name": "Colin Larson",
         "school": "Boston College",
@@ -4825,74 +4405,6 @@
         "schoolSlug": "boston-college",
         "compositeRole": "Rostered",
         "profileUrl": "https://bceagles.com/sports/baseball/roster/colin-larson/27434",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "boston-college-27475",
-        "name": "Collin Haug",
-        "school": "Boston College",
-        "role": "Hitter",
-        "position": "OF",
-        "classYear": "FR",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Collin Haug gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "FR / R/R",
-        "detailBadges": [
-          "OF",
-          "FR",
-          "R/R",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Boston College Athletics roster"
-        ],
-        "sourceSummary": "Boston College Athletics roster",
-        "schoolSlug": "boston-college",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://bceagles.com/sports/baseball/roster/collin-haug/27475",
         "espnAthleteId": ""
       },
       {
@@ -5916,74 +5428,6 @@
         "espnAthleteId": ""
       },
       {
-        "id": "boston-college-27426",
-        "name": "Zach Fronio",
-        "school": "Boston College",
-        "role": "Pitcher",
-        "position": "LHP",
-        "classYear": "SO",
-        "handedness": "R/L",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Zach Fronio looks like a LHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "SO / R/L",
-        "detailBadges": [
-          "LHP",
-          "SO",
-          "R/L",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Boston College Athletics roster"
-        ],
-        "sourceSummary": "Boston College Athletics roster",
-        "schoolSlug": "boston-college",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://bceagles.com/sports/baseball/roster/zach-fronio/27426",
-        "espnAthleteId": ""
-      },
-      {
         "id": "boston-college-27482",
         "name": "Ben Cherico",
         "school": "Boston College",
@@ -6593,74 +6037,6 @@
         "schoolSlug": "boston-college",
         "compositeRole": "Pitcher",
         "profileUrl": "https://bceagles.com/sports/baseball/roster/will-meehan/27486",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "boston-college-27487",
-        "name": "Ford McCarthy",
-        "school": "Boston College",
-        "role": "Hitter",
-        "position": "OF",
-        "classYear": "FR",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Ford McCarthy gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "FR / R/R",
-        "detailBadges": [
-          "OF",
-          "FR",
-          "R/R",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Boston College Athletics roster"
-        ],
-        "sourceSummary": "Boston College Athletics roster",
-        "schoolSlug": "boston-college",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://bceagles.com/sports/baseball/roster/ford-mccarthy/27487",
         "espnAthleteId": ""
       },
       {

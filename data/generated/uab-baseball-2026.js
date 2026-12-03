@@ -1,6 +1,6 @@
 window.__BASEBALL_DATASETS__ = window.__BASEBALL_DATASETS__ || {};
 window.__BASEBALL_DATASETS__.uab2026 = {
-  "generatedAt": "2026-12-01T10:25:56.336Z",
+  "generatedAt": "2026-12-03T12:35:42.740Z",
   "season": 2026,
   "school": {
     "slug": "uab",

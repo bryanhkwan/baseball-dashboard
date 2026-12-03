@@ -1,6 +1,6 @@
 window.__BASEBALL_DATASETS__ = window.__BASEBALL_DATASETS__ || {};
 window.__BASEBALL_DATASETS__.west-virginia2026 = {
-  "generatedAt": "2026-12-01T10:26:01.032Z",
+  "generatedAt": "2026-12-03T12:35:48.279Z",
   "season": 2026,
   "school": {
     "slug": "west-virginia",
@@ -25,7 +25,7 @@ window.__BASEBALL_DATASETS__.west-virginia2026 = {
     "ncaa": "NCAA school index"
   },
   "coverage": {
-    "rosterPlayers": 48,
+    "rosterPlayers": 45,
     "espnRosterPlayers": 0,
     "playersWithHittingStats": 0,
     "playersWithPitchingStats": 0,
@@ -41,7 +41,8 @@ window.__BASEBALL_DATASETS__.west-virginia2026 = {
         "Brock Wills",
         "Zahir Barjam",
         "Ben Lumsden",
-        "Ryan Maggy"
+        "Ryan Maggy",
+        "Colton Sims"
       ],
       "pitching": [
         "Maxx Yehl",
@@ -63,6 +64,7 @@ window.__BASEBALL_DATASETS__.west-virginia2026 = {
         "Carson Estridge",
         "Bryson Thacker",
         "Zahir Barjam",
+        "Colton Sims",
         "Wyatt Mosley",
         "Paul Schoenfeld",
         "Matthew Graveline",
@@ -3066,94 +3068,6 @@ window.__BASEBALL_DATASETS__.west-virginia2026 = {
       }
     },
     {
-      "id": "west-virginia-20171",
-      "schoolSlug": "west-virginia",
-      "school": "West Virginia",
-      "schoolLongName": "West Virginia University",
-      "name": "Hudson Cavallo",
-      "normalizedName": "hudson cavallo",
-      "compositeRole": "Pitcher",
-      "role": "Pitcher",
-      "position": "RHP",
-      "positionLong": "Right-Handed Pitcher",
-      "classYear": "R-FR",
-      "handedness": "L/R",
-      "jersey": "36",
-      "hometown": "Hopewell Junction, N.Y.",
-      "highSchool": "Arlington",
-      "previousSchool": "",
-      "hometownHighSchool": "Hopewell Junction, N.Y. / Arlington",
-      "profileUrl": "https://wvusports.com/sports/baseball/roster/hudson-cavallo/20171",
-      "imageUrl": "https://wvusports.com/images/2026/1/15/Cavallo__Hudson.jpg",
-      "espnAthleteId": "",
-      "espnSlug": "",
-      "espnDisplayHeight": "",
-      "espnDisplayWeight": "",
-      "espnBats": "",
-      "espnThrows": "",
-      "rosterBioId": "20171",
-      "sources": [
-        "West Virginia Athletics roster"
-      ],
-      "hittingStats": null,
-      "pitchingStats": null,
-      "fieldingStats": null,
-      "evaluation": {
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "summary": "Hudson Cavallo looks like a RHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "metaLine": "R-FR / L/R",
-        "detailBadges": [
-          "RHP",
-          "R-FR",
-          "L/R",
-          "Pitcher"
-        ],
-        "sourceSummary": "West Virginia Athletics roster"
-      }
-    },
-    {
       "id": "west-virginia-20177",
       "schoolSlug": "west-virginia",
       "school": "West Virginia",
@@ -3324,94 +3238,6 @@ window.__BASEBALL_DATASETS__.west-virginia2026 = {
           "C",
           "R-SO",
           "R/R",
-          "Rostered"
-        ],
-        "sourceSummary": "West Virginia Athletics roster"
-      }
-    },
-    {
-      "id": "west-virginia-20211",
-      "schoolSlug": "west-virginia",
-      "school": "West Virginia",
-      "schoolLongName": "West Virginia University",
-      "name": "Jordan Burwell",
-      "normalizedName": "jordan burwell",
-      "compositeRole": "Rostered",
-      "role": "Hitter",
-      "position": "1B",
-      "positionLong": "First Baseman",
-      "classYear": "FR",
-      "handedness": "L/L",
-      "jersey": "39",
-      "hometown": "Pompton Lakes, N.J.",
-      "highSchool": "Seton Hall Prep",
-      "previousSchool": "",
-      "hometownHighSchool": "Pompton Lakes, N.J. / Seton Hall Prep",
-      "profileUrl": "https://wvusports.com/sports/baseball/roster/jordan-burwell/20211",
-      "imageUrl": "https://wvusports.com/images/2026/8/10/burwell-jordan.jpg",
-      "espnAthleteId": "",
-      "espnSlug": "",
-      "espnDisplayHeight": "",
-      "espnDisplayWeight": "",
-      "espnBats": "",
-      "espnThrows": "",
-      "rosterBioId": "20211",
-      "sources": [
-        "West Virginia Athletics roster"
-      ],
-      "hittingStats": null,
-      "pitchingStats": null,
-      "fieldingStats": null,
-      "evaluation": {
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "summary": "Jordan Burwell gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "metaLine": "FR / L/L",
-        "detailBadges": [
-          "1B",
-          "FR",
-          "L/L",
           "Rostered"
         ],
         "sourceSummary": "West Virginia Athletics roster"
@@ -3853,94 +3679,6 @@ window.__BASEBALL_DATASETS__.west-virginia2026 = {
           "SO",
           "R/R",
           "Pitcher"
-        ],
-        "sourceSummary": "West Virginia Athletics roster"
-      }
-    },
-    {
-      "id": "west-virginia-20192",
-      "schoolSlug": "west-virginia",
-      "school": "West Virginia",
-      "schoolLongName": "West Virginia University",
-      "name": "Colton Sims",
-      "normalizedName": "colton sims",
-      "compositeRole": "Rostered",
-      "role": "Hitter",
-      "position": "INF",
-      "positionLong": "Infielder",
-      "classYear": "SO",
-      "handedness": "R/R",
-      "jersey": "51",
-      "hometown": "Leawood, Kan.",
-      "highSchool": "Shawnee Mission East",
-      "previousSchool": "",
-      "hometownHighSchool": "Leawood, Kan. / Shawnee Mission East",
-      "profileUrl": "https://wvusports.com/sports/baseball/roster/colton-sims/20192",
-      "imageUrl": "https://wvusports.com/images/2026/1/15/Sims__Colton.jpg",
-      "espnAthleteId": "",
-      "espnSlug": "",
-      "espnDisplayHeight": "",
-      "espnDisplayWeight": "",
-      "espnBats": "",
-      "espnThrows": "",
-      "rosterBioId": "20192",
-      "sources": [
-        "West Virginia Athletics roster"
-      ],
-      "hittingStats": null,
-      "pitchingStats": null,
-      "fieldingStats": null,
-      "evaluation": {
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "summary": "Colton Sims gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "metaLine": "SO / R/R",
-        "detailBadges": [
-          "INF",
-          "SO",
-          "R/R",
-          "Rostered"
         ],
         "sourceSummary": "West Virginia Athletics roster"
       }
@@ -4389,10 +4127,10 @@ window.__BASEBALL_DATASETS__.west-virginia2026 = {
   "playerBoard": {
     "source": "West Virginia Athletics roster + cumulative stats / ESPN roster",
     "note": "This West Virginia-first dataset is built from public school-site roster and cumulative stats pages. ESPN was checked too, but West Virginia's public ESPN roster feed did not line up cleanly with the current school-site roster.",
-    "totalPlayers": 48,
+    "totalPlayers": 45,
     "roleCounts": {
-      "Hitter": 21,
-      "Pitcher": 27
+      "Hitter": 19,
+      "Pitcher": 26
     },
     "players": [
       {
@@ -6640,74 +6378,6 @@ window.__BASEBALL_DATASETS__.west-virginia2026 = {
         "espnAthleteId": ""
       },
       {
-        "id": "west-virginia-20171",
-        "name": "Hudson Cavallo",
-        "school": "West Virginia",
-        "role": "Pitcher",
-        "position": "RHP",
-        "classYear": "R-FR",
-        "handedness": "L/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Hudson Cavallo looks like a RHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "R-FR / L/R",
-        "detailBadges": [
-          "RHP",
-          "R-FR",
-          "L/R",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "West Virginia Athletics roster"
-        ],
-        "sourceSummary": "West Virginia Athletics roster",
-        "schoolSlug": "west-virginia",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://wvusports.com/sports/baseball/roster/hudson-cavallo/20171",
-        "espnAthleteId": ""
-      },
-      {
         "id": "west-virginia-20177",
         "name": "Ben Goodacre",
         "school": "West Virginia",
@@ -6841,74 +6511,6 @@ window.__BASEBALL_DATASETS__.west-virginia2026 = {
         "schoolSlug": "west-virginia",
         "compositeRole": "Rostered",
         "profileUrl": "https://wvusports.com/sports/baseball/roster/creed-erdos/20174",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "west-virginia-20211",
-        "name": "Jordan Burwell",
-        "school": "West Virginia",
-        "role": "Hitter",
-        "position": "1B",
-        "classYear": "FR",
-        "handedness": "L/L",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Jordan Burwell gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "FR / L/L",
-        "detailBadges": [
-          "1B",
-          "FR",
-          "L/L",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "West Virginia Athletics roster"
-        ],
-        "sourceSummary": "West Virginia Athletics roster",
-        "schoolSlug": "west-virginia",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://wvusports.com/sports/baseball/roster/jordan-burwell/20211",
         "espnAthleteId": ""
       },
       {
@@ -7249,74 +6851,6 @@ window.__BASEBALL_DATASETS__.west-virginia2026 = {
         "schoolSlug": "west-virginia",
         "compositeRole": "Pitcher",
         "profileUrl": "https://wvusports.com/sports/baseball/roster/jt-huether/20182",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "west-virginia-20192",
-        "name": "Colton Sims",
-        "school": "West Virginia",
-        "role": "Hitter",
-        "position": "INF",
-        "classYear": "SO",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Colton Sims gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "SO / R/R",
-        "detailBadges": [
-          "INF",
-          "SO",
-          "R/R",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "West Virginia Athletics roster"
-        ],
-        "sourceSummary": "West Virginia Athletics roster",
-        "schoolSlug": "west-virginia",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://wvusports.com/sports/baseball/roster/colton-sims/20192",
         "espnAthleteId": ""
       },
       {

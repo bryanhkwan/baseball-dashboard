@@ -1,6 +1,6 @@
 window.__BASEBALL_DATASETS__ = window.__BASEBALL_DATASETS__ || {};
 window.__BASEBALL_DATASETS__.uconn2026 = {
-  "generatedAt": "2026-12-01T10:24:47.491Z",
+  "generatedAt": "2026-12-03T12:34:38.620Z",
   "season": 2026,
   "school": {
     "slug": "uconn",
@@ -25,7 +25,7 @@ window.__BASEBALL_DATASETS__.uconn2026 = {
     "ncaa": "NCAA school index"
   },
   "coverage": {
-    "rosterPlayers": 41,
+    "rosterPlayers": 39,
     "espnRosterPlayers": 0,
     "playersWithHittingStats": 0,
     "playersWithPitchingStats": 0,
@@ -44,6 +44,7 @@ window.__BASEBALL_DATASETS__.uconn2026 = {
       "pitching": [
         "Cayden Suchy",
         "Charlie West",
+        "Sam Hutchinson",
         "Ryan Tatar",
         "Austin Trumpour",
         "Greg Shaw III",
@@ -1301,94 +1302,6 @@ window.__BASEBALL_DATASETS__.uconn2026 = {
       }
     },
     {
-      "id": "uconn-16073",
-      "schoolSlug": "uconn",
-      "school": "Connecticut",
-      "schoolLongName": "University of Connecticut",
-      "name": "Brady Ericson",
-      "normalizedName": "brady ericson",
-      "compositeRole": "Pitcher",
-      "role": "Pitcher",
-      "position": "LHP",
-      "positionLong": "Left-Handed Pitcher",
-      "classYear": "SO",
-      "handedness": "N/A",
-      "jersey": "15",
-      "hometown": "Brooklyn, Conn.",
-      "highSchool": "Woodstock Academy",
-      "previousSchool": "",
-      "hometownHighSchool": "Brooklyn, Conn. / Woodstock Academy",
-      "profileUrl": "https://uconnhuskies.com/sports/baseball/roster/brady-ericson/16073",
-      "imageUrl": "https://uconnhuskies.com/images/2026/1/8/Ericson__Brady_Suit.jpg",
-      "espnAthleteId": "",
-      "espnSlug": "",
-      "espnDisplayHeight": "",
-      "espnDisplayWeight": "",
-      "espnBats": "",
-      "espnThrows": "",
-      "rosterBioId": "16073",
-      "sources": [
-        "Connecticut Athletics roster"
-      ],
-      "hittingStats": null,
-      "pitchingStats": null,
-      "fieldingStats": null,
-      "evaluation": {
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "summary": "Brady Ericson looks like a LHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "metaLine": "SO / N/A",
-        "detailBadges": [
-          "LHP",
-          "SO",
-          "N/A",
-          "Pitcher"
-        ],
-        "sourceSummary": "Connecticut Athletics roster"
-      }
-    },
-    {
       "id": "uconn-16076",
       "schoolSlug": "uconn",
       "school": "Connecticut",
@@ -1822,94 +1735,6 @@ window.__BASEBALL_DATASETS__.uconn2026 = {
         "detailBadges": [
           "RHP",
           "5TH",
-          "N/A",
-          "Pitcher"
-        ],
-        "sourceSummary": "Connecticut Athletics roster"
-      }
-    },
-    {
-      "id": "uconn-16077",
-      "schoolSlug": "uconn",
-      "school": "Connecticut",
-      "schoolLongName": "University of Connecticut",
-      "name": "Sam Hutchinson",
-      "normalizedName": "sam hutchinson",
-      "compositeRole": "Pitcher",
-      "role": "Pitcher",
-      "position": "LHP",
-      "positionLong": "Left-Handed Pitcher",
-      "classYear": "SR",
-      "handedness": "N/A",
-      "jersey": "23",
-      "hometown": "Ivoryton, Conn.",
-      "highSchool": "Valley Regional",
-      "previousSchool": "Central Connecticut State",
-      "hometownHighSchool": "Ivoryton, Conn. / Valley Regional",
-      "profileUrl": "https://uconnhuskies.com/sports/baseball/roster/sam-hutchinson/16077",
-      "imageUrl": "https://uconnhuskies.com/images/2026/1/8/Hutchinson__Sam_Suit.jpg",
-      "espnAthleteId": "",
-      "espnSlug": "",
-      "espnDisplayHeight": "",
-      "espnDisplayWeight": "",
-      "espnBats": "",
-      "espnThrows": "",
-      "rosterBioId": "16077",
-      "sources": [
-        "Connecticut Athletics roster"
-      ],
-      "hittingStats": null,
-      "pitchingStats": null,
-      "fieldingStats": null,
-      "evaluation": {
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "summary": "Sam Hutchinson looks like a LHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "metaLine": "SR / N/A",
-        "detailBadges": [
-          "LHP",
-          "SR",
           "N/A",
           "Pitcher"
         ],
@@ -2987,9 +2812,9 @@ window.__BASEBALL_DATASETS__.uconn2026 = {
       "handedness": "N/A",
       "jersey": "41",
       "hometown": "Murrieta, Calif.",
-      "highSchool": "",
+      "highSchool": "Murrieta",
       "previousSchool": "Mount San Antonio College",
-      "hometownHighSchool": "Murrieta, Calif.",
+      "hometownHighSchool": "Murrieta, Calif. / Murrieta",
       "profileUrl": "https://uconnhuskies.com/sports/baseball/roster/hudson-castillo/16096",
       "imageUrl": "",
       "espnAthleteId": "",
@@ -3250,10 +3075,10 @@ window.__BASEBALL_DATASETS__.uconn2026 = {
       "classYear": "JR",
       "handedness": "N/A",
       "jersey": "44",
-      "hometown": "Upland, Calif.",
-      "highSchool": "",
+      "hometown": "Rancho Cucamonga, Calif.",
+      "highSchool": "Upland",
       "previousSchool": "Citrus College",
-      "hometownHighSchool": "Upland, Calif.",
+      "hometownHighSchool": "Rancho Cucamonga, Calif. / Upland",
       "profileUrl": "https://uconnhuskies.com/sports/baseball/roster/ryan-harrison/16103",
       "imageUrl": "",
       "espnAthleteId": "",
@@ -3768,10 +3593,10 @@ window.__BASEBALL_DATASETS__.uconn2026 = {
   "playerBoard": {
     "source": "Connecticut Athletics roster + cumulative stats / ESPN roster",
     "note": "This Connecticut-first dataset is built from public school-site roster and cumulative stats pages. ESPN was checked too, but Connecticut's public ESPN roster feed did not line up cleanly with the current school-site roster.",
-    "totalPlayers": 41,
+    "totalPlayers": 39,
     "roleCounts": {
       "Hitter": 18,
-      "Pitcher": 23
+      "Pitcher": 21
     },
     "players": [
       {
@@ -4659,74 +4484,6 @@ window.__BASEBALL_DATASETS__.uconn2026 = {
         "espnAthleteId": ""
       },
       {
-        "id": "uconn-16073",
-        "name": "Brady Ericson",
-        "school": "Connecticut",
-        "role": "Pitcher",
-        "position": "LHP",
-        "classYear": "SO",
-        "handedness": "N/A",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Brady Ericson looks like a LHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "SO / N/A",
-        "detailBadges": [
-          "LHP",
-          "SO",
-          "N/A",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Connecticut Athletics roster"
-        ],
-        "sourceSummary": "Connecticut Athletics roster",
-        "schoolSlug": "uconn",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://uconnhuskies.com/sports/baseball/roster/brady-ericson/16073",
-        "espnAthleteId": ""
-      },
-      {
         "id": "uconn-16076",
         "name": "Charlie Hale",
         "school": "Connecticut",
@@ -5064,74 +4821,6 @@ window.__BASEBALL_DATASETS__.uconn2026 = {
         "schoolSlug": "uconn",
         "compositeRole": "Pitcher",
         "profileUrl": "https://uconnhuskies.com/sports/baseball/roster/garret-garbinski/16074",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "uconn-16077",
-        "name": "Sam Hutchinson",
-        "school": "Connecticut",
-        "role": "Pitcher",
-        "position": "LHP",
-        "classYear": "SR",
-        "handedness": "N/A",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Sam Hutchinson looks like a LHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "SR / N/A",
-        "detailBadges": [
-          "LHP",
-          "SR",
-          "N/A",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Connecticut Athletics roster"
-        ],
-        "sourceSummary": "Connecticut Athletics roster",
-        "schoolSlug": "uconn",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://uconnhuskies.com/sports/baseball/roster/sam-hutchinson/16077",
         "espnAthleteId": ""
       },
       {

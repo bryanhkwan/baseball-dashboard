@@ -1,10 +1,10 @@
 window.__BASEBALL_DATASETS__ = window.__BASEBALL_DATASETS__ || {};
 window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
-  "generatedAt": "2026-12-01T10:26:02.384Z",
+  "generatedAt": "2026-12-03T12:35:50.005Z",
   "season": 2026,
   "source": "Generated Sidearm baseball school-site pool",
   "note": "This generated free player pool combines verified public roster and cumulative stats pages from multiple Sidearm baseball programs. It is broader than Toledo alone, but still not a full every-school national directory yet.",
-  "schoolCount": 65,
+  "schoolCount": 66,
   "schools": [
     {
       "slug": "houston",
@@ -18,6 +18,19 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
       "playersWithAnyStats": 0,
       "statsUrl": "https://uhcougars.com/sports/baseball/stats/2026",
       "rosterUrl": "https://uhcougars.com/sports/baseball/roster"
+    },
+    {
+      "slug": "middle-tenn",
+      "name": "Middle Tennessee",
+      "longName": "Middle Tennessee State University",
+      "record": "26-31, 12-18",
+      "totalPlayers": 37,
+      "hitters": 15,
+      "pitchers": 22,
+      "rosterPlayers": 37,
+      "playersWithAnyStats": 0,
+      "statsUrl": "https://goblueraiders.com/sports/baseball/stats/2026",
+      "rosterUrl": "https://goblueraiders.com/sports/baseball/roster"
     },
     {
       "slug": "sam-houston-st",
@@ -37,10 +50,10 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
       "name": "TCU",
       "longName": "Texas Christian University",
       "record": "33-21, 17-13",
-      "totalPlayers": 42,
-      "hitters": 17,
-      "pitchers": 25,
-      "rosterPlayers": 42,
+      "totalPlayers": 41,
+      "hitters": 18,
+      "pitchers": 23,
+      "rosterPlayers": 41,
       "playersWithAnyStats": 0,
       "statsUrl": "https://gofrogs.com/sports/baseball/stats/2026",
       "rosterUrl": "https://gofrogs.com/sports/baseball/roster"
@@ -115,10 +128,10 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
       "name": "Boston College",
       "longName": "Boston College",
       "record": "37-23, 17-13",
-      "totalPlayers": 46,
-      "hitters": 22,
-      "pitchers": 24,
-      "rosterPlayers": 46,
+      "totalPlayers": 42,
+      "hitters": 19,
+      "pitchers": 23,
+      "rosterPlayers": 42,
       "playersWithAnyStats": 0,
       "statsUrl": "https://bceagles.com/sports/baseball/stats/2026",
       "rosterUrl": "https://bceagles.com/sports/baseball/roster"
@@ -206,10 +219,10 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
       "name": "Connecticut",
       "longName": "University of Connecticut",
       "record": "32-26, 15-6",
-      "totalPlayers": 41,
+      "totalPlayers": 39,
       "hitters": 18,
-      "pitchers": 23,
-      "rosterPlayers": 41,
+      "pitchers": 21,
+      "rosterPlayers": 39,
       "playersWithAnyStats": 0,
       "statsUrl": "https://uconnhuskies.com/sports/baseball/stats/2026",
       "rosterUrl": "https://uconnhuskies.com/sports/baseball/roster"
@@ -297,11 +310,11 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
       "name": "Florida",
       "longName": "University of Florida",
       "record": "41-21, 18-12",
-      "totalPlayers": 41,
-      "hitters": 20,
-      "pitchers": 21,
-      "rosterPlayers": 41,
-      "playersWithAnyStats": 33,
+      "totalPlayers": 38,
+      "hitters": 19,
+      "pitchers": 19,
+      "rosterPlayers": 38,
+      "playersWithAnyStats": 0,
       "statsUrl": "https://floridagators.com/sports/baseball/stats/2026",
       "rosterUrl": "https://floridagators.com/sports/baseball/roster"
     },
@@ -349,10 +362,10 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
       "name": "Indiana",
       "longName": "Indiana University, Bloomington",
       "record": "23-31, 9-21",
-      "totalPlayers": 40,
+      "totalPlayers": 39,
       "hitters": 19,
-      "pitchers": 21,
-      "rosterPlayers": 40,
+      "pitchers": 20,
+      "rosterPlayers": 39,
       "playersWithAnyStats": 0,
       "statsUrl": "https://iuhoosiers.com/sports/baseball/stats/2026",
       "rosterUrl": "https://iuhoosiers.com/sports/baseball/roster"
@@ -817,10 +830,10 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
       "name": "Washington",
       "longName": "University of Washington",
       "record": "25-32, 12-18",
-      "totalPlayers": 35,
-      "hitters": 16,
+      "totalPlayers": 34,
+      "hitters": 15,
       "pitchers": 19,
-      "rosterPlayers": 35,
+      "rosterPlayers": 34,
       "playersWithAnyStats": 0,
       "statsUrl": "https://gohuskies.com/sports/baseball/stats/2026",
       "rosterUrl": "https://gohuskies.com/sports/baseball/roster"
@@ -830,10 +843,10 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
       "name": "West Virginia",
       "longName": "West Virginia University",
       "record": "47-17, 21-9",
-      "totalPlayers": 48,
-      "hitters": 21,
-      "pitchers": 27,
-      "rosterPlayers": 48,
+      "totalPlayers": 45,
+      "hitters": 19,
+      "pitchers": 26,
+      "rosterPlayers": 45,
       "playersWithAnyStats": 0,
       "statsUrl": "https://wvusports.com/sports/baseball/stats/2026",
       "rosterUrl": "https://wvusports.com/sports/baseball/roster"
@@ -853,18 +866,18 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
     }
   ],
   "coverage": {
-    "totalPlayers": 2502,
-    "totalHitters": 1146,
-    "totalPitchers": 1356,
-    "schoolsCovered": 65
+    "totalPlayers": 2524,
+    "totalHitters": 1155,
+    "totalPitchers": 1369,
+    "schoolsCovered": 66
   },
   "playerBoard": {
     "source": "Generated Sidearm baseball school-site pool",
     "note": "This free generated pool comes from verified public school-site roster and cumulative stats pages across multiple Sidearm baseball programs.",
-    "totalPlayers": 2502,
+    "totalPlayers": 2524,
     "roleCounts": {
-      "Hitter": 1146,
-      "Pitcher": 1356
+      "Hitter": 1155,
+      "Pitcher": 1369
     },
     "players": [
       {
@@ -3792,6 +3805,2522 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
         "espnAthleteId": ""
       },
       {
+        "id": "middle-tenn-15458",
+        "name": "Matt DeShiro",
+        "school": "Middle Tennessee",
+        "role": "Hitter",
+        "position": "INF",
+        "classYear": "JR",
+        "handedness": "N/A",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Matt DeShiro gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "JR / N/A",
+        "detailBadges": [
+          "INF",
+          "JR",
+          "N/A",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Middle Tennessee Athletics roster"
+        ],
+        "sourceSummary": "Middle Tennessee Athletics roster",
+        "schoolSlug": "middle-tenn",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://goblueraiders.com/sports/baseball/roster/matt-deshiro/15458",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "middle-tenn-15459",
+        "name": "Sam Winsett",
+        "school": "Middle Tennessee",
+        "role": "Hitter",
+        "position": "INF",
+        "classYear": "JR",
+        "handedness": "N/A",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Sam Winsett gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "JR / N/A",
+        "detailBadges": [
+          "INF",
+          "JR",
+          "N/A",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Middle Tennessee Athletics roster"
+        ],
+        "sourceSummary": "Middle Tennessee Athletics roster",
+        "schoolSlug": "middle-tenn",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://goblueraiders.com/sports/baseball/roster/sam-winsett/15459",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "middle-tenn-15460",
+        "name": "Brooks Craigue",
+        "school": "Middle Tennessee",
+        "role": "Hitter",
+        "position": "INF",
+        "classYear": "SR",
+        "handedness": "N/A",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Brooks Craigue gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "SR / N/A",
+        "detailBadges": [
+          "INF",
+          "SR",
+          "N/A",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Middle Tennessee Athletics roster"
+        ],
+        "sourceSummary": "Middle Tennessee Athletics roster",
+        "schoolSlug": "middle-tenn",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://goblueraiders.com/sports/baseball/roster/brooks-craigue/15460",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "middle-tenn-15457",
+        "name": "Matt Wolfe",
+        "school": "Middle Tennessee",
+        "role": "Hitter",
+        "position": "INF",
+        "classYear": "5TH",
+        "handedness": "N/A",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Matt Wolfe gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "5TH / N/A",
+        "detailBadges": [
+          "INF",
+          "5TH",
+          "N/A",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Middle Tennessee Athletics roster"
+        ],
+        "sourceSummary": "Middle Tennessee Athletics roster",
+        "schoolSlug": "middle-tenn",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://goblueraiders.com/sports/baseball/roster/matt-wolfe/15457",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "middle-tenn-15451",
+        "name": "Keaton Ray",
+        "school": "Middle Tennessee",
+        "role": "Hitter",
+        "position": "OF",
+        "classYear": "GR",
+        "handedness": "N/A",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Keaton Ray gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "GR / N/A",
+        "detailBadges": [
+          "OF",
+          "GR",
+          "N/A",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Middle Tennessee Athletics roster"
+        ],
+        "sourceSummary": "Middle Tennessee Athletics roster",
+        "schoolSlug": "middle-tenn",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://goblueraiders.com/sports/baseball/roster/keaton-ray/15451",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "middle-tenn-15461",
+        "name": "Daniel Bastidas",
+        "school": "Middle Tennessee",
+        "role": "Hitter",
+        "position": "C",
+        "classYear": "JR",
+        "handedness": "N/A",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Daniel Bastidas gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "JR / N/A",
+        "detailBadges": [
+          "C",
+          "JR",
+          "N/A",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Middle Tennessee Athletics roster"
+        ],
+        "sourceSummary": "Middle Tennessee Athletics roster",
+        "schoolSlug": "middle-tenn",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://goblueraiders.com/sports/baseball/roster/daniel-bastidas/15461",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "middle-tenn-15440",
+        "name": "Nathan Brewer",
+        "school": "Middle Tennessee",
+        "role": "Hitter",
+        "position": "OF",
+        "classYear": "5TH",
+        "handedness": "N/A",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Nathan Brewer gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "5TH / N/A",
+        "detailBadges": [
+          "OF",
+          "5TH",
+          "N/A",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Middle Tennessee Athletics roster"
+        ],
+        "sourceSummary": "Middle Tennessee Athletics roster",
+        "schoolSlug": "middle-tenn",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://goblueraiders.com/sports/baseball/roster/nathan-brewer/15440",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "middle-tenn-15462",
+        "name": "Jaxon Walker",
+        "school": "Middle Tennessee",
+        "role": "Hitter",
+        "position": "OF",
+        "classYear": "JR",
+        "handedness": "N/A",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Jaxon Walker gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "JR / N/A",
+        "detailBadges": [
+          "OF",
+          "JR",
+          "N/A",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Middle Tennessee Athletics roster"
+        ],
+        "sourceSummary": "Middle Tennessee Athletics roster",
+        "schoolSlug": "middle-tenn",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://goblueraiders.com/sports/baseball/roster/jaxon-walker/15462",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "middle-tenn-15445",
+        "name": "Jack Fortner",
+        "school": "Middle Tennessee",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "GR",
+        "handedness": "N/A",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Jack Fortner looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "GR / N/A",
+        "detailBadges": [
+          "RHP",
+          "GR",
+          "N/A",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Middle Tennessee Athletics roster"
+        ],
+        "sourceSummary": "Middle Tennessee Athletics roster",
+        "schoolSlug": "middle-tenn",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://goblueraiders.com/sports/baseball/roster/jack-fortner/15445",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "middle-tenn-15438",
+        "name": "Alex Bedford",
+        "school": "Middle Tennessee",
+        "role": "Hitter",
+        "position": "OF",
+        "classYear": "SO",
+        "handedness": "N/A",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Alex Bedford gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "SO / N/A",
+        "detailBadges": [
+          "OF",
+          "SO",
+          "N/A",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Middle Tennessee Athletics roster"
+        ],
+        "sourceSummary": "Middle Tennessee Athletics roster",
+        "schoolSlug": "middle-tenn",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://goblueraiders.com/sports/baseball/roster/alex-bedford/15438",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "middle-tenn-15465",
+        "name": "Chris Brown",
+        "school": "Middle Tennessee",
+        "role": "Hitter",
+        "position": "C",
+        "classYear": "FR",
+        "handedness": "N/A",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Chris Brown gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "FR / N/A",
+        "detailBadges": [
+          "C",
+          "FR",
+          "N/A",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Middle Tennessee Athletics roster"
+        ],
+        "sourceSummary": "Middle Tennessee Athletics roster",
+        "schoolSlug": "middle-tenn",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://goblueraiders.com/sports/baseball/roster/chris-brown/15465",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "middle-tenn-15439",
+        "name": "Konner Bowden",
+        "school": "Middle Tennessee",
+        "role": "Hitter",
+        "position": "OF",
+        "classYear": "JR",
+        "handedness": "N/A",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Konner Bowden gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "JR / N/A",
+        "detailBadges": [
+          "OF",
+          "JR",
+          "N/A",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Middle Tennessee Athletics roster"
+        ],
+        "sourceSummary": "Middle Tennessee Athletics roster",
+        "schoolSlug": "middle-tenn",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://goblueraiders.com/sports/baseball/roster/konner-bowden/15439",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "middle-tenn-15437",
+        "name": "Chandler Alderman",
+        "school": "Middle Tennessee",
+        "role": "Pitcher",
+        "position": "LHP",
+        "classYear": "SR",
+        "handedness": "N/A",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Chandler Alderman looks like a LHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "SR / N/A",
+        "detailBadges": [
+          "LHP",
+          "SR",
+          "N/A",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Middle Tennessee Athletics roster"
+        ],
+        "sourceSummary": "Middle Tennessee Athletics roster",
+        "schoolSlug": "middle-tenn",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://goblueraiders.com/sports/baseball/roster/chandler-alderman/15437",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "middle-tenn-15444",
+        "name": "Matthew Driver",
+        "school": "Middle Tennessee",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "GR",
+        "handedness": "N/A",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Matthew Driver looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "GR / N/A",
+        "detailBadges": [
+          "RHP",
+          "GR",
+          "N/A",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Middle Tennessee Athletics roster"
+        ],
+        "sourceSummary": "Middle Tennessee Athletics roster",
+        "schoolSlug": "middle-tenn",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://goblueraiders.com/sports/baseball/roster/matthew-driver/15444",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "middle-tenn-15469",
+        "name": "Jack Jones",
+        "school": "Middle Tennessee",
+        "role": "Pitcher",
+        "position": "INF/RHP",
+        "classYear": "JR",
+        "handedness": "N/A",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Jack Jones looks like a INF/RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "JR / N/A",
+        "detailBadges": [
+          "INF/RHP",
+          "JR",
+          "N/A",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Middle Tennessee Athletics roster"
+        ],
+        "sourceSummary": "Middle Tennessee Athletics roster",
+        "schoolSlug": "middle-tenn",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://goblueraiders.com/sports/baseball/roster/jack-jones/15469",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "middle-tenn-15452",
+        "name": "Ethan Robinson",
+        "school": "Middle Tennessee",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "JR",
+        "handedness": "N/A",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Ethan Robinson looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "JR / N/A",
+        "detailBadges": [
+          "RHP",
+          "JR",
+          "N/A",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Middle Tennessee Athletics roster"
+        ],
+        "sourceSummary": "Middle Tennessee Athletics roster",
+        "schoolSlug": "middle-tenn",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://goblueraiders.com/sports/baseball/roster/ethan-robinson/15452",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "middle-tenn-15456",
+        "name": "Brett Vondohlen",
+        "school": "Middle Tennessee",
+        "role": "Hitter",
+        "position": "INF",
+        "classYear": "5TH",
+        "handedness": "N/A",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Brett Vondohlen gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "5TH / N/A",
+        "detailBadges": [
+          "INF",
+          "5TH",
+          "N/A",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Middle Tennessee Athletics roster"
+        ],
+        "sourceSummary": "Middle Tennessee Athletics roster",
+        "schoolSlug": "middle-tenn",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://goblueraiders.com/sports/baseball/roster/brett-vondohlen/15456",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "middle-tenn-15463",
+        "name": "Clay Gadbois",
+        "school": "Middle Tennessee",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "JR",
+        "handedness": "N/A",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Clay Gadbois looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "JR / N/A",
+        "detailBadges": [
+          "RHP",
+          "JR",
+          "N/A",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Middle Tennessee Athletics roster"
+        ],
+        "sourceSummary": "Middle Tennessee Athletics roster",
+        "schoolSlug": "middle-tenn",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://goblueraiders.com/sports/baseball/roster/clay-gadbois/15463",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "middle-tenn-15447",
+        "name": "Jaxon Junnila",
+        "school": "Middle Tennessee",
+        "role": "Hitter",
+        "position": "C",
+        "classYear": "5TH",
+        "handedness": "N/A",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Jaxon Junnila gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "5TH / N/A",
+        "detailBadges": [
+          "C",
+          "5TH",
+          "N/A",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Middle Tennessee Athletics roster"
+        ],
+        "sourceSummary": "Middle Tennessee Athletics roster",
+        "schoolSlug": "middle-tenn",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://goblueraiders.com/sports/baseball/roster/jaxon-junnila/15447",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "middle-tenn-15464",
+        "name": "Kyle Manship",
+        "school": "Middle Tennessee",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "SR",
+        "handedness": "N/A",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Kyle Manship looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "SR / N/A",
+        "detailBadges": [
+          "RHP",
+          "SR",
+          "N/A",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Middle Tennessee Athletics roster"
+        ],
+        "sourceSummary": "Middle Tennessee Athletics roster",
+        "schoolSlug": "middle-tenn",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://goblueraiders.com/sports/baseball/roster/kyle-manship/15464",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "middle-tenn-15466",
+        "name": "Braden Suggs",
+        "school": "Middle Tennessee",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "JR",
+        "handedness": "N/A",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Braden Suggs looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "JR / N/A",
+        "detailBadges": [
+          "RHP",
+          "JR",
+          "N/A",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Middle Tennessee Athletics roster"
+        ],
+        "sourceSummary": "Middle Tennessee Athletics roster",
+        "schoolSlug": "middle-tenn",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://goblueraiders.com/sports/baseball/roster/braden-suggs/15466",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "middle-tenn-15467",
+        "name": "Tommy Baker",
+        "school": "Middle Tennessee",
+        "role": "Hitter",
+        "position": "INF",
+        "classYear": "FR",
+        "handedness": "N/A",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Tommy Baker gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "FR / N/A",
+        "detailBadges": [
+          "INF",
+          "FR",
+          "N/A",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Middle Tennessee Athletics roster"
+        ],
+        "sourceSummary": "Middle Tennessee Athletics roster",
+        "schoolSlug": "middle-tenn",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://goblueraiders.com/sports/baseball/roster/tommy-baker/15467",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "middle-tenn-15443",
+        "name": "Mason Dobbs",
+        "school": "Middle Tennessee",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "SR",
+        "handedness": "N/A",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Mason Dobbs looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "SR / N/A",
+        "detailBadges": [
+          "RHP",
+          "SR",
+          "N/A",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Middle Tennessee Athletics roster"
+        ],
+        "sourceSummary": "Middle Tennessee Athletics roster",
+        "schoolSlug": "middle-tenn",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://goblueraiders.com/sports/baseball/roster/mason-dobbs/15443",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "middle-tenn-15468",
+        "name": "Josh Cone",
+        "school": "Middle Tennessee",
+        "role": "Pitcher",
+        "position": "LHP",
+        "classYear": "SR",
+        "handedness": "N/A",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Josh Cone looks like a LHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "SR / N/A",
+        "detailBadges": [
+          "LHP",
+          "SR",
+          "N/A",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Middle Tennessee Athletics roster"
+        ],
+        "sourceSummary": "Middle Tennessee Athletics roster",
+        "schoolSlug": "middle-tenn",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://goblueraiders.com/sports/baseball/roster/josh-cone/15468",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "middle-tenn-15470",
+        "name": "Ryan Apaliski",
+        "school": "Middle Tennessee",
+        "role": "Pitcher",
+        "position": "LHP",
+        "classYear": "SR",
+        "handedness": "N/A",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Ryan Apaliski looks like a LHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "SR / N/A",
+        "detailBadges": [
+          "LHP",
+          "SR",
+          "N/A",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Middle Tennessee Athletics roster"
+        ],
+        "sourceSummary": "Middle Tennessee Athletics roster",
+        "schoolSlug": "middle-tenn",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://goblueraiders.com/sports/baseball/roster/ryan-apaliski/15470",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "middle-tenn-15448",
+        "name": "Colin Kerrigan",
+        "school": "Middle Tennessee",
+        "role": "Pitcher",
+        "position": "LHP",
+        "classYear": "SR",
+        "handedness": "N/A",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Colin Kerrigan looks like a LHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "SR / N/A",
+        "detailBadges": [
+          "LHP",
+          "SR",
+          "N/A",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Middle Tennessee Athletics roster"
+        ],
+        "sourceSummary": "Middle Tennessee Athletics roster",
+        "schoolSlug": "middle-tenn",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://goblueraiders.com/sports/baseball/roster/colin-kerrigan/15448",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "middle-tenn-15453",
+        "name": "Walker Shaw",
+        "school": "Middle Tennessee",
+        "role": "Pitcher",
+        "position": "LHP",
+        "classYear": "SR",
+        "handedness": "N/A",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Walker Shaw looks like a LHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "SR / N/A",
+        "detailBadges": [
+          "LHP",
+          "SR",
+          "N/A",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Middle Tennessee Athletics roster"
+        ],
+        "sourceSummary": "Middle Tennessee Athletics roster",
+        "schoolSlug": "middle-tenn",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://goblueraiders.com/sports/baseball/roster/walker-shaw/15453",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "middle-tenn-15471",
+        "name": "Jacob Pino",
+        "school": "Middle Tennessee",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "5TH",
+        "handedness": "N/A",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Jacob Pino looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "5TH / N/A",
+        "detailBadges": [
+          "RHP",
+          "5TH",
+          "N/A",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Middle Tennessee Athletics roster"
+        ],
+        "sourceSummary": "Middle Tennessee Athletics roster",
+        "schoolSlug": "middle-tenn",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://goblueraiders.com/sports/baseball/roster/jacob-pino/15471",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "middle-tenn-15442",
+        "name": "Cole Cates",
+        "school": "Middle Tennessee",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "SR",
+        "handedness": "N/A",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Cole Cates looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "SR / N/A",
+        "detailBadges": [
+          "RHP",
+          "SR",
+          "N/A",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Middle Tennessee Athletics roster"
+        ],
+        "sourceSummary": "Middle Tennessee Athletics roster",
+        "schoolSlug": "middle-tenn",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://goblueraiders.com/sports/baseball/roster/cole-cates/15442",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "middle-tenn-15472",
+        "name": "Owen Fogle",
+        "school": "Middle Tennessee",
+        "role": "Hitter",
+        "position": "OF",
+        "classYear": "FR",
+        "handedness": "N/A",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Owen Fogle gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "FR / N/A",
+        "detailBadges": [
+          "OF",
+          "FR",
+          "N/A",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Middle Tennessee Athletics roster"
+        ],
+        "sourceSummary": "Middle Tennessee Athletics roster",
+        "schoolSlug": "middle-tenn",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://goblueraiders.com/sports/baseball/roster/owen-fogle/15472",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "middle-tenn-15455",
+        "name": "Cole Torbett",
+        "school": "Middle Tennessee",
+        "role": "Pitcher",
+        "position": "LHP",
+        "classYear": "5TH",
+        "handedness": "N/A",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Cole Torbett looks like a LHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "5TH / N/A",
+        "detailBadges": [
+          "LHP",
+          "5TH",
+          "N/A",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Middle Tennessee Athletics roster"
+        ],
+        "sourceSummary": "Middle Tennessee Athletics roster",
+        "schoolSlug": "middle-tenn",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://goblueraiders.com/sports/baseball/roster/cole-torbett/15455",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "middle-tenn-15473",
+        "name": "Nick Cappello",
+        "school": "Middle Tennessee",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "SR",
+        "handedness": "N/A",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Nick Cappello looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "SR / N/A",
+        "detailBadges": [
+          "RHP",
+          "SR",
+          "N/A",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Middle Tennessee Athletics roster"
+        ],
+        "sourceSummary": "Middle Tennessee Athletics roster",
+        "schoolSlug": "middle-tenn",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://goblueraiders.com/sports/baseball/roster/nick-cappello/15473",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "middle-tenn-15454",
+        "name": "Jonny Stevens",
+        "school": "Middle Tennessee",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "GR",
+        "handedness": "N/A",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Jonny Stevens looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "GR / N/A",
+        "detailBadges": [
+          "RHP",
+          "GR",
+          "N/A",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Middle Tennessee Athletics roster"
+        ],
+        "sourceSummary": "Middle Tennessee Athletics roster",
+        "schoolSlug": "middle-tenn",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://goblueraiders.com/sports/baseball/roster/jonny-stevens/15454",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "middle-tenn-15474",
+        "name": "Jake McGlynn",
+        "school": "Middle Tennessee",
+        "role": "Pitcher",
+        "position": "LHP",
+        "classYear": "SO",
+        "handedness": "N/A",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Jake McGlynn looks like a LHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "SO / N/A",
+        "detailBadges": [
+          "LHP",
+          "SO",
+          "N/A",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Middle Tennessee Athletics roster"
+        ],
+        "sourceSummary": "Middle Tennessee Athletics roster",
+        "schoolSlug": "middle-tenn",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://goblueraiders.com/sports/baseball/roster/jake-mcglynn/15474",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "middle-tenn-15475",
+        "name": "Matthew Meade",
+        "school": "Middle Tennessee",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "JR",
+        "handedness": "N/A",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Matthew Meade looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "JR / N/A",
+        "detailBadges": [
+          "RHP",
+          "JR",
+          "N/A",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Middle Tennessee Athletics roster"
+        ],
+        "sourceSummary": "Middle Tennessee Athletics roster",
+        "schoolSlug": "middle-tenn",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://goblueraiders.com/sports/baseball/roster/matthew-meade/15475",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "middle-tenn-15446",
+        "name": "Ryder Harville",
+        "school": "Middle Tennessee",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "SO",
+        "handedness": "N/A",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Ryder Harville looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "SO / N/A",
+        "detailBadges": [
+          "RHP",
+          "SO",
+          "N/A",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Middle Tennessee Athletics roster"
+        ],
+        "sourceSummary": "Middle Tennessee Athletics roster",
+        "schoolSlug": "middle-tenn",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://goblueraiders.com/sports/baseball/roster/ryder-harville/15446",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "middle-tenn-15450",
+        "name": "John Michael Pickens",
+        "school": "Middle Tennessee",
+        "role": "Pitcher",
+        "position": "LHP",
+        "classYear": "SR",
+        "handedness": "N/A",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "John Michael Pickens looks like a LHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "SR / N/A",
+        "detailBadges": [
+          "LHP",
+          "SR",
+          "N/A",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Middle Tennessee Athletics roster"
+        ],
+        "sourceSummary": "Middle Tennessee Athletics roster",
+        "schoolSlug": "middle-tenn",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://goblueraiders.com/sports/baseball/roster/john-michael-pickens/15450",
+        "espnAthleteId": ""
+      },
+      {
         "id": "sam-houston-st-12203",
         "name": "Cohl McCoy",
         "school": "Sam Houston",
@@ -6652,7 +9181,7 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
         "name": "Noah Franco",
         "school": "TCU",
         "role": "Pitcher",
-        "position": "LHP/UT",
+        "position": "LHP",
         "classYear": "JR",
         "handedness": "N/A",
         "score": 0,
@@ -6660,7 +9189,7 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
           "label": "Depth",
           "className": "fit-depth"
         },
-        "summary": "Noah Franco looks like a LHP/UT option who throws enough strikes.",
+        "summary": "Noah Franco looks like a LHP option who throws enough strikes.",
         "summaryMetrics": [
           "ERA --",
           "WHIP --",
@@ -6701,7 +9230,7 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
         },
         "metaLine": "JR / N/A",
         "detailBadges": [
-          "LHP/UT",
+          "LHP",
           "JR",
           "N/A",
           "Pitcher"
@@ -6992,7 +9521,7 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
         "name": "Colton Griffin",
         "school": "TCU",
         "role": "Hitter",
-        "position": "UT",
+        "position": "OF",
         "classYear": "SR",
         "handedness": "N/A",
         "score": 0,
@@ -7041,7 +9570,7 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
         },
         "metaLine": "SR / N/A",
         "detailBadges": [
-          "UT",
+          "OF",
           "SR",
           "N/A",
           "Rostered"
@@ -7127,8 +9656,8 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
         "id": "tcu-18350",
         "name": "Cole Eaton",
         "school": "TCU",
-        "role": "Pitcher",
-        "position": "OF/RHP",
+        "role": "Hitter",
+        "position": "OF",
         "classYear": "SR",
         "handedness": "N/A",
         "score": 0,
@@ -7136,58 +9665,58 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
           "label": "Depth",
           "className": "fit-depth"
         },
-        "summary": "Cole Eaton looks like a OF/RHP option who throws enough strikes.",
+        "summary": "Cole Eaton gives Toledo a live offensive snapshot from the public cumulative stats feed.",
         "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
+          "AVG --",
+          "OBP --",
+          "SLG --"
         ],
         "statCards": [
           {
-            "label": "ERA",
+            "label": "AVG",
             "value": "--"
           },
           {
-            "label": "WHIP",
+            "label": "OBP",
             "value": "--"
           },
           {
-            "label": "K/9",
-            "value": "0.0"
+            "label": "SLG",
+            "value": "--"
           },
           {
-            "label": "BB/9",
-            "value": "0.0"
+            "label": "HR",
+            "value": "0"
           },
           {
-            "label": "HR/9",
-            "value": "0.00"
+            "label": "RBI",
+            "value": "0"
           },
           {
-            "label": "IP",
-            "value": "0.0"
+            "label": "SB",
+            "value": "0"
           }
         ],
         "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
         },
         "metaLine": "SR / N/A",
         "detailBadges": [
-          "OF/RHP",
+          "OF",
           "SR",
           "N/A",
-          "Pitcher"
+          "Rostered"
         ],
         "leaderboards": [
           "TCU Athletics roster"
         ],
         "sourceSummary": "TCU Athletics roster",
         "schoolSlug": "tcu",
-        "compositeRole": "Pitcher",
+        "compositeRole": "Rostered",
         "profileUrl": "https://gofrogs.com/sports/baseball/roster/cole-eaton/18350",
         "espnAthleteId": ""
       },
@@ -7876,7 +10405,7 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
         "name": "George Gilson",
         "school": "TCU",
         "role": "Hitter",
-        "position": "UT",
+        "position": "OF",
         "classYear": "JR",
         "handedness": "N/A",
         "score": 0,
@@ -7925,7 +10454,7 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
         },
         "metaLine": "JR / N/A",
         "detailBadges": [
-          "UT",
+          "OF",
           "JR",
           "N/A",
           "Rostered"
@@ -8556,7 +11085,7 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
         "name": "Logan Corley",
         "school": "TCU",
         "role": "Pitcher",
-        "position": "LHP/INF",
+        "position": "LHP",
         "classYear": "FR",
         "handedness": "N/A",
         "score": 0,
@@ -8564,7 +11093,7 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
           "label": "Depth",
           "className": "fit-depth"
         },
-        "summary": "Logan Corley looks like a LHP/INF option who throws enough strikes.",
+        "summary": "Logan Corley looks like a LHP option who throws enough strikes.",
         "summaryMetrics": [
           "ERA --",
           "WHIP --",
@@ -8605,7 +11134,7 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
         },
         "metaLine": "FR / N/A",
         "detailBadges": [
-          "LHP/INF",
+          "LHP",
           "FR",
           "N/A",
           "Pitcher"
@@ -8957,74 +11486,6 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
         "schoolSlug": "tcu",
         "compositeRole": "Pitcher",
         "profileUrl": "https://gofrogs.com/sports/baseball/roster/nate-stern/18361",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "tcu-19313",
-        "name": "Stevie Jones",
-        "school": "TCU",
-        "role": "Pitcher",
-        "position": "LHP",
-        "classYear": "FR",
-        "handedness": "N/A",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Stevie Jones looks like a LHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "FR / N/A",
-        "detailBadges": [
-          "LHP",
-          "FR",
-          "N/A",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "TCU Athletics roster"
-        ],
-        "sourceSummary": "TCU Athletics roster",
-        "schoolSlug": "tcu",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://gofrogs.com/sports/baseball/roster/stevie-jones/19313",
         "espnAthleteId": ""
       },
       {
@@ -22051,74 +24512,6 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
         "espnAthleteId": ""
       },
       {
-        "id": "boston-college-27436",
-        "name": "Gabe Malaret",
-        "school": "Boston College",
-        "role": "Hitter",
-        "position": "OF",
-        "classYear": "SO",
-        "handedness": "S/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Gabe Malaret gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "SO / S/R",
-        "detailBadges": [
-          "OF",
-          "SO",
-          "S/R",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Boston College Athletics roster"
-        ],
-        "sourceSummary": "Boston College Athletics roster",
-        "schoolSlug": "boston-college",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://bceagles.com/sports/baseball/roster/gabe-malaret/27436",
-        "espnAthleteId": ""
-      },
-      {
         "id": "boston-college-27434",
         "name": "Colin Larson",
         "school": "Boston College",
@@ -22184,74 +24577,6 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
         "schoolSlug": "boston-college",
         "compositeRole": "Rostered",
         "profileUrl": "https://bceagles.com/sports/baseball/roster/colin-larson/27434",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "boston-college-27475",
-        "name": "Collin Haug",
-        "school": "Boston College",
-        "role": "Hitter",
-        "position": "OF",
-        "classYear": "FR",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Collin Haug gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "FR / R/R",
-        "detailBadges": [
-          "OF",
-          "FR",
-          "R/R",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Boston College Athletics roster"
-        ],
-        "sourceSummary": "Boston College Athletics roster",
-        "schoolSlug": "boston-college",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://bceagles.com/sports/baseball/roster/collin-haug/27475",
         "espnAthleteId": ""
       },
       {
@@ -23275,74 +25600,6 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
         "espnAthleteId": ""
       },
       {
-        "id": "boston-college-27426",
-        "name": "Zach Fronio",
-        "school": "Boston College",
-        "role": "Pitcher",
-        "position": "LHP",
-        "classYear": "SO",
-        "handedness": "R/L",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Zach Fronio looks like a LHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "SO / R/L",
-        "detailBadges": [
-          "LHP",
-          "SO",
-          "R/L",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Boston College Athletics roster"
-        ],
-        "sourceSummary": "Boston College Athletics roster",
-        "schoolSlug": "boston-college",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://bceagles.com/sports/baseball/roster/zach-fronio/27426",
-        "espnAthleteId": ""
-      },
-      {
         "id": "boston-college-27482",
         "name": "Ben Cherico",
         "school": "Boston College",
@@ -23952,74 +26209,6 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
         "schoolSlug": "boston-college",
         "compositeRole": "Pitcher",
         "profileUrl": "https://bceagles.com/sports/baseball/roster/will-meehan/27486",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "boston-college-27487",
-        "name": "Ford McCarthy",
-        "school": "Boston College",
-        "role": "Hitter",
-        "position": "OF",
-        "classYear": "FR",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Ford McCarthy gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "FR / R/R",
-        "detailBadges": [
-          "OF",
-          "FR",
-          "R/R",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Boston College Athletics roster"
-        ],
-        "sourceSummary": "Boston College Athletics roster",
-        "schoolSlug": "boston-college",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://bceagles.com/sports/baseball/roster/ford-mccarthy/27487",
         "espnAthleteId": ""
       },
       {
@@ -41054,74 +43243,6 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
         "espnAthleteId": ""
       },
       {
-        "id": "uconn-16073",
-        "name": "Brady Ericson",
-        "school": "Connecticut",
-        "role": "Pitcher",
-        "position": "LHP",
-        "classYear": "SO",
-        "handedness": "N/A",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Brady Ericson looks like a LHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "SO / N/A",
-        "detailBadges": [
-          "LHP",
-          "SO",
-          "N/A",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Connecticut Athletics roster"
-        ],
-        "sourceSummary": "Connecticut Athletics roster",
-        "schoolSlug": "uconn",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://uconnhuskies.com/sports/baseball/roster/brady-ericson/16073",
-        "espnAthleteId": ""
-      },
-      {
         "id": "uconn-16076",
         "name": "Charlie Hale",
         "school": "Connecticut",
@@ -41459,74 +43580,6 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
         "schoolSlug": "uconn",
         "compositeRole": "Pitcher",
         "profileUrl": "https://uconnhuskies.com/sports/baseball/roster/garret-garbinski/16074",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "uconn-16077",
-        "name": "Sam Hutchinson",
-        "school": "Connecticut",
-        "role": "Pitcher",
-        "position": "LHP",
-        "classYear": "SR",
-        "handedness": "N/A",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Sam Hutchinson looks like a LHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "SR / N/A",
-        "detailBadges": [
-          "LHP",
-          "SR",
-          "N/A",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Connecticut Athletics roster"
-        ],
-        "sourceSummary": "Connecticut Athletics roster",
-        "schoolSlug": "uconn",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://uconnhuskies.com/sports/baseball/roster/sam-hutchinson/16077",
         "espnAthleteId": ""
       },
       {
@@ -59443,8 +61496,212 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
         "espnAthleteId": ""
       },
       {
-        "id": "florida-18088",
-        "name": "Jaden Bastian",
+        "id": "florida-18973",
+        "name": "Keaton Neal",
+        "school": "Florida",
+        "role": "Pitcher",
+        "position": "INF/RHP",
+        "classYear": "FR",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Keaton Neal looks like a INF/RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "FR / R/R",
+        "detailBadges": [
+          "INF/RHP",
+          "FR",
+          "R/R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Florida Athletics roster"
+        ],
+        "sourceSummary": "Florida Athletics roster",
+        "schoolSlug": "florida",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://floridagators.com/sports/baseball/roster/keaton-neal/18973",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "florida-18981",
+        "name": "Brady Harris",
+        "school": "Florida",
+        "role": "Hitter",
+        "position": "OF",
+        "classYear": "FR",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Brady Harris gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "FR / R/R",
+        "detailBadges": [
+          "OF",
+          "FR",
+          "R/R",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Florida Athletics roster"
+        ],
+        "sourceSummary": "Florida Athletics roster",
+        "schoolSlug": "florida",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://floridagators.com/sports/baseball/roster/brady-harris/18981",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "florida-18968",
+        "name": "Cash Strayer",
+        "school": "Florida",
+        "role": "Hitter",
+        "position": "OF",
+        "classYear": "SO",
+        "handedness": "L/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Cash Strayer gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "SO / L/R",
+        "detailBadges": [
+          "OF",
+          "SO",
+          "L/R",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Florida Athletics roster"
+        ],
+        "sourceSummary": "Florida Athletics roster",
+        "schoolSlug": "florida",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://floridagators.com/sports/baseball/roster/cash-strayer/18968",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "florida-18976",
+        "name": "Drew Dickerson",
         "school": "Florida",
         "role": "Hitter",
         "position": "OF",
@@ -59455,7 +61712,7 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
           "label": "Depth",
           "className": "fit-depth"
         },
-        "summary": "Jaden Bastian gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summary": "Drew Dickerson gives Toledo a live offensive snapshot from the public cumulative stats feed.",
         "summaryMetrics": [
           "AVG --",
           "OBP --",
@@ -59507,117 +61764,48 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
         "sourceSummary": "Florida Athletics roster",
         "schoolSlug": "florida",
         "compositeRole": "Rostered",
-        "profileUrl": "https://floridagators.com/sports/baseball/roster/jaden-bastian/18088",
+        "profileUrl": "https://floridagators.com/sports/baseball/roster/drew-dickerson/18976",
         "espnAthleteId": ""
       },
       {
-        "id": "florida-18077",
-        "name": "Justin Nadeau",
+        "id": "florida-18979",
+        "name": "Jon Embury",
         "school": "Florida",
         "role": "Hitter",
-        "position": "INF/OF",
-        "classYear": "SR",
-        "handedness": "L/R",
-        "score": 24,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Justin Nadeau gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG .231",
-          "OBP .313",
-          "SLG .462"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": ".231"
-          },
-          {
-            "label": "OBP",
-            "value": ".313"
-          },
-          {
-            "label": "SLG",
-            "value": ".462"
-          },
-          {
-            "label": "HR",
-            "value": "1"
-          },
-          {
-            "label": "RBI",
-            "value": "2"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 18.333333333333318,
-          "Power": 37.36842105263159,
-          "Contact": 6.875000000000006,
-          "Discipline": 51.85185185185184,
-          "Speed": 0
-        },
-        "metaLine": "SR / L/R",
-        "detailBadges": [
-          "INF/OF",
-          "SR",
-          "L/R",
-          "Hitter"
-        ],
-        "leaderboards": [
-          "Florida Athletics roster",
-          "Florida cumulative stats"
-        ],
-        "sourceSummary": "Florida Athletics roster + Florida cumulative stats",
-        "schoolSlug": "florida",
-        "compositeRole": "Hitter",
-        "profileUrl": "https://floridagators.com/sports/baseball/roster/justin-nadeau/18077",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "florida-18089",
-        "name": "Sam Miller",
-        "school": "Florida",
-        "role": "Hitter",
-        "position": "INF",
-        "classYear": "SR",
+        "position": "C",
+        "classYear": "JR",
         "handedness": "R/R",
-        "score": 4,
+        "score": 0,
         "fit": {
           "label": "Depth",
           "className": "fit-depth"
         },
-        "summary": "Sam Miller gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summary": "Jon Embury gives Toledo a live offensive snapshot from the public cumulative stats feed.",
         "summaryMetrics": [
-          "AVG .222",
-          "OBP .300",
-          "SLG .311"
+          "AVG --",
+          "OBP --",
+          "SLG --"
         ],
         "statCards": [
           {
             "label": "AVG",
-            "value": ".222"
+            "value": "--"
           },
           {
             "label": "OBP",
-            "value": ".300"
+            "value": "--"
           },
           {
             "label": "SLG",
-            "value": ".311"
+            "value": "--"
           },
           {
             "label": "HR",
-            "value": "1"
+            "value": "0"
           },
           {
             "label": "RBI",
-            "value": "9"
+            "value": "0"
           },
           {
             "label": "SB",
@@ -59625,137 +61813,67 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
           }
         ],
         "components": {
-          "On-base": 11.111111111111091,
+          "On-base": 0,
           "Power": 0,
-          "Contact": 1.250000000000001,
-          "Discipline": 3.9215686274509785,
+          "Contact": 0,
+          "Discipline": 0,
           "Speed": 0
         },
-        "metaLine": "SR / R/R",
+        "metaLine": "JR / R/R",
         "detailBadges": [
-          "INF",
-          "SR",
+          "C",
+          "JR",
           "R/R",
-          "Hitter"
+          "Rostered"
         ],
         "leaderboards": [
-          "Florida Athletics roster",
-          "Florida cumulative stats"
+          "Florida Athletics roster"
         ],
-        "sourceSummary": "Florida Athletics roster + Florida cumulative stats",
+        "sourceSummary": "Florida Athletics roster",
         "schoolSlug": "florida",
-        "compositeRole": "Hitter",
-        "profileUrl": "https://floridagators.com/sports/baseball/roster/sam-miller/18089",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://floridagators.com/sports/baseball/roster/jon-embury/18979",
         "espnAthleteId": ""
       },
       {
-        "id": "florida-18070",
-        "name": "Kyle Jones",
+        "id": "florida-18985",
+        "name": "Eddie Marshall",
         "school": "Florida",
         "role": "Hitter",
-        "position": "OF",
-        "classYear": "R-SO",
+        "position": "C",
+        "classYear": "SO",
         "handedness": "R/R",
-        "score": 60,
-        "fit": {
-          "label": "Monitor",
-          "className": "fit-monitor"
-        },
-        "summary": "Kyle Jones profiles as a OF piece who gets on base at a high clip and adds running-game pressure.",
-        "summaryMetrics": [
-          "AVG .317",
-          "OBP .418",
-          "SLG .478"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": ".317"
-          },
-          {
-            "label": "OBP",
-            "value": ".418"
-          },
-          {
-            "label": "SLG",
-            "value": ".478"
-          },
-          {
-            "label": "HR",
-            "value": "6"
-          },
-          {
-            "label": "RBI",
-            "value": "46"
-          },
-          {
-            "label": "SB",
-            "value": "17"
-          }
-        ],
-        "components": {
-          "On-base": 76.66666666666664,
-          "Power": 41.57894736842105,
-          "Contact": 60.62499999999999,
-          "Discipline": 59.25925925925923,
-          "Speed": 56.666666666666664
-        },
-        "metaLine": "R-SO / R/R",
-        "detailBadges": [
-          "OF",
-          "R-SO",
-          "R/R",
-          "Hitter"
-        ],
-        "leaderboards": [
-          "Florida Athletics roster",
-          "Florida cumulative stats"
-        ],
-        "sourceSummary": "Florida Athletics roster + Florida cumulative stats",
-        "schoolSlug": "florida",
-        "compositeRole": "Hitter",
-        "profileUrl": "https://floridagators.com/sports/baseball/roster/kyle-jones/18070",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "florida-18072",
-        "name": "Cade Kurland",
-        "school": "Florida",
-        "role": "Hitter",
-        "position": "INF",
-        "classYear": "R-JR",
-        "handedness": "R/R",
-        "score": 41,
+        "score": 0,
         "fit": {
           "label": "Depth",
           "className": "fit-depth"
         },
-        "summary": "Cade Kurland gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summary": "Eddie Marshall gives Toledo a live offensive snapshot from the public cumulative stats feed.",
         "summaryMetrics": [
-          "AVG .279",
-          "OBP .384",
-          "SLG .469"
+          "AVG --",
+          "OBP --",
+          "SLG --"
         ],
         "statCards": [
           {
             "label": "AVG",
-            "value": ".279"
+            "value": "--"
           },
           {
             "label": "OBP",
-            "value": ".384"
+            "value": "--"
           },
           {
             "label": "SLG",
-            "value": ".469"
+            "value": "--"
           },
           {
             "label": "HR",
-            "value": "9"
+            "value": "0"
           },
           {
             "label": "RBI",
-            "value": "33"
+            "value": "0"
           },
           {
             "label": "SB",
@@ -59763,105 +61881,35 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
           }
         ],
         "components": {
-          "On-base": 57.77777777777777,
-          "Power": 39.210526315789465,
-          "Contact": 36.875000000000014,
-          "Discipline": 40.84084084084083,
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
           "Speed": 0
         },
-        "metaLine": "R-JR / R/R",
+        "metaLine": "SO / R/R",
         "detailBadges": [
-          "INF",
-          "R-JR",
+          "C",
+          "SO",
           "R/R",
-          "Hitter"
+          "Rostered"
         ],
         "leaderboards": [
-          "Florida Athletics roster",
-          "Florida cumulative stats"
+          "Florida Athletics roster"
         ],
-        "sourceSummary": "Florida Athletics roster + Florida cumulative stats",
+        "sourceSummary": "Florida Athletics roster",
         "schoolSlug": "florida",
-        "compositeRole": "Hitter",
-        "profileUrl": "https://floridagators.com/sports/baseball/roster/cade-kurland/18072",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://floridagators.com/sports/baseball/roster/eddie-marshall/18985",
         "espnAthleteId": ""
       },
       {
-        "id": "florida-18068",
-        "name": "Blake Cyr",
-        "school": "Florida",
-        "role": "Hitter",
-        "position": "OF/INF",
-        "classYear": "SR",
-        "handedness": "R/R",
-        "score": 56,
-        "fit": {
-          "label": "Monitor",
-          "className": "fit-monitor"
-        },
-        "summary": "Blake Cyr profiles as a OF/INF piece who brings real extra-base damage.",
-        "summaryMetrics": [
-          "AVG .316",
-          "OBP .398",
-          "SLG .591"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": ".316"
-          },
-          {
-            "label": "OBP",
-            "value": ".398"
-          },
-          {
-            "label": "SLG",
-            "value": ".591"
-          },
-          {
-            "label": "HR",
-            "value": "14"
-          },
-          {
-            "label": "RBI",
-            "value": "58"
-          },
-          {
-            "label": "SB",
-            "value": "6"
-          }
-        ],
-        "components": {
-          "On-base": 65.55555555555556,
-          "Power": 71.3157894736842,
-          "Contact": 60,
-          "Discipline": 23.129251700680268,
-          "Speed": 20
-        },
-        "metaLine": "SR / R/R",
-        "detailBadges": [
-          "OF/INF",
-          "SR",
-          "R/R",
-          "Hitter"
-        ],
-        "leaderboards": [
-          "Florida Athletics roster",
-          "Florida cumulative stats"
-        ],
-        "sourceSummary": "Florida Athletics roster + Florida cumulative stats",
-        "schoolSlug": "florida",
-        "compositeRole": "Hitter",
-        "profileUrl": "https://floridagators.com/sports/baseball/roster/blake-cyr/18068",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "florida-18090",
+        "id": "florida-18963",
         "name": "Nic Partridge",
         "school": "Florida",
         "role": "Hitter",
         "position": "INF",
-        "classYear": "FR",
+        "classYear": "R-FR",
         "handedness": "L/R",
         "score": 0,
         "fit": {
@@ -59907,10 +61955,10 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
           "Discipline": 0,
           "Speed": 0
         },
-        "metaLine": "FR / L/R",
+        "metaLine": "R-FR / L/R",
         "detailBadges": [
           "INF",
-          "FR",
+          "R-FR",
           "L/R",
           "Rostered"
         ],
@@ -59920,393 +61968,388 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
         "sourceSummary": "Florida Athletics roster",
         "schoolSlug": "florida",
         "compositeRole": "Rostered",
-        "profileUrl": "https://floridagators.com/sports/baseball/roster/nic-partridge/18090",
+        "profileUrl": "https://floridagators.com/sports/baseball/roster/nic-partridge/18963",
         "espnAthleteId": ""
       },
       {
-        "id": "florida-18079",
-        "name": "Christian Rodriguez",
+        "id": "florida-18956",
+        "name": "Jaden Bastian",
         "school": "Florida",
-        "role": "Pitcher",
-        "position": "RHP",
-        "classYear": "R-SO",
+        "role": "Hitter",
+        "position": "OF",
+        "classYear": "R-JR",
         "handedness": "R/R",
-        "score": 17,
+        "score": 0,
         "fit": {
           "label": "Depth",
           "className": "fit-depth"
         },
-        "summary": "Christian Rodriguez looks like a RHP option who misses bats.",
+        "summary": "Jaden Bastian gives Toledo a live offensive snapshot from the public cumulative stats feed.",
         "summaryMetrics": [
-          "ERA 20.25",
-          "WHIP 3.75",
-          "K/9 13.5"
+          "AVG --",
+          "OBP --",
+          "SLG --"
         ],
         "statCards": [
           {
-            "label": "ERA",
-            "value": "20.25"
+            "label": "AVG",
+            "value": "--"
           },
           {
-            "label": "WHIP",
-            "value": "3.75"
+            "label": "OBP",
+            "value": "--"
           },
           {
-            "label": "K/9",
-            "value": "13.5"
+            "label": "SLG",
+            "value": "--"
           },
           {
-            "label": "BB/9",
-            "value": "13.5"
+            "label": "HR",
+            "value": "0"
           },
           {
-            "label": "HR/9",
-            "value": "6.75"
+            "label": "RBI",
+            "value": "0"
           },
           {
-            "label": "IP",
-            "value": "1.3"
+            "label": "SB",
+            "value": "0"
           }
         ],
         "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 86.36363636363636,
-          "Command": 0,
-          "Damage suppression": 0
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
         },
-        "metaLine": "R-SO / R/R",
+        "metaLine": "R-JR / R/R",
         "detailBadges": [
-          "RHP",
-          "R-SO",
+          "OF",
+          "R-JR",
           "R/R",
-          "Pitcher"
+          "Rostered"
         ],
         "leaderboards": [
-          "Florida Athletics roster",
-          "Florida cumulative stats"
+          "Florida Athletics roster"
         ],
-        "sourceSummary": "Florida Athletics roster + Florida cumulative stats",
+        "sourceSummary": "Florida Athletics roster",
         "schoolSlug": "florida",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://floridagators.com/sports/baseball/roster/christian-rodriguez/18079",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://floridagators.com/sports/baseball/roster/jaden-bastian/18956",
         "espnAthleteId": ""
       },
       {
-        "id": "florida-18075",
-        "name": "Luke McNeillie",
+        "id": "florida-18986",
+        "name": "John Martinez",
         "school": "Florida",
-        "role": "Pitcher",
-        "position": "RHP",
-        "classYear": "JR",
-        "handedness": "L/R",
-        "score": 22,
+        "role": "Hitter",
+        "position": "INF",
+        "classYear": "R-JR",
+        "handedness": "R/R",
+        "score": 0,
         "fit": {
           "label": "Depth",
           "className": "fit-depth"
         },
-        "summary": "Luke McNeillie looks like a RHP option who limits runs and misses bats.",
+        "summary": "John Martinez gives Toledo a live offensive snapshot from the public cumulative stats feed.",
         "summaryMetrics": [
-          "ERA 3.97",
-          "WHIP 1.68",
-          "K/9 12.7"
+          "AVG --",
+          "OBP --",
+          "SLG --"
         ],
         "statCards": [
           {
-            "label": "ERA",
-            "value": "3.97"
+            "label": "AVG",
+            "value": "--"
           },
           {
-            "label": "WHIP",
-            "value": "1.68"
+            "label": "OBP",
+            "value": "--"
           },
           {
-            "label": "K/9",
-            "value": "12.7"
+            "label": "SLG",
+            "value": "--"
           },
           {
-            "label": "BB/9",
-            "value": "4.5"
+            "label": "HR",
+            "value": "0"
           },
           {
-            "label": "HR/9",
-            "value": "0.79"
+            "label": "RBI",
+            "value": "0"
           },
           {
-            "label": "IP",
-            "value": "34.0"
+            "label": "SB",
+            "value": "0"
           }
         ],
         "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 79.14438502673796,
-          "Command": 36.47058823529411,
-          "Damage suppression": 0
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
         },
-        "metaLine": "JR / L/R",
+        "metaLine": "R-JR / R/R",
         "detailBadges": [
-          "RHP",
-          "JR",
-          "L/R",
-          "Pitcher"
+          "INF",
+          "R-JR",
+          "R/R",
+          "Rostered"
         ],
         "leaderboards": [
-          "Florida Athletics roster",
-          "Florida cumulative stats"
+          "Florida Athletics roster"
         ],
-        "sourceSummary": "Florida Athletics roster + Florida cumulative stats",
+        "sourceSummary": "Florida Athletics roster",
         "schoolSlug": "florida",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://floridagators.com/sports/baseball/roster/luke-mcneillie/18075",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://floridagators.com/sports/baseball/roster/john-martinez/18986",
         "espnAthleteId": ""
       },
       {
-        "id": "florida-18091",
+        "id": "florida-18970",
         "name": "Ethan Surowiec",
         "school": "Florida",
         "role": "Hitter",
         "position": "INF",
-        "classYear": "SO",
+        "classYear": "JR",
         "handedness": "R/R",
-        "score": 54,
+        "score": 0,
         "fit": {
           "label": "Depth",
           "className": "fit-depth"
         },
-        "summary": "Ethan Surowiec profiles as a INF piece who gets on base at a high clip.",
+        "summary": "Ethan Surowiec gives Toledo a live offensive snapshot from the public cumulative stats feed.",
         "summaryMetrics": [
-          "AVG .317",
-          "OBP .409",
-          "SLG .528"
+          "AVG --",
+          "OBP --",
+          "SLG --"
         ],
         "statCards": [
           {
             "label": "AVG",
-            "value": ".317"
+            "value": "--"
           },
           {
             "label": "OBP",
-            "value": ".409"
+            "value": "--"
           },
           {
             "label": "SLG",
-            "value": ".528"
+            "value": "--"
           },
           {
             "label": "HR",
-            "value": "12"
+            "value": "0"
           },
           {
             "label": "RBI",
-            "value": "63"
+            "value": "0"
           },
           {
             "label": "SB",
-            "value": "2"
+            "value": "0"
           }
         ],
         "components": {
-          "On-base": 71.66666666666664,
-          "Power": 54.73684210526317,
-          "Contact": 60.62499999999999,
-          "Discipline": 40.067340067340055,
-          "Speed": 6.666666666666667
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
         },
-        "metaLine": "SO / R/R",
+        "metaLine": "JR / R/R",
         "detailBadges": [
           "INF",
-          "SO",
+          "JR",
           "R/R",
-          "Hitter"
+          "Rostered"
         ],
         "leaderboards": [
-          "Florida Athletics roster",
-          "Florida cumulative stats"
+          "Florida Athletics roster"
         ],
-        "sourceSummary": "Florida Athletics roster + Florida cumulative stats",
+        "sourceSummary": "Florida Athletics roster",
         "schoolSlug": "florida",
-        "compositeRole": "Hitter",
-        "profileUrl": "https://floridagators.com/sports/baseball/roster/ethan-surowiec/18091",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://floridagators.com/sports/baseball/roster/ethan-surowiec/18970",
         "espnAthleteId": ""
       },
       {
-        "id": "florida-18073",
+        "id": "florida-18960",
         "name": "Brendan Lawson",
         "school": "Florida",
         "role": "Hitter",
         "position": "INF",
-        "classYear": "SO",
-        "handedness": "L/R",
-        "score": 87,
-        "fit": {
-          "label": "Priority",
-          "className": "fit-priority"
-        },
-        "summary": "Brendan Lawson profiles as a INF piece who gets on base at a high clip and brings real extra-base damage and controls at-bats and adds running-game pressure.",
-        "summaryMetrics": [
-          "AVG .312",
-          "OBP .511",
-          "SLG .699"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": ".312"
-          },
-          {
-            "label": "OBP",
-            "value": ".511"
-          },
-          {
-            "label": "SLG",
-            "value": ".699"
-          },
-          {
-            "label": "HR",
-            "value": "19"
-          },
-          {
-            "label": "RBI",
-            "value": "48"
-          },
-          {
-            "label": "SB",
-            "value": "14"
-          }
-        ],
-        "components": {
-          "On-base": 100,
-          "Power": 99.73684210526315,
-          "Contact": 57.49999999999999,
-          "Discipline": 100,
-          "Speed": 46.666666666666664
-        },
-        "metaLine": "SO / L/R",
-        "detailBadges": [
-          "INF",
-          "SO",
-          "L/R",
-          "Hitter"
-        ],
-        "leaderboards": [
-          "Florida Athletics roster",
-          "Florida cumulative stats"
-        ],
-        "sourceSummary": "Florida Athletics roster + Florida cumulative stats",
-        "schoolSlug": "florida",
-        "compositeRole": "Hitter",
-        "profileUrl": "https://floridagators.com/sports/baseball/roster/brendan-lawson/18073",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "florida-18078",
-        "name": "Liam Peterson",
-        "school": "Florida",
-        "role": "Pitcher",
-        "position": "RHP",
         "classYear": "JR",
-        "handedness": "R/R",
-        "score": 21,
+        "handedness": "L/R",
+        "score": 0,
         "fit": {
           "label": "Depth",
           "className": "fit-depth"
         },
-        "summary": "Liam Peterson looks like a RHP option who misses bats.",
+        "summary": "Brendan Lawson gives Toledo a live offensive snapshot from the public cumulative stats feed.",
         "summaryMetrics": [
-          "ERA 4.59",
-          "WHIP 1.42",
-          "K/9 11.8"
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "JR / L/R",
+        "detailBadges": [
+          "INF",
+          "JR",
+          "L/R",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Florida Athletics roster"
+        ],
+        "sourceSummary": "Florida Athletics roster",
+        "schoolSlug": "florida",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://floridagators.com/sports/baseball/roster/brendan-lawson/18960",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "florida-18990",
+        "name": "Trey Morris",
+        "school": "Florida",
+        "role": "Pitcher",
+        "position": "LHP",
+        "classYear": "SO",
+        "handedness": "L/L",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Trey Morris looks like a LHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
         ],
         "statCards": [
           {
             "label": "ERA",
-            "value": "4.59"
+            "value": "--"
           },
           {
             "label": "WHIP",
-            "value": "1.42"
+            "value": "--"
           },
           {
             "label": "K/9",
-            "value": "11.8"
+            "value": "0.0"
           },
           {
             "label": "BB/9",
-            "value": "3.8"
+            "value": "0.0"
           },
           {
             "label": "HR/9",
-            "value": "1.17"
+            "value": "0.00"
           },
           {
             "label": "IP",
-            "value": "84.3"
+            "value": "0.0"
           }
         ],
         "components": {
           "Run prevention": 0,
           "Traffic control": 0,
-          "Miss bats": 71.32590729428675,
-          "Command": 41.66666666666667,
+          "Miss bats": 0,
+          "Command": 0,
           "Damage suppression": 0
         },
-        "metaLine": "JR / R/R",
+        "metaLine": "SO / L/L",
         "detailBadges": [
-          "RHP",
-          "JR",
-          "R/R",
+          "LHP",
+          "SO",
+          "L/L",
           "Pitcher"
         ],
         "leaderboards": [
-          "Florida Athletics roster",
-          "Florida cumulative stats"
+          "Florida Athletics roster"
         ],
-        "sourceSummary": "Florida Athletics roster + Florida cumulative stats",
+        "sourceSummary": "Florida Athletics roster",
         "schoolSlug": "florida",
         "compositeRole": "Pitcher",
-        "profileUrl": "https://floridagators.com/sports/baseball/roster/liam-peterson/18078",
+        "profileUrl": "https://floridagators.com/sports/baseball/roster/trey-morris/18990",
         "espnAthleteId": ""
       },
       {
-        "id": "florida-18082",
+        "id": "florida-18969",
         "name": "Landon Stripling",
         "school": "Florida",
         "role": "Hitter",
         "position": "INF",
-        "classYear": "JR",
+        "classYear": "SR",
         "handedness": "L/R",
-        "score": 40,
+        "score": 0,
         "fit": {
           "label": "Depth",
           "className": "fit-depth"
         },
         "summary": "Landon Stripling gives Toledo a live offensive snapshot from the public cumulative stats feed.",
         "summaryMetrics": [
-          "AVG .289",
-          "OBP .357",
-          "SLG .474"
+          "AVG --",
+          "OBP --",
+          "SLG --"
         ],
         "statCards": [
           {
             "label": "AVG",
-            "value": ".289"
+            "value": "--"
           },
           {
             "label": "OBP",
-            "value": ".357"
+            "value": "--"
           },
           {
             "label": "SLG",
-            "value": ".474"
+            "value": "--"
           },
           {
             "label": "HR",
-            "value": "6"
+            "value": "0"
           },
           {
             "label": "RBI",
-            "value": "17"
+            "value": "0"
           },
           {
             "label": "SB",
@@ -60314,68 +62357,67 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
           }
         ],
         "components": {
-          "On-base": 42.77777777777775,
-          "Power": 40.526315789473685,
-          "Contact": 43.124999999999986,
-          "Discipline": 55.555555555555536,
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
           "Speed": 0
         },
-        "metaLine": "JR / L/R",
+        "metaLine": "SR / L/R",
         "detailBadges": [
           "INF",
-          "JR",
+          "SR",
           "L/R",
-          "Hitter"
+          "Rostered"
         ],
         "leaderboards": [
-          "Florida Athletics roster",
-          "Florida cumulative stats"
+          "Florida Athletics roster"
         ],
-        "sourceSummary": "Florida Athletics roster + Florida cumulative stats",
+        "sourceSummary": "Florida Athletics roster",
         "schoolSlug": "florida",
-        "compositeRole": "Hitter",
-        "profileUrl": "https://floridagators.com/sports/baseball/roster/landon-stripling/18082",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://floridagators.com/sports/baseball/roster/landon-stripling/18969",
         "espnAthleteId": ""
       },
       {
-        "id": "florida-18092",
-        "name": "Karson Bowen",
+        "id": "florida-18987",
+        "name": "Kyle McDaniel",
         "school": "Florida",
         "role": "Hitter",
-        "position": "C",
+        "position": "INF",
         "classYear": "SR",
-        "handedness": "R/R",
-        "score": 33,
+        "handedness": "L/R",
+        "score": 0,
         "fit": {
           "label": "Depth",
           "className": "fit-depth"
         },
-        "summary": "Karson Bowen gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summary": "Kyle McDaniel gives Toledo a live offensive snapshot from the public cumulative stats feed.",
         "summaryMetrics": [
-          "AVG .261",
-          "OBP .353",
-          "SLG .431"
+          "AVG --",
+          "OBP --",
+          "SLG --"
         ],
         "statCards": [
           {
             "label": "AVG",
-            "value": ".261"
+            "value": "--"
           },
           {
             "label": "OBP",
-            "value": ".353"
+            "value": "--"
           },
           {
             "label": "SLG",
-            "value": ".431"
+            "value": "--"
           },
           {
             "label": "HR",
-            "value": "7"
+            "value": "0"
           },
           {
             "label": "RBI",
-            "value": "33"
+            "value": "0"
           },
           {
             "label": "SB",
@@ -60383,239 +62425,167 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
           }
         ],
         "components": {
-          "On-base": 40.555555555555536,
-          "Power": 29.210526315789476,
-          "Contact": 25.625000000000004,
-          "Discipline": 55.555555555555536,
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
           "Speed": 0
         },
-        "metaLine": "SR / R/R",
+        "metaLine": "SR / L/R",
         "detailBadges": [
-          "C",
+          "INF",
           "SR",
-          "R/R",
-          "Hitter"
+          "L/R",
+          "Rostered"
         ],
         "leaderboards": [
-          "Florida Athletics roster",
-          "Florida cumulative stats"
+          "Florida Athletics roster"
         ],
-        "sourceSummary": "Florida Athletics roster + Florida cumulative stats",
+        "sourceSummary": "Florida Athletics roster",
         "schoolSlug": "florida",
-        "compositeRole": "Hitter",
-        "profileUrl": "https://floridagators.com/sports/baseball/roster/karson-bowen/18092",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://floridagators.com/sports/baseball/roster/kyle-mcdaniel/18987",
         "espnAthleteId": ""
       },
       {
-        "id": "florida-18083",
+        "id": "florida-18971",
         "name": "Joshua Whritenour",
         "school": "Florida",
         "role": "Pitcher",
         "position": "RHP",
-        "classYear": "R-FR",
+        "classYear": "R-SO",
         "handedness": "L/R",
-        "score": 23,
+        "score": 0,
         "fit": {
           "label": "Depth",
           "className": "fit-depth"
         },
-        "summary": "Joshua Whritenour looks like a RHP option who misses bats and keeps traffic under control.",
+        "summary": "Joshua Whritenour looks like a RHP option who throws enough strikes.",
         "summaryMetrics": [
-          "ERA 5.40",
-          "WHIP 1.23",
-          "K/9 12.0"
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
         ],
         "statCards": [
           {
             "label": "ERA",
-            "value": "5.40"
+            "value": "--"
           },
           {
             "label": "WHIP",
-            "value": "1.23"
+            "value": "--"
           },
           {
             "label": "K/9",
-            "value": "12.0"
+            "value": "0.0"
           },
           {
             "label": "BB/9",
-            "value": "3.4"
+            "value": "0.0"
           },
           {
             "label": "HR/9",
-            "value": "1.96"
+            "value": "0.00"
           },
           {
             "label": "IP",
-            "value": "36.7"
+            "value": "0.0"
           }
         ],
         "components": {
           "Run prevention": 0,
           "Traffic control": 0,
-          "Miss bats": 72.97520661157026,
-          "Command": 50,
+          "Miss bats": 0,
+          "Command": 0,
           "Damage suppression": 0
         },
-        "metaLine": "R-FR / L/R",
+        "metaLine": "R-SO / L/R",
         "detailBadges": [
           "RHP",
-          "R-FR",
+          "R-SO",
           "L/R",
           "Pitcher"
         ],
         "leaderboards": [
-          "Florida Athletics roster",
-          "Florida cumulative stats"
+          "Florida Athletics roster"
         ],
-        "sourceSummary": "Florida Athletics roster + Florida cumulative stats",
+        "sourceSummary": "Florida Athletics roster",
         "schoolSlug": "florida",
         "compositeRole": "Pitcher",
-        "profileUrl": "https://floridagators.com/sports/baseball/roster/joshua-whritenour/18083",
+        "profileUrl": "https://floridagators.com/sports/baseball/roster/joshua-whritenour/18971",
         "espnAthleteId": ""
       },
       {
-        "id": "florida-18085",
-        "name": "Hayden Yost",
-        "school": "Florida",
-        "role": "Hitter",
-        "position": "OF",
-        "classYear": "JR",
-        "handedness": "L/L",
-        "score": 46,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Hayden Yost profiles as a OF piece who brings real extra-base damage.",
-        "summaryMetrics": [
-          "AVG .262",
-          "OBP .369",
-          "SLG .589"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": ".262"
-          },
-          {
-            "label": "OBP",
-            "value": ".369"
-          },
-          {
-            "label": "SLG",
-            "value": ".589"
-          },
-          {
-            "label": "HR",
-            "value": "10"
-          },
-          {
-            "label": "RBI",
-            "value": "23"
-          },
-          {
-            "label": "SB",
-            "value": "3"
-          }
-        ],
-        "components": {
-          "On-base": 49.44444444444443,
-          "Power": 70.78947368421052,
-          "Contact": 26.250000000000007,
-          "Discipline": 41.26984126984126,
-          "Speed": 10
-        },
-        "metaLine": "JR / L/L",
-        "detailBadges": [
-          "OF",
-          "JR",
-          "L/L",
-          "Hitter"
-        ],
-        "leaderboards": [
-          "Florida Athletics roster",
-          "Florida cumulative stats"
-        ],
-        "sourceSummary": "Florida Athletics roster + Florida cumulative stats",
-        "schoolSlug": "florida",
-        "compositeRole": "Hitter",
-        "profileUrl": "https://floridagators.com/sports/baseball/roster/hayden-yost/18085",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "florida-18093",
-        "name": "Russell Sandefer",
+        "id": "florida-18978",
+        "name": "Tyler Ellis",
         "school": "Florida",
         "role": "Pitcher",
-        "position": "RHP",
-        "classYear": "JR",
-        "handedness": "R/R",
-        "score": 15,
+        "position": "LHP/1B/OF",
+        "classYear": "FR",
+        "handedness": "L/L",
+        "score": 0,
         "fit": {
           "label": "Depth",
           "className": "fit-depth"
         },
-        "summary": "Russell Sandefer looks like a RHP option who misses bats.",
+        "summary": "Tyler Ellis looks like a LHP/1B/OF option who throws enough strikes.",
         "summaryMetrics": [
-          "ERA 4.42",
-          "WHIP 1.30",
-          "K/9 9.5"
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
         ],
         "statCards": [
           {
             "label": "ERA",
-            "value": "4.42"
+            "value": "--"
           },
           {
             "label": "WHIP",
-            "value": "1.30"
+            "value": "--"
           },
           {
             "label": "K/9",
-            "value": "9.5"
+            "value": "0.0"
           },
           {
             "label": "BB/9",
-            "value": "3.5"
+            "value": "0.0"
           },
           {
             "label": "HR/9",
-            "value": "0.63"
+            "value": "0.00"
           },
           {
             "label": "IP",
-            "value": "57.0"
+            "value": "0.0"
           }
         ],
         "components": {
           "Run prevention": 0,
           "Traffic control": 0,
-          "Miss bats": 49.76076555023923,
-          "Command": 34.54545454545454,
+          "Miss bats": 0,
+          "Command": 0,
           "Damage suppression": 0
         },
-        "metaLine": "JR / R/R",
+        "metaLine": "FR / L/L",
         "detailBadges": [
-          "RHP",
-          "JR",
-          "R/R",
+          "LHP/1B/OF",
+          "FR",
+          "L/L",
           "Pitcher"
         ],
         "leaderboards": [
-          "Florida Athletics roster",
-          "Florida cumulative stats"
+          "Florida Athletics roster"
         ],
-        "sourceSummary": "Florida Athletics roster + Florida cumulative stats",
+        "sourceSummary": "Florida Athletics roster",
         "schoolSlug": "florida",
         "compositeRole": "Pitcher",
-        "profileUrl": "https://floridagators.com/sports/baseball/roster/russell-sandefer/18093",
+        "profileUrl": "https://floridagators.com/sports/baseball/roster/tyler-ellis/18978",
         "espnAthleteId": ""
       },
       {
-        "id": "florida-18094",
-        "name": "Cooper Moss",
+        "id": "florida-18991",
+        "name": "Brady Snow",
         "school": "Florida",
         "role": "Pitcher",
         "position": "RHP",
@@ -60626,7 +62596,7 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
           "label": "Depth",
           "className": "fit-depth"
         },
-        "summary": "Cooper Moss looks like a RHP option who throws enough strikes.",
+        "summary": "Brady Snow looks like a RHP option who throws enough strikes.",
         "summaryMetrics": [
           "ERA --",
           "WHIP --",
@@ -60678,299 +62648,227 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
         "sourceSummary": "Florida Athletics roster",
         "schoolSlug": "florida",
         "compositeRole": "Pitcher",
-        "profileUrl": "https://floridagators.com/sports/baseball/roster/cooper-moss/18094",
+        "profileUrl": "https://floridagators.com/sports/baseball/roster/brady-snow/18991",
         "espnAthleteId": ""
       },
       {
-        "id": "florida-18081",
+        "id": "florida-18965",
         "name": "Schuyler Sandford",
         "school": "Florida",
         "role": "Pitcher",
         "position": "RHP",
-        "classYear": "R-FR",
-        "handedness": "R/R",
-        "score": 14,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Schuyler Sandford looks like a RHP option who misses bats.",
-        "summaryMetrics": [
-          "ERA 4.95",
-          "WHIP 1.45",
-          "K/9 10.3"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "4.95"
-          },
-          {
-            "label": "WHIP",
-            "value": "1.45"
-          },
-          {
-            "label": "K/9",
-            "value": "10.3"
-          },
-          {
-            "label": "BB/9",
-            "value": "5.4"
-          },
-          {
-            "label": "HR/9",
-            "value": "1.35"
-          },
-          {
-            "label": "IP",
-            "value": "20.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 57.72727272727273,
-          "Command": 18.33333333333333,
-          "Damage suppression": 0
-        },
-        "metaLine": "R-FR / R/R",
-        "detailBadges": [
-          "RHP",
-          "R-FR",
-          "R/R",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Florida Athletics roster",
-          "Florida cumulative stats"
-        ],
-        "sourceSummary": "Florida Athletics roster + Florida cumulative stats",
-        "schoolSlug": "florida",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://floridagators.com/sports/baseball/roster/schuyler-sandford/18081",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "florida-18074",
-        "name": "Caden McDonald",
-        "school": "Florida",
-        "role": "Pitcher",
-        "position": "RHP/1B",
         "classYear": "R-SO",
         "handedness": "R/R",
-        "score": 25,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Caden McDonald looks like a RHP/1B option who limits runs and misses bats and throws enough strikes and keeps traffic under control.",
-        "summaryMetrics": [
-          "ERA 3.42",
-          "WHIP 0.95",
-          "K/9 9.1"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "3.42"
-          },
-          {
-            "label": "WHIP",
-            "value": "0.95"
-          },
-          {
-            "label": "K/9",
-            "value": "9.1"
-          },
-          {
-            "label": "BB/9",
-            "value": "1.5"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.19"
-          },
-          {
-            "label": "IP",
-            "value": "47.3"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 46.60691421254802,
-          "Command": 100,
-          "Damage suppression": 0
-        },
-        "metaLine": "R-SO / R/R",
-        "detailBadges": [
-          "RHP/1B",
-          "R-SO",
-          "R/R",
-          "Two-Way"
-        ],
-        "leaderboards": [
-          "Florida Athletics roster",
-          "Florida cumulative stats"
-        ],
-        "sourceSummary": "Florida Athletics roster + Florida cumulative stats",
-        "schoolSlug": "florida",
-        "compositeRole": "Two-Way",
-        "profileUrl": "https://floridagators.com/sports/baseball/roster/caden-mcdonald/18074",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "florida-18064",
-        "name": "Jackson Barberi",
-        "school": "Florida",
-        "role": "Pitcher",
-        "position": "RHP",
-        "classYear": "SO",
-        "handedness": "R/R",
-        "score": 24,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Jackson Barberi looks like a RHP option who limits runs and misses bats and keeps traffic under control.",
-        "summaryMetrics": [
-          "ERA 3.13",
-          "WHIP 1.02",
-          "K/9 13.3"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "3.13"
-          },
-          {
-            "label": "WHIP",
-            "value": "1.02"
-          },
-          {
-            "label": "K/9",
-            "value": "13.3"
-          },
-          {
-            "label": "BB/9",
-            "value": "4.1"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.72"
-          },
-          {
-            "label": "IP",
-            "value": "37.3"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 84.17207792207792,
-          "Command": 44.70588235294118,
-          "Damage suppression": 0
-        },
-        "metaLine": "SO / R/R",
-        "detailBadges": [
-          "RHP",
-          "SO",
-          "R/R",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Florida Athletics roster",
-          "Florida cumulative stats"
-        ],
-        "sourceSummary": "Florida Athletics roster + Florida cumulative stats",
-        "schoolSlug": "florida",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://floridagators.com/sports/baseball/roster/jackson-barberi/18064",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "florida-18065",
-        "name": "Billy Barlow",
-        "school": "Florida",
-        "role": "Pitcher",
-        "position": "RHP",
-        "classYear": "R-SR",
-        "handedness": "R/R",
-        "score": 14,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Billy Barlow looks like a RHP option who misses bats.",
-        "summaryMetrics": [
-          "ERA 5.48",
-          "WHIP 1.61",
-          "K/9 9.4"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "5.48"
-          },
-          {
-            "label": "WHIP",
-            "value": "1.61"
-          },
-          {
-            "label": "K/9",
-            "value": "9.4"
-          },
-          {
-            "label": "BB/9",
-            "value": "3.9"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.78"
-          },
-          {
-            "label": "IP",
-            "value": "23.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 49.01185770750989,
-          "Command": 28.000000000000007,
-          "Damage suppression": 0
-        },
-        "metaLine": "R-SR / R/R",
-        "detailBadges": [
-          "RHP",
-          "R-SR",
-          "R/R",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Florida Athletics roster",
-          "Florida cumulative stats"
-        ],
-        "sourceSummary": "Florida Athletics roster + Florida cumulative stats",
-        "schoolSlug": "florida",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://floridagators.com/sports/baseball/roster/billy-barlow/18065",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "florida-18067",
-        "name": "Blake Brookins",
-        "school": "Florida",
-        "role": "Hitter",
-        "position": "OF",
-        "classYear": "JR",
-        "handedness": "L/R",
         "score": 0,
         "fit": {
           "label": "Depth",
           "className": "fit-depth"
         },
-        "summary": "Blake Brookins gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summary": "Schuyler Sandford looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "R-SO / R/R",
+        "detailBadges": [
+          "RHP",
+          "R-SO",
+          "R/R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Florida Athletics roster"
+        ],
+        "sourceSummary": "Florida Athletics roster",
+        "schoolSlug": "florida",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://floridagators.com/sports/baseball/roster/schuyler-sandford/18965",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "florida-18962",
+        "name": "Caden McDonald",
+        "school": "Florida",
+        "role": "Pitcher",
+        "position": "RHP/1B",
+        "classYear": "R-JR",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Caden McDonald looks like a RHP/1B option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "R-JR / R/R",
+        "detailBadges": [
+          "RHP/1B",
+          "R-JR",
+          "R/R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Florida Athletics roster"
+        ],
+        "sourceSummary": "Florida Athletics roster",
+        "schoolSlug": "florida",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://floridagators.com/sports/baseball/roster/caden-mcdonald/18962",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "florida-18955",
+        "name": "Jackson Barberi",
+        "school": "Florida",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "JR",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Jackson Barberi looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "JR / R/R",
+        "detailBadges": [
+          "RHP",
+          "JR",
+          "R/R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Florida Athletics roster"
+        ],
+        "sourceSummary": "Florida Athletics roster",
+        "schoolSlug": "florida",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://floridagators.com/sports/baseball/roster/jackson-barberi/18955",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "florida-18989",
+        "name": "Braylen Montgomery",
+        "school": "Florida",
+        "role": "Hitter",
+        "position": "OF",
+        "classYear": "FR",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Braylen Montgomery gives Toledo a live offensive snapshot from the public cumulative stats feed.",
         "summaryMetrics": [
           "AVG --",
           "OBP --",
@@ -61009,11 +62907,11 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
           "Discipline": 0,
           "Speed": 0
         },
-        "metaLine": "JR / L/R",
+        "metaLine": "FR / R/R",
         "detailBadges": [
           "OF",
-          "JR",
-          "L/R",
+          "FR",
+          "R/R",
           "Rostered"
         ],
         "leaderboards": [
@@ -61022,40 +62920,40 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
         "sourceSummary": "Florida Athletics roster",
         "schoolSlug": "florida",
         "compositeRole": "Rostered",
-        "profileUrl": "https://floridagators.com/sports/baseball/roster/blake-brookins/18067",
+        "profileUrl": "https://floridagators.com/sports/baseball/roster/braylen-montgomery/18989",
         "espnAthleteId": ""
       },
       {
-        "id": "florida-18076",
-        "name": "Kolt Myers",
+        "id": "florida-18975",
+        "name": "Caden Davidson",
         "school": "Florida",
         "role": "Hitter",
         "position": "INF",
-        "classYear": "R-FR",
+        "classYear": "SO",
         "handedness": "R/R",
-        "score": 2,
+        "score": 0,
         "fit": {
           "label": "Depth",
           "className": "fit-depth"
         },
-        "summary": "Kolt Myers gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summary": "Caden Davidson gives Toledo a live offensive snapshot from the public cumulative stats feed.",
         "summaryMetrics": [
-          "AVG .185",
-          "OBP .250",
-          "SLG .247"
+          "AVG --",
+          "OBP --",
+          "SLG --"
         ],
         "statCards": [
           {
             "label": "AVG",
-            "value": ".185"
+            "value": "--"
           },
           {
             "label": "OBP",
-            "value": ".250"
+            "value": "--"
           },
           {
             "label": "SLG",
-            "value": ".247"
+            "value": "--"
           },
           {
             "label": "HR",
@@ -61063,11 +62961,11 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
           },
           {
             "label": "RBI",
-            "value": "3"
+            "value": "0"
           },
           {
             "label": "SB",
-            "value": "6"
+            "value": "0"
           }
         ],
         "components": {
@@ -61075,101 +62973,167 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
           "Power": 0,
           "Contact": 0,
           "Discipline": 0,
-          "Speed": 20
+          "Speed": 0
         },
-        "metaLine": "R-FR / R/R",
+        "metaLine": "SO / R/R",
         "detailBadges": [
           "INF",
-          "R-FR",
+          "SO",
           "R/R",
-          "Hitter"
+          "Rostered"
         ],
         "leaderboards": [
-          "Florida Athletics roster",
-          "Florida cumulative stats"
+          "Florida Athletics roster"
         ],
-        "sourceSummary": "Florida Athletics roster + Florida cumulative stats",
+        "sourceSummary": "Florida Athletics roster",
         "schoolSlug": "florida",
-        "compositeRole": "Hitter",
-        "profileUrl": "https://floridagators.com/sports/baseball/roster/kolt-myers/18076",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://floridagators.com/sports/baseball/roster/caden-davidson/18975",
         "espnAthleteId": ""
       },
       {
-        "id": "florida-18095",
-        "name": "Cash Strayer",
+        "id": "florida-18980",
+        "name": "Cameron Hanes",
         "school": "Florida",
-        "role": "Hitter",
-        "position": "OF",
+        "role": "Pitcher",
+        "position": "RHP",
         "classYear": "FR",
-        "handedness": "L/R",
-        "score": 37,
+        "handedness": "R/R",
+        "score": 0,
         "fit": {
           "label": "Depth",
           "className": "fit-depth"
         },
-        "summary": "Cash Strayer gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summary": "Cameron Hanes looks like a RHP option who throws enough strikes.",
         "summaryMetrics": [
-          "AVG .272",
-          "OBP .375",
-          "SLG .447"
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
         ],
         "statCards": [
           {
-            "label": "AVG",
-            "value": ".272"
+            "label": "ERA",
+            "value": "--"
           },
           {
-            "label": "OBP",
-            "value": ".375"
+            "label": "WHIP",
+            "value": "--"
           },
           {
-            "label": "SLG",
-            "value": ".447"
+            "label": "K/9",
+            "value": "0.0"
           },
           {
-            "label": "HR",
-            "value": "4"
+            "label": "BB/9",
+            "value": "0.0"
           },
           {
-            "label": "RBI",
-            "value": "26"
+            "label": "HR/9",
+            "value": "0.00"
           },
           {
-            "label": "SB",
-            "value": "0"
+            "label": "IP",
+            "value": "0.0"
           }
         ],
         "components": {
-          "On-base": 52.77777777777777,
-          "Power": 33.42105263157895,
-          "Contact": 32.500000000000014,
-          "Discipline": 39.080459770114935,
-          "Speed": 0
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
         },
-        "metaLine": "FR / L/R",
+        "metaLine": "FR / R/R",
         "detailBadges": [
-          "OF",
+          "RHP",
           "FR",
-          "L/R",
-          "Hitter"
+          "R/R",
+          "Pitcher"
         ],
         "leaderboards": [
-          "Florida Athletics roster",
-          "Florida cumulative stats"
+          "Florida Athletics roster"
         ],
-        "sourceSummary": "Florida Athletics roster + Florida cumulative stats",
+        "sourceSummary": "Florida Athletics roster",
         "schoolSlug": "florida",
-        "compositeRole": "Hitter",
-        "profileUrl": "https://floridagators.com/sports/baseball/roster/cash-strayer/18095",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://floridagators.com/sports/baseball/roster/cameron-hanes/18980",
         "espnAthleteId": ""
       },
       {
-        "id": "florida-18080",
+        "id": "florida-18984",
+        "name": "Sam Lovitz",
+        "school": "Florida",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "FR",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Sam Lovitz looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "FR / R/R",
+        "detailBadges": [
+          "RHP",
+          "FR",
+          "R/R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Florida Athletics roster"
+        ],
+        "sourceSummary": "Florida Athletics roster",
+        "schoolSlug": "florida",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://floridagators.com/sports/baseball/roster/sam-lovitz/18984",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "florida-18964",
         "name": "Blaine Rowland",
         "school": "Florida",
         "role": "Pitcher",
         "position": "RHP",
-        "classYear": "SO",
+        "classYear": "R-SO",
         "handedness": "R/R",
         "score": 0,
         "fit": {
@@ -61215,10 +63179,10 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
           "Command": 0,
           "Damage suppression": 0
         },
-        "metaLine": "SO / R/R",
+        "metaLine": "R-SO / R/R",
         "detailBadges": [
           "RHP",
-          "SO",
+          "R-SO",
           "R/R",
           "Pitcher"
         ],
@@ -61228,16 +63192,16 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
         "sourceSummary": "Florida Athletics roster",
         "schoolSlug": "florida",
         "compositeRole": "Pitcher",
-        "profileUrl": "https://floridagators.com/sports/baseball/roster/blaine-rowland/18080",
+        "profileUrl": "https://floridagators.com/sports/baseball/roster/blaine-rowland/18964",
         "espnAthleteId": ""
       },
       {
-        "id": "florida-18096",
+        "id": "florida-18961",
         "name": "AJ Malzone",
         "school": "Florida",
         "role": "Hitter",
         "position": "C",
-        "classYear": "JR",
+        "classYear": "SR",
         "handedness": "L/R",
         "score": 0,
         "fit": {
@@ -61246,22 +63210,22 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
         },
         "summary": "AJ Malzone gives Toledo a live offensive snapshot from the public cumulative stats feed.",
         "summaryMetrics": [
-          "AVG .000",
-          "OBP .000",
-          "SLG .000"
+          "AVG --",
+          "OBP --",
+          "SLG --"
         ],
         "statCards": [
           {
             "label": "AVG",
-            "value": ".000"
+            "value": "--"
           },
           {
             "label": "OBP",
-            "value": ".000"
+            "value": "--"
           },
           {
             "label": "SLG",
-            "value": ".000"
+            "value": "--"
           },
           {
             "label": "HR",
@@ -61283,244 +63247,36 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
           "Discipline": 0,
           "Speed": 0
         },
-        "metaLine": "JR / L/R",
+        "metaLine": "SR / L/R",
         "detailBadges": [
           "C",
-          "JR",
-          "L/R",
-          "Hitter"
-        ],
-        "leaderboards": [
-          "Florida Athletics roster",
-          "Florida cumulative stats"
-        ],
-        "sourceSummary": "Florida Athletics roster + Florida cumulative stats",
-        "schoolSlug": "florida",
-        "compositeRole": "Hitter",
-        "profileUrl": "https://floridagators.com/sports/baseball/roster/aj-malzone/18096",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "florida-18097",
-        "name": "Cole Stanford",
-        "school": "Florida",
-        "role": "Hitter",
-        "position": "C",
-        "classYear": "GR",
-        "handedness": "R/R",
-        "score": 31,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Cole Stanford gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG .204",
-          "OBP .357",
-          "SLG .419"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": ".204"
-          },
-          {
-            "label": "OBP",
-            "value": ".357"
-          },
-          {
-            "label": "SLG",
-            "value": ".419"
-          },
-          {
-            "label": "HR",
-            "value": "6"
-          },
-          {
-            "label": "RBI",
-            "value": "14"
-          },
-          {
-            "label": "SB",
-            "value": "1"
-          }
-        ],
-        "components": {
-          "On-base": 42.77777777777775,
-          "Power": 26.052631578947366,
-          "Contact": 0,
-          "Discipline": 73.01587301587298,
-          "Speed": 3.3333333333333335
-        },
-        "metaLine": "GR / R/R",
-        "detailBadges": [
-          "C",
-          "GR",
-          "R/R",
-          "Hitter"
-        ],
-        "leaderboards": [
-          "Florida Athletics roster",
-          "Florida cumulative stats"
-        ],
-        "sourceSummary": "Florida Athletics roster + Florida cumulative stats",
-        "schoolSlug": "florida",
-        "compositeRole": "Hitter",
-        "profileUrl": "https://floridagators.com/sports/baseball/roster/cole-stanford/18097",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "florida-18084",
-        "name": "Ashton Wilson",
-        "school": "Florida",
-        "role": "Hitter",
-        "position": "OF/INF",
-        "classYear": "SR",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Ashton Wilson gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG .154",
-          "OBP .267",
-          "SLG .154"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": ".154"
-          },
-          {
-            "label": "OBP",
-            "value": ".267"
-          },
-          {
-            "label": "SLG",
-            "value": ".154"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "2"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "SR / R/R",
-        "detailBadges": [
-          "OF/INF",
           "SR",
-          "R/R",
-          "Hitter"
-        ],
-        "leaderboards": [
-          "Florida Athletics roster",
-          "Florida cumulative stats"
-        ],
-        "sourceSummary": "Florida Athletics roster + Florida cumulative stats",
-        "schoolSlug": "florida",
-        "compositeRole": "Hitter",
-        "profileUrl": "https://floridagators.com/sports/baseball/roster/ashton-wilson/18084",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "florida-18098",
-        "name": "Ricky Reeth",
-        "school": "Florida",
-        "role": "Pitcher",
-        "position": "RHP",
-        "classYear": "R-SR",
-        "handedness": "L/R",
-        "score": 16,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Ricky Reeth looks like a RHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA 4.03",
-          "WHIP 1.61",
-          "K/9 8.9"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "4.03"
-          },
-          {
-            "label": "WHIP",
-            "value": "1.61"
-          },
-          {
-            "label": "K/9",
-            "value": "8.9"
-          },
-          {
-            "label": "BB/9",
-            "value": "2.8"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.40"
-          },
-          {
-            "label": "IP",
-            "value": "22.3"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 44.23337856173678,
-          "Command": 42.857142857142854,
-          "Damage suppression": 0
-        },
-        "metaLine": "R-SR / L/R",
-        "detailBadges": [
-          "RHP",
-          "R-SR",
           "L/R",
-          "Pitcher"
+          "Rostered"
         ],
         "leaderboards": [
-          "Florida Athletics roster",
-          "Florida cumulative stats"
+          "Florida Athletics roster"
         ],
-        "sourceSummary": "Florida Athletics roster + Florida cumulative stats",
+        "sourceSummary": "Florida Athletics roster",
         "schoolSlug": "florida",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://floridagators.com/sports/baseball/roster/ricky-reeth/18098",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://floridagators.com/sports/baseball/roster/aj-malzone/18961",
         "espnAthleteId": ""
       },
       {
-        "id": "florida-18099",
-        "name": "Rivers Kurland",
+        "id": "florida-18993",
+        "name": "Colin White",
         "school": "Florida",
         "role": "Pitcher",
         "position": "LHP",
         "classYear": "FR",
-        "handedness": "R/L",
+        "handedness": "L/L",
         "score": 0,
         "fit": {
           "label": "Depth",
           "className": "fit-depth"
         },
-        "summary": "Rivers Kurland looks like a LHP option who throws enough strikes.",
+        "summary": "Colin White looks like a LHP option who throws enough strikes.",
         "summaryMetrics": [
           "ERA --",
           "WHIP --",
@@ -61559,11 +63315,11 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
           "Command": 0,
           "Damage suppression": 0
         },
-        "metaLine": "FR / R/L",
+        "metaLine": "FR / L/L",
         "detailBadges": [
           "LHP",
           "FR",
-          "R/L",
+          "L/L",
           "Pitcher"
         ],
         "leaderboards": [
@@ -61572,36 +63328,104 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
         "sourceSummary": "Florida Athletics roster",
         "schoolSlug": "florida",
         "compositeRole": "Pitcher",
-        "profileUrl": "https://floridagators.com/sports/baseball/roster/rivers-kurland/18099",
+        "profileUrl": "https://floridagators.com/sports/baseball/roster/colin-white/18993",
         "espnAthleteId": ""
       },
       {
-        "id": "florida-18066",
-        "name": "McCall Biemiller",
+        "id": "florida-18982",
+        "name": "Luke Labbe",
         "school": "Florida",
-        "role": "Pitcher",
-        "position": "LHP",
-        "classYear": "SO",
-        "handedness": "B/L",
+        "role": "Hitter",
+        "position": "C",
+        "classYear": "FR",
+        "handedness": "R/R",
         "score": 0,
         "fit": {
           "label": "Depth",
           "className": "fit-depth"
         },
-        "summary": "McCall Biemiller looks like a LHP option who limits runs and throws enough strikes and keeps traffic under control.",
+        "summary": "Luke Labbe gives Toledo a live offensive snapshot from the public cumulative stats feed.",
         "summaryMetrics": [
-          "ERA 0.00",
-          "WHIP 0.00",
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "FR / R/R",
+        "detailBadges": [
+          "C",
+          "FR",
+          "R/R",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Florida Athletics roster"
+        ],
+        "sourceSummary": "Florida Athletics roster",
+        "schoolSlug": "florida",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://floridagators.com/sports/baseball/roster/luke-labbe/18982",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "florida-18957",
+        "name": "Jackson Hoyt",
+        "school": "Florida",
+        "role": "Pitcher",
+        "position": "LHP",
+        "classYear": "SO",
+        "handedness": "L/L",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Jackson Hoyt looks like a LHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
           "K/9 0.0"
         ],
         "statCards": [
           {
             "label": "ERA",
-            "value": "0.00"
+            "value": "--"
           },
           {
             "label": "WHIP",
-            "value": "0.00"
+            "value": "--"
           },
           {
             "label": "K/9",
@@ -61627,164 +63451,25 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
           "Command": 0,
           "Damage suppression": 0
         },
-        "metaLine": "SO / B/L",
+        "metaLine": "SO / L/L",
         "detailBadges": [
           "LHP",
           "SO",
-          "B/L",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Florida Athletics roster",
-          "Florida cumulative stats"
-        ],
-        "sourceSummary": "Florida Athletics roster + Florida cumulative stats",
-        "schoolSlug": "florida",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://floridagators.com/sports/baseball/roster/mccall-biemiller/18066",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "florida-18100",
-        "name": "Eli Blair",
-        "school": "Florida",
-        "role": "Pitcher",
-        "position": "LHP",
-        "classYear": "FR",
-        "handedness": "L/L",
-        "score": 15,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Eli Blair looks like a LHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA 4.82",
-          "WHIP 1.39",
-          "K/9 8.7"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "4.82"
-          },
-          {
-            "label": "WHIP",
-            "value": "1.39"
-          },
-          {
-            "label": "K/9",
-            "value": "8.7"
-          },
-          {
-            "label": "BB/9",
-            "value": "2.9"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "9.3"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 42.532467532467535,
-          "Command": 40,
-          "Damage suppression": 0
-        },
-        "metaLine": "FR / L/L",
-        "detailBadges": [
-          "LHP",
-          "FR",
           "L/L",
           "Pitcher"
         ],
         "leaderboards": [
-          "Florida Athletics roster",
-          "Florida cumulative stats"
+          "Florida Athletics roster"
         ],
-        "sourceSummary": "Florida Athletics roster + Florida cumulative stats",
+        "sourceSummary": "Florida Athletics roster",
         "schoolSlug": "florida",
         "compositeRole": "Pitcher",
-        "profileUrl": "https://floridagators.com/sports/baseball/roster/eli-blair/18100",
+        "profileUrl": "https://floridagators.com/sports/baseball/roster/jackson-hoyt/18957",
         "espnAthleteId": ""
       },
       {
-        "id": "florida-18101",
-        "name": "Jackson Hoyt",
-        "school": "Florida",
-        "role": "Pitcher",
-        "position": "LHP",
-        "classYear": "FR",
-        "handedness": "L/L",
-        "score": 12,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Jackson Hoyt looks like a LHP option who misses bats.",
-        "summaryMetrics": [
-          "ERA 13.50",
-          "WHIP 1.77",
-          "K/9 9.8"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "13.50"
-          },
-          {
-            "label": "WHIP",
-            "value": "1.77"
-          },
-          {
-            "label": "K/9",
-            "value": "9.8"
-          },
-          {
-            "label": "BB/9",
-            "value": "7.4"
-          },
-          {
-            "label": "HR/9",
-            "value": "2.45"
-          },
-          {
-            "label": "IP",
-            "value": "7.3"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 52.892561983471076,
-          "Command": 6.666666666666665,
-          "Damage suppression": 0
-        },
-        "metaLine": "FR / L/L",
-        "detailBadges": [
-          "LHP",
-          "FR",
-          "L/L",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Florida Athletics roster",
-          "Florida cumulative stats"
-        ],
-        "sourceSummary": "Florida Athletics roster + Florida cumulative stats",
-        "schoolSlug": "florida",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://floridagators.com/sports/baseball/roster/jackson-hoyt/18101",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "florida-18069",
-        "name": "Matthew Jenkins",
+        "id": "florida-18988",
+        "name": "Maddox McDougall",
         "school": "Florida",
         "role": "Pitcher",
         "position": "RHP",
@@ -61795,7 +63480,7 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
           "label": "Depth",
           "className": "fit-depth"
         },
-        "summary": "Matthew Jenkins looks like a RHP option who throws enough strikes.",
+        "summary": "Maddox McDougall looks like a RHP option who throws enough strikes.",
         "summaryMetrics": [
           "ERA --",
           "WHIP --",
@@ -61847,117 +63532,48 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
         "sourceSummary": "Florida Athletics roster",
         "schoolSlug": "florida",
         "compositeRole": "Pitcher",
-        "profileUrl": "https://floridagators.com/sports/baseball/roster/matthew-jenkins/18069",
+        "profileUrl": "https://floridagators.com/sports/baseball/roster/maddox-mcdougall/18988",
         "espnAthleteId": ""
       },
       {
-        "id": "florida-18102",
-        "name": "Cooper Walls",
-        "school": "Florida",
-        "role": "Pitcher",
-        "position": "RHP",
-        "classYear": "SO",
-        "handedness": "R/R",
-        "score": 15,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Cooper Walls looks like a RHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA 7.17",
-          "WHIP 1.73",
-          "K/9 8.8"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "7.17"
-          },
-          {
-            "label": "WHIP",
-            "value": "1.73"
-          },
-          {
-            "label": "K/9",
-            "value": "8.8"
-          },
-          {
-            "label": "BB/9",
-            "value": "2.9"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.72"
-          },
-          {
-            "label": "IP",
-            "value": "37.7"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 44.00643604183428,
-          "Command": 41.66666666666667,
-          "Damage suppression": 0
-        },
-        "metaLine": "SO / R/R",
-        "detailBadges": [
-          "RHP",
-          "SO",
-          "R/R",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Florida Athletics roster",
-          "Florida cumulative stats"
-        ],
-        "sourceSummary": "Florida Athletics roster + Florida cumulative stats",
-        "schoolSlug": "florida",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://floridagators.com/sports/baseball/roster/cooper-walls/18102",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "florida-18103",
+        "id": "florida-18958",
         "name": "Jacob Kendall",
         "school": "Florida",
         "role": "Hitter",
         "position": "OF",
-        "classYear": "FR",
+        "classYear": "SO",
         "handedness": "L/R",
-        "score": 4,
+        "score": 0,
         "fit": {
           "label": "Depth",
           "className": "fit-depth"
         },
         "summary": "Jacob Kendall gives Toledo a live offensive snapshot from the public cumulative stats feed.",
         "summaryMetrics": [
-          "AVG .190",
-          "OBP .270",
-          "SLG .329"
+          "AVG --",
+          "OBP --",
+          "SLG --"
         ],
         "statCards": [
           {
             "label": "AVG",
-            "value": ".190"
+            "value": "--"
           },
           {
             "label": "OBP",
-            "value": ".270"
+            "value": "--"
           },
           {
             "label": "SLG",
-            "value": ".329"
+            "value": "--"
           },
           {
             "label": "HR",
-            "value": "2"
+            "value": "0"
           },
           {
             "label": "RBI",
-            "value": "12"
+            "value": "0"
           },
           {
             "label": "SB",
@@ -61966,104 +63582,34 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
         ],
         "components": {
           "On-base": 0,
-          "Power": 2.3684210526315814,
+          "Power": 0,
           "Contact": 0,
-          "Discipline": 27.160493827160487,
+          "Discipline": 0,
           "Speed": 0
         },
-        "metaLine": "FR / L/R",
+        "metaLine": "SO / L/R",
         "detailBadges": [
           "OF",
-          "FR",
+          "SO",
           "L/R",
-          "Hitter"
+          "Rostered"
         ],
         "leaderboards": [
-          "Florida Athletics roster",
-          "Florida cumulative stats"
+          "Florida Athletics roster"
         ],
-        "sourceSummary": "Florida Athletics roster + Florida cumulative stats",
+        "sourceSummary": "Florida Athletics roster",
         "schoolSlug": "florida",
-        "compositeRole": "Hitter",
-        "profileUrl": "https://floridagators.com/sports/baseball/roster/jacob-kendall/18103",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://floridagators.com/sports/baseball/roster/jacob-kendall/18958",
         "espnAthleteId": ""
       },
       {
-        "id": "florida-18104",
-        "name": "Ernesto Lugo-Canchola",
-        "school": "Florida",
-        "role": "Pitcher",
-        "position": "LHP",
-        "classYear": "GR",
-        "handedness": "L/L",
-        "score": 25,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Ernesto Lugo-Canchola looks like a LHP option who misses bats.",
-        "summaryMetrics": [
-          "ERA 5.77",
-          "WHIP 1.28",
-          "K/9 12.6"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "5.77"
-          },
-          {
-            "label": "WHIP",
-            "value": "1.28"
-          },
-          {
-            "label": "K/9",
-            "value": "12.6"
-          },
-          {
-            "label": "BB/9",
-            "value": "3.1"
-          },
-          {
-            "label": "HR/9",
-            "value": "1.83"
-          },
-          {
-            "label": "IP",
-            "value": "34.3"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 78.02294792586054,
-          "Command": 60,
-          "Damage suppression": 0
-        },
-        "metaLine": "GR / L/L",
-        "detailBadges": [
-          "LHP",
-          "GR",
-          "L/L",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Florida Athletics roster",
-          "Florida cumulative stats"
-        ],
-        "sourceSummary": "Florida Athletics roster + Florida cumulative stats",
-        "schoolSlug": "florida",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://floridagators.com/sports/baseball/roster/ernesto-lugocanchola/18104",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "florida-18105",
+        "id": "florida-18967",
         "name": "Minjae Seo",
         "school": "Florida",
         "role": "Pitcher",
         "position": "RHP",
-        "classYear": "FR",
+        "classYear": "R-FR",
         "handedness": "R/R",
         "score": 0,
         "fit": {
@@ -62109,10 +63655,10 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
           "Command": 0,
           "Damage suppression": 0
         },
-        "metaLine": "FR / R/R",
+        "metaLine": "R-FR / R/R",
         "detailBadges": [
           "RHP",
-          "FR",
+          "R-FR",
           "R/R",
           "Pitcher"
         ],
@@ -62122,109 +63668,108 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
         "sourceSummary": "Florida Athletics roster",
         "schoolSlug": "florida",
         "compositeRole": "Pitcher",
-        "profileUrl": "https://floridagators.com/sports/baseball/roster/minjae-seo/18105",
+        "profileUrl": "https://floridagators.com/sports/baseball/roster/minjae-seo/18967",
         "espnAthleteId": ""
       },
       {
-        "id": "florida-18071",
+        "id": "florida-18959",
         "name": "Aidan King",
         "school": "Florida",
         "role": "Pitcher",
         "position": "RHP",
-        "classYear": "SO",
+        "classYear": "JR",
         "handedness": "L/R",
-        "score": 22,
+        "score": 0,
         "fit": {
           "label": "Depth",
           "className": "fit-depth"
         },
-        "summary": "Aidan King looks like a RHP option who limits runs and misses bats and throws enough strikes and keeps traffic under control.",
+        "summary": "Aidan King looks like a RHP option who throws enough strikes.",
         "summaryMetrics": [
-          "ERA 3.21",
-          "WHIP 1.03",
-          "K/9 9.5"
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
         ],
         "statCards": [
           {
             "label": "ERA",
-            "value": "3.21"
+            "value": "--"
           },
           {
             "label": "WHIP",
-            "value": "1.03"
+            "value": "--"
           },
           {
             "label": "K/9",
-            "value": "9.5"
+            "value": "0.0"
           },
           {
             "label": "BB/9",
-            "value": "2.0"
+            "value": "0.0"
           },
           {
             "label": "HR/9",
-            "value": "0.41"
+            "value": "0.00"
           },
           {
             "label": "IP",
-            "value": "87.0"
+            "value": "0.0"
           }
         ],
         "components": {
           "Run prevention": 0,
           "Traffic control": 0,
-          "Miss bats": 50.15673981191223,
-          "Command": 76.84210526315789,
+          "Miss bats": 0,
+          "Command": 0,
           "Damage suppression": 0
         },
-        "metaLine": "SO / L/R",
+        "metaLine": "JR / L/R",
         "detailBadges": [
           "RHP",
-          "SO",
+          "JR",
           "L/R",
           "Pitcher"
         ],
         "leaderboards": [
-          "Florida Athletics roster",
-          "Florida cumulative stats"
+          "Florida Athletics roster"
         ],
-        "sourceSummary": "Florida Athletics roster + Florida cumulative stats",
+        "sourceSummary": "Florida Athletics roster",
         "schoolSlug": "florida",
         "compositeRole": "Pitcher",
-        "profileUrl": "https://floridagators.com/sports/baseball/roster/aidan-king/18071",
+        "profileUrl": "https://floridagators.com/sports/baseball/roster/aidan-king/18959",
         "espnAthleteId": ""
       },
       {
-        "id": "florida-18106",
+        "id": "florida-18966",
         "name": "Colton Schwarz",
         "school": "Florida",
         "role": "Hitter",
         "position": "INF",
-        "classYear": "FR",
+        "classYear": "SO",
         "handedness": "R/R",
-        "score": 9,
+        "score": 0,
         "fit": {
           "label": "Depth",
           "className": "fit-depth"
         },
         "summary": "Colton Schwarz gives Toledo a live offensive snapshot from the public cumulative stats feed.",
         "summaryMetrics": [
-          "AVG .226",
-          "OBP .296",
-          "SLG .290"
+          "AVG --",
+          "OBP --",
+          "SLG --"
         ],
         "statCards": [
           {
             "label": "AVG",
-            "value": ".226"
+            "value": "--"
           },
           {
             "label": "OBP",
-            "value": ".296"
+            "value": "--"
           },
           {
             "label": "SLG",
-            "value": ".290"
+            "value": "--"
           },
           {
             "label": "HR",
@@ -62232,7 +63777,7 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
           },
           {
             "label": "RBI",
-            "value": "10"
+            "value": "0"
           },
           {
             "label": "SB",
@@ -62240,27 +63785,298 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
           }
         ],
         "components": {
-          "On-base": 8.888888888888866,
+          "On-base": 0,
           "Power": 0,
-          "Contact": 3.7500000000000036,
-          "Discipline": 42.59259259259259,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "SO / R/R",
+        "detailBadges": [
+          "INF",
+          "SO",
+          "R/R",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Florida Athletics roster"
+        ],
+        "sourceSummary": "Florida Athletics roster",
+        "schoolSlug": "florida",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://floridagators.com/sports/baseball/roster/colton-schwarz/18966",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "florida-18977",
+        "name": "Zach Edwards",
+        "school": "Florida",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "JR",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Zach Edwards looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "JR / R/R",
+        "detailBadges": [
+          "RHP",
+          "JR",
+          "R/R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Florida Athletics roster"
+        ],
+        "sourceSummary": "Florida Athletics roster",
+        "schoolSlug": "florida",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://floridagators.com/sports/baseball/roster/zach-edwards/18977",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "florida-18992",
+        "name": "Ethan Wheeler",
+        "school": "Florida",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "FR",
+        "handedness": "L/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Ethan Wheeler looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "FR / L/R",
+        "detailBadges": [
+          "RHP",
+          "FR",
+          "L/R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Florida Athletics roster"
+        ],
+        "sourceSummary": "Florida Athletics roster",
+        "schoolSlug": "florida",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://floridagators.com/sports/baseball/roster/ethan-wheeler/18992",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "florida-18983",
+        "name": "Lorenzo Laurel",
+        "school": "Florida",
+        "role": "Hitter",
+        "position": "OF",
+        "classYear": "FR",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Lorenzo Laurel gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
           "Speed": 0
         },
         "metaLine": "FR / R/R",
         "detailBadges": [
-          "INF",
+          "OF",
           "FR",
           "R/R",
-          "Hitter"
+          "Rostered"
         ],
         "leaderboards": [
-          "Florida Athletics roster",
-          "Florida cumulative stats"
+          "Florida Athletics roster"
         ],
-        "sourceSummary": "Florida Athletics roster + Florida cumulative stats",
+        "sourceSummary": "Florida Athletics roster",
         "schoolSlug": "florida",
-        "compositeRole": "Hitter",
-        "profileUrl": "https://floridagators.com/sports/baseball/roster/colton-schwarz/18106",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://floridagators.com/sports/baseball/roster/lorenzo-laurel/18983",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "florida-18974",
+        "name": "Carter Cox",
+        "school": "Florida",
+        "role": "Pitcher",
+        "position": "LHP",
+        "classYear": "FR",
+        "handedness": "L/L",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Carter Cox looks like a LHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "FR / L/L",
+        "detailBadges": [
+          "LHP",
+          "FR",
+          "L/L",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Florida Athletics roster"
+        ],
+        "sourceSummary": "Florida Athletics roster",
+        "schoolSlug": "florida",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://floridagators.com/sports/baseball/roster/carter-cox/18974",
         "espnAthleteId": ""
       },
       {
@@ -72733,74 +74549,6 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
         "schoolSlug": "indiana",
         "compositeRole": "Pitcher",
         "profileUrl": "https://iuhoosiers.com/sports/baseball/roster/liam-amoriello/21411",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "indiana-21412",
-        "name": "Luca Sandrella",
-        "school": "Indiana",
-        "role": "Pitcher",
-        "position": "RHP",
-        "classYear": "JR",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Luca Sandrella looks like a RHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "JR / R/R",
-        "detailBadges": [
-          "RHP",
-          "JR",
-          "R/R",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Indiana Athletics roster"
-        ],
-        "sourceSummary": "Indiana Athletics roster",
-        "schoolSlug": "indiana",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://iuhoosiers.com/sports/baseball/roster/luca-sandrella/21412",
         "espnAthleteId": ""
       },
       {
@@ -163072,74 +164820,6 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
         "espnAthleteId": ""
       },
       {
-        "id": "washington-18216",
-        "name": "Tristan Gatchalian",
-        "school": "Washington",
-        "role": "Hitter",
-        "position": "1B",
-        "classYear": "4TH",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Tristan Gatchalian gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "4TH / R/R",
-        "detailBadges": [
-          "1B",
-          "4TH",
-          "R/R",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Washington Athletics roster"
-        ],
-        "sourceSummary": "Washington Athletics roster",
-        "schoolSlug": "washington",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://gohuskies.com/sports/baseball/roster/tristan-gatchalian/18216",
-        "espnAthleteId": ""
-      },
-      {
         "id": "washington-18217",
         "name": "Deegan Quesenberry",
         "school": "Washington",
@@ -167288,74 +168968,6 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
         "espnAthleteId": ""
       },
       {
-        "id": "west-virginia-20171",
-        "name": "Hudson Cavallo",
-        "school": "West Virginia",
-        "role": "Pitcher",
-        "position": "RHP",
-        "classYear": "R-FR",
-        "handedness": "L/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Hudson Cavallo looks like a RHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "R-FR / L/R",
-        "detailBadges": [
-          "RHP",
-          "R-FR",
-          "L/R",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "West Virginia Athletics roster"
-        ],
-        "sourceSummary": "West Virginia Athletics roster",
-        "schoolSlug": "west-virginia",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://wvusports.com/sports/baseball/roster/hudson-cavallo/20171",
-        "espnAthleteId": ""
-      },
-      {
         "id": "west-virginia-20177",
         "name": "Ben Goodacre",
         "school": "West Virginia",
@@ -167489,74 +169101,6 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
         "schoolSlug": "west-virginia",
         "compositeRole": "Rostered",
         "profileUrl": "https://wvusports.com/sports/baseball/roster/creed-erdos/20174",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "west-virginia-20211",
-        "name": "Jordan Burwell",
-        "school": "West Virginia",
-        "role": "Hitter",
-        "position": "1B",
-        "classYear": "FR",
-        "handedness": "L/L",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Jordan Burwell gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "FR / L/L",
-        "detailBadges": [
-          "1B",
-          "FR",
-          "L/L",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "West Virginia Athletics roster"
-        ],
-        "sourceSummary": "West Virginia Athletics roster",
-        "schoolSlug": "west-virginia",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://wvusports.com/sports/baseball/roster/jordan-burwell/20211",
         "espnAthleteId": ""
       },
       {
@@ -167897,74 +169441,6 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
         "schoolSlug": "west-virginia",
         "compositeRole": "Pitcher",
         "profileUrl": "https://wvusports.com/sports/baseball/roster/jt-huether/20182",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "west-virginia-20192",
-        "name": "Colton Sims",
-        "school": "West Virginia",
-        "role": "Hitter",
-        "position": "INF",
-        "classYear": "SO",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Colton Sims gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "SO / R/R",
-        "detailBadges": [
-          "INF",
-          "SO",
-          "R/R",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "West Virginia Athletics roster"
-        ],
-        "sourceSummary": "West Virginia Athletics roster",
-        "schoolSlug": "west-virginia",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://wvusports.com/sports/baseball/roster/colton-sims/20192",
         "espnAthleteId": ""
       },
       {

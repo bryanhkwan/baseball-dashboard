@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T10:25:59.667Z",
+  "generatedAt": "2026-12-03T12:35:46.214Z",
   "season": 2026,
   "school": {
     "slug": "washington",
@@ -24,7 +24,7 @@
     "ncaa": "NCAA school index"
   },
   "coverage": {
-    "rosterPlayers": 35,
+    "rosterPlayers": 34,
     "espnRosterPlayers": 0,
     "playersWithHittingStats": 0,
     "playersWithPitchingStats": 0,
@@ -684,94 +684,6 @@
         "detailBadges": [
           "OF",
           "5TH",
-          "R/R",
-          "Rostered"
-        ],
-        "sourceSummary": "Washington Athletics roster"
-      }
-    },
-    {
-      "id": "washington-18216",
-      "schoolSlug": "washington",
-      "school": "Washington",
-      "schoolLongName": "University of Washington",
-      "name": "Tristan Gatchalian",
-      "normalizedName": "tristan gatchalian",
-      "compositeRole": "Rostered",
-      "role": "Hitter",
-      "position": "1B",
-      "positionLong": "First Baseman",
-      "classYear": "4TH",
-      "handedness": "R/R",
-      "jersey": "9",
-      "hometown": "Manorville, N.Y.",
-      "highSchool": "Eastport-South Manor HS",
-      "previousSchool": "Marywood / SUNY Cortland",
-      "hometownHighSchool": "Manorville, N.Y. / Eastport-South Manor HS",
-      "profileUrl": "https://gohuskies.com/sports/baseball/roster/tristan-gatchalian/18216",
-      "imageUrl": "https://gohuskies.com/images/2026/9/15/_0034_Gatchalian__Tristan_BSB_26_Headshpts_cropped-54.jpg",
-      "espnAthleteId": "",
-      "espnSlug": "",
-      "espnDisplayHeight": "",
-      "espnDisplayWeight": "",
-      "espnBats": "",
-      "espnThrows": "",
-      "rosterBioId": "18216",
-      "sources": [
-        "Washington Athletics roster"
-      ],
-      "hittingStats": null,
-      "pitchingStats": null,
-      "fieldingStats": null,
-      "evaluation": {
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "summary": "Tristan Gatchalian gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "metaLine": "4TH / R/R",
-        "detailBadges": [
-          "1B",
-          "4TH",
           "R/R",
           "Rostered"
         ],
@@ -3246,9 +3158,9 @@
   "playerBoard": {
     "source": "Washington Athletics roster + cumulative stats / ESPN roster",
     "note": "This Washington-first dataset is built from public school-site roster and cumulative stats pages. ESPN was checked too, but Washington's public ESPN roster feed did not line up cleanly with the current school-site roster.",
-    "totalPlayers": 35,
+    "totalPlayers": 34,
     "roleCounts": {
-      "Hitter": 16,
+      "Hitter": 15,
       "Pitcher": 19
     },
     "players": [
@@ -3658,74 +3570,6 @@
         "schoolSlug": "washington",
         "compositeRole": "Rostered",
         "profileUrl": "https://gohuskies.com/sports/baseball/roster/jack-porter/18215",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "washington-18216",
-        "name": "Tristan Gatchalian",
-        "school": "Washington",
-        "role": "Hitter",
-        "position": "1B",
-        "classYear": "4TH",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Tristan Gatchalian gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "4TH / R/R",
-        "detailBadges": [
-          "1B",
-          "4TH",
-          "R/R",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Washington Athletics roster"
-        ],
-        "sourceSummary": "Washington Athletics roster",
-        "schoolSlug": "washington",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://gohuskies.com/sports/baseball/roster/tristan-gatchalian/18216",
         "espnAthleteId": ""
       },
       {
