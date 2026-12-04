@@ -1,6 +1,6 @@
 window.__BASEBALL_DATASETS__ = window.__BASEBALL_DATASETS__ || {};
 window.__BASEBALL_DATASETS__.tcu2026 = {
-  "generatedAt": "2026-12-03T12:34:20.029Z",
+  "generatedAt": "2026-12-04T19:01:41.572Z",
   "season": 2026,
   "school": {
     "slug": "tcu",
@@ -42,11 +42,9 @@ window.__BASEBALL_DATASETS__.tcu2026 = {
         "Sawyer Strosnider",
         "Rob Liddington",
         "Lane Hutchinson",
-        "Carson Cormier",
-        "Ben Abeldt",
+        "Brady Dallimore",
+        "Kyuss Gargett",
         "Jack Arthur",
-        "Anthony Silva",
-        "Sam Myers",
         "Colin Blanchard"
       ],
       "pitching": [
@@ -57,27 +55,24 @@ window.__BASEBALL_DATASETS__.tcu2026 = {
         "Trever Baumler",
         "Ethan Thomas",
         "Nolan Johnson",
-        "Tyler Phenow",
-        "Sam Myers"
+        "Tyler Phenow"
       ],
       "fielding": [
         "Lane Hutchinson",
-        "Sam Myers",
         "Tanner Sagouspe",
         "Trever Baumler",
         "Colin Blanchard",
         "Tommy LaPour",
         "Ethan Thomas",
-        "Carson Cormier",
+        "Brady Dallimore",
         "Nolan Traeger",
         "Rob Liddington",
         "Cole Cramer",
         "Chase Brunson",
         "Sawyer Strosnider",
         "Jack Arthur",
-        "Ben Abeldt",
+        "Kyuss Gargett",
         "Jack Bell",
-        "Anthony Silva",
         "Walter Quinn",
         "Tyler Phenow",
         "Kade Durnin",

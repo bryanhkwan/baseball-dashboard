@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-03T12:35:50.005Z",
+  "generatedAt": "2026-12-04T19:02:37.406Z",
   "season": 2026,
   "source": "Generated Sidearm baseball school-site pool",
   "note": "This generated free player pool combines verified public roster and cumulative stats pages from multiple Sidearm baseball programs. It is broader than Toledo alone, but still not a full every-school national directory yet.",
-  "schoolCount": 66,
+  "schoolCount": 65,
   "schools": [
     {
       "slug": "houston",
@@ -17,19 +17,6 @@
       "playersWithAnyStats": 0,
       "statsUrl": "https://uhcougars.com/sports/baseball/stats/2026",
       "rosterUrl": "https://uhcougars.com/sports/baseball/roster"
-    },
-    {
-      "slug": "middle-tenn",
-      "name": "Middle Tennessee",
-      "longName": "Middle Tennessee State University",
-      "record": "26-31, 12-18",
-      "totalPlayers": 37,
-      "hitters": 15,
-      "pitchers": 22,
-      "rosterPlayers": 37,
-      "playersWithAnyStats": 0,
-      "statsUrl": "https://goblueraiders.com/sports/baseball/stats/2026",
-      "rosterUrl": "https://goblueraiders.com/sports/baseball/roster"
     },
     {
       "slug": "sam-houston-st",
@@ -439,10 +426,10 @@
       "name": "Mass-Amherst",
       "longName": "University of Massachusetts",
       "record": "18-29, 13-20",
-      "totalPlayers": 37,
-      "hitters": 18,
-      "pitchers": 19,
-      "rosterPlayers": 37,
+      "totalPlayers": 33,
+      "hitters": 17,
+      "pitchers": 16,
+      "rosterPlayers": 33,
       "playersWithAnyStats": 0,
       "statsUrl": "https://umassathletics.com/sports/baseball/stats/2026",
       "rosterUrl": "https://umassathletics.com/sports/baseball/roster"
@@ -865,18 +852,18 @@
     }
   ],
   "coverage": {
-    "totalPlayers": 2524,
-    "totalHitters": 1155,
-    "totalPitchers": 1369,
-    "schoolsCovered": 66
+    "totalPlayers": 2483,
+    "totalHitters": 1139,
+    "totalPitchers": 1344,
+    "schoolsCovered": 65
   },
   "playerBoard": {
     "source": "Generated Sidearm baseball school-site pool",
     "note": "This free generated pool comes from verified public school-site roster and cumulative stats pages across multiple Sidearm baseball programs.",
-    "totalPlayers": 2524,
+    "totalPlayers": 2483,
     "roleCounts": {
-      "Hitter": 1155,
-      "Pitcher": 1369
+      "Hitter": 1139,
+      "Pitcher": 1344
     },
     "players": [
       {
@@ -3801,2522 +3788,6 @@
         "schoolSlug": "houston",
         "compositeRole": "Pitcher",
         "profileUrl": "https://uhcougars.com/sports/baseball/roster/quincy-winkler/10464",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "middle-tenn-15458",
-        "name": "Matt DeShiro",
-        "school": "Middle Tennessee",
-        "role": "Hitter",
-        "position": "INF",
-        "classYear": "JR",
-        "handedness": "N/A",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Matt DeShiro gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "JR / N/A",
-        "detailBadges": [
-          "INF",
-          "JR",
-          "N/A",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Middle Tennessee Athletics roster"
-        ],
-        "sourceSummary": "Middle Tennessee Athletics roster",
-        "schoolSlug": "middle-tenn",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://goblueraiders.com/sports/baseball/roster/matt-deshiro/15458",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "middle-tenn-15459",
-        "name": "Sam Winsett",
-        "school": "Middle Tennessee",
-        "role": "Hitter",
-        "position": "INF",
-        "classYear": "JR",
-        "handedness": "N/A",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Sam Winsett gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "JR / N/A",
-        "detailBadges": [
-          "INF",
-          "JR",
-          "N/A",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Middle Tennessee Athletics roster"
-        ],
-        "sourceSummary": "Middle Tennessee Athletics roster",
-        "schoolSlug": "middle-tenn",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://goblueraiders.com/sports/baseball/roster/sam-winsett/15459",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "middle-tenn-15460",
-        "name": "Brooks Craigue",
-        "school": "Middle Tennessee",
-        "role": "Hitter",
-        "position": "INF",
-        "classYear": "SR",
-        "handedness": "N/A",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Brooks Craigue gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "SR / N/A",
-        "detailBadges": [
-          "INF",
-          "SR",
-          "N/A",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Middle Tennessee Athletics roster"
-        ],
-        "sourceSummary": "Middle Tennessee Athletics roster",
-        "schoolSlug": "middle-tenn",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://goblueraiders.com/sports/baseball/roster/brooks-craigue/15460",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "middle-tenn-15457",
-        "name": "Matt Wolfe",
-        "school": "Middle Tennessee",
-        "role": "Hitter",
-        "position": "INF",
-        "classYear": "5TH",
-        "handedness": "N/A",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Matt Wolfe gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "5TH / N/A",
-        "detailBadges": [
-          "INF",
-          "5TH",
-          "N/A",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Middle Tennessee Athletics roster"
-        ],
-        "sourceSummary": "Middle Tennessee Athletics roster",
-        "schoolSlug": "middle-tenn",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://goblueraiders.com/sports/baseball/roster/matt-wolfe/15457",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "middle-tenn-15451",
-        "name": "Keaton Ray",
-        "school": "Middle Tennessee",
-        "role": "Hitter",
-        "position": "OF",
-        "classYear": "GR",
-        "handedness": "N/A",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Keaton Ray gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "GR / N/A",
-        "detailBadges": [
-          "OF",
-          "GR",
-          "N/A",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Middle Tennessee Athletics roster"
-        ],
-        "sourceSummary": "Middle Tennessee Athletics roster",
-        "schoolSlug": "middle-tenn",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://goblueraiders.com/sports/baseball/roster/keaton-ray/15451",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "middle-tenn-15461",
-        "name": "Daniel Bastidas",
-        "school": "Middle Tennessee",
-        "role": "Hitter",
-        "position": "C",
-        "classYear": "JR",
-        "handedness": "N/A",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Daniel Bastidas gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "JR / N/A",
-        "detailBadges": [
-          "C",
-          "JR",
-          "N/A",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Middle Tennessee Athletics roster"
-        ],
-        "sourceSummary": "Middle Tennessee Athletics roster",
-        "schoolSlug": "middle-tenn",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://goblueraiders.com/sports/baseball/roster/daniel-bastidas/15461",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "middle-tenn-15440",
-        "name": "Nathan Brewer",
-        "school": "Middle Tennessee",
-        "role": "Hitter",
-        "position": "OF",
-        "classYear": "5TH",
-        "handedness": "N/A",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Nathan Brewer gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "5TH / N/A",
-        "detailBadges": [
-          "OF",
-          "5TH",
-          "N/A",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Middle Tennessee Athletics roster"
-        ],
-        "sourceSummary": "Middle Tennessee Athletics roster",
-        "schoolSlug": "middle-tenn",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://goblueraiders.com/sports/baseball/roster/nathan-brewer/15440",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "middle-tenn-15462",
-        "name": "Jaxon Walker",
-        "school": "Middle Tennessee",
-        "role": "Hitter",
-        "position": "OF",
-        "classYear": "JR",
-        "handedness": "N/A",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Jaxon Walker gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "JR / N/A",
-        "detailBadges": [
-          "OF",
-          "JR",
-          "N/A",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Middle Tennessee Athletics roster"
-        ],
-        "sourceSummary": "Middle Tennessee Athletics roster",
-        "schoolSlug": "middle-tenn",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://goblueraiders.com/sports/baseball/roster/jaxon-walker/15462",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "middle-tenn-15445",
-        "name": "Jack Fortner",
-        "school": "Middle Tennessee",
-        "role": "Pitcher",
-        "position": "RHP",
-        "classYear": "GR",
-        "handedness": "N/A",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Jack Fortner looks like a RHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "GR / N/A",
-        "detailBadges": [
-          "RHP",
-          "GR",
-          "N/A",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Middle Tennessee Athletics roster"
-        ],
-        "sourceSummary": "Middle Tennessee Athletics roster",
-        "schoolSlug": "middle-tenn",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://goblueraiders.com/sports/baseball/roster/jack-fortner/15445",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "middle-tenn-15438",
-        "name": "Alex Bedford",
-        "school": "Middle Tennessee",
-        "role": "Hitter",
-        "position": "OF",
-        "classYear": "SO",
-        "handedness": "N/A",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Alex Bedford gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "SO / N/A",
-        "detailBadges": [
-          "OF",
-          "SO",
-          "N/A",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Middle Tennessee Athletics roster"
-        ],
-        "sourceSummary": "Middle Tennessee Athletics roster",
-        "schoolSlug": "middle-tenn",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://goblueraiders.com/sports/baseball/roster/alex-bedford/15438",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "middle-tenn-15465",
-        "name": "Chris Brown",
-        "school": "Middle Tennessee",
-        "role": "Hitter",
-        "position": "C",
-        "classYear": "FR",
-        "handedness": "N/A",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Chris Brown gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "FR / N/A",
-        "detailBadges": [
-          "C",
-          "FR",
-          "N/A",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Middle Tennessee Athletics roster"
-        ],
-        "sourceSummary": "Middle Tennessee Athletics roster",
-        "schoolSlug": "middle-tenn",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://goblueraiders.com/sports/baseball/roster/chris-brown/15465",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "middle-tenn-15439",
-        "name": "Konner Bowden",
-        "school": "Middle Tennessee",
-        "role": "Hitter",
-        "position": "OF",
-        "classYear": "JR",
-        "handedness": "N/A",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Konner Bowden gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "JR / N/A",
-        "detailBadges": [
-          "OF",
-          "JR",
-          "N/A",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Middle Tennessee Athletics roster"
-        ],
-        "sourceSummary": "Middle Tennessee Athletics roster",
-        "schoolSlug": "middle-tenn",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://goblueraiders.com/sports/baseball/roster/konner-bowden/15439",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "middle-tenn-15437",
-        "name": "Chandler Alderman",
-        "school": "Middle Tennessee",
-        "role": "Pitcher",
-        "position": "LHP",
-        "classYear": "SR",
-        "handedness": "N/A",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Chandler Alderman looks like a LHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "SR / N/A",
-        "detailBadges": [
-          "LHP",
-          "SR",
-          "N/A",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Middle Tennessee Athletics roster"
-        ],
-        "sourceSummary": "Middle Tennessee Athletics roster",
-        "schoolSlug": "middle-tenn",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://goblueraiders.com/sports/baseball/roster/chandler-alderman/15437",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "middle-tenn-15444",
-        "name": "Matthew Driver",
-        "school": "Middle Tennessee",
-        "role": "Pitcher",
-        "position": "RHP",
-        "classYear": "GR",
-        "handedness": "N/A",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Matthew Driver looks like a RHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "GR / N/A",
-        "detailBadges": [
-          "RHP",
-          "GR",
-          "N/A",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Middle Tennessee Athletics roster"
-        ],
-        "sourceSummary": "Middle Tennessee Athletics roster",
-        "schoolSlug": "middle-tenn",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://goblueraiders.com/sports/baseball/roster/matthew-driver/15444",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "middle-tenn-15469",
-        "name": "Jack Jones",
-        "school": "Middle Tennessee",
-        "role": "Pitcher",
-        "position": "INF/RHP",
-        "classYear": "JR",
-        "handedness": "N/A",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Jack Jones looks like a INF/RHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "JR / N/A",
-        "detailBadges": [
-          "INF/RHP",
-          "JR",
-          "N/A",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Middle Tennessee Athletics roster"
-        ],
-        "sourceSummary": "Middle Tennessee Athletics roster",
-        "schoolSlug": "middle-tenn",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://goblueraiders.com/sports/baseball/roster/jack-jones/15469",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "middle-tenn-15452",
-        "name": "Ethan Robinson",
-        "school": "Middle Tennessee",
-        "role": "Pitcher",
-        "position": "RHP",
-        "classYear": "JR",
-        "handedness": "N/A",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Ethan Robinson looks like a RHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "JR / N/A",
-        "detailBadges": [
-          "RHP",
-          "JR",
-          "N/A",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Middle Tennessee Athletics roster"
-        ],
-        "sourceSummary": "Middle Tennessee Athletics roster",
-        "schoolSlug": "middle-tenn",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://goblueraiders.com/sports/baseball/roster/ethan-robinson/15452",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "middle-tenn-15456",
-        "name": "Brett Vondohlen",
-        "school": "Middle Tennessee",
-        "role": "Hitter",
-        "position": "INF",
-        "classYear": "5TH",
-        "handedness": "N/A",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Brett Vondohlen gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "5TH / N/A",
-        "detailBadges": [
-          "INF",
-          "5TH",
-          "N/A",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Middle Tennessee Athletics roster"
-        ],
-        "sourceSummary": "Middle Tennessee Athletics roster",
-        "schoolSlug": "middle-tenn",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://goblueraiders.com/sports/baseball/roster/brett-vondohlen/15456",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "middle-tenn-15463",
-        "name": "Clay Gadbois",
-        "school": "Middle Tennessee",
-        "role": "Pitcher",
-        "position": "RHP",
-        "classYear": "JR",
-        "handedness": "N/A",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Clay Gadbois looks like a RHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "JR / N/A",
-        "detailBadges": [
-          "RHP",
-          "JR",
-          "N/A",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Middle Tennessee Athletics roster"
-        ],
-        "sourceSummary": "Middle Tennessee Athletics roster",
-        "schoolSlug": "middle-tenn",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://goblueraiders.com/sports/baseball/roster/clay-gadbois/15463",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "middle-tenn-15447",
-        "name": "Jaxon Junnila",
-        "school": "Middle Tennessee",
-        "role": "Hitter",
-        "position": "C",
-        "classYear": "5TH",
-        "handedness": "N/A",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Jaxon Junnila gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "5TH / N/A",
-        "detailBadges": [
-          "C",
-          "5TH",
-          "N/A",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Middle Tennessee Athletics roster"
-        ],
-        "sourceSummary": "Middle Tennessee Athletics roster",
-        "schoolSlug": "middle-tenn",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://goblueraiders.com/sports/baseball/roster/jaxon-junnila/15447",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "middle-tenn-15464",
-        "name": "Kyle Manship",
-        "school": "Middle Tennessee",
-        "role": "Pitcher",
-        "position": "RHP",
-        "classYear": "SR",
-        "handedness": "N/A",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Kyle Manship looks like a RHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "SR / N/A",
-        "detailBadges": [
-          "RHP",
-          "SR",
-          "N/A",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Middle Tennessee Athletics roster"
-        ],
-        "sourceSummary": "Middle Tennessee Athletics roster",
-        "schoolSlug": "middle-tenn",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://goblueraiders.com/sports/baseball/roster/kyle-manship/15464",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "middle-tenn-15466",
-        "name": "Braden Suggs",
-        "school": "Middle Tennessee",
-        "role": "Pitcher",
-        "position": "RHP",
-        "classYear": "JR",
-        "handedness": "N/A",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Braden Suggs looks like a RHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "JR / N/A",
-        "detailBadges": [
-          "RHP",
-          "JR",
-          "N/A",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Middle Tennessee Athletics roster"
-        ],
-        "sourceSummary": "Middle Tennessee Athletics roster",
-        "schoolSlug": "middle-tenn",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://goblueraiders.com/sports/baseball/roster/braden-suggs/15466",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "middle-tenn-15467",
-        "name": "Tommy Baker",
-        "school": "Middle Tennessee",
-        "role": "Hitter",
-        "position": "INF",
-        "classYear": "FR",
-        "handedness": "N/A",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Tommy Baker gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "FR / N/A",
-        "detailBadges": [
-          "INF",
-          "FR",
-          "N/A",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Middle Tennessee Athletics roster"
-        ],
-        "sourceSummary": "Middle Tennessee Athletics roster",
-        "schoolSlug": "middle-tenn",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://goblueraiders.com/sports/baseball/roster/tommy-baker/15467",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "middle-tenn-15443",
-        "name": "Mason Dobbs",
-        "school": "Middle Tennessee",
-        "role": "Pitcher",
-        "position": "RHP",
-        "classYear": "SR",
-        "handedness": "N/A",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Mason Dobbs looks like a RHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "SR / N/A",
-        "detailBadges": [
-          "RHP",
-          "SR",
-          "N/A",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Middle Tennessee Athletics roster"
-        ],
-        "sourceSummary": "Middle Tennessee Athletics roster",
-        "schoolSlug": "middle-tenn",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://goblueraiders.com/sports/baseball/roster/mason-dobbs/15443",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "middle-tenn-15468",
-        "name": "Josh Cone",
-        "school": "Middle Tennessee",
-        "role": "Pitcher",
-        "position": "LHP",
-        "classYear": "SR",
-        "handedness": "N/A",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Josh Cone looks like a LHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "SR / N/A",
-        "detailBadges": [
-          "LHP",
-          "SR",
-          "N/A",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Middle Tennessee Athletics roster"
-        ],
-        "sourceSummary": "Middle Tennessee Athletics roster",
-        "schoolSlug": "middle-tenn",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://goblueraiders.com/sports/baseball/roster/josh-cone/15468",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "middle-tenn-15470",
-        "name": "Ryan Apaliski",
-        "school": "Middle Tennessee",
-        "role": "Pitcher",
-        "position": "LHP",
-        "classYear": "SR",
-        "handedness": "N/A",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Ryan Apaliski looks like a LHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "SR / N/A",
-        "detailBadges": [
-          "LHP",
-          "SR",
-          "N/A",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Middle Tennessee Athletics roster"
-        ],
-        "sourceSummary": "Middle Tennessee Athletics roster",
-        "schoolSlug": "middle-tenn",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://goblueraiders.com/sports/baseball/roster/ryan-apaliski/15470",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "middle-tenn-15448",
-        "name": "Colin Kerrigan",
-        "school": "Middle Tennessee",
-        "role": "Pitcher",
-        "position": "LHP",
-        "classYear": "SR",
-        "handedness": "N/A",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Colin Kerrigan looks like a LHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "SR / N/A",
-        "detailBadges": [
-          "LHP",
-          "SR",
-          "N/A",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Middle Tennessee Athletics roster"
-        ],
-        "sourceSummary": "Middle Tennessee Athletics roster",
-        "schoolSlug": "middle-tenn",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://goblueraiders.com/sports/baseball/roster/colin-kerrigan/15448",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "middle-tenn-15453",
-        "name": "Walker Shaw",
-        "school": "Middle Tennessee",
-        "role": "Pitcher",
-        "position": "LHP",
-        "classYear": "SR",
-        "handedness": "N/A",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Walker Shaw looks like a LHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "SR / N/A",
-        "detailBadges": [
-          "LHP",
-          "SR",
-          "N/A",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Middle Tennessee Athletics roster"
-        ],
-        "sourceSummary": "Middle Tennessee Athletics roster",
-        "schoolSlug": "middle-tenn",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://goblueraiders.com/sports/baseball/roster/walker-shaw/15453",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "middle-tenn-15471",
-        "name": "Jacob Pino",
-        "school": "Middle Tennessee",
-        "role": "Pitcher",
-        "position": "RHP",
-        "classYear": "5TH",
-        "handedness": "N/A",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Jacob Pino looks like a RHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "5TH / N/A",
-        "detailBadges": [
-          "RHP",
-          "5TH",
-          "N/A",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Middle Tennessee Athletics roster"
-        ],
-        "sourceSummary": "Middle Tennessee Athletics roster",
-        "schoolSlug": "middle-tenn",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://goblueraiders.com/sports/baseball/roster/jacob-pino/15471",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "middle-tenn-15442",
-        "name": "Cole Cates",
-        "school": "Middle Tennessee",
-        "role": "Pitcher",
-        "position": "RHP",
-        "classYear": "SR",
-        "handedness": "N/A",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Cole Cates looks like a RHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "SR / N/A",
-        "detailBadges": [
-          "RHP",
-          "SR",
-          "N/A",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Middle Tennessee Athletics roster"
-        ],
-        "sourceSummary": "Middle Tennessee Athletics roster",
-        "schoolSlug": "middle-tenn",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://goblueraiders.com/sports/baseball/roster/cole-cates/15442",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "middle-tenn-15472",
-        "name": "Owen Fogle",
-        "school": "Middle Tennessee",
-        "role": "Hitter",
-        "position": "OF",
-        "classYear": "FR",
-        "handedness": "N/A",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Owen Fogle gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "FR / N/A",
-        "detailBadges": [
-          "OF",
-          "FR",
-          "N/A",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Middle Tennessee Athletics roster"
-        ],
-        "sourceSummary": "Middle Tennessee Athletics roster",
-        "schoolSlug": "middle-tenn",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://goblueraiders.com/sports/baseball/roster/owen-fogle/15472",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "middle-tenn-15455",
-        "name": "Cole Torbett",
-        "school": "Middle Tennessee",
-        "role": "Pitcher",
-        "position": "LHP",
-        "classYear": "5TH",
-        "handedness": "N/A",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Cole Torbett looks like a LHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "5TH / N/A",
-        "detailBadges": [
-          "LHP",
-          "5TH",
-          "N/A",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Middle Tennessee Athletics roster"
-        ],
-        "sourceSummary": "Middle Tennessee Athletics roster",
-        "schoolSlug": "middle-tenn",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://goblueraiders.com/sports/baseball/roster/cole-torbett/15455",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "middle-tenn-15473",
-        "name": "Nick Cappello",
-        "school": "Middle Tennessee",
-        "role": "Pitcher",
-        "position": "RHP",
-        "classYear": "SR",
-        "handedness": "N/A",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Nick Cappello looks like a RHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "SR / N/A",
-        "detailBadges": [
-          "RHP",
-          "SR",
-          "N/A",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Middle Tennessee Athletics roster"
-        ],
-        "sourceSummary": "Middle Tennessee Athletics roster",
-        "schoolSlug": "middle-tenn",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://goblueraiders.com/sports/baseball/roster/nick-cappello/15473",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "middle-tenn-15454",
-        "name": "Jonny Stevens",
-        "school": "Middle Tennessee",
-        "role": "Pitcher",
-        "position": "RHP",
-        "classYear": "GR",
-        "handedness": "N/A",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Jonny Stevens looks like a RHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "GR / N/A",
-        "detailBadges": [
-          "RHP",
-          "GR",
-          "N/A",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Middle Tennessee Athletics roster"
-        ],
-        "sourceSummary": "Middle Tennessee Athletics roster",
-        "schoolSlug": "middle-tenn",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://goblueraiders.com/sports/baseball/roster/jonny-stevens/15454",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "middle-tenn-15474",
-        "name": "Jake McGlynn",
-        "school": "Middle Tennessee",
-        "role": "Pitcher",
-        "position": "LHP",
-        "classYear": "SO",
-        "handedness": "N/A",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Jake McGlynn looks like a LHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "SO / N/A",
-        "detailBadges": [
-          "LHP",
-          "SO",
-          "N/A",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Middle Tennessee Athletics roster"
-        ],
-        "sourceSummary": "Middle Tennessee Athletics roster",
-        "schoolSlug": "middle-tenn",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://goblueraiders.com/sports/baseball/roster/jake-mcglynn/15474",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "middle-tenn-15475",
-        "name": "Matthew Meade",
-        "school": "Middle Tennessee",
-        "role": "Pitcher",
-        "position": "RHP",
-        "classYear": "JR",
-        "handedness": "N/A",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Matthew Meade looks like a RHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "JR / N/A",
-        "detailBadges": [
-          "RHP",
-          "JR",
-          "N/A",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Middle Tennessee Athletics roster"
-        ],
-        "sourceSummary": "Middle Tennessee Athletics roster",
-        "schoolSlug": "middle-tenn",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://goblueraiders.com/sports/baseball/roster/matthew-meade/15475",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "middle-tenn-15446",
-        "name": "Ryder Harville",
-        "school": "Middle Tennessee",
-        "role": "Pitcher",
-        "position": "RHP",
-        "classYear": "SO",
-        "handedness": "N/A",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Ryder Harville looks like a RHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "SO / N/A",
-        "detailBadges": [
-          "RHP",
-          "SO",
-          "N/A",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Middle Tennessee Athletics roster"
-        ],
-        "sourceSummary": "Middle Tennessee Athletics roster",
-        "schoolSlug": "middle-tenn",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://goblueraiders.com/sports/baseball/roster/ryder-harville/15446",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "middle-tenn-15450",
-        "name": "John Michael Pickens",
-        "school": "Middle Tennessee",
-        "role": "Pitcher",
-        "position": "LHP",
-        "classYear": "SR",
-        "handedness": "N/A",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "John Michael Pickens looks like a LHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "SR / N/A",
-        "detailBadges": [
-          "LHP",
-          "SR",
-          "N/A",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Middle Tennessee Athletics roster"
-        ],
-        "sourceSummary": "Middle Tennessee Athletics roster",
-        "schoolSlug": "middle-tenn",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://goblueraiders.com/sports/baseball/roster/john-michael-pickens/15450",
         "espnAthleteId": ""
       },
       {
@@ -23414,13 +20885,13 @@
         "espnAthleteId": ""
       },
       {
-        "id": "baylor-15469",
+        "id": "baylor-16128",
         "name": "Ethan Calder",
         "school": "Baylor",
         "role": "Pitcher",
         "position": "LHP",
         "classYear": "SR",
-        "handedness": "4th Year",
+        "handedness": "L/L",
         "score": 14,
         "fit": {
           "label": "Depth",
@@ -23465,11 +20936,11 @@
           "Command": 50,
           "Damage suppression": 0
         },
-        "metaLine": "SR / 4th Year",
+        "metaLine": "SR / L/L",
         "detailBadges": [
           "LHP",
           "SR",
-          "4th Year",
+          "L/L",
           "Pitcher"
         ],
         "leaderboards": [
@@ -23479,7 +20950,7 @@
         "sourceSummary": "Baylor Athletics roster + Baylor cumulative stats",
         "schoolSlug": "baylor",
         "compositeRole": "Pitcher",
-        "profileUrl": "https://baylorbears.com/sports/baseball/roster/ethan-calder/15469",
+        "profileUrl": "https://baylorbears.com/sports/baseball/roster/ethan-calder/16128",
         "espnAthleteId": ""
       },
       {
@@ -87990,8 +85461,8 @@
         "name": "Ty Fox",
         "school": "Mass-Amherst",
         "role": "Hitter",
-        "position": "INF/OF",
-        "classYear": "R-SO",
+        "position": "OF",
+        "classYear": "JR",
         "handedness": "L/R",
         "score": 0,
         "fit": {
@@ -88037,10 +85508,10 @@
           "Discipline": 0,
           "Speed": 0
         },
-        "metaLine": "R-SO / L/R",
+        "metaLine": "JR / L/R",
         "detailBadges": [
-          "INF/OF",
-          "R-SO",
+          "OF",
+          "JR",
           "L/R",
           "Rostered"
         ],
@@ -88054,12 +85525,148 @@
         "espnAthleteId": ""
       },
       {
+        "id": "massachusetts-18860",
+        "name": "Alonzo Paul",
+        "school": "Mass-Amherst",
+        "role": "Hitter",
+        "position": "C/OF",
+        "classYear": "GR",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Alonzo Paul gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "GR / R/R",
+        "detailBadges": [
+          "C/OF",
+          "GR",
+          "R/R",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Mass-Amherst Athletics roster"
+        ],
+        "sourceSummary": "Mass-Amherst Athletics roster",
+        "schoolSlug": "massachusetts",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://umassathletics.com/sports/baseball/roster/alonzo-paul/18860",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "massachusetts-18327",
+        "name": "Tommy Hennessey",
+        "school": "Mass-Amherst",
+        "role": "Hitter",
+        "position": "INF",
+        "classYear": "SO",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Tommy Hennessey gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "SO / R/R",
+        "detailBadges": [
+          "INF",
+          "SO",
+          "R/R",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Mass-Amherst Athletics roster"
+        ],
+        "sourceSummary": "Mass-Amherst Athletics roster",
+        "schoolSlug": "massachusetts",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://umassathletics.com/sports/baseball/roster/tommy-hennessey/18327",
+        "espnAthleteId": ""
+      },
+      {
         "id": "massachusetts-18342",
         "name": "Ben Thomason",
         "school": "Mass-Amherst",
         "role": "Pitcher",
         "position": "RHP",
-        "classYear": "R-JR",
+        "classYear": "SR",
         "handedness": "N/A",
         "score": 0,
         "fit": {
@@ -88105,10 +85712,10 @@
           "Command": 0,
           "Damage suppression": 0
         },
-        "metaLine": "R-JR / N/A",
+        "metaLine": "SR / N/A",
         "detailBadges": [
           "RHP",
-          "R-JR",
+          "SR",
           "N/A",
           "Pitcher"
         ],
@@ -88119,6 +85726,74 @@
         "schoolSlug": "massachusetts",
         "compositeRole": "Pitcher",
         "profileUrl": "https://umassathletics.com/sports/baseball/roster/ben-thomason/18342",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "massachusetts-18863",
+        "name": "Aidan Forrest",
+        "school": "Mass-Amherst",
+        "role": "Hitter",
+        "position": "INF",
+        "classYear": "JR",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Aidan Forrest gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "JR / R/R",
+        "detailBadges": [
+          "INF",
+          "JR",
+          "R/R",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Mass-Amherst Athletics roster"
+        ],
+        "sourceSummary": "Mass-Amherst Athletics roster",
+        "schoolSlug": "massachusetts",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://umassathletics.com/sports/baseball/roster/aidan-forrest/18863",
         "espnAthleteId": ""
       },
       {
@@ -88326,6 +86001,346 @@
         "espnAthleteId": ""
       },
       {
+        "id": "massachusetts-18339",
+        "name": "Jackson Richard",
+        "school": "Mass-Amherst",
+        "role": "Hitter",
+        "position": "OF",
+        "classYear": "SO",
+        "handedness": "L/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Jackson Richard gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "SO / L/R",
+        "detailBadges": [
+          "OF",
+          "SO",
+          "L/R",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Mass-Amherst Athletics roster"
+        ],
+        "sourceSummary": "Mass-Amherst Athletics roster",
+        "schoolSlug": "massachusetts",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://umassathletics.com/sports/baseball/roster/jackson-richard/18339",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "massachusetts-18862",
+        "name": "Dante Ruby",
+        "school": "Mass-Amherst",
+        "role": "Hitter",
+        "position": "INF",
+        "classYear": "JR",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Dante Ruby gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "JR / R/R",
+        "detailBadges": [
+          "INF",
+          "JR",
+          "R/R",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Mass-Amherst Athletics roster"
+        ],
+        "sourceSummary": "Mass-Amherst Athletics roster",
+        "schoolSlug": "massachusetts",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://umassathletics.com/sports/baseball/roster/dante-ruby/18862",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "massachusetts-18861",
+        "name": "Nathan Wingenroth",
+        "school": "Mass-Amherst",
+        "role": "Hitter",
+        "position": "OF",
+        "classYear": "JR",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Nathan Wingenroth gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "JR / R/R",
+        "detailBadges": [
+          "OF",
+          "JR",
+          "R/R",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Mass-Amherst Athletics roster"
+        ],
+        "sourceSummary": "Mass-Amherst Athletics roster",
+        "schoolSlug": "massachusetts",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://umassathletics.com/sports/baseball/roster/nathan-wingenroth/18861",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "massachusetts-18324",
+        "name": "Kai Giro",
+        "school": "Mass-Amherst",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "GR",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Kai Giro looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "GR / R/R",
+        "detailBadges": [
+          "RHP",
+          "GR",
+          "R/R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Mass-Amherst Athletics roster"
+        ],
+        "sourceSummary": "Mass-Amherst Athletics roster",
+        "schoolSlug": "massachusetts",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://umassathletics.com/sports/baseball/roster/kai-giro/18324",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "massachusetts-18334",
+        "name": "Brayden Mercier",
+        "school": "Mass-Amherst",
+        "role": "Pitcher",
+        "position": "LHP",
+        "classYear": "SO",
+        "handedness": "L/L",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Brayden Mercier looks like a LHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "SO / L/L",
+        "detailBadges": [
+          "LHP",
+          "SO",
+          "L/L",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Mass-Amherst Athletics roster"
+        ],
+        "sourceSummary": "Mass-Amherst Athletics roster",
+        "schoolSlug": "massachusetts",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://umassathletics.com/sports/baseball/roster/brayden-mercier/18334",
+        "espnAthleteId": ""
+      },
+      {
         "id": "massachusetts-18318",
         "name": "Vance Bonior",
         "school": "Mass-Amherst",
@@ -88399,7 +86414,7 @@
         "school": "Mass-Amherst",
         "role": "Pitcher",
         "position": "RHP",
-        "classYear": "R-SO",
+        "classYear": "JR",
         "handedness": "R/R",
         "score": 0,
         "fit": {
@@ -88445,10 +86460,10 @@
           "Command": 0,
           "Damage suppression": 0
         },
-        "metaLine": "R-SO / R/R",
+        "metaLine": "JR / R/R",
         "detailBadges": [
           "RHP",
-          "R-SO",
+          "JR",
           "R/R",
           "Pitcher"
         ],
@@ -88459,1570 +86474,6 @@
         "schoolSlug": "massachusetts",
         "compositeRole": "Pitcher",
         "profileUrl": "https://umassathletics.com/sports/baseball/roster/michael-goodman/18326",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "massachusetts-18324",
-        "name": "Kai Giro",
-        "school": "Mass-Amherst",
-        "role": "Pitcher",
-        "position": "RHP",
-        "classYear": "GR",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Kai Giro looks like a RHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "GR / R/R",
-        "detailBadges": [
-          "RHP",
-          "GR",
-          "R/R",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Mass-Amherst Athletics roster"
-        ],
-        "sourceSummary": "Mass-Amherst Athletics roster",
-        "schoolSlug": "massachusetts",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://umassathletics.com/sports/baseball/roster/kai-giro/18324",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "massachusetts-18340",
-        "name": "Gavin Sitarz",
-        "school": "Mass-Amherst",
-        "role": "Pitcher",
-        "position": "LHP",
-        "classYear": "GR",
-        "handedness": "N/A",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Gavin Sitarz looks like a LHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "GR / N/A",
-        "detailBadges": [
-          "LHP",
-          "GR",
-          "N/A",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Mass-Amherst Athletics roster"
-        ],
-        "sourceSummary": "Mass-Amherst Athletics roster",
-        "schoolSlug": "massachusetts",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://umassathletics.com/sports/baseball/roster/gavin-sitarz/18340",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "massachusetts-18344",
-        "name": "Matt Travisano",
-        "school": "Mass-Amherst",
-        "role": "Hitter",
-        "position": "INF",
-        "classYear": "R-SR",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Matt Travisano gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "R-SR / R/R",
-        "detailBadges": [
-          "INF",
-          "R-SR",
-          "R/R",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Mass-Amherst Athletics roster"
-        ],
-        "sourceSummary": "Mass-Amherst Athletics roster",
-        "schoolSlug": "massachusetts",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://umassathletics.com/sports/baseball/roster/matt-travisano/18344",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "massachusetts-18327",
-        "name": "Tommy Hennessey",
-        "school": "Mass-Amherst",
-        "role": "Hitter",
-        "position": "INF",
-        "classYear": "SO",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Tommy Hennessey gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "SO / R/R",
-        "detailBadges": [
-          "INF",
-          "SO",
-          "R/R",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Mass-Amherst Athletics roster"
-        ],
-        "sourceSummary": "Mass-Amherst Athletics roster",
-        "schoolSlug": "massachusetts",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://umassathletics.com/sports/baseball/roster/tommy-hennessey/18327",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "massachusetts-18319",
-        "name": "Will Briggs",
-        "school": "Mass-Amherst",
-        "role": "Hitter",
-        "position": "C",
-        "classYear": "R-JR",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Will Briggs gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "R-JR / R/R",
-        "detailBadges": [
-          "C",
-          "R-JR",
-          "R/R",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Mass-Amherst Athletics roster"
-        ],
-        "sourceSummary": "Mass-Amherst Athletics roster",
-        "schoolSlug": "massachusetts",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://umassathletics.com/sports/baseball/roster/will-briggs/18319",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "massachusetts-18339",
-        "name": "Jackson Richard",
-        "school": "Mass-Amherst",
-        "role": "Hitter",
-        "position": "OF",
-        "classYear": "SO",
-        "handedness": "L/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Jackson Richard gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "SO / L/R",
-        "detailBadges": [
-          "OF",
-          "SO",
-          "L/R",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Mass-Amherst Athletics roster"
-        ],
-        "sourceSummary": "Mass-Amherst Athletics roster",
-        "schoolSlug": "massachusetts",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://umassathletics.com/sports/baseball/roster/jackson-richard/18339",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "massachusetts-18333",
-        "name": "Bobby McDonough",
-        "school": "Mass-Amherst",
-        "role": "Pitcher",
-        "position": "RHP",
-        "classYear": "R-SR",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Bobby McDonough looks like a RHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "R-SR / R/R",
-        "detailBadges": [
-          "RHP",
-          "R-SR",
-          "R/R",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Mass-Amherst Athletics roster"
-        ],
-        "sourceSummary": "Mass-Amherst Athletics roster",
-        "schoolSlug": "massachusetts",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://umassathletics.com/sports/baseball/roster/bobby-mcdonough/18333",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "massachusetts-18334",
-        "name": "Brayden Mercier",
-        "school": "Mass-Amherst",
-        "role": "Pitcher",
-        "position": "LHP",
-        "classYear": "SO",
-        "handedness": "L/L",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Brayden Mercier looks like a LHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "SO / L/L",
-        "detailBadges": [
-          "LHP",
-          "SO",
-          "L/L",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Mass-Amherst Athletics roster"
-        ],
-        "sourceSummary": "Mass-Amherst Athletics roster",
-        "schoolSlug": "massachusetts",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://umassathletics.com/sports/baseball/roster/brayden-mercier/18334",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "massachusetts-18338",
-        "name": "Callen Powers",
-        "school": "Mass-Amherst",
-        "role": "Pitcher",
-        "position": "RHP",
-        "classYear": "SR",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Callen Powers looks like a RHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "SR / R/R",
-        "detailBadges": [
-          "RHP",
-          "SR",
-          "R/R",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Mass-Amherst Athletics roster"
-        ],
-        "sourceSummary": "Mass-Amherst Athletics roster",
-        "schoolSlug": "massachusetts",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://umassathletics.com/sports/baseball/roster/callen-powers/18338",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "massachusetts-18330",
-        "name": "Justin Masteralexis",
-        "school": "Mass-Amherst",
-        "role": "Pitcher",
-        "position": "LHP",
-        "classYear": "R-SR",
-        "handedness": "L/L",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Justin Masteralexis looks like a LHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "R-SR / L/L",
-        "detailBadges": [
-          "LHP",
-          "R-SR",
-          "L/L",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Mass-Amherst Athletics roster"
-        ],
-        "sourceSummary": "Mass-Amherst Athletics roster",
-        "schoolSlug": "massachusetts",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://umassathletics.com/sports/baseball/roster/justin-masteralexis/18330",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "massachusetts-18855",
-        "name": "Brady Chenevert",
-        "school": "Mass-Amherst",
-        "role": "Pitcher",
-        "position": "LHP",
-        "classYear": "FR",
-        "handedness": "L/L",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Brady Chenevert looks like a LHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "FR / L/L",
-        "detailBadges": [
-          "LHP",
-          "FR",
-          "L/L",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Mass-Amherst Athletics roster"
-        ],
-        "sourceSummary": "Mass-Amherst Athletics roster",
-        "schoolSlug": "massachusetts",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://umassathletics.com/sports/baseball/roster/brady-chenevert/18855",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "massachusetts-18848",
-        "name": "Nick De Felice",
-        "school": "Mass-Amherst",
-        "role": "Pitcher",
-        "position": "RHP",
-        "classYear": "FR",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Nick De Felice looks like a RHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "FR / R/R",
-        "detailBadges": [
-          "RHP",
-          "FR",
-          "R/R",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Mass-Amherst Athletics roster"
-        ],
-        "sourceSummary": "Mass-Amherst Athletics roster",
-        "schoolSlug": "massachusetts",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://umassathletics.com/sports/baseball/roster/nick-de-felice/18848",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "massachusetts-18321",
-        "name": "Henry Eichner",
-        "school": "Mass-Amherst",
-        "role": "Pitcher",
-        "position": "RHP",
-        "classYear": "SO",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Henry Eichner looks like a RHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "SO / R/R",
-        "detailBadges": [
-          "RHP",
-          "SO",
-          "R/R",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Mass-Amherst Athletics roster"
-        ],
-        "sourceSummary": "Mass-Amherst Athletics roster",
-        "schoolSlug": "massachusetts",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://umassathletics.com/sports/baseball/roster/henry-eichner/18321",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "massachusetts-18863",
-        "name": "Aidan Forrest",
-        "school": "Mass-Amherst",
-        "role": "Hitter",
-        "position": "INF",
-        "classYear": "JR",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Aidan Forrest gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "JR / R/R",
-        "detailBadges": [
-          "INF",
-          "JR",
-          "R/R",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Mass-Amherst Athletics roster"
-        ],
-        "sourceSummary": "Mass-Amherst Athletics roster",
-        "schoolSlug": "massachusetts",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://umassathletics.com/sports/baseball/roster/aidan-forrest/18863",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "massachusetts-18849",
-        "name": "Cain Frosk",
-        "school": "Mass-Amherst",
-        "role": "Hitter",
-        "position": "C",
-        "classYear": "FR",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Cain Frosk gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "FR / R/R",
-        "detailBadges": [
-          "C",
-          "FR",
-          "R/R",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Mass-Amherst Athletics roster"
-        ],
-        "sourceSummary": "Mass-Amherst Athletics roster",
-        "schoolSlug": "massachusetts",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://umassathletics.com/sports/baseball/roster/cain-frosk/18849",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "massachusetts-18858",
-        "name": "Jacob Hines",
-        "school": "Mass-Amherst",
-        "role": "Pitcher",
-        "position": "RHP",
-        "classYear": "JR",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Jacob Hines looks like a RHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "JR / R/R",
-        "detailBadges": [
-          "RHP",
-          "JR",
-          "R/R",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Mass-Amherst Athletics roster"
-        ],
-        "sourceSummary": "Mass-Amherst Athletics roster",
-        "schoolSlug": "massachusetts",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://umassathletics.com/sports/baseball/roster/jacob-hines/18858",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "massachusetts-18851",
-        "name": "Colin Hoverter",
-        "school": "Mass-Amherst",
-        "role": "Hitter",
-        "position": "INF",
-        "classYear": "RS",
-        "handedness": "L/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Colin Hoverter gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "RS / L/R",
-        "detailBadges": [
-          "INF",
-          "RS",
-          "L/R",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Mass-Amherst Athletics roster"
-        ],
-        "sourceSummary": "Mass-Amherst Athletics roster",
-        "schoolSlug": "massachusetts",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://umassathletics.com/sports/baseball/roster/colin-hoverter/18851",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "massachusetts-18852",
-        "name": "Noah Hynes",
-        "school": "Mass-Amherst",
-        "role": "Pitcher",
-        "position": "RHP",
-        "classYear": "FR",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Noah Hynes looks like a RHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "FR / R/R",
-        "detailBadges": [
-          "RHP",
-          "FR",
-          "R/R",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Mass-Amherst Athletics roster"
-        ],
-        "sourceSummary": "Mass-Amherst Athletics roster",
-        "schoolSlug": "massachusetts",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://umassathletics.com/sports/baseball/roster/noah-hynes/18852",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "massachusetts-18850",
-        "name": "Michael Novotny",
-        "school": "Mass-Amherst",
-        "role": "Hitter",
-        "position": "INF",
-        "classYear": "FR",
-        "handedness": "L/L",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Michael Novotny gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "FR / L/L",
-        "detailBadges": [
-          "INF",
-          "FR",
-          "L/L",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Mass-Amherst Athletics roster"
-        ],
-        "sourceSummary": "Mass-Amherst Athletics roster",
-        "schoolSlug": "massachusetts",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://umassathletics.com/sports/baseball/roster/michael-novotny/18850",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "massachusetts-18854",
-        "name": "Ronan Owens",
-        "school": "Mass-Amherst",
-        "role": "Pitcher",
-        "position": "RHP",
-        "classYear": "FR",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Ronan Owens looks like a RHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "FR / R/R",
-        "detailBadges": [
-          "RHP",
-          "FR",
-          "R/R",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Mass-Amherst Athletics roster"
-        ],
-        "sourceSummary": "Mass-Amherst Athletics roster",
-        "schoolSlug": "massachusetts",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://umassathletics.com/sports/baseball/roster/ronan-owens/18854",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "massachusetts-18860",
-        "name": "Alonzo Paul",
-        "school": "Mass-Amherst",
-        "role": "Hitter",
-        "position": "C/OF",
-        "classYear": "GR",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Alonzo Paul gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "GR / R/R",
-        "detailBadges": [
-          "C/OF",
-          "GR",
-          "R/R",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Mass-Amherst Athletics roster"
-        ],
-        "sourceSummary": "Mass-Amherst Athletics roster",
-        "schoolSlug": "massachusetts",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://umassathletics.com/sports/baseball/roster/alonzo-paul/18860",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "massachusetts-18856",
-        "name": "James Reese",
-        "school": "Mass-Amherst",
-        "role": "Pitcher",
-        "position": "RHP",
-        "classYear": "GR",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "James Reese looks like a RHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "GR / R/R",
-        "detailBadges": [
-          "RHP",
-          "GR",
-          "R/R",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Mass-Amherst Athletics roster"
-        ],
-        "sourceSummary": "Mass-Amherst Athletics roster",
-        "schoolSlug": "massachusetts",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://umassathletics.com/sports/baseball/roster/james-reese/18856",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "massachusetts-18862",
-        "name": "Dante Ruby",
-        "school": "Mass-Amherst",
-        "role": "Hitter",
-        "position": "INF",
-        "classYear": "RS",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Dante Ruby gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "RS / R/R",
-        "detailBadges": [
-          "INF",
-          "RS",
-          "R/R",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Mass-Amherst Athletics roster"
-        ],
-        "sourceSummary": "Mass-Amherst Athletics roster",
-        "schoolSlug": "massachusetts",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://umassathletics.com/sports/baseball/roster/dante-ruby/18862",
         "espnAthleteId": ""
       },
       {
@@ -90162,6 +86613,346 @@
         "espnAthleteId": ""
       },
       {
+        "id": "massachusetts-18851",
+        "name": "Colin Hoverter",
+        "school": "Mass-Amherst",
+        "role": "Hitter",
+        "position": "INF",
+        "classYear": "FR",
+        "handedness": "L/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Colin Hoverter gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "FR / L/R",
+        "detailBadges": [
+          "INF",
+          "FR",
+          "L/R",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Mass-Amherst Athletics roster"
+        ],
+        "sourceSummary": "Mass-Amherst Athletics roster",
+        "schoolSlug": "massachusetts",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://umassathletics.com/sports/baseball/roster/colin-hoverter/18851",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "massachusetts-18340",
+        "name": "Gavin Sitarz",
+        "school": "Mass-Amherst",
+        "role": "Pitcher",
+        "position": "LHP",
+        "classYear": "GR",
+        "handedness": "N/A",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Gavin Sitarz looks like a LHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "GR / N/A",
+        "detailBadges": [
+          "LHP",
+          "GR",
+          "N/A",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Mass-Amherst Athletics roster"
+        ],
+        "sourceSummary": "Mass-Amherst Athletics roster",
+        "schoolSlug": "massachusetts",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://umassathletics.com/sports/baseball/roster/gavin-sitarz/18340",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "massachusetts-18344",
+        "name": "Matt Travisano",
+        "school": "Mass-Amherst",
+        "role": "Hitter",
+        "position": "INF",
+        "classYear": "SR",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Matt Travisano gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "SR / R/R",
+        "detailBadges": [
+          "INF",
+          "SR",
+          "R/R",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Mass-Amherst Athletics roster"
+        ],
+        "sourceSummary": "Mass-Amherst Athletics roster",
+        "schoolSlug": "massachusetts",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://umassathletics.com/sports/baseball/roster/matt-travisano/18344",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "massachusetts-18850",
+        "name": "Michael Novotny",
+        "school": "Mass-Amherst",
+        "role": "Hitter",
+        "position": "INF",
+        "classYear": "FR",
+        "handedness": "L/L",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Michael Novotny gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "FR / L/L",
+        "detailBadges": [
+          "INF",
+          "FR",
+          "L/L",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Mass-Amherst Athletics roster"
+        ],
+        "sourceSummary": "Mass-Amherst Athletics roster",
+        "schoolSlug": "massachusetts",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://umassathletics.com/sports/baseball/roster/michael-novotny/18850",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "massachusetts-18319",
+        "name": "Will Briggs",
+        "school": "Mass-Amherst",
+        "role": "Hitter",
+        "position": "C",
+        "classYear": "JR",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Will Briggs gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "JR / R/R",
+        "detailBadges": [
+          "C",
+          "JR",
+          "R/R",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Mass-Amherst Athletics roster"
+        ],
+        "sourceSummary": "Mass-Amherst Athletics roster",
+        "schoolSlug": "massachusetts",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://umassathletics.com/sports/baseball/roster/will-briggs/18319",
+        "espnAthleteId": ""
+      },
+      {
         "id": "massachusetts-18864",
         "name": "Beau Widdick",
         "school": "Mass-Amherst",
@@ -90230,74 +87021,6 @@
         "espnAthleteId": ""
       },
       {
-        "id": "massachusetts-18861",
-        "name": "Nathan Wingenroth",
-        "school": "Mass-Amherst",
-        "role": "Hitter",
-        "position": "OF",
-        "classYear": "SR",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Nathan Wingenroth gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "SR / R/R",
-        "detailBadges": [
-          "OF",
-          "SR",
-          "R/R",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Mass-Amherst Athletics roster"
-        ],
-        "sourceSummary": "Mass-Amherst Athletics roster",
-        "schoolSlug": "massachusetts",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://umassathletics.com/sports/baseball/roster/nathan-wingenroth/18861",
-        "espnAthleteId": ""
-      },
-      {
         "id": "massachusetts-18859",
         "name": "Nathan Zumbrunnen",
         "school": "Mass-Amherst",
@@ -90363,6 +87086,482 @@
         "schoolSlug": "massachusetts",
         "compositeRole": "Pitcher",
         "profileUrl": "https://umassathletics.com/sports/baseball/roster/nathan-zumbrunnen/18859",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "massachusetts-18333",
+        "name": "Bobby McDonough",
+        "school": "Mass-Amherst",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "GR",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Bobby McDonough looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "GR / R/R",
+        "detailBadges": [
+          "RHP",
+          "GR",
+          "R/R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Mass-Amherst Athletics roster"
+        ],
+        "sourceSummary": "Mass-Amherst Athletics roster",
+        "schoolSlug": "massachusetts",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://umassathletics.com/sports/baseball/roster/bobby-mcdonough/18333",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "massachusetts-18856",
+        "name": "James Reese",
+        "school": "Mass-Amherst",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "GR",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "James Reese looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "GR / R/R",
+        "detailBadges": [
+          "RHP",
+          "GR",
+          "R/R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Mass-Amherst Athletics roster"
+        ],
+        "sourceSummary": "Mass-Amherst Athletics roster",
+        "schoolSlug": "massachusetts",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://umassathletics.com/sports/baseball/roster/james-reese/18856",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "massachusetts-18858",
+        "name": "Jacob Hines",
+        "school": "Mass-Amherst",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "JR",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Jacob Hines looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "JR / R/R",
+        "detailBadges": [
+          "RHP",
+          "JR",
+          "R/R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Mass-Amherst Athletics roster"
+        ],
+        "sourceSummary": "Mass-Amherst Athletics roster",
+        "schoolSlug": "massachusetts",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://umassathletics.com/sports/baseball/roster/jacob-hines/18858",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "massachusetts-18338",
+        "name": "Callen Powers",
+        "school": "Mass-Amherst",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "SR",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Callen Powers looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "SR / R/R",
+        "detailBadges": [
+          "RHP",
+          "SR",
+          "R/R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Mass-Amherst Athletics roster"
+        ],
+        "sourceSummary": "Mass-Amherst Athletics roster",
+        "schoolSlug": "massachusetts",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://umassathletics.com/sports/baseball/roster/callen-powers/18338",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "massachusetts-18330",
+        "name": "Justin Masteralexis",
+        "school": "Mass-Amherst",
+        "role": "Pitcher",
+        "position": "LHP",
+        "classYear": "GR",
+        "handedness": "L/L",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Justin Masteralexis looks like a LHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "GR / L/L",
+        "detailBadges": [
+          "LHP",
+          "GR",
+          "L/L",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Mass-Amherst Athletics roster"
+        ],
+        "sourceSummary": "Mass-Amherst Athletics roster",
+        "schoolSlug": "massachusetts",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://umassathletics.com/sports/baseball/roster/justin-masteralexis/18330",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "massachusetts-18855",
+        "name": "Brady Chenevert",
+        "school": "Mass-Amherst",
+        "role": "Pitcher",
+        "position": "LHP",
+        "classYear": "FR",
+        "handedness": "L/L",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Brady Chenevert looks like a LHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "FR / L/L",
+        "detailBadges": [
+          "LHP",
+          "FR",
+          "L/L",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Mass-Amherst Athletics roster"
+        ],
+        "sourceSummary": "Mass-Amherst Athletics roster",
+        "schoolSlug": "massachusetts",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://umassathletics.com/sports/baseball/roster/brady-chenevert/18855",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "massachusetts-18852",
+        "name": "Noah Hynes",
+        "school": "Mass-Amherst",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "FR",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Noah Hynes looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "FR / R/R",
+        "detailBadges": [
+          "RHP",
+          "FR",
+          "R/R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Mass-Amherst Athletics roster"
+        ],
+        "sourceSummary": "Mass-Amherst Athletics roster",
+        "schoolSlug": "massachusetts",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://umassathletics.com/sports/baseball/roster/noah-hynes/18852",
         "espnAthleteId": ""
       },
       {
@@ -91930,74 +89129,6 @@
         "espnAthleteId": ""
       },
       {
-        "id": "memphis-12973",
-        "name": "Chance Baker",
-        "school": "Memphis",
-        "role": "Pitcher",
-        "position": "RHP",
-        "classYear": "JR",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Chance Baker looks like a RHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "JR / R/R",
-        "detailBadges": [
-          "RHP",
-          "JR",
-          "R/R",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Memphis Athletics roster"
-        ],
-        "sourceSummary": "Memphis Athletics roster",
-        "schoolSlug": "memphis",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://gotigersgo.com/sports/baseball/roster/chance-baker/12973",
-        "espnAthleteId": ""
-      },
-      {
         "id": "memphis-12953",
         "name": "Jack Little",
         "school": "Memphis",
@@ -92471,6 +89602,74 @@
         "schoolSlug": "memphis",
         "compositeRole": "Pitcher",
         "profileUrl": "https://gotigersgo.com/sports/baseball/roster/eli-deberry/12978",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "memphis-12973",
+        "name": "Chance Baker",
+        "school": "Memphis",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "JR",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Chance Baker looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "JR / R/R",
+        "detailBadges": [
+          "RHP",
+          "JR",
+          "R/R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Memphis Athletics roster"
+        ],
+        "sourceSummary": "Memphis Athletics roster",
+        "schoolSlug": "memphis",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://gotigersgo.com/sports/baseball/roster/chance-baker/12973",
         "espnAthleteId": ""
       },
       {

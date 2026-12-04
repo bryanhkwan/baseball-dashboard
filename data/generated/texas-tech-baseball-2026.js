@@ -1,6 +1,6 @@
 window.__BASEBALL_DATASETS__ = window.__BASEBALL_DATASETS__ || {};
 window.__BASEBALL_DATASETS__.texas-tech2026 = {
-  "generatedAt": "2026-12-03T12:35:37.819Z",
+  "generatedAt": "2026-12-04T19:02:30.947Z",
   "season": 2026,
   "school": {
     "slug": "texas-tech",

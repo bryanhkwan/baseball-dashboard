@@ -1,6 +1,6 @@
 window.__BASEBALL_DATASETS__ = window.__BASEBALL_DATASETS__ || {};
 window.__BASEBALL_DATASETS__.memphis2026 = {
-  "generatedAt": "2026-12-03T12:35:00.423Z",
+  "generatedAt": "2026-12-04T19:02:07.312Z",
   "season": 2026,
   "school": {
     "slug": "memphis",
@@ -2198,94 +2198,6 @@ window.__BASEBALL_DATASETS__.memphis2026 = {
       }
     },
     {
-      "id": "memphis-12973",
-      "schoolSlug": "memphis",
-      "school": "Memphis",
-      "schoolLongName": "University of Memphis",
-      "name": "Chance Baker",
-      "normalizedName": "chance baker",
-      "compositeRole": "Pitcher",
-      "role": "Pitcher",
-      "position": "RHP",
-      "positionLong": "Right-Handed Pitcher",
-      "classYear": "JR",
-      "handedness": "R/R",
-      "jersey": "28",
-      "hometown": "Edmond, Okla.",
-      "highSchool": "",
-      "previousSchool": "Murray State CC",
-      "hometownHighSchool": "Edmond, Okla.",
-      "profileUrl": "https://gotigersgo.com/sports/baseball/roster/chance-baker/12973",
-      "imageUrl": "https://gotigersgo.com/images/2026/9/23/28_Chance_Baker.jpg",
-      "espnAthleteId": "",
-      "espnSlug": "",
-      "espnDisplayHeight": "",
-      "espnDisplayWeight": "",
-      "espnBats": "",
-      "espnThrows": "",
-      "rosterBioId": "12973",
-      "sources": [
-        "Memphis Athletics roster"
-      ],
-      "hittingStats": null,
-      "pitchingStats": null,
-      "fieldingStats": null,
-      "evaluation": {
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "summary": "Chance Baker looks like a RHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "metaLine": "JR / R/R",
-        "detailBadges": [
-          "RHP",
-          "JR",
-          "R/R",
-          "Pitcher"
-        ],
-        "sourceSummary": "Memphis Athletics roster"
-      }
-    },
-    {
       "id": "memphis-12953",
       "schoolSlug": "memphis",
       "school": "Memphis",
@@ -2860,6 +2772,94 @@ window.__BASEBALL_DATASETS__.memphis2026 = {
           "Damage suppression": 0
         },
         "summary": "Eli DeBerry looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "metaLine": "JR / R/R",
+        "detailBadges": [
+          "RHP",
+          "JR",
+          "R/R",
+          "Pitcher"
+        ],
+        "sourceSummary": "Memphis Athletics roster"
+      }
+    },
+    {
+      "id": "memphis-12973",
+      "schoolSlug": "memphis",
+      "school": "Memphis",
+      "schoolLongName": "University of Memphis",
+      "name": "Chance Baker",
+      "normalizedName": "chance baker",
+      "compositeRole": "Pitcher",
+      "role": "Pitcher",
+      "position": "RHP",
+      "positionLong": "Right-Handed Pitcher",
+      "classYear": "JR",
+      "handedness": "R/R",
+      "jersey": "37",
+      "hometown": "Edmond, Okla.",
+      "highSchool": "",
+      "previousSchool": "Murray State CC",
+      "hometownHighSchool": "Edmond, Okla.",
+      "profileUrl": "https://gotigersgo.com/sports/baseball/roster/chance-baker/12973",
+      "imageUrl": "https://gotigersgo.com/images/2026/9/23/28_Chance_Baker.jpg",
+      "espnAthleteId": "",
+      "espnSlug": "",
+      "espnDisplayHeight": "",
+      "espnDisplayWeight": "",
+      "espnBats": "",
+      "espnThrows": "",
+      "rosterBioId": "12973",
+      "sources": [
+        "Memphis Athletics roster"
+      ],
+      "hittingStats": null,
+      "pitchingStats": null,
+      "fieldingStats": null,
+      "evaluation": {
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "summary": "Chance Baker looks like a RHP option who throws enough strikes.",
         "summaryMetrics": [
           "ERA --",
           "WHIP --",
@@ -5268,74 +5268,6 @@ window.__BASEBALL_DATASETS__.memphis2026 = {
         "espnAthleteId": ""
       },
       {
-        "id": "memphis-12973",
-        "name": "Chance Baker",
-        "school": "Memphis",
-        "role": "Pitcher",
-        "position": "RHP",
-        "classYear": "JR",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Chance Baker looks like a RHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "JR / R/R",
-        "detailBadges": [
-          "RHP",
-          "JR",
-          "R/R",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Memphis Athletics roster"
-        ],
-        "sourceSummary": "Memphis Athletics roster",
-        "schoolSlug": "memphis",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://gotigersgo.com/sports/baseball/roster/chance-baker/12973",
-        "espnAthleteId": ""
-      },
-      {
         "id": "memphis-12953",
         "name": "Jack Little",
         "school": "Memphis",
@@ -5809,6 +5741,74 @@ window.__BASEBALL_DATASETS__.memphis2026 = {
         "schoolSlug": "memphis",
         "compositeRole": "Pitcher",
         "profileUrl": "https://gotigersgo.com/sports/baseball/roster/eli-deberry/12978",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "memphis-12973",
+        "name": "Chance Baker",
+        "school": "Memphis",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "JR",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Chance Baker looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "JR / R/R",
+        "detailBadges": [
+          "RHP",
+          "JR",
+          "R/R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Memphis Athletics roster"
+        ],
+        "sourceSummary": "Memphis Athletics roster",
+        "schoolSlug": "memphis",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://gotigersgo.com/sports/baseball/roster/chance-baker/12973",
         "espnAthleteId": ""
       },
       {

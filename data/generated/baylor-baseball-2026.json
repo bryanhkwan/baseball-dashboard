@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T12:34:29.701Z",
+  "generatedAt": "2026-12-04T19:01:46.284Z",
   "season": 2026,
   "school": {
     "slug": "baylor",
@@ -4052,7 +4052,7 @@
       }
     },
     {
-      "id": "baylor-15469",
+      "id": "baylor-16128",
       "schoolSlug": "baylor",
       "school": "Baylor",
       "schoolLongName": "Baylor University",
@@ -4061,35 +4061,35 @@
       "compositeRole": "Pitcher",
       "role": "Pitcher",
       "position": "LHP",
-      "positionLong": "Left-Handed Pitcher",
+      "positionLong": "",
       "classYear": "SR",
-      "handedness": "4th Year",
+      "handedness": "L/L",
       "jersey": "36",
       "hometown": "Austin, Texas",
       "highSchool": "Lake Travis HS",
       "previousSchool": "",
       "hometownHighSchool": "Austin, Texas / Lake Travis HS",
-      "profileUrl": "https://baylorbears.com/sports/baseball/roster/ethan-calder/15469",
-      "imageUrl": "https://baylorbears.com/images/2025/12/18/_36_Calder_Ethan_2026.png",
+      "profileUrl": "https://baylorbears.com/sports/baseball/roster/ethan-calder/16128",
+      "imageUrl": "",
       "espnAthleteId": "",
       "espnSlug": "",
       "espnDisplayHeight": "",
       "espnDisplayWeight": "",
       "espnBats": "",
       "espnThrows": "",
-      "rosterBioId": "15469",
+      "rosterBioId": "16128",
       "sources": [
         "Baylor Athletics roster",
         "Baylor cumulative stats"
       ],
       "hittingStats": null,
       "pitchingStats": {
-        "rosterBioId": "15469",
+        "rosterBioId": "16128",
         "name": "Ethan Calder",
         "normalizedName": "ethan calder",
         "jersey": "36",
-        "profileUrl": "https://baylorbears.com/sports/baseball/roster/ethan-calder/15469",
-        "imageUrl": "https://baylorbears.com/images/2025/12/18/_36_Calder_Ethan_2026.png",
+        "profileUrl": "https://baylorbears.com/sports/baseball/roster/ethan-calder/16128",
+        "imageUrl": "",
         "gamesPlayed": 15,
         "gamesStarted": 14,
         "appearances": 15,
@@ -4118,12 +4118,12 @@
         "walksHits": 0
       },
       "fieldingStats": {
-        "rosterBioId": "15469",
+        "rosterBioId": "16128",
         "name": "Ethan Calder",
         "normalizedName": "ethan calder",
         "jersey": "36",
-        "profileUrl": "https://baylorbears.com/sports/baseball/roster/ethan-calder/15469",
-        "imageUrl": "https://baylorbears.com/images/2025/12/18/_36_Calder_Ethan_2026.png",
+        "profileUrl": "https://baylorbears.com/sports/baseball/roster/ethan-calder/16128",
+        "imageUrl": "",
         "gamesPlayed": 9,
         "gamesStarted": 9,
         "putouts": 1,
@@ -4183,11 +4183,11 @@
             "value": "76.3"
           }
         ],
-        "metaLine": "SR / 4th Year",
+        "metaLine": "SR / L/L",
         "detailBadges": [
           "LHP",
           "SR",
-          "4th Year",
+          "L/L",
           "Pitcher"
         ],
         "sourceSummary": "Baylor Athletics roster + Baylor cumulative stats"
@@ -7289,13 +7289,13 @@
         "espnAthleteId": ""
       },
       {
-        "id": "baylor-15469",
+        "id": "baylor-16128",
         "name": "Ethan Calder",
         "school": "Baylor",
         "role": "Pitcher",
         "position": "LHP",
         "classYear": "SR",
-        "handedness": "4th Year",
+        "handedness": "L/L",
         "score": 14,
         "fit": {
           "label": "Depth",
@@ -7340,11 +7340,11 @@
           "Command": 50,
           "Damage suppression": 0
         },
-        "metaLine": "SR / 4th Year",
+        "metaLine": "SR / L/L",
         "detailBadges": [
           "LHP",
           "SR",
-          "4th Year",
+          "L/L",
           "Pitcher"
         ],
         "leaderboards": [
@@ -7354,7 +7354,7 @@
         "sourceSummary": "Baylor Athletics roster + Baylor cumulative stats",
         "schoolSlug": "baylor",
         "compositeRole": "Pitcher",
-        "profileUrl": "https://baylorbears.com/sports/baseball/roster/ethan-calder/15469",
+        "profileUrl": "https://baylorbears.com/sports/baseball/roster/ethan-calder/16128",
         "espnAthleteId": ""
       },
       {

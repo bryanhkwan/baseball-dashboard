@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T12:34:58.828Z",
+  "generatedAt": "2026-12-04T19:02:06.411Z",
   "season": 2026,
   "school": {
     "slug": "massachusetts",
@@ -24,7 +24,7 @@
     "ncaa": "NCAA school index"
   },
   "coverage": {
-    "rosterPlayers": 37,
+    "rosterPlayers": 33,
     "espnRosterPlayers": 0,
     "playersWithHittingStats": 0,
     "playersWithPitchingStats": 0,
@@ -338,9 +338,9 @@
       "normalizedName": "ty fox",
       "compositeRole": "Rostered",
       "role": "Hitter",
-      "position": "INF/OF",
-      "positionLong": "Infielder/Outfielder",
-      "classYear": "R-SO",
+      "position": "OF",
+      "positionLong": "Outfielder",
+      "classYear": "JR",
       "handedness": "L/R",
       "jersey": "3",
       "hometown": "Rochester Hills, Mich.",
@@ -407,11 +407,187 @@
             "value": "0"
           }
         ],
-        "metaLine": "R-SO / L/R",
+        "metaLine": "JR / L/R",
         "detailBadges": [
-          "INF/OF",
-          "R-SO",
+          "OF",
+          "JR",
           "L/R",
+          "Rostered"
+        ],
+        "sourceSummary": "Mass-Amherst Athletics roster"
+      }
+    },
+    {
+      "id": "massachusetts-18860",
+      "schoolSlug": "massachusetts",
+      "school": "Mass-Amherst",
+      "schoolLongName": "University of Massachusetts",
+      "name": "Alonzo Paul",
+      "normalizedName": "alonzo paul",
+      "compositeRole": "Rostered",
+      "role": "Hitter",
+      "position": "C/OF",
+      "positionLong": "Catcher/Outfielder",
+      "classYear": "GR",
+      "handedness": "R/R",
+      "jersey": "4",
+      "hometown": "Valparaiso, Ind.",
+      "highSchool": "Andrean",
+      "previousSchool": "Ohio State",
+      "hometownHighSchool": "Valparaiso, Ind. / Andrean",
+      "profileUrl": "https://umassathletics.com/sports/baseball/roster/alonzo-paul/18860",
+      "imageUrl": "",
+      "espnAthleteId": "",
+      "espnSlug": "",
+      "espnDisplayHeight": "",
+      "espnDisplayWeight": "",
+      "espnBats": "",
+      "espnThrows": "",
+      "rosterBioId": "18860",
+      "sources": [
+        "Mass-Amherst Athletics roster"
+      ],
+      "hittingStats": null,
+      "pitchingStats": null,
+      "fieldingStats": null,
+      "evaluation": {
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "summary": "Alonzo Paul gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "metaLine": "GR / R/R",
+        "detailBadges": [
+          "C/OF",
+          "GR",
+          "R/R",
+          "Rostered"
+        ],
+        "sourceSummary": "Mass-Amherst Athletics roster"
+      }
+    },
+    {
+      "id": "massachusetts-18327",
+      "schoolSlug": "massachusetts",
+      "school": "Mass-Amherst",
+      "schoolLongName": "University of Massachusetts",
+      "name": "Tommy Hennessey",
+      "normalizedName": "tommy hennessey",
+      "compositeRole": "Rostered",
+      "role": "Hitter",
+      "position": "INF",
+      "positionLong": "Infielder",
+      "classYear": "SO",
+      "handedness": "R/R",
+      "jersey": "5",
+      "hometown": "Charlton, Mass.",
+      "highSchool": "Shepherd Hill Regional",
+      "previousSchool": "",
+      "hometownHighSchool": "Charlton, Mass. / Shepherd Hill Regional",
+      "profileUrl": "https://umassathletics.com/sports/baseball/roster/tommy-hennessey/18327",
+      "imageUrl": "https://umassathletics.com/images/2026/2/4/2026_Hennessey_Tommy.jpg",
+      "espnAthleteId": "",
+      "espnSlug": "",
+      "espnDisplayHeight": "",
+      "espnDisplayWeight": "",
+      "espnBats": "",
+      "espnThrows": "",
+      "rosterBioId": "18327",
+      "sources": [
+        "Mass-Amherst Athletics roster"
+      ],
+      "hittingStats": null,
+      "pitchingStats": null,
+      "fieldingStats": null,
+      "evaluation": {
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "summary": "Tommy Hennessey gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "metaLine": "SO / R/R",
+        "detailBadges": [
+          "INF",
+          "SO",
+          "R/R",
           "Rostered"
         ],
         "sourceSummary": "Mass-Amherst Athletics roster"
@@ -428,7 +604,7 @@
       "role": "Pitcher",
       "position": "RHP",
       "positionLong": "Right-Handed Pitcher",
-      "classYear": "R-JR",
+      "classYear": "SR",
       "handedness": "N/A",
       "jersey": "6",
       "hometown": "Bethesda, MD.",
@@ -495,12 +671,100 @@
             "value": "0.0"
           }
         ],
-        "metaLine": "R-JR / N/A",
+        "metaLine": "SR / N/A",
         "detailBadges": [
           "RHP",
-          "R-JR",
+          "SR",
           "N/A",
           "Pitcher"
+        ],
+        "sourceSummary": "Mass-Amherst Athletics roster"
+      }
+    },
+    {
+      "id": "massachusetts-18863",
+      "schoolSlug": "massachusetts",
+      "school": "Mass-Amherst",
+      "schoolLongName": "University of Massachusetts",
+      "name": "Aidan Forrest",
+      "normalizedName": "aidan forrest",
+      "compositeRole": "Rostered",
+      "role": "Hitter",
+      "position": "INF",
+      "positionLong": "Infielder",
+      "classYear": "JR",
+      "handedness": "R/R",
+      "jersey": "7",
+      "hometown": "Ponte Vedra Beach, Fla.",
+      "highSchool": "IMG Academy (Fla.)",
+      "previousSchool": "Saint Peter's",
+      "hometownHighSchool": "Ponte Vedra Beach, Fla. / IMG Academy (Fla.)",
+      "profileUrl": "https://umassathletics.com/sports/baseball/roster/aidan-forrest/18863",
+      "imageUrl": "",
+      "espnAthleteId": "",
+      "espnSlug": "",
+      "espnDisplayHeight": "",
+      "espnDisplayWeight": "",
+      "espnBats": "",
+      "espnThrows": "",
+      "rosterBioId": "18863",
+      "sources": [
+        "Mass-Amherst Athletics roster"
+      ],
+      "hittingStats": null,
+      "pitchingStats": null,
+      "fieldingStats": null,
+      "evaluation": {
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "summary": "Aidan Forrest gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "metaLine": "JR / R/R",
+        "detailBadges": [
+          "INF",
+          "JR",
+          "R/R",
+          "Rostered"
         ],
         "sourceSummary": "Mass-Amherst Athletics roster"
       }
@@ -770,6 +1034,446 @@
       }
     },
     {
+      "id": "massachusetts-18339",
+      "schoolSlug": "massachusetts",
+      "school": "Mass-Amherst",
+      "schoolLongName": "University of Massachusetts",
+      "name": "Jackson Richard",
+      "normalizedName": "jackson richard",
+      "compositeRole": "Rostered",
+      "role": "Hitter",
+      "position": "OF",
+      "positionLong": "Outfielder",
+      "classYear": "SO",
+      "handedness": "L/R",
+      "jersey": "12",
+      "hometown": "Pembroke, Mass.",
+      "highSchool": "Boston College HS",
+      "previousSchool": "",
+      "hometownHighSchool": "Pembroke, Mass. / Boston College HS",
+      "profileUrl": "https://umassathletics.com/sports/baseball/roster/jackson-richard/18339",
+      "imageUrl": "https://umassathletics.com/images/2026/2/4/2026_Richard_Jackson.jpg",
+      "espnAthleteId": "",
+      "espnSlug": "",
+      "espnDisplayHeight": "",
+      "espnDisplayWeight": "",
+      "espnBats": "",
+      "espnThrows": "",
+      "rosterBioId": "18339",
+      "sources": [
+        "Mass-Amherst Athletics roster"
+      ],
+      "hittingStats": null,
+      "pitchingStats": null,
+      "fieldingStats": null,
+      "evaluation": {
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "summary": "Jackson Richard gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "metaLine": "SO / L/R",
+        "detailBadges": [
+          "OF",
+          "SO",
+          "L/R",
+          "Rostered"
+        ],
+        "sourceSummary": "Mass-Amherst Athletics roster"
+      }
+    },
+    {
+      "id": "massachusetts-18862",
+      "schoolSlug": "massachusetts",
+      "school": "Mass-Amherst",
+      "schoolLongName": "University of Massachusetts",
+      "name": "Dante Ruby",
+      "normalizedName": "dante ruby",
+      "compositeRole": "Rostered",
+      "role": "Hitter",
+      "position": "INF",
+      "positionLong": "Infielder",
+      "classYear": "JR",
+      "handedness": "R/R",
+      "jersey": "13",
+      "hometown": "Eynon, Pa.",
+      "highSchool": "Valley View",
+      "previousSchool": "Keystone College",
+      "hometownHighSchool": "Eynon, Pa. / Valley View",
+      "profileUrl": "https://umassathletics.com/sports/baseball/roster/dante-ruby/18862",
+      "imageUrl": "",
+      "espnAthleteId": "",
+      "espnSlug": "",
+      "espnDisplayHeight": "",
+      "espnDisplayWeight": "",
+      "espnBats": "",
+      "espnThrows": "",
+      "rosterBioId": "18862",
+      "sources": [
+        "Mass-Amherst Athletics roster"
+      ],
+      "hittingStats": null,
+      "pitchingStats": null,
+      "fieldingStats": null,
+      "evaluation": {
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "summary": "Dante Ruby gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "metaLine": "JR / R/R",
+        "detailBadges": [
+          "INF",
+          "JR",
+          "R/R",
+          "Rostered"
+        ],
+        "sourceSummary": "Mass-Amherst Athletics roster"
+      }
+    },
+    {
+      "id": "massachusetts-18861",
+      "schoolSlug": "massachusetts",
+      "school": "Mass-Amherst",
+      "schoolLongName": "University of Massachusetts",
+      "name": "Nathan Wingenroth",
+      "normalizedName": "nathan wingenroth",
+      "compositeRole": "Rostered",
+      "role": "Hitter",
+      "position": "OF",
+      "positionLong": "Outfielder",
+      "classYear": "JR",
+      "handedness": "R/R",
+      "jersey": "14",
+      "hometown": "Manheim, Pa.",
+      "highSchool": "Lancaster Catholic",
+      "previousSchool": "Hartford CC",
+      "hometownHighSchool": "Manheim, Pa. / Lancaster Catholic",
+      "profileUrl": "https://umassathletics.com/sports/baseball/roster/nathan-wingenroth/18861",
+      "imageUrl": "",
+      "espnAthleteId": "",
+      "espnSlug": "",
+      "espnDisplayHeight": "",
+      "espnDisplayWeight": "",
+      "espnBats": "",
+      "espnThrows": "",
+      "rosterBioId": "18861",
+      "sources": [
+        "Mass-Amherst Athletics roster"
+      ],
+      "hittingStats": null,
+      "pitchingStats": null,
+      "fieldingStats": null,
+      "evaluation": {
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "summary": "Nathan Wingenroth gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "metaLine": "JR / R/R",
+        "detailBadges": [
+          "OF",
+          "JR",
+          "R/R",
+          "Rostered"
+        ],
+        "sourceSummary": "Mass-Amherst Athletics roster"
+      }
+    },
+    {
+      "id": "massachusetts-18324",
+      "schoolSlug": "massachusetts",
+      "school": "Mass-Amherst",
+      "schoolLongName": "University of Massachusetts",
+      "name": "Kai Giro",
+      "normalizedName": "kai giro",
+      "compositeRole": "Pitcher",
+      "role": "Pitcher",
+      "position": "RHP",
+      "positionLong": "Right-Handed Pitcher",
+      "classYear": "GR",
+      "handedness": "R/R",
+      "jersey": "15",
+      "hometown": "Ridgefield, N.J.",
+      "highSchool": "St. Mary",
+      "previousSchool": "Belmont Abbey",
+      "hometownHighSchool": "Ridgefield, N.J. / St. Mary",
+      "profileUrl": "https://umassathletics.com/sports/baseball/roster/kai-giro/18324",
+      "imageUrl": "https://umassathletics.com/images/2026/2/4/2026_Giro_Kai.jpg",
+      "espnAthleteId": "",
+      "espnSlug": "",
+      "espnDisplayHeight": "",
+      "espnDisplayWeight": "",
+      "espnBats": "",
+      "espnThrows": "",
+      "rosterBioId": "18324",
+      "sources": [
+        "Mass-Amherst Athletics roster"
+      ],
+      "hittingStats": null,
+      "pitchingStats": null,
+      "fieldingStats": null,
+      "evaluation": {
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "summary": "Kai Giro looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "metaLine": "GR / R/R",
+        "detailBadges": [
+          "RHP",
+          "GR",
+          "R/R",
+          "Pitcher"
+        ],
+        "sourceSummary": "Mass-Amherst Athletics roster"
+      }
+    },
+    {
+      "id": "massachusetts-18334",
+      "schoolSlug": "massachusetts",
+      "school": "Mass-Amherst",
+      "schoolLongName": "University of Massachusetts",
+      "name": "Brayden Mercier",
+      "normalizedName": "brayden mercier",
+      "compositeRole": "Pitcher",
+      "role": "Pitcher",
+      "position": "LHP",
+      "positionLong": "Left-Handed Pticher",
+      "classYear": "SO",
+      "handedness": "L/L",
+      "jersey": "16",
+      "hometown": "Oxford, Mass.",
+      "highSchool": "Saint John's HS",
+      "previousSchool": "",
+      "hometownHighSchool": "Oxford, Mass. / Saint John's HS",
+      "profileUrl": "https://umassathletics.com/sports/baseball/roster/brayden-mercier/18334",
+      "imageUrl": "https://umassathletics.com/images/2026/2/4/2026_Mercier_Brayden.jpg",
+      "espnAthleteId": "",
+      "espnSlug": "",
+      "espnDisplayHeight": "",
+      "espnDisplayWeight": "",
+      "espnBats": "",
+      "espnThrows": "",
+      "rosterBioId": "18334",
+      "sources": [
+        "Mass-Amherst Athletics roster"
+      ],
+      "hittingStats": null,
+      "pitchingStats": null,
+      "fieldingStats": null,
+      "evaluation": {
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "summary": "Brayden Mercier looks like a LHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "metaLine": "SO / L/L",
+        "detailBadges": [
+          "LHP",
+          "SO",
+          "L/L",
+          "Pitcher"
+        ],
+        "sourceSummary": "Mass-Amherst Athletics roster"
+      }
+    },
+    {
       "id": "massachusetts-18318",
       "schoolSlug": "massachusetts",
       "school": "Mass-Amherst",
@@ -868,7 +1572,7 @@
       "role": "Pitcher",
       "position": "RHP",
       "positionLong": "Right-Handed Pitcher",
-      "classYear": "R-SO",
+      "classYear": "JR",
       "handedness": "R/R",
       "jersey": "18",
       "hometown": "New City, N.Y.",
@@ -935,10 +1639,10 @@
             "value": "0.0"
           }
         ],
-        "metaLine": "R-SO / R/R",
+        "metaLine": "JR / R/R",
         "detailBadges": [
           "RHP",
-          "R-SO",
+          "JR",
           "R/R",
           "Pitcher"
         ],
@@ -946,32 +1650,120 @@
       }
     },
     {
-      "id": "massachusetts-18324",
+      "id": "massachusetts-18853",
       "schoolSlug": "massachusetts",
       "school": "Mass-Amherst",
       "schoolLongName": "University of Massachusetts",
-      "name": "Kai Giro",
-      "normalizedName": "kai giro",
-      "compositeRole": "Pitcher",
-      "role": "Pitcher",
-      "position": "RHP",
-      "positionLong": "Right-Handed Pitcher",
-      "classYear": "GR",
+      "name": "Oliver Service",
+      "normalizedName": "oliver service",
+      "compositeRole": "Rostered",
+      "role": "Hitter",
+      "position": "OF",
+      "positionLong": "Outfielder",
+      "classYear": "FR",
       "handedness": "R/R",
-      "jersey": "21",
-      "hometown": "Ridgefield, N.J.",
-      "highSchool": "St. Mary",
-      "previousSchool": "Belmont Abbey",
-      "hometownHighSchool": "Ridgefield, N.J. / St. Mary",
-      "profileUrl": "https://umassathletics.com/sports/baseball/roster/kai-giro/18324",
-      "imageUrl": "https://umassathletics.com/images/2026/2/4/2026_Giro_Kai.jpg",
+      "jersey": "19",
+      "hometown": "Manchester, N.H.",
+      "highSchool": "Trinity HS",
+      "previousSchool": "",
+      "hometownHighSchool": "Manchester, N.H. / Trinity HS",
+      "profileUrl": "https://umassathletics.com/sports/baseball/roster/oliver-service/18853",
+      "imageUrl": "",
       "espnAthleteId": "",
       "espnSlug": "",
       "espnDisplayHeight": "",
       "espnDisplayWeight": "",
       "espnBats": "",
       "espnThrows": "",
-      "rosterBioId": "18324",
+      "rosterBioId": "18853",
+      "sources": [
+        "Mass-Amherst Athletics roster"
+      ],
+      "hittingStats": null,
+      "pitchingStats": null,
+      "fieldingStats": null,
+      "evaluation": {
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "summary": "Oliver Service gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "metaLine": "FR / R/R",
+        "detailBadges": [
+          "OF",
+          "FR",
+          "R/R",
+          "Rostered"
+        ],
+        "sourceSummary": "Mass-Amherst Athletics roster"
+      }
+    },
+    {
+      "id": "massachusetts-18847",
+      "schoolSlug": "massachusetts",
+      "school": "Mass-Amherst",
+      "schoolLongName": "University of Massachusetts",
+      "name": "Aidan Stow",
+      "normalizedName": "aidan stow",
+      "compositeRole": "Pitcher",
+      "role": "Pitcher",
+      "position": "RHP",
+      "positionLong": "Right-Handed Pitcher",
+      "classYear": "FR",
+      "handedness": "R/R",
+      "jersey": "21",
+      "hometown": "Foxboro, Mass.",
+      "highSchool": "Foxborough",
+      "previousSchool": "",
+      "hometownHighSchool": "Foxboro, Mass. / Foxborough",
+      "profileUrl": "https://umassathletics.com/sports/baseball/roster/aidan-stow/18847",
+      "imageUrl": "",
+      "espnAthleteId": "",
+      "espnSlug": "",
+      "espnDisplayHeight": "",
+      "espnDisplayWeight": "",
+      "espnBats": "",
+      "espnThrows": "",
+      "rosterBioId": "18847",
       "sources": [
         "Mass-Amherst Athletics roster"
       ],
@@ -991,7 +1783,7 @@
           "Command": 0,
           "Damage suppression": 0
         },
-        "summary": "Kai Giro looks like a RHP option who throws enough strikes.",
+        "summary": "Aidan Stow looks like a RHP option who throws enough strikes.",
         "summaryMetrics": [
           "ERA --",
           "WHIP --",
@@ -1023,12 +1815,100 @@
             "value": "0.0"
           }
         ],
-        "metaLine": "GR / R/R",
+        "metaLine": "FR / R/R",
         "detailBadges": [
           "RHP",
-          "GR",
+          "FR",
           "R/R",
           "Pitcher"
+        ],
+        "sourceSummary": "Mass-Amherst Athletics roster"
+      }
+    },
+    {
+      "id": "massachusetts-18851",
+      "schoolSlug": "massachusetts",
+      "school": "Mass-Amherst",
+      "schoolLongName": "University of Massachusetts",
+      "name": "Colin Hoverter",
+      "normalizedName": "colin hoverter",
+      "compositeRole": "Rostered",
+      "role": "Hitter",
+      "position": "INF",
+      "positionLong": "Infielder",
+      "classYear": "FR",
+      "handedness": "L/R",
+      "jersey": "22",
+      "hometown": "Manasquan, N.J.",
+      "highSchool": "Christian Brothers Academy",
+      "previousSchool": "",
+      "hometownHighSchool": "Manasquan, N.J. / Christian Brothers Academy",
+      "profileUrl": "https://umassathletics.com/sports/baseball/roster/colin-hoverter/18851",
+      "imageUrl": "",
+      "espnAthleteId": "",
+      "espnSlug": "",
+      "espnDisplayHeight": "",
+      "espnDisplayWeight": "",
+      "espnBats": "",
+      "espnThrows": "",
+      "rosterBioId": "18851",
+      "sources": [
+        "Mass-Amherst Athletics roster"
+      ],
+      "hittingStats": null,
+      "pitchingStats": null,
+      "fieldingStats": null,
+      "evaluation": {
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "summary": "Colin Hoverter gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "metaLine": "FR / L/R",
+        "detailBadges": [
+          "INF",
+          "FR",
+          "L/R",
+          "Rostered"
         ],
         "sourceSummary": "Mass-Amherst Athletics roster"
       }
@@ -1132,7 +2012,7 @@
       "role": "Hitter",
       "position": "INF",
       "positionLong": "Infielder",
-      "classYear": "R-SR",
+      "classYear": "SR",
       "handedness": "R/R",
       "jersey": "24",
       "hometown": "Carlisle, Mass.",
@@ -1199,10 +2079,10 @@
             "value": "0"
           }
         ],
-        "metaLine": "R-SR / R/R",
+        "metaLine": "SR / R/R",
         "detailBadges": [
           "INF",
-          "R-SR",
+          "SR",
           "R/R",
           "Rostered"
         ],
@@ -1210,32 +2090,32 @@
       }
     },
     {
-      "id": "massachusetts-18327",
+      "id": "massachusetts-18850",
       "schoolSlug": "massachusetts",
       "school": "Mass-Amherst",
       "schoolLongName": "University of Massachusetts",
-      "name": "Tommy Hennessey",
-      "normalizedName": "tommy hennessey",
+      "name": "Michael Novotny",
+      "normalizedName": "michael novotny",
       "compositeRole": "Rostered",
       "role": "Hitter",
       "position": "INF",
       "positionLong": "Infielder",
-      "classYear": "SO",
-      "handedness": "R/R",
+      "classYear": "FR",
+      "handedness": "L/L",
       "jersey": "25",
-      "hometown": "Charlton, Mass.",
-      "highSchool": "Shepherd Hill Regional",
+      "hometown": "Berkeley Heights, N.J.",
+      "highSchool": "Governor Livingston",
       "previousSchool": "",
-      "hometownHighSchool": "Charlton, Mass. / Shepherd Hill Regional",
-      "profileUrl": "https://umassathletics.com/sports/baseball/roster/tommy-hennessey/18327",
-      "imageUrl": "https://umassathletics.com/images/2026/2/4/2026_Hennessey_Tommy.jpg",
+      "hometownHighSchool": "Berkeley Heights, N.J. / Governor Livingston",
+      "profileUrl": "https://umassathletics.com/sports/baseball/roster/michael-novotny/18850",
+      "imageUrl": "",
       "espnAthleteId": "",
       "espnSlug": "",
       "espnDisplayHeight": "",
       "espnDisplayWeight": "",
       "espnBats": "",
       "espnThrows": "",
-      "rosterBioId": "18327",
+      "rosterBioId": "18850",
       "sources": [
         "Mass-Amherst Athletics roster"
       ],
@@ -1255,7 +2135,7 @@
           "Discipline": 0,
           "Speed": 0
         },
-        "summary": "Tommy Hennessey gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summary": "Michael Novotny gives Toledo a live offensive snapshot from the public cumulative stats feed.",
         "summaryMetrics": [
           "AVG --",
           "OBP --",
@@ -1287,11 +2167,11 @@
             "value": "0"
           }
         ],
-        "metaLine": "SO / R/R",
+        "metaLine": "FR / L/L",
         "detailBadges": [
           "INF",
-          "SO",
-          "R/R",
+          "FR",
+          "L/L",
           "Rostered"
         ],
         "sourceSummary": "Mass-Amherst Athletics roster"
@@ -1308,7 +2188,7 @@
       "role": "Hitter",
       "position": "C",
       "positionLong": "Catcher",
-      "classYear": "R-JR",
+      "classYear": "JR",
       "handedness": "R/R",
       "jersey": "28",
       "hometown": "Shakopee, Minn.",
@@ -1375,10 +2255,10 @@
             "value": "0"
           }
         ],
-        "metaLine": "R-JR / R/R",
+        "metaLine": "JR / R/R",
         "detailBadges": [
           "C",
-          "R-JR",
+          "JR",
           "R/R",
           "Rostered"
         ],
@@ -1386,32 +2266,32 @@
       }
     },
     {
-      "id": "massachusetts-18339",
+      "id": "massachusetts-18864",
       "schoolSlug": "massachusetts",
       "school": "Mass-Amherst",
       "schoolLongName": "University of Massachusetts",
-      "name": "Jackson Richard",
-      "normalizedName": "jackson richard",
+      "name": "Beau Widdick",
+      "normalizedName": "beau widdick",
       "compositeRole": "Rostered",
       "role": "Hitter",
-      "position": "OF",
-      "positionLong": "Outfielder",
-      "classYear": "SO",
-      "handedness": "L/R",
-      "jersey": "31",
-      "hometown": "Pembroke, Mass.",
-      "highSchool": "Boston College HS",
+      "position": "INF",
+      "positionLong": "Infielder",
+      "classYear": "FR",
+      "handedness": "R/R",
+      "jersey": "29",
+      "hometown": "Pittston, Pa.",
+      "highSchool": "Pittston Area",
       "previousSchool": "",
-      "hometownHighSchool": "Pembroke, Mass. / Boston College HS",
-      "profileUrl": "https://umassathletics.com/sports/baseball/roster/jackson-richard/18339",
-      "imageUrl": "https://umassathletics.com/images/2026/2/4/2026_Richard_Jackson.jpg",
+      "hometownHighSchool": "Pittston, Pa. / Pittston Area",
+      "profileUrl": "https://umassathletics.com/sports/baseball/roster/beau-widdick/18864",
+      "imageUrl": "",
       "espnAthleteId": "",
       "espnSlug": "",
       "espnDisplayHeight": "",
       "espnDisplayWeight": "",
       "espnBats": "",
       "espnThrows": "",
-      "rosterBioId": "18339",
+      "rosterBioId": "18864",
       "sources": [
         "Mass-Amherst Athletics roster"
       ],
@@ -1431,7 +2311,7 @@
           "Discipline": 0,
           "Speed": 0
         },
-        "summary": "Jackson Richard gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summary": "Beau Widdick gives Toledo a live offensive snapshot from the public cumulative stats feed.",
         "summaryMetrics": [
           "AVG --",
           "OBP --",
@@ -1463,12 +2343,100 @@
             "value": "0"
           }
         ],
-        "metaLine": "SO / L/R",
+        "metaLine": "FR / R/R",
         "detailBadges": [
-          "OF",
-          "SO",
-          "L/R",
+          "INF",
+          "FR",
+          "R/R",
           "Rostered"
+        ],
+        "sourceSummary": "Mass-Amherst Athletics roster"
+      }
+    },
+    {
+      "id": "massachusetts-18859",
+      "schoolSlug": "massachusetts",
+      "school": "Mass-Amherst",
+      "schoolLongName": "University of Massachusetts",
+      "name": "Nathan Zumbrunnen",
+      "normalizedName": "nathan zumbrunnen",
+      "compositeRole": "Pitcher",
+      "role": "Pitcher",
+      "position": "RHP",
+      "positionLong": "Right-Handed Pitcher",
+      "classYear": "JR",
+      "handedness": "R/R",
+      "jersey": "30",
+      "hometown": "Ann Arbor, Mich.",
+      "highSchool": "Ann Arbor Pioneer",
+      "previousSchool": "Lawrence",
+      "hometownHighSchool": "Ann Arbor, Mich. / Ann Arbor Pioneer",
+      "profileUrl": "https://umassathletics.com/sports/baseball/roster/nathan-zumbrunnen/18859",
+      "imageUrl": "",
+      "espnAthleteId": "",
+      "espnSlug": "",
+      "espnDisplayHeight": "",
+      "espnDisplayWeight": "",
+      "espnBats": "",
+      "espnThrows": "",
+      "rosterBioId": "18859",
+      "sources": [
+        "Mass-Amherst Athletics roster"
+      ],
+      "hittingStats": null,
+      "pitchingStats": null,
+      "fieldingStats": null,
+      "evaluation": {
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "summary": "Nathan Zumbrunnen looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "metaLine": "JR / R/R",
+        "detailBadges": [
+          "RHP",
+          "JR",
+          "R/R",
+          "Pitcher"
         ],
         "sourceSummary": "Mass-Amherst Athletics roster"
       }
@@ -1484,7 +2452,7 @@
       "role": "Pitcher",
       "position": "RHP",
       "positionLong": "Right-Handed Pitcher",
-      "classYear": "R-SR",
+      "classYear": "GR",
       "handedness": "R/R",
       "jersey": "33",
       "hometown": "Arlington, Va.",
@@ -1551,10 +2519,10 @@
             "value": "0.0"
           }
         ],
-        "metaLine": "R-SR / R/R",
+        "metaLine": "GR / R/R",
         "detailBadges": [
           "RHP",
-          "R-SR",
+          "GR",
           "R/R",
           "Pitcher"
         ],
@@ -1562,32 +2530,32 @@
       }
     },
     {
-      "id": "massachusetts-18334",
+      "id": "massachusetts-18856",
       "schoolSlug": "massachusetts",
       "school": "Mass-Amherst",
       "schoolLongName": "University of Massachusetts",
-      "name": "Brayden Mercier",
-      "normalizedName": "brayden mercier",
+      "name": "James Reese",
+      "normalizedName": "james reese",
       "compositeRole": "Pitcher",
       "role": "Pitcher",
-      "position": "LHP",
-      "positionLong": "Left-Handed Pticher",
-      "classYear": "SO",
-      "handedness": "L/L",
-      "jersey": "35",
-      "hometown": "Oxford, Mass.",
-      "highSchool": "Saint John's HS",
-      "previousSchool": "",
-      "hometownHighSchool": "Oxford, Mass. / Saint John's HS",
-      "profileUrl": "https://umassathletics.com/sports/baseball/roster/brayden-mercier/18334",
-      "imageUrl": "https://umassathletics.com/images/2026/2/4/2026_Mercier_Brayden.jpg",
+      "position": "RHP",
+      "positionLong": "Right-Handed Pitcher",
+      "classYear": "GR",
+      "handedness": "R/R",
+      "jersey": "34",
+      "hometown": "Mequon, Wis.",
+      "highSchool": "University School of Milwaukee",
+      "previousSchool": "Lafayette",
+      "hometownHighSchool": "Mequon, Wis. / University School of Milwaukee",
+      "profileUrl": "https://umassathletics.com/sports/baseball/roster/james-reese/18856",
+      "imageUrl": "",
       "espnAthleteId": "",
       "espnSlug": "",
       "espnDisplayHeight": "",
       "espnDisplayWeight": "",
       "espnBats": "",
       "espnThrows": "",
-      "rosterBioId": "18334",
+      "rosterBioId": "18856",
       "sources": [
         "Mass-Amherst Athletics roster"
       ],
@@ -1607,7 +2575,7 @@
           "Command": 0,
           "Damage suppression": 0
         },
-        "summary": "Brayden Mercier looks like a LHP option who throws enough strikes.",
+        "summary": "James Reese looks like a RHP option who throws enough strikes.",
         "summaryMetrics": [
           "ERA --",
           "WHIP --",
@@ -1639,11 +2607,99 @@
             "value": "0.0"
           }
         ],
-        "metaLine": "SO / L/L",
+        "metaLine": "GR / R/R",
         "detailBadges": [
-          "LHP",
-          "SO",
-          "L/L",
+          "RHP",
+          "GR",
+          "R/R",
+          "Pitcher"
+        ],
+        "sourceSummary": "Mass-Amherst Athletics roster"
+      }
+    },
+    {
+      "id": "massachusetts-18858",
+      "schoolSlug": "massachusetts",
+      "school": "Mass-Amherst",
+      "schoolLongName": "University of Massachusetts",
+      "name": "Jacob Hines",
+      "normalizedName": "jacob hines",
+      "compositeRole": "Pitcher",
+      "role": "Pitcher",
+      "position": "RHP",
+      "positionLong": "Right-Handed Pitcher",
+      "classYear": "JR",
+      "handedness": "R/R",
+      "jersey": "35",
+      "hometown": "Berlin, Conn.",
+      "highSchool": "Putnam Science Academy",
+      "previousSchool": "Central Connecticut State",
+      "hometownHighSchool": "Berlin, Conn. / Putnam Science Academy",
+      "profileUrl": "https://umassathletics.com/sports/baseball/roster/jacob-hines/18858",
+      "imageUrl": "",
+      "espnAthleteId": "",
+      "espnSlug": "",
+      "espnDisplayHeight": "",
+      "espnDisplayWeight": "",
+      "espnBats": "",
+      "espnThrows": "",
+      "rosterBioId": "18858",
+      "sources": [
+        "Mass-Amherst Athletics roster"
+      ],
+      "hittingStats": null,
+      "pitchingStats": null,
+      "fieldingStats": null,
+      "evaluation": {
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "summary": "Jacob Hines looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "metaLine": "JR / R/R",
+        "detailBadges": [
+          "RHP",
+          "JR",
+          "R/R",
           "Pitcher"
         ],
         "sourceSummary": "Mass-Amherst Athletics roster"
@@ -1748,7 +2804,7 @@
       "role": "Pitcher",
       "position": "LHP",
       "positionLong": "LHP",
-      "classYear": "R-SR",
+      "classYear": "GR",
       "handedness": "L/L",
       "jersey": "41",
       "hometown": "Amherst, Mass.",
@@ -1815,10 +2871,10 @@
             "value": "0.0"
           }
         ],
-        "metaLine": "R-SR / L/L",
+        "metaLine": "GR / L/L",
         "detailBadges": [
           "LHP",
-          "R-SR",
+          "GR",
           "L/L",
           "Pitcher"
         ],
@@ -1838,7 +2894,7 @@
       "positionLong": "Left-Handed Pitcher",
       "classYear": "FR",
       "handedness": "L/L",
-      "jersey": "",
+      "jersey": "44",
       "hometown": "Shrewsbury, Mass.",
       "highSchool": "Saint John's Shrewsbury",
       "previousSchool": "",
@@ -1914,534 +2970,6 @@
       }
     },
     {
-      "id": "massachusetts-18848",
-      "schoolSlug": "massachusetts",
-      "school": "Mass-Amherst",
-      "schoolLongName": "University of Massachusetts",
-      "name": "Nick De Felice",
-      "normalizedName": "nick de felice",
-      "compositeRole": "Pitcher",
-      "role": "Pitcher",
-      "position": "RHP",
-      "positionLong": "Right-Handed Pitcher",
-      "classYear": "FR",
-      "handedness": "R/R",
-      "jersey": "",
-      "hometown": "Suffern, N.Y.",
-      "highSchool": "Suffern",
-      "previousSchool": "",
-      "hometownHighSchool": "Suffern, N.Y. / Suffern",
-      "profileUrl": "https://umassathletics.com/sports/baseball/roster/nick-de-felice/18848",
-      "imageUrl": "",
-      "espnAthleteId": "",
-      "espnSlug": "",
-      "espnDisplayHeight": "",
-      "espnDisplayWeight": "",
-      "espnBats": "",
-      "espnThrows": "",
-      "rosterBioId": "18848",
-      "sources": [
-        "Mass-Amherst Athletics roster"
-      ],
-      "hittingStats": null,
-      "pitchingStats": null,
-      "fieldingStats": null,
-      "evaluation": {
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "summary": "Nick De Felice looks like a RHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "metaLine": "FR / R/R",
-        "detailBadges": [
-          "RHP",
-          "FR",
-          "R/R",
-          "Pitcher"
-        ],
-        "sourceSummary": "Mass-Amherst Athletics roster"
-      }
-    },
-    {
-      "id": "massachusetts-18321",
-      "schoolSlug": "massachusetts",
-      "school": "Mass-Amherst",
-      "schoolLongName": "University of Massachusetts",
-      "name": "Henry Eichner",
-      "normalizedName": "henry eichner",
-      "compositeRole": "Pitcher",
-      "role": "Pitcher",
-      "position": "RHP",
-      "positionLong": "Right-Handed Pitcher",
-      "classYear": "SO",
-      "handedness": "R/R",
-      "jersey": "",
-      "hometown": "Bethesda, Md.",
-      "highSchool": "Bethesda-Chevy Chase",
-      "previousSchool": "",
-      "hometownHighSchool": "Bethesda, Md. / Bethesda-Chevy Chase",
-      "profileUrl": "https://umassathletics.com/sports/baseball/roster/henry-eichner/18321",
-      "imageUrl": "",
-      "espnAthleteId": "",
-      "espnSlug": "",
-      "espnDisplayHeight": "",
-      "espnDisplayWeight": "",
-      "espnBats": "",
-      "espnThrows": "",
-      "rosterBioId": "18321",
-      "sources": [
-        "Mass-Amherst Athletics roster"
-      ],
-      "hittingStats": null,
-      "pitchingStats": null,
-      "fieldingStats": null,
-      "evaluation": {
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "summary": "Henry Eichner looks like a RHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "metaLine": "SO / R/R",
-        "detailBadges": [
-          "RHP",
-          "SO",
-          "R/R",
-          "Pitcher"
-        ],
-        "sourceSummary": "Mass-Amherst Athletics roster"
-      }
-    },
-    {
-      "id": "massachusetts-18863",
-      "schoolSlug": "massachusetts",
-      "school": "Mass-Amherst",
-      "schoolLongName": "University of Massachusetts",
-      "name": "Aidan Forrest",
-      "normalizedName": "aidan forrest",
-      "compositeRole": "Rostered",
-      "role": "Hitter",
-      "position": "INF",
-      "positionLong": "Infielder",
-      "classYear": "JR",
-      "handedness": "R/R",
-      "jersey": "",
-      "hometown": "Ponte Vedra Beach, Fla.",
-      "highSchool": "IMG Academy (Fla.)",
-      "previousSchool": "Saint Peter's",
-      "hometownHighSchool": "Ponte Vedra Beach, Fla. / IMG Academy (Fla.)",
-      "profileUrl": "https://umassathletics.com/sports/baseball/roster/aidan-forrest/18863",
-      "imageUrl": "",
-      "espnAthleteId": "",
-      "espnSlug": "",
-      "espnDisplayHeight": "",
-      "espnDisplayWeight": "",
-      "espnBats": "",
-      "espnThrows": "",
-      "rosterBioId": "18863",
-      "sources": [
-        "Mass-Amherst Athletics roster"
-      ],
-      "hittingStats": null,
-      "pitchingStats": null,
-      "fieldingStats": null,
-      "evaluation": {
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "summary": "Aidan Forrest gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "metaLine": "JR / R/R",
-        "detailBadges": [
-          "INF",
-          "JR",
-          "R/R",
-          "Rostered"
-        ],
-        "sourceSummary": "Mass-Amherst Athletics roster"
-      }
-    },
-    {
-      "id": "massachusetts-18849",
-      "schoolSlug": "massachusetts",
-      "school": "Mass-Amherst",
-      "schoolLongName": "University of Massachusetts",
-      "name": "Cain Frosk",
-      "normalizedName": "cain frosk",
-      "compositeRole": "Rostered",
-      "role": "Hitter",
-      "position": "C",
-      "positionLong": "Catcher",
-      "classYear": "FR",
-      "handedness": "R/R",
-      "jersey": "",
-      "hometown": "Newburyport, Mass.",
-      "highSchool": "Coppell (Texas)",
-      "previousSchool": "",
-      "hometownHighSchool": "Newburyport, Mass. / Coppell (Texas)",
-      "profileUrl": "https://umassathletics.com/sports/baseball/roster/cain-frosk/18849",
-      "imageUrl": "",
-      "espnAthleteId": "",
-      "espnSlug": "",
-      "espnDisplayHeight": "",
-      "espnDisplayWeight": "",
-      "espnBats": "",
-      "espnThrows": "",
-      "rosterBioId": "18849",
-      "sources": [
-        "Mass-Amherst Athletics roster"
-      ],
-      "hittingStats": null,
-      "pitchingStats": null,
-      "fieldingStats": null,
-      "evaluation": {
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "summary": "Cain Frosk gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "metaLine": "FR / R/R",
-        "detailBadges": [
-          "C",
-          "FR",
-          "R/R",
-          "Rostered"
-        ],
-        "sourceSummary": "Mass-Amherst Athletics roster"
-      }
-    },
-    {
-      "id": "massachusetts-18858",
-      "schoolSlug": "massachusetts",
-      "school": "Mass-Amherst",
-      "schoolLongName": "University of Massachusetts",
-      "name": "Jacob Hines",
-      "normalizedName": "jacob hines",
-      "compositeRole": "Pitcher",
-      "role": "Pitcher",
-      "position": "RHP",
-      "positionLong": "Right-Handed Pitcher",
-      "classYear": "JR",
-      "handedness": "R/R",
-      "jersey": "",
-      "hometown": "Berlin, Conn.",
-      "highSchool": "Putnam Science Academy",
-      "previousSchool": "Central Connecticut State",
-      "hometownHighSchool": "Berlin, Conn. / Putnam Science Academy",
-      "profileUrl": "https://umassathletics.com/sports/baseball/roster/jacob-hines/18858",
-      "imageUrl": "",
-      "espnAthleteId": "",
-      "espnSlug": "",
-      "espnDisplayHeight": "",
-      "espnDisplayWeight": "",
-      "espnBats": "",
-      "espnThrows": "",
-      "rosterBioId": "18858",
-      "sources": [
-        "Mass-Amherst Athletics roster"
-      ],
-      "hittingStats": null,
-      "pitchingStats": null,
-      "fieldingStats": null,
-      "evaluation": {
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "summary": "Jacob Hines looks like a RHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "metaLine": "JR / R/R",
-        "detailBadges": [
-          "RHP",
-          "JR",
-          "R/R",
-          "Pitcher"
-        ],
-        "sourceSummary": "Mass-Amherst Athletics roster"
-      }
-    },
-    {
-      "id": "massachusetts-18851",
-      "schoolSlug": "massachusetts",
-      "school": "Mass-Amherst",
-      "schoolLongName": "University of Massachusetts",
-      "name": "Colin Hoverter",
-      "normalizedName": "colin hoverter",
-      "compositeRole": "Rostered",
-      "role": "Hitter",
-      "position": "INF",
-      "positionLong": "Infielder",
-      "classYear": "RS",
-      "handedness": "L/R",
-      "jersey": "",
-      "hometown": "Manasquan, N.J.",
-      "highSchool": "Christian Brothers Academy",
-      "previousSchool": "",
-      "hometownHighSchool": "Manasquan, N.J. / Christian Brothers Academy",
-      "profileUrl": "https://umassathletics.com/sports/baseball/roster/colin-hoverter/18851",
-      "imageUrl": "",
-      "espnAthleteId": "",
-      "espnSlug": "",
-      "espnDisplayHeight": "",
-      "espnDisplayWeight": "",
-      "espnBats": "",
-      "espnThrows": "",
-      "rosterBioId": "18851",
-      "sources": [
-        "Mass-Amherst Athletics roster"
-      ],
-      "hittingStats": null,
-      "pitchingStats": null,
-      "fieldingStats": null,
-      "evaluation": {
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "summary": "Colin Hoverter gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "metaLine": "RS / L/R",
-        "detailBadges": [
-          "INF",
-          "RS",
-          "L/R",
-          "Rostered"
-        ],
-        "sourceSummary": "Mass-Amherst Athletics roster"
-      }
-    },
-    {
       "id": "massachusetts-18852",
       "schoolSlug": "massachusetts",
       "school": "Mass-Amherst",
@@ -2454,7 +2982,7 @@
       "positionLong": "Right-Handed Pitcher",
       "classYear": "FR",
       "handedness": "R/R",
-      "jersey": "",
+      "jersey": "45",
       "hometown": "Old Bridge, N.J.",
       "highSchool": "Ranney School",
       "previousSchool": "",
@@ -2528,895 +3056,15 @@
         ],
         "sourceSummary": "Mass-Amherst Athletics roster"
       }
-    },
-    {
-      "id": "massachusetts-18850",
-      "schoolSlug": "massachusetts",
-      "school": "Mass-Amherst",
-      "schoolLongName": "University of Massachusetts",
-      "name": "Michael Novotny",
-      "normalizedName": "michael novotny",
-      "compositeRole": "Rostered",
-      "role": "Hitter",
-      "position": "INF",
-      "positionLong": "Infielder",
-      "classYear": "FR",
-      "handedness": "L/L",
-      "jersey": "",
-      "hometown": "Berkeley Heights, N.J.",
-      "highSchool": "Governor Livingston",
-      "previousSchool": "",
-      "hometownHighSchool": "Berkeley Heights, N.J. / Governor Livingston",
-      "profileUrl": "https://umassathletics.com/sports/baseball/roster/michael-novotny/18850",
-      "imageUrl": "",
-      "espnAthleteId": "",
-      "espnSlug": "",
-      "espnDisplayHeight": "",
-      "espnDisplayWeight": "",
-      "espnBats": "",
-      "espnThrows": "",
-      "rosterBioId": "18850",
-      "sources": [
-        "Mass-Amherst Athletics roster"
-      ],
-      "hittingStats": null,
-      "pitchingStats": null,
-      "fieldingStats": null,
-      "evaluation": {
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "summary": "Michael Novotny gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "metaLine": "FR / L/L",
-        "detailBadges": [
-          "INF",
-          "FR",
-          "L/L",
-          "Rostered"
-        ],
-        "sourceSummary": "Mass-Amherst Athletics roster"
-      }
-    },
-    {
-      "id": "massachusetts-18854",
-      "schoolSlug": "massachusetts",
-      "school": "Mass-Amherst",
-      "schoolLongName": "University of Massachusetts",
-      "name": "Ronan Owens",
-      "normalizedName": "ronan owens",
-      "compositeRole": "Pitcher",
-      "role": "Pitcher",
-      "position": "RHP",
-      "positionLong": "Right-Handed Pitcher",
-      "classYear": "FR",
-      "handedness": "R/R",
-      "jersey": "",
-      "hometown": "Chicago, Ill.",
-      "highSchool": "Lane Tech",
-      "previousSchool": "",
-      "hometownHighSchool": "Chicago, Ill. / Lane Tech",
-      "profileUrl": "https://umassathletics.com/sports/baseball/roster/ronan-owens/18854",
-      "imageUrl": "",
-      "espnAthleteId": "",
-      "espnSlug": "",
-      "espnDisplayHeight": "",
-      "espnDisplayWeight": "",
-      "espnBats": "",
-      "espnThrows": "",
-      "rosterBioId": "18854",
-      "sources": [
-        "Mass-Amherst Athletics roster"
-      ],
-      "hittingStats": null,
-      "pitchingStats": null,
-      "fieldingStats": null,
-      "evaluation": {
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "summary": "Ronan Owens looks like a RHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "metaLine": "FR / R/R",
-        "detailBadges": [
-          "RHP",
-          "FR",
-          "R/R",
-          "Pitcher"
-        ],
-        "sourceSummary": "Mass-Amherst Athletics roster"
-      }
-    },
-    {
-      "id": "massachusetts-18860",
-      "schoolSlug": "massachusetts",
-      "school": "Mass-Amherst",
-      "schoolLongName": "University of Massachusetts",
-      "name": "Alonzo Paul",
-      "normalizedName": "alonzo paul",
-      "compositeRole": "Rostered",
-      "role": "Hitter",
-      "position": "C/OF",
-      "positionLong": "Catcher/Outfielder",
-      "classYear": "GR",
-      "handedness": "R/R",
-      "jersey": "",
-      "hometown": "Valparaiso, Ind.",
-      "highSchool": "Andrean",
-      "previousSchool": "Ohio State",
-      "hometownHighSchool": "Valparaiso, Ind. / Andrean",
-      "profileUrl": "https://umassathletics.com/sports/baseball/roster/alonzo-paul/18860",
-      "imageUrl": "",
-      "espnAthleteId": "",
-      "espnSlug": "",
-      "espnDisplayHeight": "",
-      "espnDisplayWeight": "",
-      "espnBats": "",
-      "espnThrows": "",
-      "rosterBioId": "18860",
-      "sources": [
-        "Mass-Amherst Athletics roster"
-      ],
-      "hittingStats": null,
-      "pitchingStats": null,
-      "fieldingStats": null,
-      "evaluation": {
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "summary": "Alonzo Paul gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "metaLine": "GR / R/R",
-        "detailBadges": [
-          "C/OF",
-          "GR",
-          "R/R",
-          "Rostered"
-        ],
-        "sourceSummary": "Mass-Amherst Athletics roster"
-      }
-    },
-    {
-      "id": "massachusetts-18856",
-      "schoolSlug": "massachusetts",
-      "school": "Mass-Amherst",
-      "schoolLongName": "University of Massachusetts",
-      "name": "James Reese",
-      "normalizedName": "james reese",
-      "compositeRole": "Pitcher",
-      "role": "Pitcher",
-      "position": "RHP",
-      "positionLong": "Right-Handed Pitcher",
-      "classYear": "GR",
-      "handedness": "R/R",
-      "jersey": "",
-      "hometown": "Mequon, Wis.",
-      "highSchool": "University School of Milwaukee",
-      "previousSchool": "Lafayette",
-      "hometownHighSchool": "Mequon, Wis. / University School of Milwaukee",
-      "profileUrl": "https://umassathletics.com/sports/baseball/roster/james-reese/18856",
-      "imageUrl": "",
-      "espnAthleteId": "",
-      "espnSlug": "",
-      "espnDisplayHeight": "",
-      "espnDisplayWeight": "",
-      "espnBats": "",
-      "espnThrows": "",
-      "rosterBioId": "18856",
-      "sources": [
-        "Mass-Amherst Athletics roster"
-      ],
-      "hittingStats": null,
-      "pitchingStats": null,
-      "fieldingStats": null,
-      "evaluation": {
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "summary": "James Reese looks like a RHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "metaLine": "GR / R/R",
-        "detailBadges": [
-          "RHP",
-          "GR",
-          "R/R",
-          "Pitcher"
-        ],
-        "sourceSummary": "Mass-Amherst Athletics roster"
-      }
-    },
-    {
-      "id": "massachusetts-18862",
-      "schoolSlug": "massachusetts",
-      "school": "Mass-Amherst",
-      "schoolLongName": "University of Massachusetts",
-      "name": "Dante Ruby",
-      "normalizedName": "dante ruby",
-      "compositeRole": "Rostered",
-      "role": "Hitter",
-      "position": "INF",
-      "positionLong": "Infielder",
-      "classYear": "RS",
-      "handedness": "R/R",
-      "jersey": "",
-      "hometown": "Eynon, Pa.",
-      "highSchool": "Valley View",
-      "previousSchool": "Keystone College",
-      "hometownHighSchool": "Eynon, Pa. / Valley View",
-      "profileUrl": "https://umassathletics.com/sports/baseball/roster/dante-ruby/18862",
-      "imageUrl": "",
-      "espnAthleteId": "",
-      "espnSlug": "",
-      "espnDisplayHeight": "",
-      "espnDisplayWeight": "",
-      "espnBats": "",
-      "espnThrows": "",
-      "rosterBioId": "18862",
-      "sources": [
-        "Mass-Amherst Athletics roster"
-      ],
-      "hittingStats": null,
-      "pitchingStats": null,
-      "fieldingStats": null,
-      "evaluation": {
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "summary": "Dante Ruby gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "metaLine": "RS / R/R",
-        "detailBadges": [
-          "INF",
-          "RS",
-          "R/R",
-          "Rostered"
-        ],
-        "sourceSummary": "Mass-Amherst Athletics roster"
-      }
-    },
-    {
-      "id": "massachusetts-18853",
-      "schoolSlug": "massachusetts",
-      "school": "Mass-Amherst",
-      "schoolLongName": "University of Massachusetts",
-      "name": "Oliver Service",
-      "normalizedName": "oliver service",
-      "compositeRole": "Rostered",
-      "role": "Hitter",
-      "position": "OF",
-      "positionLong": "Outfielder",
-      "classYear": "FR",
-      "handedness": "R/R",
-      "jersey": "",
-      "hometown": "Manchester, N.H.",
-      "highSchool": "Trinity HS",
-      "previousSchool": "",
-      "hometownHighSchool": "Manchester, N.H. / Trinity HS",
-      "profileUrl": "https://umassathletics.com/sports/baseball/roster/oliver-service/18853",
-      "imageUrl": "",
-      "espnAthleteId": "",
-      "espnSlug": "",
-      "espnDisplayHeight": "",
-      "espnDisplayWeight": "",
-      "espnBats": "",
-      "espnThrows": "",
-      "rosterBioId": "18853",
-      "sources": [
-        "Mass-Amherst Athletics roster"
-      ],
-      "hittingStats": null,
-      "pitchingStats": null,
-      "fieldingStats": null,
-      "evaluation": {
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "summary": "Oliver Service gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "metaLine": "FR / R/R",
-        "detailBadges": [
-          "OF",
-          "FR",
-          "R/R",
-          "Rostered"
-        ],
-        "sourceSummary": "Mass-Amherst Athletics roster"
-      }
-    },
-    {
-      "id": "massachusetts-18847",
-      "schoolSlug": "massachusetts",
-      "school": "Mass-Amherst",
-      "schoolLongName": "University of Massachusetts",
-      "name": "Aidan Stow",
-      "normalizedName": "aidan stow",
-      "compositeRole": "Pitcher",
-      "role": "Pitcher",
-      "position": "RHP",
-      "positionLong": "Right-Handed Pitcher",
-      "classYear": "FR",
-      "handedness": "R/R",
-      "jersey": "",
-      "hometown": "Foxboro, Mass.",
-      "highSchool": "Foxborough",
-      "previousSchool": "",
-      "hometownHighSchool": "Foxboro, Mass. / Foxborough",
-      "profileUrl": "https://umassathletics.com/sports/baseball/roster/aidan-stow/18847",
-      "imageUrl": "",
-      "espnAthleteId": "",
-      "espnSlug": "",
-      "espnDisplayHeight": "",
-      "espnDisplayWeight": "",
-      "espnBats": "",
-      "espnThrows": "",
-      "rosterBioId": "18847",
-      "sources": [
-        "Mass-Amherst Athletics roster"
-      ],
-      "hittingStats": null,
-      "pitchingStats": null,
-      "fieldingStats": null,
-      "evaluation": {
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "summary": "Aidan Stow looks like a RHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "metaLine": "FR / R/R",
-        "detailBadges": [
-          "RHP",
-          "FR",
-          "R/R",
-          "Pitcher"
-        ],
-        "sourceSummary": "Mass-Amherst Athletics roster"
-      }
-    },
-    {
-      "id": "massachusetts-18864",
-      "schoolSlug": "massachusetts",
-      "school": "Mass-Amherst",
-      "schoolLongName": "University of Massachusetts",
-      "name": "Beau Widdick",
-      "normalizedName": "beau widdick",
-      "compositeRole": "Rostered",
-      "role": "Hitter",
-      "position": "INF",
-      "positionLong": "Infielder",
-      "classYear": "FR",
-      "handedness": "R/R",
-      "jersey": "",
-      "hometown": "Pittston, Pa.",
-      "highSchool": "Pittston Area",
-      "previousSchool": "",
-      "hometownHighSchool": "Pittston, Pa. / Pittston Area",
-      "profileUrl": "https://umassathletics.com/sports/baseball/roster/beau-widdick/18864",
-      "imageUrl": "",
-      "espnAthleteId": "",
-      "espnSlug": "",
-      "espnDisplayHeight": "",
-      "espnDisplayWeight": "",
-      "espnBats": "",
-      "espnThrows": "",
-      "rosterBioId": "18864",
-      "sources": [
-        "Mass-Amherst Athletics roster"
-      ],
-      "hittingStats": null,
-      "pitchingStats": null,
-      "fieldingStats": null,
-      "evaluation": {
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "summary": "Beau Widdick gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "metaLine": "FR / R/R",
-        "detailBadges": [
-          "INF",
-          "FR",
-          "R/R",
-          "Rostered"
-        ],
-        "sourceSummary": "Mass-Amherst Athletics roster"
-      }
-    },
-    {
-      "id": "massachusetts-18861",
-      "schoolSlug": "massachusetts",
-      "school": "Mass-Amherst",
-      "schoolLongName": "University of Massachusetts",
-      "name": "Nathan Wingenroth",
-      "normalizedName": "nathan wingenroth",
-      "compositeRole": "Rostered",
-      "role": "Hitter",
-      "position": "OF",
-      "positionLong": "Outfielder",
-      "classYear": "SR",
-      "handedness": "R/R",
-      "jersey": "",
-      "hometown": "Manheim, Pa.",
-      "highSchool": "Lancaster Catholic",
-      "previousSchool": "Hartford CC",
-      "hometownHighSchool": "Manheim, Pa. / Lancaster Catholic",
-      "profileUrl": "https://umassathletics.com/sports/baseball/roster/nathan-wingenroth/18861",
-      "imageUrl": "",
-      "espnAthleteId": "",
-      "espnSlug": "",
-      "espnDisplayHeight": "",
-      "espnDisplayWeight": "",
-      "espnBats": "",
-      "espnThrows": "",
-      "rosterBioId": "18861",
-      "sources": [
-        "Mass-Amherst Athletics roster"
-      ],
-      "hittingStats": null,
-      "pitchingStats": null,
-      "fieldingStats": null,
-      "evaluation": {
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "summary": "Nathan Wingenroth gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "metaLine": "SR / R/R",
-        "detailBadges": [
-          "OF",
-          "SR",
-          "R/R",
-          "Rostered"
-        ],
-        "sourceSummary": "Mass-Amherst Athletics roster"
-      }
-    },
-    {
-      "id": "massachusetts-18859",
-      "schoolSlug": "massachusetts",
-      "school": "Mass-Amherst",
-      "schoolLongName": "University of Massachusetts",
-      "name": "Nathan Zumbrunnen",
-      "normalizedName": "nathan zumbrunnen",
-      "compositeRole": "Pitcher",
-      "role": "Pitcher",
-      "position": "RHP",
-      "positionLong": "Right-Handed Pitcher",
-      "classYear": "JR",
-      "handedness": "R/R",
-      "jersey": "",
-      "hometown": "Ann Arbor, Mich.",
-      "highSchool": "Ann Arbor Pioneer",
-      "previousSchool": "Lawrence",
-      "hometownHighSchool": "Ann Arbor, Mich. / Ann Arbor Pioneer",
-      "profileUrl": "https://umassathletics.com/sports/baseball/roster/nathan-zumbrunnen/18859",
-      "imageUrl": "",
-      "espnAthleteId": "",
-      "espnSlug": "",
-      "espnDisplayHeight": "",
-      "espnDisplayWeight": "",
-      "espnBats": "",
-      "espnThrows": "",
-      "rosterBioId": "18859",
-      "sources": [
-        "Mass-Amherst Athletics roster"
-      ],
-      "hittingStats": null,
-      "pitchingStats": null,
-      "fieldingStats": null,
-      "evaluation": {
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "summary": "Nathan Zumbrunnen looks like a RHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "metaLine": "JR / R/R",
-        "detailBadges": [
-          "RHP",
-          "JR",
-          "R/R",
-          "Pitcher"
-        ],
-        "sourceSummary": "Mass-Amherst Athletics roster"
-      }
     }
   ],
   "playerBoard": {
     "source": "Mass-Amherst Athletics roster + cumulative stats / ESPN roster",
     "note": "This Mass-Amherst-first dataset is built from public school-site roster and cumulative stats pages. ESPN was checked too, but Mass-Amherst's public ESPN roster feed did not line up cleanly with the current school-site roster.",
-    "totalPlayers": 37,
+    "totalPlayers": 33,
     "roleCounts": {
-      "Hitter": 18,
-      "Pitcher": 19
+      "Hitter": 17,
+      "Pitcher": 16
     },
     "players": [
       {
@@ -3560,8 +3208,8 @@
         "name": "Ty Fox",
         "school": "Mass-Amherst",
         "role": "Hitter",
-        "position": "INF/OF",
-        "classYear": "R-SO",
+        "position": "OF",
+        "classYear": "JR",
         "handedness": "L/R",
         "score": 0,
         "fit": {
@@ -3607,10 +3255,10 @@
           "Discipline": 0,
           "Speed": 0
         },
-        "metaLine": "R-SO / L/R",
+        "metaLine": "JR / L/R",
         "detailBadges": [
-          "INF/OF",
-          "R-SO",
+          "OF",
+          "JR",
           "L/R",
           "Rostered"
         ],
@@ -3624,12 +3272,148 @@
         "espnAthleteId": ""
       },
       {
+        "id": "massachusetts-18860",
+        "name": "Alonzo Paul",
+        "school": "Mass-Amherst",
+        "role": "Hitter",
+        "position": "C/OF",
+        "classYear": "GR",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Alonzo Paul gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "GR / R/R",
+        "detailBadges": [
+          "C/OF",
+          "GR",
+          "R/R",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Mass-Amherst Athletics roster"
+        ],
+        "sourceSummary": "Mass-Amherst Athletics roster",
+        "schoolSlug": "massachusetts",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://umassathletics.com/sports/baseball/roster/alonzo-paul/18860",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "massachusetts-18327",
+        "name": "Tommy Hennessey",
+        "school": "Mass-Amherst",
+        "role": "Hitter",
+        "position": "INF",
+        "classYear": "SO",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Tommy Hennessey gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "SO / R/R",
+        "detailBadges": [
+          "INF",
+          "SO",
+          "R/R",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Mass-Amherst Athletics roster"
+        ],
+        "sourceSummary": "Mass-Amherst Athletics roster",
+        "schoolSlug": "massachusetts",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://umassathletics.com/sports/baseball/roster/tommy-hennessey/18327",
+        "espnAthleteId": ""
+      },
+      {
         "id": "massachusetts-18342",
         "name": "Ben Thomason",
         "school": "Mass-Amherst",
         "role": "Pitcher",
         "position": "RHP",
-        "classYear": "R-JR",
+        "classYear": "SR",
         "handedness": "N/A",
         "score": 0,
         "fit": {
@@ -3675,10 +3459,10 @@
           "Command": 0,
           "Damage suppression": 0
         },
-        "metaLine": "R-JR / N/A",
+        "metaLine": "SR / N/A",
         "detailBadges": [
           "RHP",
-          "R-JR",
+          "SR",
           "N/A",
           "Pitcher"
         ],
@@ -3689,6 +3473,74 @@
         "schoolSlug": "massachusetts",
         "compositeRole": "Pitcher",
         "profileUrl": "https://umassathletics.com/sports/baseball/roster/ben-thomason/18342",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "massachusetts-18863",
+        "name": "Aidan Forrest",
+        "school": "Mass-Amherst",
+        "role": "Hitter",
+        "position": "INF",
+        "classYear": "JR",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Aidan Forrest gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "JR / R/R",
+        "detailBadges": [
+          "INF",
+          "JR",
+          "R/R",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Mass-Amherst Athletics roster"
+        ],
+        "sourceSummary": "Mass-Amherst Athletics roster",
+        "schoolSlug": "massachusetts",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://umassathletics.com/sports/baseball/roster/aidan-forrest/18863",
         "espnAthleteId": ""
       },
       {
@@ -3896,6 +3748,346 @@
         "espnAthleteId": ""
       },
       {
+        "id": "massachusetts-18339",
+        "name": "Jackson Richard",
+        "school": "Mass-Amherst",
+        "role": "Hitter",
+        "position": "OF",
+        "classYear": "SO",
+        "handedness": "L/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Jackson Richard gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "SO / L/R",
+        "detailBadges": [
+          "OF",
+          "SO",
+          "L/R",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Mass-Amherst Athletics roster"
+        ],
+        "sourceSummary": "Mass-Amherst Athletics roster",
+        "schoolSlug": "massachusetts",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://umassathletics.com/sports/baseball/roster/jackson-richard/18339",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "massachusetts-18862",
+        "name": "Dante Ruby",
+        "school": "Mass-Amherst",
+        "role": "Hitter",
+        "position": "INF",
+        "classYear": "JR",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Dante Ruby gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "JR / R/R",
+        "detailBadges": [
+          "INF",
+          "JR",
+          "R/R",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Mass-Amherst Athletics roster"
+        ],
+        "sourceSummary": "Mass-Amherst Athletics roster",
+        "schoolSlug": "massachusetts",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://umassathletics.com/sports/baseball/roster/dante-ruby/18862",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "massachusetts-18861",
+        "name": "Nathan Wingenroth",
+        "school": "Mass-Amherst",
+        "role": "Hitter",
+        "position": "OF",
+        "classYear": "JR",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Nathan Wingenroth gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "JR / R/R",
+        "detailBadges": [
+          "OF",
+          "JR",
+          "R/R",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Mass-Amherst Athletics roster"
+        ],
+        "sourceSummary": "Mass-Amherst Athletics roster",
+        "schoolSlug": "massachusetts",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://umassathletics.com/sports/baseball/roster/nathan-wingenroth/18861",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "massachusetts-18324",
+        "name": "Kai Giro",
+        "school": "Mass-Amherst",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "GR",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Kai Giro looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "GR / R/R",
+        "detailBadges": [
+          "RHP",
+          "GR",
+          "R/R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Mass-Amherst Athletics roster"
+        ],
+        "sourceSummary": "Mass-Amherst Athletics roster",
+        "schoolSlug": "massachusetts",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://umassathletics.com/sports/baseball/roster/kai-giro/18324",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "massachusetts-18334",
+        "name": "Brayden Mercier",
+        "school": "Mass-Amherst",
+        "role": "Pitcher",
+        "position": "LHP",
+        "classYear": "SO",
+        "handedness": "L/L",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Brayden Mercier looks like a LHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "SO / L/L",
+        "detailBadges": [
+          "LHP",
+          "SO",
+          "L/L",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Mass-Amherst Athletics roster"
+        ],
+        "sourceSummary": "Mass-Amherst Athletics roster",
+        "schoolSlug": "massachusetts",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://umassathletics.com/sports/baseball/roster/brayden-mercier/18334",
+        "espnAthleteId": ""
+      },
+      {
         "id": "massachusetts-18318",
         "name": "Vance Bonior",
         "school": "Mass-Amherst",
@@ -3969,7 +4161,7 @@
         "school": "Mass-Amherst",
         "role": "Pitcher",
         "position": "RHP",
-        "classYear": "R-SO",
+        "classYear": "JR",
         "handedness": "R/R",
         "score": 0,
         "fit": {
@@ -4015,10 +4207,10 @@
           "Command": 0,
           "Damage suppression": 0
         },
-        "metaLine": "R-SO / R/R",
+        "metaLine": "JR / R/R",
         "detailBadges": [
           "RHP",
-          "R-SO",
+          "JR",
           "R/R",
           "Pitcher"
         ],
@@ -4029,1570 +4221,6 @@
         "schoolSlug": "massachusetts",
         "compositeRole": "Pitcher",
         "profileUrl": "https://umassathletics.com/sports/baseball/roster/michael-goodman/18326",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "massachusetts-18324",
-        "name": "Kai Giro",
-        "school": "Mass-Amherst",
-        "role": "Pitcher",
-        "position": "RHP",
-        "classYear": "GR",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Kai Giro looks like a RHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "GR / R/R",
-        "detailBadges": [
-          "RHP",
-          "GR",
-          "R/R",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Mass-Amherst Athletics roster"
-        ],
-        "sourceSummary": "Mass-Amherst Athletics roster",
-        "schoolSlug": "massachusetts",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://umassathletics.com/sports/baseball/roster/kai-giro/18324",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "massachusetts-18340",
-        "name": "Gavin Sitarz",
-        "school": "Mass-Amherst",
-        "role": "Pitcher",
-        "position": "LHP",
-        "classYear": "GR",
-        "handedness": "N/A",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Gavin Sitarz looks like a LHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "GR / N/A",
-        "detailBadges": [
-          "LHP",
-          "GR",
-          "N/A",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Mass-Amherst Athletics roster"
-        ],
-        "sourceSummary": "Mass-Amherst Athletics roster",
-        "schoolSlug": "massachusetts",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://umassathletics.com/sports/baseball/roster/gavin-sitarz/18340",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "massachusetts-18344",
-        "name": "Matt Travisano",
-        "school": "Mass-Amherst",
-        "role": "Hitter",
-        "position": "INF",
-        "classYear": "R-SR",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Matt Travisano gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "R-SR / R/R",
-        "detailBadges": [
-          "INF",
-          "R-SR",
-          "R/R",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Mass-Amherst Athletics roster"
-        ],
-        "sourceSummary": "Mass-Amherst Athletics roster",
-        "schoolSlug": "massachusetts",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://umassathletics.com/sports/baseball/roster/matt-travisano/18344",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "massachusetts-18327",
-        "name": "Tommy Hennessey",
-        "school": "Mass-Amherst",
-        "role": "Hitter",
-        "position": "INF",
-        "classYear": "SO",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Tommy Hennessey gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "SO / R/R",
-        "detailBadges": [
-          "INF",
-          "SO",
-          "R/R",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Mass-Amherst Athletics roster"
-        ],
-        "sourceSummary": "Mass-Amherst Athletics roster",
-        "schoolSlug": "massachusetts",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://umassathletics.com/sports/baseball/roster/tommy-hennessey/18327",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "massachusetts-18319",
-        "name": "Will Briggs",
-        "school": "Mass-Amherst",
-        "role": "Hitter",
-        "position": "C",
-        "classYear": "R-JR",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Will Briggs gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "R-JR / R/R",
-        "detailBadges": [
-          "C",
-          "R-JR",
-          "R/R",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Mass-Amherst Athletics roster"
-        ],
-        "sourceSummary": "Mass-Amherst Athletics roster",
-        "schoolSlug": "massachusetts",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://umassathletics.com/sports/baseball/roster/will-briggs/18319",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "massachusetts-18339",
-        "name": "Jackson Richard",
-        "school": "Mass-Amherst",
-        "role": "Hitter",
-        "position": "OF",
-        "classYear": "SO",
-        "handedness": "L/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Jackson Richard gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "SO / L/R",
-        "detailBadges": [
-          "OF",
-          "SO",
-          "L/R",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Mass-Amherst Athletics roster"
-        ],
-        "sourceSummary": "Mass-Amherst Athletics roster",
-        "schoolSlug": "massachusetts",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://umassathletics.com/sports/baseball/roster/jackson-richard/18339",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "massachusetts-18333",
-        "name": "Bobby McDonough",
-        "school": "Mass-Amherst",
-        "role": "Pitcher",
-        "position": "RHP",
-        "classYear": "R-SR",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Bobby McDonough looks like a RHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "R-SR / R/R",
-        "detailBadges": [
-          "RHP",
-          "R-SR",
-          "R/R",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Mass-Amherst Athletics roster"
-        ],
-        "sourceSummary": "Mass-Amherst Athletics roster",
-        "schoolSlug": "massachusetts",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://umassathletics.com/sports/baseball/roster/bobby-mcdonough/18333",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "massachusetts-18334",
-        "name": "Brayden Mercier",
-        "school": "Mass-Amherst",
-        "role": "Pitcher",
-        "position": "LHP",
-        "classYear": "SO",
-        "handedness": "L/L",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Brayden Mercier looks like a LHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "SO / L/L",
-        "detailBadges": [
-          "LHP",
-          "SO",
-          "L/L",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Mass-Amherst Athletics roster"
-        ],
-        "sourceSummary": "Mass-Amherst Athletics roster",
-        "schoolSlug": "massachusetts",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://umassathletics.com/sports/baseball/roster/brayden-mercier/18334",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "massachusetts-18338",
-        "name": "Callen Powers",
-        "school": "Mass-Amherst",
-        "role": "Pitcher",
-        "position": "RHP",
-        "classYear": "SR",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Callen Powers looks like a RHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "SR / R/R",
-        "detailBadges": [
-          "RHP",
-          "SR",
-          "R/R",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Mass-Amherst Athletics roster"
-        ],
-        "sourceSummary": "Mass-Amherst Athletics roster",
-        "schoolSlug": "massachusetts",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://umassathletics.com/sports/baseball/roster/callen-powers/18338",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "massachusetts-18330",
-        "name": "Justin Masteralexis",
-        "school": "Mass-Amherst",
-        "role": "Pitcher",
-        "position": "LHP",
-        "classYear": "R-SR",
-        "handedness": "L/L",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Justin Masteralexis looks like a LHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "R-SR / L/L",
-        "detailBadges": [
-          "LHP",
-          "R-SR",
-          "L/L",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Mass-Amherst Athletics roster"
-        ],
-        "sourceSummary": "Mass-Amherst Athletics roster",
-        "schoolSlug": "massachusetts",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://umassathletics.com/sports/baseball/roster/justin-masteralexis/18330",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "massachusetts-18855",
-        "name": "Brady Chenevert",
-        "school": "Mass-Amherst",
-        "role": "Pitcher",
-        "position": "LHP",
-        "classYear": "FR",
-        "handedness": "L/L",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Brady Chenevert looks like a LHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "FR / L/L",
-        "detailBadges": [
-          "LHP",
-          "FR",
-          "L/L",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Mass-Amherst Athletics roster"
-        ],
-        "sourceSummary": "Mass-Amherst Athletics roster",
-        "schoolSlug": "massachusetts",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://umassathletics.com/sports/baseball/roster/brady-chenevert/18855",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "massachusetts-18848",
-        "name": "Nick De Felice",
-        "school": "Mass-Amherst",
-        "role": "Pitcher",
-        "position": "RHP",
-        "classYear": "FR",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Nick De Felice looks like a RHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "FR / R/R",
-        "detailBadges": [
-          "RHP",
-          "FR",
-          "R/R",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Mass-Amherst Athletics roster"
-        ],
-        "sourceSummary": "Mass-Amherst Athletics roster",
-        "schoolSlug": "massachusetts",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://umassathletics.com/sports/baseball/roster/nick-de-felice/18848",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "massachusetts-18321",
-        "name": "Henry Eichner",
-        "school": "Mass-Amherst",
-        "role": "Pitcher",
-        "position": "RHP",
-        "classYear": "SO",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Henry Eichner looks like a RHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "SO / R/R",
-        "detailBadges": [
-          "RHP",
-          "SO",
-          "R/R",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Mass-Amherst Athletics roster"
-        ],
-        "sourceSummary": "Mass-Amherst Athletics roster",
-        "schoolSlug": "massachusetts",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://umassathletics.com/sports/baseball/roster/henry-eichner/18321",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "massachusetts-18863",
-        "name": "Aidan Forrest",
-        "school": "Mass-Amherst",
-        "role": "Hitter",
-        "position": "INF",
-        "classYear": "JR",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Aidan Forrest gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "JR / R/R",
-        "detailBadges": [
-          "INF",
-          "JR",
-          "R/R",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Mass-Amherst Athletics roster"
-        ],
-        "sourceSummary": "Mass-Amherst Athletics roster",
-        "schoolSlug": "massachusetts",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://umassathletics.com/sports/baseball/roster/aidan-forrest/18863",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "massachusetts-18849",
-        "name": "Cain Frosk",
-        "school": "Mass-Amherst",
-        "role": "Hitter",
-        "position": "C",
-        "classYear": "FR",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Cain Frosk gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "FR / R/R",
-        "detailBadges": [
-          "C",
-          "FR",
-          "R/R",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Mass-Amherst Athletics roster"
-        ],
-        "sourceSummary": "Mass-Amherst Athletics roster",
-        "schoolSlug": "massachusetts",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://umassathletics.com/sports/baseball/roster/cain-frosk/18849",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "massachusetts-18858",
-        "name": "Jacob Hines",
-        "school": "Mass-Amherst",
-        "role": "Pitcher",
-        "position": "RHP",
-        "classYear": "JR",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Jacob Hines looks like a RHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "JR / R/R",
-        "detailBadges": [
-          "RHP",
-          "JR",
-          "R/R",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Mass-Amherst Athletics roster"
-        ],
-        "sourceSummary": "Mass-Amherst Athletics roster",
-        "schoolSlug": "massachusetts",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://umassathletics.com/sports/baseball/roster/jacob-hines/18858",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "massachusetts-18851",
-        "name": "Colin Hoverter",
-        "school": "Mass-Amherst",
-        "role": "Hitter",
-        "position": "INF",
-        "classYear": "RS",
-        "handedness": "L/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Colin Hoverter gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "RS / L/R",
-        "detailBadges": [
-          "INF",
-          "RS",
-          "L/R",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Mass-Amherst Athletics roster"
-        ],
-        "sourceSummary": "Mass-Amherst Athletics roster",
-        "schoolSlug": "massachusetts",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://umassathletics.com/sports/baseball/roster/colin-hoverter/18851",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "massachusetts-18852",
-        "name": "Noah Hynes",
-        "school": "Mass-Amherst",
-        "role": "Pitcher",
-        "position": "RHP",
-        "classYear": "FR",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Noah Hynes looks like a RHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "FR / R/R",
-        "detailBadges": [
-          "RHP",
-          "FR",
-          "R/R",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Mass-Amherst Athletics roster"
-        ],
-        "sourceSummary": "Mass-Amherst Athletics roster",
-        "schoolSlug": "massachusetts",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://umassathletics.com/sports/baseball/roster/noah-hynes/18852",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "massachusetts-18850",
-        "name": "Michael Novotny",
-        "school": "Mass-Amherst",
-        "role": "Hitter",
-        "position": "INF",
-        "classYear": "FR",
-        "handedness": "L/L",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Michael Novotny gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "FR / L/L",
-        "detailBadges": [
-          "INF",
-          "FR",
-          "L/L",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Mass-Amherst Athletics roster"
-        ],
-        "sourceSummary": "Mass-Amherst Athletics roster",
-        "schoolSlug": "massachusetts",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://umassathletics.com/sports/baseball/roster/michael-novotny/18850",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "massachusetts-18854",
-        "name": "Ronan Owens",
-        "school": "Mass-Amherst",
-        "role": "Pitcher",
-        "position": "RHP",
-        "classYear": "FR",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Ronan Owens looks like a RHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "FR / R/R",
-        "detailBadges": [
-          "RHP",
-          "FR",
-          "R/R",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Mass-Amherst Athletics roster"
-        ],
-        "sourceSummary": "Mass-Amherst Athletics roster",
-        "schoolSlug": "massachusetts",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://umassathletics.com/sports/baseball/roster/ronan-owens/18854",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "massachusetts-18860",
-        "name": "Alonzo Paul",
-        "school": "Mass-Amherst",
-        "role": "Hitter",
-        "position": "C/OF",
-        "classYear": "GR",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Alonzo Paul gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "GR / R/R",
-        "detailBadges": [
-          "C/OF",
-          "GR",
-          "R/R",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Mass-Amherst Athletics roster"
-        ],
-        "sourceSummary": "Mass-Amherst Athletics roster",
-        "schoolSlug": "massachusetts",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://umassathletics.com/sports/baseball/roster/alonzo-paul/18860",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "massachusetts-18856",
-        "name": "James Reese",
-        "school": "Mass-Amherst",
-        "role": "Pitcher",
-        "position": "RHP",
-        "classYear": "GR",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "James Reese looks like a RHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "GR / R/R",
-        "detailBadges": [
-          "RHP",
-          "GR",
-          "R/R",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Mass-Amherst Athletics roster"
-        ],
-        "sourceSummary": "Mass-Amherst Athletics roster",
-        "schoolSlug": "massachusetts",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://umassathletics.com/sports/baseball/roster/james-reese/18856",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "massachusetts-18862",
-        "name": "Dante Ruby",
-        "school": "Mass-Amherst",
-        "role": "Hitter",
-        "position": "INF",
-        "classYear": "RS",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Dante Ruby gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "RS / R/R",
-        "detailBadges": [
-          "INF",
-          "RS",
-          "R/R",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Mass-Amherst Athletics roster"
-        ],
-        "sourceSummary": "Mass-Amherst Athletics roster",
-        "schoolSlug": "massachusetts",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://umassathletics.com/sports/baseball/roster/dante-ruby/18862",
         "espnAthleteId": ""
       },
       {
@@ -5732,6 +4360,346 @@
         "espnAthleteId": ""
       },
       {
+        "id": "massachusetts-18851",
+        "name": "Colin Hoverter",
+        "school": "Mass-Amherst",
+        "role": "Hitter",
+        "position": "INF",
+        "classYear": "FR",
+        "handedness": "L/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Colin Hoverter gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "FR / L/R",
+        "detailBadges": [
+          "INF",
+          "FR",
+          "L/R",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Mass-Amherst Athletics roster"
+        ],
+        "sourceSummary": "Mass-Amherst Athletics roster",
+        "schoolSlug": "massachusetts",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://umassathletics.com/sports/baseball/roster/colin-hoverter/18851",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "massachusetts-18340",
+        "name": "Gavin Sitarz",
+        "school": "Mass-Amherst",
+        "role": "Pitcher",
+        "position": "LHP",
+        "classYear": "GR",
+        "handedness": "N/A",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Gavin Sitarz looks like a LHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "GR / N/A",
+        "detailBadges": [
+          "LHP",
+          "GR",
+          "N/A",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Mass-Amherst Athletics roster"
+        ],
+        "sourceSummary": "Mass-Amherst Athletics roster",
+        "schoolSlug": "massachusetts",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://umassathletics.com/sports/baseball/roster/gavin-sitarz/18340",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "massachusetts-18344",
+        "name": "Matt Travisano",
+        "school": "Mass-Amherst",
+        "role": "Hitter",
+        "position": "INF",
+        "classYear": "SR",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Matt Travisano gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "SR / R/R",
+        "detailBadges": [
+          "INF",
+          "SR",
+          "R/R",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Mass-Amherst Athletics roster"
+        ],
+        "sourceSummary": "Mass-Amherst Athletics roster",
+        "schoolSlug": "massachusetts",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://umassathletics.com/sports/baseball/roster/matt-travisano/18344",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "massachusetts-18850",
+        "name": "Michael Novotny",
+        "school": "Mass-Amherst",
+        "role": "Hitter",
+        "position": "INF",
+        "classYear": "FR",
+        "handedness": "L/L",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Michael Novotny gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "FR / L/L",
+        "detailBadges": [
+          "INF",
+          "FR",
+          "L/L",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Mass-Amherst Athletics roster"
+        ],
+        "sourceSummary": "Mass-Amherst Athletics roster",
+        "schoolSlug": "massachusetts",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://umassathletics.com/sports/baseball/roster/michael-novotny/18850",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "massachusetts-18319",
+        "name": "Will Briggs",
+        "school": "Mass-Amherst",
+        "role": "Hitter",
+        "position": "C",
+        "classYear": "JR",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Will Briggs gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "JR / R/R",
+        "detailBadges": [
+          "C",
+          "JR",
+          "R/R",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Mass-Amherst Athletics roster"
+        ],
+        "sourceSummary": "Mass-Amherst Athletics roster",
+        "schoolSlug": "massachusetts",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://umassathletics.com/sports/baseball/roster/will-briggs/18319",
+        "espnAthleteId": ""
+      },
+      {
         "id": "massachusetts-18864",
         "name": "Beau Widdick",
         "school": "Mass-Amherst",
@@ -5800,74 +4768,6 @@
         "espnAthleteId": ""
       },
       {
-        "id": "massachusetts-18861",
-        "name": "Nathan Wingenroth",
-        "school": "Mass-Amherst",
-        "role": "Hitter",
-        "position": "OF",
-        "classYear": "SR",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Nathan Wingenroth gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "SR / R/R",
-        "detailBadges": [
-          "OF",
-          "SR",
-          "R/R",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Mass-Amherst Athletics roster"
-        ],
-        "sourceSummary": "Mass-Amherst Athletics roster",
-        "schoolSlug": "massachusetts",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://umassathletics.com/sports/baseball/roster/nathan-wingenroth/18861",
-        "espnAthleteId": ""
-      },
-      {
         "id": "massachusetts-18859",
         "name": "Nathan Zumbrunnen",
         "school": "Mass-Amherst",
@@ -5933,6 +4833,482 @@
         "schoolSlug": "massachusetts",
         "compositeRole": "Pitcher",
         "profileUrl": "https://umassathletics.com/sports/baseball/roster/nathan-zumbrunnen/18859",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "massachusetts-18333",
+        "name": "Bobby McDonough",
+        "school": "Mass-Amherst",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "GR",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Bobby McDonough looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "GR / R/R",
+        "detailBadges": [
+          "RHP",
+          "GR",
+          "R/R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Mass-Amherst Athletics roster"
+        ],
+        "sourceSummary": "Mass-Amherst Athletics roster",
+        "schoolSlug": "massachusetts",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://umassathletics.com/sports/baseball/roster/bobby-mcdonough/18333",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "massachusetts-18856",
+        "name": "James Reese",
+        "school": "Mass-Amherst",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "GR",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "James Reese looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "GR / R/R",
+        "detailBadges": [
+          "RHP",
+          "GR",
+          "R/R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Mass-Amherst Athletics roster"
+        ],
+        "sourceSummary": "Mass-Amherst Athletics roster",
+        "schoolSlug": "massachusetts",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://umassathletics.com/sports/baseball/roster/james-reese/18856",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "massachusetts-18858",
+        "name": "Jacob Hines",
+        "school": "Mass-Amherst",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "JR",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Jacob Hines looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "JR / R/R",
+        "detailBadges": [
+          "RHP",
+          "JR",
+          "R/R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Mass-Amherst Athletics roster"
+        ],
+        "sourceSummary": "Mass-Amherst Athletics roster",
+        "schoolSlug": "massachusetts",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://umassathletics.com/sports/baseball/roster/jacob-hines/18858",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "massachusetts-18338",
+        "name": "Callen Powers",
+        "school": "Mass-Amherst",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "SR",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Callen Powers looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "SR / R/R",
+        "detailBadges": [
+          "RHP",
+          "SR",
+          "R/R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Mass-Amherst Athletics roster"
+        ],
+        "sourceSummary": "Mass-Amherst Athletics roster",
+        "schoolSlug": "massachusetts",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://umassathletics.com/sports/baseball/roster/callen-powers/18338",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "massachusetts-18330",
+        "name": "Justin Masteralexis",
+        "school": "Mass-Amherst",
+        "role": "Pitcher",
+        "position": "LHP",
+        "classYear": "GR",
+        "handedness": "L/L",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Justin Masteralexis looks like a LHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "GR / L/L",
+        "detailBadges": [
+          "LHP",
+          "GR",
+          "L/L",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Mass-Amherst Athletics roster"
+        ],
+        "sourceSummary": "Mass-Amherst Athletics roster",
+        "schoolSlug": "massachusetts",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://umassathletics.com/sports/baseball/roster/justin-masteralexis/18330",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "massachusetts-18855",
+        "name": "Brady Chenevert",
+        "school": "Mass-Amherst",
+        "role": "Pitcher",
+        "position": "LHP",
+        "classYear": "FR",
+        "handedness": "L/L",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Brady Chenevert looks like a LHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "FR / L/L",
+        "detailBadges": [
+          "LHP",
+          "FR",
+          "L/L",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Mass-Amherst Athletics roster"
+        ],
+        "sourceSummary": "Mass-Amherst Athletics roster",
+        "schoolSlug": "massachusetts",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://umassathletics.com/sports/baseball/roster/brady-chenevert/18855",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "massachusetts-18852",
+        "name": "Noah Hynes",
+        "school": "Mass-Amherst",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "FR",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Noah Hynes looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "FR / R/R",
+        "detailBadges": [
+          "RHP",
+          "FR",
+          "R/R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Mass-Amherst Athletics roster"
+        ],
+        "sourceSummary": "Mass-Amherst Athletics roster",
+        "schoolSlug": "massachusetts",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://umassathletics.com/sports/baseball/roster/noah-hynes/18852",
         "espnAthleteId": ""
       }
     ]
