@@ -1,6 +1,6 @@
 window.__BASEBALL_DATASETS__ = window.__BASEBALL_DATASETS__ || {};
 window.__BASEBALL_DATASETS__.west-virginia2026 = {
-  "generatedAt": "2026-12-04T19:02:36.470Z",
+  "generatedAt": "2026-12-05T10:19:02.478Z",
   "season": 2026,
   "school": {
     "slug": "west-virginia",

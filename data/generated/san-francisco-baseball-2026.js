@@ -1,6 +1,6 @@
 window.__BASEBALL_DATASETS__ = window.__BASEBALL_DATASETS__ || {};
 window.__BASEBALL_DATASETS__.san-francisco2026 = {
-  "generatedAt": "2026-12-04T19:02:23.894Z",
+  "generatedAt": "2026-12-05T10:18:43.817Z",
   "season": 2026,
   "school": {
     "slug": "san-francisco",
@@ -25,55 +25,30 @@ window.__BASEBALL_DATASETS__.san-francisco2026 = {
     "ncaa": "NCAA school index"
   },
   "coverage": {
-    "rosterPlayers": 20,
+    "rosterPlayers": 37,
     "espnRosterPlayers": 0,
-    "playersWithHittingStats": 13,
-    "playersWithPitchingStats": 8,
-    "playersWithFieldingStats": 20,
-    "mergedPlayersWithAnyStats": 20,
+    "playersWithHittingStats": 18,
+    "playersWithPitchingStats": 17,
+    "playersWithFieldingStats": 31,
+    "mergedPlayersWithAnyStats": 34,
     "matchedEspnPlayers": 0,
     "unmatchedStatRows": {
       "hitting": [
         "83",
-        "12",
-        "25",
-        "11",
-        "22",
-        "7",
-        "4"
+        "7"
       ],
       "pitching": [
         "40",
-        "20",
-        "18",
-        "35",
-        "9",
-        "13",
-        "27",
-        "17",
+        "38",
         "36",
-        "52",
-        "14",
-        "23",
-        "31"
+        "34"
       ],
       "fielding": [
-        "20",
-        "22",
-        "13",
-        "17",
-        "25",
+        "38",
         "83",
         "7",
-        "11",
-        "12",
-        "27",
         "40",
-        "35",
-        "9",
-        "18",
-        "14",
-        "52"
+        "34"
       ]
     }
   },
@@ -453,43 +428,43 @@ window.__BASEBALL_DATASETS__.san-francisco2026 = {
       }
     },
     {
-      "id": "san-francisco-6556",
+      "id": "san-francisco-6507",
       "schoolSlug": "san-francisco",
       "school": "San Francisco",
       "schoolLongName": "University of San Francisco",
-      "name": "Zach Nagy",
-      "normalizedName": "zach nagy",
+      "name": "Jayden Garrison",
+      "normalizedName": "jayden garrison",
       "compositeRole": "Hitter",
       "role": "Hitter",
-      "position": "INF",
+      "position": "OF",
       "positionLong": "",
       "classYear": "SO",
       "handedness": "N/A",
       "jersey": "3",
-      "hometown": "Simi Valley, Calif.",
-      "highSchool": "Royal HS",
+      "hometown": "Phoenix, Ariz.",
+      "highSchool": "Desert Vista HS",
       "previousSchool": "",
-      "hometownHighSchool": "Simi Valley, Calif. / Royal HS",
-      "profileUrl": "https://usfdons.com/sports/baseball/roster/zach-nagy/6556",
-      "imageUrl": "https://usfdons.com/images/2026/2/5/3_Zach_Nagy_vBkEp.png",
+      "hometownHighSchool": "Phoenix, Ariz. / Desert Vista HS",
+      "profileUrl": "https://usfdons.com/sports/baseball/roster/jayden-garrison/6507",
+      "imageUrl": "https://usfdons.com/images/2026/2/5/26_Jayden_Garrison_OAUv1.png",
       "espnAthleteId": "",
       "espnSlug": "",
       "espnDisplayHeight": "",
       "espnDisplayWeight": "",
       "espnBats": "",
       "espnThrows": "",
-      "rosterBioId": "6556",
+      "rosterBioId": "6507",
       "sources": [
         "San Francisco Athletics roster",
         "San Francisco cumulative stats"
       ],
       "hittingStats": {
-        "rosterBioId": "6556",
-        "name": "Zach Nagy",
-        "normalizedName": "zach nagy",
+        "rosterBioId": "6507",
+        "name": "Jayden Garrison",
+        "normalizedName": "jayden garrison",
         "jersey": "3",
-        "profileUrl": "https://usfdons.com/sports/baseball/roster/zach-nagy/6556",
-        "imageUrl": "https://usfdons.com/images/2026/2/5/3_Zach_Nagy_vBkEp.png",
+        "profileUrl": "https://usfdons.com/sports/baseball/roster/jayden-garrison/6507",
+        "imageUrl": "https://usfdons.com/images/2026/2/5/26_Jayden_Garrison_OAUv1.png",
         "gamesPlayed": 19,
         "gamesStarted": 13,
         "battingAverage": 0.204,
@@ -522,12 +497,12 @@ window.__BASEBALL_DATASETS__.san-francisco2026 = {
       },
       "pitchingStats": null,
       "fieldingStats": {
-        "rosterBioId": "6556",
-        "name": "Zach Nagy",
-        "normalizedName": "zach nagy",
+        "rosterBioId": "6507",
+        "name": "Jayden Garrison",
+        "normalizedName": "jayden garrison",
         "jersey": "3",
-        "profileUrl": "https://usfdons.com/sports/baseball/roster/zach-nagy/6556",
-        "imageUrl": "https://usfdons.com/images/2026/2/5/3_Zach_Nagy_vBkEp.png",
+        "profileUrl": "https://usfdons.com/sports/baseball/roster/jayden-garrison/6507",
+        "imageUrl": "https://usfdons.com/images/2026/2/5/26_Jayden_Garrison_OAUv1.png",
         "gamesPlayed": 17,
         "gamesStarted": 13,
         "putouts": 20,
@@ -555,7 +530,7 @@ window.__BASEBALL_DATASETS__.san-francisco2026 = {
           "Discipline": 14.814814814814808,
           "Speed": 3.3333333333333335
         },
-        "summary": "Zach Nagy gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summary": "Jayden Garrison gives Toledo a live offensive snapshot from the public cumulative stats feed.",
         "summaryMetrics": [
           "AVG .204",
           "OBP .245",
@@ -589,8 +564,133 @@ window.__BASEBALL_DATASETS__.san-francisco2026 = {
         ],
         "metaLine": "SO / N/A",
         "detailBadges": [
-          "INF",
+          "OF",
           "SO",
+          "N/A",
+          "Hitter"
+        ],
+        "sourceSummary": "San Francisco Athletics roster + San Francisco cumulative stats"
+      }
+    },
+    {
+      "id": "san-francisco-6719",
+      "schoolSlug": "san-francisco",
+      "school": "San Francisco",
+      "schoolLongName": "University of San Francisco",
+      "name": "Macen Collura",
+      "normalizedName": "macen collura",
+      "compositeRole": "Hitter",
+      "role": "Hitter",
+      "position": "INF",
+      "positionLong": "",
+      "classYear": "FR",
+      "handedness": "N/A",
+      "jersey": "4",
+      "hometown": "Las Vegas, NV",
+      "highSchool": "Faith Lutheran High School",
+      "previousSchool": "",
+      "hometownHighSchool": "Las Vegas, NV / Faith Lutheran High School",
+      "profileUrl": "https://usfdons.com/sports/baseball/roster/macen-collura/6719",
+      "imageUrl": "https://usfdons.com/images/2026/4/22/usfdonslogo.png",
+      "espnAthleteId": "",
+      "espnSlug": "",
+      "espnDisplayHeight": "",
+      "espnDisplayWeight": "",
+      "espnBats": "",
+      "espnThrows": "",
+      "rosterBioId": "6719",
+      "sources": [
+        "San Francisco Athletics roster",
+        "San Francisco cumulative stats"
+      ],
+      "hittingStats": {
+        "rosterBioId": "6719",
+        "name": "Macen Collura",
+        "normalizedName": "macen collura",
+        "jersey": "4",
+        "profileUrl": "https://usfdons.com/sports/baseball/roster/macen-collura/6719",
+        "imageUrl": "https://usfdons.com/images/2026/4/22/usfdonslogo.png",
+        "gamesPlayed": 11,
+        "gamesStarted": 2,
+        "battingAverage": 0.176,
+        "onBasePercentage": 0.222,
+        "sluggingPercentage": 0.235,
+        "ops": 0.457,
+        "atBats": 17,
+        "runs": 1,
+        "hits": 3,
+        "doubles": 1,
+        "triples": 0,
+        "homeRuns": 0,
+        "runsBattedIn": 3,
+        "totalBases": 4,
+        "walks": 1,
+        "hitByPitch": 0,
+        "strikeouts": 6,
+        "intentionalWalks": 0,
+        "groundedIntoDoublePlay": 0,
+        "sacrificeFlies": 0,
+        "sacrificeHits": 0,
+        "stolenBases": 0,
+        "stolenBasesAttempts": 0,
+        "putouts": 0,
+        "assists": 0,
+        "errors": 0,
+        "plateAppearances": 18,
+        "caughtStealing": 0,
+        "pickedOff": 0
+      },
+      "pitchingStats": null,
+      "fieldingStats": null,
+      "evaluation": {
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "summary": "Macen Collura gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG .176",
+          "OBP .222",
+          "SLG .235"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": ".176"
+          },
+          {
+            "label": "OBP",
+            "value": ".222"
+          },
+          {
+            "label": "SLG",
+            "value": ".235"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "3"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "metaLine": "FR / N/A",
+        "detailBadges": [
+          "INF",
+          "FR",
           "N/A",
           "Hitter"
         ],
@@ -1030,44 +1130,760 @@ window.__BASEBALL_DATASETS__.san-francisco2026 = {
       }
     },
     {
-      "id": "san-francisco-6562",
+      "id": "san-francisco-6556",
       "schoolSlug": "san-francisco",
       "school": "San Francisco",
       "schoolLongName": "University of San Francisco",
-      "name": "Paul Wheeler",
-      "normalizedName": "paul wheeler",
+      "name": "Zach Nagy",
+      "normalizedName": "zach nagy",
       "compositeRole": "Pitcher",
       "role": "Pitcher",
-      "position": "LHP",
+      "position": "INF",
       "positionLong": "",
-      "classYear": "JR",
+      "classYear": "SO",
       "handedness": "N/A",
-      "jersey": "15",
-      "hometown": "Los Altos, Calif.",
-      "highSchool": "",
-      "previousSchool": "UC Santa Barbara",
-      "hometownHighSchool": "Los Altos, Calif.",
-      "profileUrl": "https://usfdons.com/sports/baseball/roster/paul-wheeler/6562",
-      "imageUrl": "https://usfdons.com/images/2026/2/5/15_Paul_Wheeler_7fYQQ.png",
+      "jersey": "9",
+      "hometown": "Simi Valley, Calif.",
+      "highSchool": "Royal HS",
+      "previousSchool": "",
+      "hometownHighSchool": "Simi Valley, Calif. / Royal HS",
+      "profileUrl": "https://usfdons.com/sports/baseball/roster/zach-nagy/6556",
+      "imageUrl": "https://usfdons.com/images/2026/2/5/3_Zach_Nagy_vBkEp.png",
       "espnAthleteId": "",
       "espnSlug": "",
       "espnDisplayHeight": "",
       "espnDisplayWeight": "",
       "espnBats": "",
       "espnThrows": "",
-      "rosterBioId": "6562",
+      "rosterBioId": "6556",
       "sources": [
         "San Francisco Athletics roster",
         "San Francisco cumulative stats"
       ],
       "hittingStats": null,
       "pitchingStats": {
-        "rosterBioId": "6562",
-        "name": "Paul Wheeler",
-        "normalizedName": "paul wheeler",
+        "rosterBioId": "6556",
+        "name": "Zach Nagy",
+        "normalizedName": "zach nagy",
+        "jersey": "9",
+        "profileUrl": "https://usfdons.com/sports/baseball/roster/zach-nagy/6556",
+        "imageUrl": "https://usfdons.com/images/2026/2/5/3_Zach_Nagy_vBkEp.png",
+        "gamesPlayed": 16,
+        "gamesStarted": 2,
+        "appearances": 16,
+        "gamesCompleted": 0,
+        "earnedRunAverage": 3.42,
+        "whip": 1.14,
+        "wins": 1,
+        "losses": 1,
+        "saves": 8,
+        "shutouts": 0,
+        "inningsPitched": 47.333333333333336,
+        "inningsPitchedDisplay": "47.1",
+        "hitsAllowed": 30,
+        "runsAllowed": 19,
+        "earnedRunsAllowed": 18,
+        "walksAllowed": 24,
+        "strikeouts": 51,
+        "doublesAllowed": 8,
+        "triplesAllowed": 1,
+        "homeRunsAllowed": 4,
+        "opponentsAtBats": 164,
+        "wildPitches": 2,
+        "hitBatters": 3,
+        "balks": 0,
+        "opponentsBattingAverage": 0.183,
+        "walksHits": 0
+      },
+      "fieldingStats": {
+        "rosterBioId": "6556",
+        "name": "Zach Nagy",
+        "normalizedName": "zach nagy",
+        "jersey": "9",
+        "profileUrl": "https://usfdons.com/sports/baseball/roster/zach-nagy/6556",
+        "imageUrl": "https://usfdons.com/images/2026/2/5/3_Zach_Nagy_vBkEp.png",
+        "gamesPlayed": 10,
+        "gamesStarted": 1,
+        "putouts": 4,
+        "assists": 5,
+        "errors": 2,
+        "fieldingPercentage": 0.818,
+        "doublePlays": 0,
+        "stolenBasesAgainst": 1,
+        "caughtStealingBy": 2,
+        "stolenBasesPercentage": null,
+        "passedBalls": 0,
+        "catchersInterference": 0,
+        "totalChances": 11
+      },
+      "evaluation": {
+        "score": 14,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 51.79257362355953,
+          "Command": 22.499999999999993,
+          "Damage suppression": 0
+        },
+        "summary": "Zach Nagy looks like a INF option who limits runs and misses bats and keeps traffic under control.",
+        "summaryMetrics": [
+          "ERA 3.42",
+          "WHIP 1.14",
+          "K/9 9.7"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "3.42"
+          },
+          {
+            "label": "WHIP",
+            "value": "1.14"
+          },
+          {
+            "label": "K/9",
+            "value": "9.7"
+          },
+          {
+            "label": "BB/9",
+            "value": "4.6"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.76"
+          },
+          {
+            "label": "IP",
+            "value": "47.3"
+          }
+        ],
+        "metaLine": "SO / N/A",
+        "detailBadges": [
+          "INF",
+          "SO",
+          "N/A",
+          "Pitcher"
+        ],
+        "sourceSummary": "San Francisco Athletics roster + San Francisco cumulative stats"
+      }
+    },
+    {
+      "id": "san-francisco-6548",
+      "schoolSlug": "san-francisco",
+      "school": "San Francisco",
+      "schoolLongName": "University of San Francisco",
+      "name": "Alex Gomez",
+      "normalizedName": "alex gomez",
+      "compositeRole": "Pitcher",
+      "role": "Pitcher",
+      "position": "RHP",
+      "positionLong": "",
+      "classYear": "SR",
+      "handedness": "N/A",
+      "jersey": "11",
+      "hometown": "San Leandro, Calif.",
+      "highSchool": "",
+      "previousSchool": "Laney JC",
+      "hometownHighSchool": "San Leandro, Calif.",
+      "profileUrl": "https://usfdons.com/sports/baseball/roster/alex-gomez/6548",
+      "imageUrl": "https://usfdons.com/images/2026/2/5/34_Alex_WSWlo.png",
+      "espnAthleteId": "",
+      "espnSlug": "",
+      "espnDisplayHeight": "",
+      "espnDisplayWeight": "",
+      "espnBats": "",
+      "espnThrows": "",
+      "rosterBioId": "6548",
+      "sources": [
+        "San Francisco Athletics roster",
+        "San Francisco cumulative stats"
+      ],
+      "hittingStats": {
+        "rosterBioId": "6548",
+        "name": "Alex Gomez",
+        "normalizedName": "alex gomez",
+        "jersey": "11",
+        "profileUrl": "https://usfdons.com/sports/baseball/roster/alex-gomez/6548",
+        "imageUrl": "https://usfdons.com/images/2026/2/5/34_Alex_WSWlo.png",
+        "gamesPlayed": 41,
+        "gamesStarted": 41,
+        "battingAverage": 0.229,
+        "onBasePercentage": 0.339,
+        "sluggingPercentage": 0.307,
+        "ops": 0.646,
+        "atBats": 153,
+        "runs": 17,
+        "hits": 35,
+        "doubles": 9,
+        "triples": 0,
+        "homeRuns": 1,
+        "runsBattedIn": 25,
+        "totalBases": 47,
+        "walks": 22,
+        "hitByPitch": 5,
+        "strikeouts": 37,
+        "intentionalWalks": 0,
+        "groundedIntoDoublePlay": 2,
+        "sacrificeFlies": 3,
+        "sacrificeHits": 0,
+        "stolenBases": 0,
+        "stolenBasesAttempts": 0,
+        "putouts": 25,
+        "assists": 0,
+        "errors": 4,
+        "plateAppearances": 183,
+        "caughtStealing": 0,
+        "pickedOff": 0
+      },
+      "pitchingStats": null,
+      "fieldingStats": {
+        "rosterBioId": "6548",
+        "name": "Alex Gomez",
+        "normalizedName": "alex gomez",
+        "jersey": "11",
+        "profileUrl": "https://usfdons.com/sports/baseball/roster/alex-gomez/6548",
+        "imageUrl": "https://usfdons.com/images/2026/2/5/34_Alex_WSWlo.png",
+        "gamesPlayed": 36,
+        "gamesStarted": 36,
+        "putouts": 25,
+        "assists": 92,
+        "errors": 4,
+        "fieldingPercentage": 0.967,
+        "doublePlays": 8,
+        "stolenBasesAgainst": 0,
+        "caughtStealingBy": 0,
+        "stolenBasesPercentage": null,
+        "passedBalls": 0,
+        "catchersInterference": 0,
+        "totalChances": 121
+      },
+      "evaluation": {
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "summary": "Alex Gomez looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "metaLine": "SR / N/A",
+        "detailBadges": [
+          "RHP",
+          "SR",
+          "N/A",
+          "Pitcher"
+        ],
+        "sourceSummary": "San Francisco Athletics roster + San Francisco cumulative stats"
+      }
+    },
+    {
+      "id": "san-francisco-6529",
+      "schoolSlug": "san-francisco",
+      "school": "San Francisco",
+      "schoolLongName": "University of San Francisco",
+      "name": "Alan Gonzalez",
+      "normalizedName": "alan gonzalez",
+      "compositeRole": "Pitcher",
+      "role": "Pitcher",
+      "position": "RHP",
+      "positionLong": "",
+      "classYear": "SO",
+      "handedness": "N/A",
+      "jersey": "12",
+      "hometown": "Salinas, Calif.",
+      "highSchool": "Palma HS",
+      "previousSchool": "",
+      "hometownHighSchool": "Salinas, Calif. / Palma HS",
+      "profileUrl": "https://usfdons.com/sports/baseball/roster/alan-gonzalez/6529",
+      "imageUrl": "https://usfdons.com/images/2026/2/5/39_Alan_Gonzalez_8As9X.png",
+      "espnAthleteId": "",
+      "espnSlug": "",
+      "espnDisplayHeight": "",
+      "espnDisplayWeight": "",
+      "espnBats": "",
+      "espnThrows": "",
+      "rosterBioId": "6529",
+      "sources": [
+        "San Francisco Athletics roster",
+        "San Francisco cumulative stats"
+      ],
+      "hittingStats": {
+        "rosterBioId": "6529",
+        "name": "Alan Gonzalez",
+        "normalizedName": "alan gonzalez",
+        "jersey": "12",
+        "profileUrl": "https://usfdons.com/sports/baseball/roster/alan-gonzalez/6529",
+        "imageUrl": "https://usfdons.com/images/2026/2/5/39_Alan_Gonzalez_8As9X.png",
+        "gamesPlayed": 54,
+        "gamesStarted": 54,
+        "battingAverage": 0.251,
+        "onBasePercentage": 0.39,
+        "sluggingPercentage": 0.498,
+        "ops": 0.888,
+        "atBats": 203,
+        "runs": 38,
+        "hits": 51,
+        "doubles": 12,
+        "triples": 1,
+        "homeRuns": 12,
+        "runsBattedIn": 33,
+        "totalBases": 101,
+        "walks": 38,
+        "hitByPitch": 8,
+        "strikeouts": 73,
+        "intentionalWalks": 1,
+        "groundedIntoDoublePlay": 1,
+        "sacrificeFlies": 0,
+        "sacrificeHits": 0,
+        "stolenBases": 8,
+        "stolenBasesAttempts": 8,
+        "putouts": 90,
+        "assists": 0,
+        "errors": 12,
+        "plateAppearances": 257,
+        "caughtStealing": 0,
+        "pickedOff": 2
+      },
+      "pitchingStats": null,
+      "fieldingStats": {
+        "rosterBioId": "6529",
+        "name": "Alan Gonzalez",
+        "normalizedName": "alan gonzalez",
+        "jersey": "12",
+        "profileUrl": "https://usfdons.com/sports/baseball/roster/alan-gonzalez/6529",
+        "imageUrl": "https://usfdons.com/images/2026/2/5/39_Alan_Gonzalez_8As9X.png",
+        "gamesPlayed": 54,
+        "gamesStarted": 54,
+        "putouts": 90,
+        "assists": 178,
+        "errors": 12,
+        "fieldingPercentage": 0.957,
+        "doublePlays": 31,
+        "stolenBasesAgainst": 0,
+        "caughtStealingBy": 0,
+        "stolenBasesPercentage": null,
+        "passedBalls": 0,
+        "catchersInterference": 0,
+        "totalChances": 280
+      },
+      "evaluation": {
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "summary": "Alan Gonzalez looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "metaLine": "SO / N/A",
+        "detailBadges": [
+          "RHP",
+          "SO",
+          "N/A",
+          "Pitcher"
+        ],
+        "sourceSummary": "San Francisco Athletics roster + San Francisco cumulative stats"
+      }
+    },
+    {
+      "id": "san-francisco-6726",
+      "schoolSlug": "san-francisco",
+      "school": "San Francisco",
+      "schoolLongName": "University of San Francisco",
+      "name": "Jake Hiner",
+      "normalizedName": "jake hiner",
+      "compositeRole": "Pitcher",
+      "role": "Pitcher",
+      "position": "LHP",
+      "positionLong": "",
+      "classYear": "R-SR",
+      "handedness": "N/A",
+      "jersey": "13",
+      "hometown": "Hemet, Calif.",
+      "highSchool": "Hemet HS",
+      "previousSchool": "Vanguard University",
+      "hometownHighSchool": "Hemet, Calif. / Hemet HS",
+      "profileUrl": "https://usfdons.com/sports/baseball/roster/jake-hiner/6726",
+      "imageUrl": "https://usfdons.com/images/2026/4/22/usfdonslogo.png",
+      "espnAthleteId": "",
+      "espnSlug": "",
+      "espnDisplayHeight": "",
+      "espnDisplayWeight": "",
+      "espnBats": "",
+      "espnThrows": "",
+      "rosterBioId": "6726",
+      "sources": [
+        "San Francisco Athletics roster",
+        "San Francisco cumulative stats"
+      ],
+      "hittingStats": null,
+      "pitchingStats": {
+        "rosterBioId": "6726",
+        "name": "Jake Hiner",
+        "normalizedName": "jake hiner",
+        "jersey": "13",
+        "profileUrl": "https://usfdons.com/sports/baseball/roster/jake-hiner/6726",
+        "imageUrl": "https://usfdons.com/images/2026/4/22/usfdonslogo.png",
+        "gamesPlayed": 23,
+        "gamesStarted": 0,
+        "appearances": 23,
+        "gamesCompleted": 0,
+        "earnedRunAverage": 3.99,
+        "whip": 1.57,
+        "wins": 6,
+        "losses": 0,
+        "saves": 0,
+        "shutouts": 0,
+        "inningsPitched": 29.333333333333332,
+        "inningsPitchedDisplay": "29.1",
+        "hitsAllowed": 35,
+        "runsAllowed": 18,
+        "earnedRunsAllowed": 13,
+        "walksAllowed": 11,
+        "strikeouts": 23,
+        "doublesAllowed": 9,
+        "triplesAllowed": 1,
+        "homeRunsAllowed": 3,
+        "opponentsAtBats": 120,
+        "wildPitches": 1,
+        "hitBatters": 4,
+        "balks": 2,
+        "opponentsBattingAverage": 0.292,
+        "walksHits": 0
+      },
+      "fieldingStats": {
+        "rosterBioId": "6726",
+        "name": "Jake Hiner",
+        "normalizedName": "jake hiner",
+        "jersey": "13",
+        "profileUrl": "https://usfdons.com/sports/baseball/roster/jake-hiner/6726",
+        "imageUrl": "https://usfdons.com/images/2026/4/22/usfdonslogo.png",
+        "gamesPlayed": 7,
+        "gamesStarted": 0,
+        "putouts": 0,
+        "assists": 5,
+        "errors": 0,
+        "fieldingPercentage": 1,
+        "doublePlays": 0,
+        "stolenBasesAgainst": 2,
+        "caughtStealingBy": 1,
+        "stolenBasesPercentage": null,
+        "passedBalls": 0,
+        "catchersInterference": 0,
+        "totalChances": 5
+      },
+      "evaluation": {
+        "score": 9,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 27.78925619834711,
+          "Command": 21.818181818181827,
+          "Damage suppression": 0
+        },
+        "summary": "Jake Hiner looks like a LHP option who limits runs.",
+        "summaryMetrics": [
+          "ERA 3.99",
+          "WHIP 1.57",
+          "K/9 7.1"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "3.99"
+          },
+          {
+            "label": "WHIP",
+            "value": "1.57"
+          },
+          {
+            "label": "K/9",
+            "value": "7.1"
+          },
+          {
+            "label": "BB/9",
+            "value": "3.4"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.92"
+          },
+          {
+            "label": "IP",
+            "value": "29.3"
+          }
+        ],
+        "metaLine": "R-SR / N/A",
+        "detailBadges": [
+          "LHP",
+          "R-SR",
+          "N/A",
+          "Pitcher"
+        ],
+        "sourceSummary": "San Francisco Athletics roster + San Francisco cumulative stats"
+      }
+    },
+    {
+      "id": "san-francisco-6735",
+      "schoolSlug": "san-francisco",
+      "school": "San Francisco",
+      "schoolLongName": "University of San Francisco",
+      "name": "Nate Tichy",
+      "normalizedName": "nate tichy",
+      "compositeRole": "Pitcher",
+      "role": "Pitcher",
+      "position": "RHP",
+      "positionLong": "",
+      "classYear": "R-SO",
+      "handedness": "N/A",
+      "jersey": "14",
+      "hometown": "San Jose, Calif.",
+      "highSchool": "Pioneer HS",
+      "previousSchool": "Pepperdine",
+      "hometownHighSchool": "San Jose, Calif. / Pioneer HS",
+      "profileUrl": "https://usfdons.com/sports/baseball/roster/nate-tichy/6735",
+      "imageUrl": "https://usfdons.com/images/2026/4/22/usfdonslogo.png",
+      "espnAthleteId": "",
+      "espnSlug": "",
+      "espnDisplayHeight": "",
+      "espnDisplayWeight": "",
+      "espnBats": "",
+      "espnThrows": "",
+      "rosterBioId": "6735",
+      "sources": [
+        "San Francisco Athletics roster",
+        "San Francisco cumulative stats"
+      ],
+      "hittingStats": null,
+      "pitchingStats": {
+        "rosterBioId": "6735",
+        "name": "Nate Tichy",
+        "normalizedName": "nate tichy",
+        "jersey": "14",
+        "profileUrl": "https://usfdons.com/sports/baseball/roster/nate-tichy/6735",
+        "imageUrl": "https://usfdons.com/images/2026/4/22/usfdonslogo.png",
+        "gamesPlayed": 9,
+        "gamesStarted": 0,
+        "appearances": 9,
+        "gamesCompleted": 0,
+        "earnedRunAverage": 12.54,
+        "whip": 2.46,
+        "wins": 0,
+        "losses": 1,
+        "saves": 0,
+        "shutouts": 0,
+        "inningsPitched": 9.333333333333334,
+        "inningsPitchedDisplay": "9.1",
+        "hitsAllowed": 12,
+        "runsAllowed": 13,
+        "earnedRunsAllowed": 13,
+        "walksAllowed": 11,
+        "strikeouts": 11,
+        "doublesAllowed": 3,
+        "triplesAllowed": 1,
+        "homeRunsAllowed": 2,
+        "opponentsAtBats": 39,
+        "wildPitches": 1,
+        "hitBatters": 0,
+        "balks": 1,
+        "opponentsBattingAverage": 0.308,
+        "walksHits": 0
+      },
+      "fieldingStats": {
+        "rosterBioId": "6735",
+        "name": "Nate Tichy",
+        "normalizedName": "nate tichy",
+        "jersey": "14",
+        "profileUrl": "https://usfdons.com/sports/baseball/roster/nate-tichy/6735",
+        "imageUrl": "https://usfdons.com/images/2026/4/22/usfdonslogo.png",
+        "gamesPlayed": 3,
+        "gamesStarted": 0,
+        "putouts": 0,
+        "assists": 0,
+        "errors": 0,
+        "fieldingPercentage": 0,
+        "doublePlays": 0,
+        "stolenBasesAgainst": 3,
+        "caughtStealingBy": 1,
+        "stolenBasesPercentage": null,
+        "passedBalls": 0,
+        "catchersInterference": 0,
+        "totalChances": 0
+      },
+      "evaluation": {
+        "score": 12,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 60.06493506493506,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "summary": "Nate Tichy looks like a RHP option who misses bats.",
+        "summaryMetrics": [
+          "ERA 12.54",
+          "WHIP 2.46",
+          "K/9 10.6"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "12.54"
+          },
+          {
+            "label": "WHIP",
+            "value": "2.46"
+          },
+          {
+            "label": "K/9",
+            "value": "10.6"
+          },
+          {
+            "label": "BB/9",
+            "value": "10.6"
+          },
+          {
+            "label": "HR/9",
+            "value": "1.93"
+          },
+          {
+            "label": "IP",
+            "value": "9.3"
+          }
+        ],
+        "metaLine": "R-SO / N/A",
+        "detailBadges": [
+          "RHP",
+          "R-SO",
+          "N/A",
+          "Pitcher"
+        ],
+        "sourceSummary": "San Francisco Athletics roster + San Francisco cumulative stats"
+      }
+    },
+    {
+      "id": "san-francisco-6731",
+      "schoolSlug": "san-francisco",
+      "school": "San Francisco",
+      "schoolLongName": "University of San Francisco",
+      "name": "Nicolas O'Rourke",
+      "normalizedName": "nicolas o rourke",
+      "compositeRole": "Pitcher",
+      "role": "Pitcher",
+      "position": "LHP",
+      "positionLong": "",
+      "classYear": "SR",
+      "handedness": "N/A",
+      "jersey": "15",
+      "hometown": "Walnut Creek, Calif.",
+      "highSchool": "Acalanes HS",
+      "previousSchool": "Los Medanos College",
+      "hometownHighSchool": "Walnut Creek, Calif. / Acalanes HS",
+      "profileUrl": "https://usfdons.com/sports/baseball/roster/nicolas-orourke/6731",
+      "imageUrl": "https://usfdons.com/images/2026/4/22/usfdonslogo.png",
+      "espnAthleteId": "",
+      "espnSlug": "",
+      "espnDisplayHeight": "",
+      "espnDisplayWeight": "",
+      "espnBats": "",
+      "espnThrows": "",
+      "rosterBioId": "6731",
+      "sources": [
+        "San Francisco Athletics roster",
+        "San Francisco cumulative stats"
+      ],
+      "hittingStats": null,
+      "pitchingStats": {
+        "rosterBioId": "6731",
+        "name": "Nicolas O'Rourke",
+        "normalizedName": "nicolas o rourke",
         "jersey": "15",
-        "profileUrl": "https://usfdons.com/sports/baseball/roster/paul-wheeler/6562",
-        "imageUrl": "https://usfdons.com/images/2026/2/5/15_Paul_Wheeler_7fYQQ.png",
+        "profileUrl": "https://usfdons.com/sports/baseball/roster/nicolas-o-rourke/6731",
+        "imageUrl": "https://usfdons.com/images/2026/4/22/usfdonslogo.png",
         "gamesPlayed": 12,
         "gamesStarted": 0,
         "appearances": 12,
@@ -1096,12 +1912,12 @@ window.__BASEBALL_DATASETS__.san-francisco2026 = {
         "walksHits": 0
       },
       "fieldingStats": {
-        "rosterBioId": "6562",
-        "name": "Paul Wheeler",
-        "normalizedName": "paul wheeler",
+        "rosterBioId": "6731",
+        "name": "Nicolas O'Rourke",
+        "normalizedName": "nicolas o rourke",
         "jersey": "15",
-        "profileUrl": "https://usfdons.com/sports/baseball/roster/paul-wheeler/6562",
-        "imageUrl": "https://usfdons.com/images/2026/2/5/15_Paul_Wheeler_7fYQQ.png",
+        "profileUrl": "https://usfdons.com/sports/baseball/roster/nicolas-o-rourke/6731",
+        "imageUrl": "https://usfdons.com/images/2026/4/22/usfdonslogo.png",
         "gamesPlayed": 6,
         "gamesStarted": 0,
         "putouts": 2,
@@ -1129,7 +1945,7 @@ window.__BASEBALL_DATASETS__.san-francisco2026 = {
           "Command": 0,
           "Damage suppression": 0
         },
-        "summary": "Paul Wheeler looks like a LHP option who misses bats.",
+        "summary": "Nicolas O'Rourke looks like a LHP option who misses bats.",
         "summaryMetrics": [
           "ERA 6.23",
           "WHIP 2.23",
@@ -1161,10 +1977,10 @@ window.__BASEBALL_DATASETS__.san-francisco2026 = {
             "value": "13.0"
           }
         ],
-        "metaLine": "JR / N/A",
+        "metaLine": "SR / N/A",
         "detailBadges": [
           "LHP",
-          "JR",
+          "SR",
           "N/A",
           "Pitcher"
         ],
@@ -1307,6 +2123,432 @@ window.__BASEBALL_DATASETS__.san-francisco2026 = {
         "detailBadges": [
           "RHP",
           "SR",
+          "N/A",
+          "Pitcher"
+        ],
+        "sourceSummary": "San Francisco Athletics roster + San Francisco cumulative stats"
+      }
+    },
+    {
+      "id": "san-francisco-6733",
+      "schoolSlug": "san-francisco",
+      "school": "San Francisco",
+      "schoolLongName": "University of San Francisco",
+      "name": "Cole Rogers",
+      "normalizedName": "cole rogers",
+      "compositeRole": "Pitcher",
+      "role": "Pitcher",
+      "position": "OF",
+      "positionLong": "",
+      "classYear": "JR",
+      "handedness": "N/A",
+      "jersey": "17",
+      "hometown": "Phoenix, Ariz.",
+      "highSchool": "Mountain Pointe High School",
+      "previousSchool": "New Mexico State",
+      "hometownHighSchool": "Phoenix, Ariz. / Mountain Pointe High School",
+      "profileUrl": "https://usfdons.com/sports/baseball/roster/cole-rogers/6733",
+      "imageUrl": "https://usfdons.com/images/2026/4/22/usfdonslogo.png",
+      "espnAthleteId": "",
+      "espnSlug": "",
+      "espnDisplayHeight": "",
+      "espnDisplayWeight": "",
+      "espnBats": "",
+      "espnThrows": "",
+      "rosterBioId": "6733",
+      "sources": [
+        "San Francisco Athletics roster",
+        "San Francisco cumulative stats"
+      ],
+      "hittingStats": null,
+      "pitchingStats": {
+        "rosterBioId": "6733",
+        "name": "Cole Rogers",
+        "normalizedName": "cole rogers",
+        "jersey": "17",
+        "profileUrl": "https://usfdons.com/sports/baseball/roster/cole-rogers/6733",
+        "imageUrl": "https://usfdons.com/images/2026/4/22/usfdonslogo.png",
+        "gamesPlayed": 13,
+        "gamesStarted": 2,
+        "appearances": 13,
+        "gamesCompleted": 0,
+        "earnedRunAverage": 9.33,
+        "whip": 2.13,
+        "wins": 1,
+        "losses": 3,
+        "saves": 0,
+        "shutouts": 0,
+        "inningsPitched": 18.333333333333332,
+        "inningsPitchedDisplay": "18.1",
+        "hitsAllowed": 23,
+        "runsAllowed": 20,
+        "earnedRunsAllowed": 19,
+        "walksAllowed": 16,
+        "strikeouts": 14,
+        "doublesAllowed": 6,
+        "triplesAllowed": 0,
+        "homeRunsAllowed": 2,
+        "opponentsAtBats": 72,
+        "wildPitches": 1,
+        "hitBatters": 3,
+        "balks": 1,
+        "opponentsBattingAverage": 0.319,
+        "walksHits": 0
+      },
+      "fieldingStats": {
+        "rosterBioId": "6733",
+        "name": "Cole Rogers",
+        "normalizedName": "cole rogers",
+        "jersey": "17",
+        "profileUrl": "https://usfdons.com/sports/baseball/roster/cole-rogers/6733",
+        "imageUrl": "https://usfdons.com/images/2026/4/22/usfdonslogo.png",
+        "gamesPlayed": 6,
+        "gamesStarted": 2,
+        "putouts": 0,
+        "assists": 1,
+        "errors": 0,
+        "fieldingPercentage": 1,
+        "doublePlays": 0,
+        "stolenBasesAgainst": 4,
+        "caughtStealingBy": 1,
+        "stolenBasesPercentage": null,
+        "passedBalls": 0,
+        "catchersInterference": 0,
+        "totalChances": 1
+      },
+      "evaluation": {
+        "score": 5,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 26.115702479338847,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "summary": "Cole Rogers gives Toledo a live pitching snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "ERA 9.33",
+          "WHIP 2.13",
+          "K/9 6.9"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "9.33"
+          },
+          {
+            "label": "WHIP",
+            "value": "2.13"
+          },
+          {
+            "label": "K/9",
+            "value": "6.9"
+          },
+          {
+            "label": "BB/9",
+            "value": "7.9"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.98"
+          },
+          {
+            "label": "IP",
+            "value": "18.3"
+          }
+        ],
+        "metaLine": "JR / N/A",
+        "detailBadges": [
+          "OF",
+          "JR",
+          "N/A",
+          "Pitcher"
+        ],
+        "sourceSummary": "San Francisco Athletics roster + San Francisco cumulative stats"
+      }
+    },
+    {
+      "id": "san-francisco-6519",
+      "schoolSlug": "san-francisco",
+      "school": "San Francisco",
+      "schoolLongName": "University of San Francisco",
+      "name": "Gino Rossi",
+      "normalizedName": "gino rossi",
+      "compositeRole": "Pitcher",
+      "role": "Pitcher",
+      "position": "RHP",
+      "positionLong": "",
+      "classYear": "SR",
+      "handedness": "N/A",
+      "jersey": "18",
+      "hometown": "Pinole, Calif.",
+      "highSchool": "",
+      "previousSchool": "College of San Mateo",
+      "hometownHighSchool": "Pinole, Calif.",
+      "profileUrl": "https://usfdons.com/sports/baseball/roster/gino-rossi/6519",
+      "imageUrl": "https://usfdons.com/images/2026/2/5/38_Gino_G7Oe1.png",
+      "espnAthleteId": "",
+      "espnSlug": "",
+      "espnDisplayHeight": "",
+      "espnDisplayWeight": "",
+      "espnBats": "",
+      "espnThrows": "",
+      "rosterBioId": "6519",
+      "sources": [
+        "San Francisco Athletics roster",
+        "San Francisco cumulative stats"
+      ],
+      "hittingStats": null,
+      "pitchingStats": {
+        "rosterBioId": "6519",
+        "name": "Gino Rossi",
+        "normalizedName": "gino rossi",
+        "jersey": "18",
+        "profileUrl": "https://usfdons.com/sports/baseball/roster/gino-rossi/6519",
+        "imageUrl": "https://usfdons.com/images/2026/2/5/38_Gino_G7Oe1.png",
+        "gamesPlayed": 21,
+        "gamesStarted": 0,
+        "appearances": 21,
+        "gamesCompleted": 0,
+        "earnedRunAverage": 2.52,
+        "whip": 1.44,
+        "wins": 1,
+        "losses": 1,
+        "saves": 9,
+        "shutouts": 0,
+        "inningsPitched": 25,
+        "inningsPitchedDisplay": "25.0",
+        "hitsAllowed": 18,
+        "runsAllowed": 10,
+        "earnedRunsAllowed": 7,
+        "walksAllowed": 18,
+        "strikeouts": 24,
+        "doublesAllowed": 5,
+        "triplesAllowed": 0,
+        "homeRunsAllowed": 1,
+        "opponentsAtBats": 89,
+        "wildPitches": 3,
+        "hitBatters": 3,
+        "balks": 0,
+        "opponentsBattingAverage": 0.202,
+        "walksHits": 0
+      },
+      "fieldingStats": {
+        "rosterBioId": "6519",
+        "name": "Gino Rossi",
+        "normalizedName": "gino rossi",
+        "jersey": "18",
+        "profileUrl": "https://usfdons.com/sports/baseball/roster/gino-rossi/6519",
+        "imageUrl": "https://usfdons.com/images/2026/2/5/38_Gino_G7Oe1.png",
+        "gamesPlayed": 4,
+        "gamesStarted": 0,
+        "putouts": 0,
+        "assists": 2,
+        "errors": 1,
+        "fieldingPercentage": 0.667,
+        "doublePlays": 0,
+        "stolenBasesAgainst": 1,
+        "caughtStealingBy": 0,
+        "stolenBasesPercentage": null,
+        "passedBalls": 0,
+        "catchersInterference": 0,
+        "totalChances": 3
+      },
+      "evaluation": {
+        "score": 10,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 42.18181818181819,
+          "Command": 6.666666666666665,
+          "Damage suppression": 0
+        },
+        "summary": "Gino Rossi looks like a RHP option who limits runs.",
+        "summaryMetrics": [
+          "ERA 2.52",
+          "WHIP 1.44",
+          "K/9 8.6"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "2.52"
+          },
+          {
+            "label": "WHIP",
+            "value": "1.44"
+          },
+          {
+            "label": "K/9",
+            "value": "8.6"
+          },
+          {
+            "label": "BB/9",
+            "value": "6.5"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.36"
+          },
+          {
+            "label": "IP",
+            "value": "25.0"
+          }
+        ],
+        "metaLine": "SR / N/A",
+        "detailBadges": [
+          "RHP",
+          "SR",
+          "N/A",
+          "Pitcher"
+        ],
+        "sourceSummary": "San Francisco Athletics roster + San Francisco cumulative stats"
+      }
+    },
+    {
+      "id": "san-francisco-6725",
+      "schoolSlug": "san-francisco",
+      "school": "San Francisco",
+      "schoolLongName": "University of San Francisco",
+      "name": "Dylan Henson",
+      "normalizedName": "dylan henson",
+      "compositeRole": "Pitcher",
+      "role": "Pitcher",
+      "position": "RHP",
+      "positionLong": "",
+      "classYear": "JR",
+      "handedness": "N/A",
+      "jersey": "20",
+      "hometown": "Temecula, Calif.",
+      "highSchool": "Chaparral HS",
+      "previousSchool": "Vanguard University",
+      "hometownHighSchool": "Temecula, Calif. / Chaparral HS",
+      "profileUrl": "https://usfdons.com/sports/baseball/roster/dylan-henson/6725",
+      "imageUrl": "https://usfdons.com/images/2026/4/22/usfdonslogo.png",
+      "espnAthleteId": "",
+      "espnSlug": "",
+      "espnDisplayHeight": "",
+      "espnDisplayWeight": "",
+      "espnBats": "",
+      "espnThrows": "",
+      "rosterBioId": "6725",
+      "sources": [
+        "San Francisco Athletics roster",
+        "San Francisco cumulative stats"
+      ],
+      "hittingStats": null,
+      "pitchingStats": {
+        "rosterBioId": "6725",
+        "name": "Dylan Henson",
+        "normalizedName": "dylan henson",
+        "jersey": "20",
+        "profileUrl": "https://usfdons.com/sports/baseball/roster/dylan-henson/6725",
+        "imageUrl": "https://usfdons.com/images/2026/4/22/usfdonslogo.png",
+        "gamesPlayed": 16,
+        "gamesStarted": 15,
+        "appearances": 16,
+        "gamesCompleted": 0,
+        "earnedRunAverage": 4.99,
+        "whip": 1.35,
+        "wins": 4,
+        "losses": 3,
+        "saves": 0,
+        "shutouts": 0,
+        "inningsPitched": 70.33333333333333,
+        "inningsPitchedDisplay": "70.1",
+        "hitsAllowed": 58,
+        "runsAllowed": 42,
+        "earnedRunsAllowed": 39,
+        "walksAllowed": 37,
+        "strikeouts": 51,
+        "doublesAllowed": 14,
+        "triplesAllowed": 0,
+        "homeRunsAllowed": 5,
+        "opponentsAtBats": 254,
+        "wildPitches": 2,
+        "hitBatters": 12,
+        "balks": 1,
+        "opponentsBattingAverage": 0.228,
+        "walksHits": 0
+      },
+      "fieldingStats": {
+        "rosterBioId": "6725",
+        "name": "Dylan Henson",
+        "normalizedName": "dylan henson",
+        "jersey": "20",
+        "profileUrl": "https://usfdons.com/sports/baseball/roster/dylan-henson/6725",
+        "imageUrl": "https://usfdons.com/images/2026/4/22/usfdonslogo.png",
+        "gamesPlayed": 13,
+        "gamesStarted": 13,
+        "putouts": 8,
+        "assists": 7,
+        "errors": 0,
+        "fieldingPercentage": 1,
+        "doublePlays": 0,
+        "stolenBasesAgainst": 5,
+        "caughtStealingBy": 7,
+        "stolenBasesPercentage": null,
+        "passedBalls": 0,
+        "catchersInterference": 0,
+        "totalChances": 15
+      },
+      "evaluation": {
+        "score": 6,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 22.964239551917284,
+          "Command": 7.567567567567571,
+          "Damage suppression": 0
+        },
+        "summary": "Dylan Henson gives Toledo a live pitching snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "ERA 4.99",
+          "WHIP 1.35",
+          "K/9 6.5"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "4.99"
+          },
+          {
+            "label": "WHIP",
+            "value": "1.35"
+          },
+          {
+            "label": "K/9",
+            "value": "6.5"
+          },
+          {
+            "label": "BB/9",
+            "value": "4.7"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.64"
+          },
+          {
+            "label": "IP",
+            "value": "70.3"
+          }
+        ],
+        "metaLine": "JR / N/A",
+        "detailBadges": [
+          "RHP",
+          "JR",
           "N/A",
           "Pitcher"
         ],
@@ -1459,43 +2701,543 @@ window.__BASEBALL_DATASETS__.san-francisco2026 = {
       }
     },
     {
-      "id": "san-francisco-6507",
+      "id": "san-francisco-6727",
       "schoolSlug": "san-francisco",
       "school": "San Francisco",
       "schoolLongName": "University of San Francisco",
-      "name": "Jayden Garrison",
-      "normalizedName": "jayden garrison",
-      "compositeRole": "Hitter",
-      "role": "Hitter",
-      "position": "OF",
+      "name": "Lorent Hoti",
+      "normalizedName": "lorent hoti",
+      "compositeRole": "Pitcher",
+      "role": "Pitcher",
+      "position": "LHP",
       "positionLong": "",
-      "classYear": "SO",
+      "classYear": "R-SR",
       "handedness": "N/A",
-      "jersey": "26",
-      "hometown": "Phoenix, Ariz.",
-      "highSchool": "Desert Vista HS",
-      "previousSchool": "",
-      "hometownHighSchool": "Phoenix, Ariz. / Desert Vista HS",
-      "profileUrl": "https://usfdons.com/sports/baseball/roster/jayden-garrison/6507",
-      "imageUrl": "https://usfdons.com/images/2026/2/5/26_Jayden_Garrison_OAUv1.png",
+      "jersey": "22",
+      "hometown": "New York, NY",
+      "highSchool": "Monsignor McClancy Memorial",
+      "previousSchool": "St. Thomas Aquinas",
+      "hometownHighSchool": "New York, NY / Monsignor McClancy Memorial",
+      "profileUrl": "https://usfdons.com/sports/baseball/roster/lorent-hoti/6727",
+      "imageUrl": "https://usfdons.com/images/2026/4/22/usfdonslogo.png",
       "espnAthleteId": "",
       "espnSlug": "",
       "espnDisplayHeight": "",
       "espnDisplayWeight": "",
       "espnBats": "",
       "espnThrows": "",
-      "rosterBioId": "6507",
+      "rosterBioId": "6727",
       "sources": [
         "San Francisco Athletics roster",
         "San Francisco cumulative stats"
       ],
       "hittingStats": {
-        "rosterBioId": "6507",
-        "name": "Jayden Garrison",
-        "normalizedName": "jayden garrison",
+        "rosterBioId": "6727",
+        "name": "Lorent Hoti",
+        "normalizedName": "lorent hoti",
+        "jersey": "22",
+        "profileUrl": "https://usfdons.com/sports/baseball/roster/lorent-hoti/6727",
+        "imageUrl": "https://usfdons.com/images/2026/4/22/usfdonslogo.png",
+        "gamesPlayed": 12,
+        "gamesStarted": 1,
+        "battingAverage": 0.2,
+        "onBasePercentage": 0.333,
+        "sluggingPercentage": 0.3,
+        "ops": 0.633,
+        "atBats": 10,
+        "runs": 3,
+        "hits": 2,
+        "doubles": 1,
+        "triples": 0,
+        "homeRuns": 0,
+        "runsBattedIn": 0,
+        "totalBases": 3,
+        "walks": 0,
+        "hitByPitch": 2,
+        "strikeouts": 3,
+        "intentionalWalks": 0,
+        "groundedIntoDoublePlay": 0,
+        "sacrificeFlies": 0,
+        "sacrificeHits": 0,
+        "stolenBases": 0,
+        "stolenBasesAttempts": 0,
+        "putouts": 4,
+        "assists": 0,
+        "errors": 0,
+        "plateAppearances": 12,
+        "caughtStealing": 0,
+        "pickedOff": 0
+      },
+      "pitchingStats": null,
+      "fieldingStats": {
+        "rosterBioId": "6727",
+        "name": "Lorent Hoti",
+        "normalizedName": "lorent hoti",
+        "jersey": "22",
+        "profileUrl": "https://usfdons.com/sports/baseball/roster/lorent-hoti/6727",
+        "imageUrl": "https://usfdons.com/images/2026/4/22/usfdonslogo.png",
+        "gamesPlayed": 5,
+        "gamesStarted": 1,
+        "putouts": 4,
+        "assists": 6,
+        "errors": 0,
+        "fieldingPercentage": 1,
+        "doublePlays": 2,
+        "stolenBasesAgainst": 0,
+        "caughtStealingBy": 0,
+        "stolenBasesPercentage": null,
+        "passedBalls": 0,
+        "catchersInterference": 0,
+        "totalChances": 10
+      },
+      "evaluation": {
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "summary": "Lorent Hoti looks like a LHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "metaLine": "R-SR / N/A",
+        "detailBadges": [
+          "LHP",
+          "R-SR",
+          "N/A",
+          "Pitcher"
+        ],
+        "sourceSummary": "San Francisco Athletics roster + San Francisco cumulative stats"
+      }
+    },
+    {
+      "id": "san-francisco-6734",
+      "schoolSlug": "san-francisco",
+      "school": "San Francisco",
+      "schoolLongName": "University of San Francisco",
+      "name": "Jarren Sanderson",
+      "normalizedName": "jarren sanderson",
+      "compositeRole": "Pitcher",
+      "role": "Pitcher",
+      "position": "UTL",
+      "positionLong": "",
+      "classYear": "SR",
+      "handedness": "N/A",
+      "jersey": "23",
+      "hometown": "Torrance, Calif.",
+      "highSchool": "Serra (Gardena) HS",
+      "previousSchool": "UC Riverside",
+      "hometownHighSchool": "Torrance, Calif. / Serra (Gardena) HS",
+      "profileUrl": "https://usfdons.com/sports/baseball/roster/jarren-sanderson/6734",
+      "imageUrl": "https://usfdons.com/images/2026/4/22/usfdonslogo.png",
+      "espnAthleteId": "",
+      "espnSlug": "",
+      "espnDisplayHeight": "",
+      "espnDisplayWeight": "",
+      "espnBats": "",
+      "espnThrows": "",
+      "rosterBioId": "6734",
+      "sources": [
+        "San Francisco Athletics roster",
+        "San Francisco cumulative stats"
+      ],
+      "hittingStats": null,
+      "pitchingStats": {
+        "rosterBioId": "6734",
+        "name": "Jarren Sanderson",
+        "normalizedName": "jarren sanderson",
+        "jersey": "23",
+        "profileUrl": "https://usfdons.com/sports/baseball/roster/jarren-sanderson/6734",
+        "imageUrl": "https://usfdons.com/images/2026/4/22/usfdonslogo.png",
+        "gamesPlayed": 2,
+        "gamesStarted": 0,
+        "appearances": 2,
+        "gamesCompleted": 0,
+        "earnedRunAverage": 22.5,
+        "whip": 4,
+        "wins": 0,
+        "losses": 0,
+        "saves": 0,
+        "shutouts": 0,
+        "inningsPitched": 2,
+        "inningsPitchedDisplay": "2.0",
+        "hitsAllowed": 7,
+        "runsAllowed": 5,
+        "earnedRunsAllowed": 5,
+        "walksAllowed": 1,
+        "strikeouts": 1,
+        "doublesAllowed": 4,
+        "triplesAllowed": 0,
+        "homeRunsAllowed": 0,
+        "opponentsAtBats": 12,
+        "wildPitches": 4,
+        "hitBatters": 2,
+        "balks": 0,
+        "opponentsBattingAverage": 0.583,
+        "walksHits": 0
+      },
+      "fieldingStats": null,
+      "evaluation": {
+        "score": 1,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 4.545454545454546,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "summary": "Jarren Sanderson gives Toledo a live pitching snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "ERA 22.50",
+          "WHIP 4.00",
+          "K/9 4.5"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "22.50"
+          },
+          {
+            "label": "WHIP",
+            "value": "4.00"
+          },
+          {
+            "label": "K/9",
+            "value": "4.5"
+          },
+          {
+            "label": "BB/9",
+            "value": "4.5"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "2.0"
+          }
+        ],
+        "metaLine": "SR / N/A",
+        "detailBadges": [
+          "UTL",
+          "SR",
+          "N/A",
+          "Pitcher"
+        ],
+        "sourceSummary": "San Francisco Athletics roster + San Francisco cumulative stats"
+      }
+    },
+    {
+      "id": "san-francisco-6721",
+      "schoolSlug": "san-francisco",
+      "school": "San Francisco",
+      "schoolLongName": "University of San Francisco",
+      "name": "Patrick Fernandez",
+      "normalizedName": "patrick fernandez",
+      "compositeRole": "Pitcher",
+      "role": "Pitcher",
+      "position": "RHP",
+      "positionLong": "",
+      "classYear": "SR",
+      "handedness": "N/A",
+      "jersey": "24",
+      "hometown": "Irvine, Calif.",
+      "highSchool": "Benicia High School",
+      "previousSchool": "University of Central Arkansas",
+      "hometownHighSchool": "Irvine, Calif. / Benicia High School",
+      "profileUrl": "https://usfdons.com/sports/baseball/roster/patrick-fernandez/6721",
+      "imageUrl": "https://usfdons.com/images/2026/4/22/usfdonslogo.png",
+      "espnAthleteId": "",
+      "espnSlug": "",
+      "espnDisplayHeight": "",
+      "espnDisplayWeight": "",
+      "espnBats": "",
+      "espnThrows": "",
+      "rosterBioId": "6721",
+      "sources": [
+        "San Francisco Athletics roster"
+      ],
+      "hittingStats": null,
+      "pitchingStats": null,
+      "fieldingStats": null,
+      "evaluation": {
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "summary": "Patrick Fernandez looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "metaLine": "SR / N/A",
+        "detailBadges": [
+          "RHP",
+          "SR",
+          "N/A",
+          "Pitcher"
+        ],
+        "sourceSummary": "San Francisco Athletics roster"
+      }
+    },
+    {
+      "id": "san-francisco-6718",
+      "schoolSlug": "san-francisco",
+      "school": "San Francisco",
+      "schoolLongName": "University of San Francisco",
+      "name": "Matt Carrano",
+      "normalizedName": "matt carrano",
+      "compositeRole": "Hitter",
+      "role": "Hitter",
+      "position": "C/INF",
+      "positionLong": "",
+      "classYear": "JR",
+      "handedness": "N/A",
+      "jersey": "25",
+      "hometown": "Burbank, IL",
+      "highSchool": "Saint Laurence High School",
+      "previousSchool": "Parkland College Athletics",
+      "hometownHighSchool": "Burbank, IL / Saint Laurence High School",
+      "profileUrl": "https://usfdons.com/sports/baseball/roster/matt-carrano/6718",
+      "imageUrl": "https://usfdons.com/images/2026/4/22/usfdonslogo.png",
+      "espnAthleteId": "",
+      "espnSlug": "",
+      "espnDisplayHeight": "",
+      "espnDisplayWeight": "",
+      "espnBats": "",
+      "espnThrows": "",
+      "rosterBioId": "6718",
+      "sources": [
+        "San Francisco Athletics roster",
+        "San Francisco cumulative stats"
+      ],
+      "hittingStats": {
+        "rosterBioId": "6718",
+        "name": "Matt Carrano",
+        "normalizedName": "matt carrano",
+        "jersey": "25",
+        "profileUrl": "https://usfdons.com/sports/baseball/roster/matt-carrano/6718",
+        "imageUrl": "https://usfdons.com/images/2026/4/22/usfdonslogo.png",
+        "gamesPlayed": 34,
+        "gamesStarted": 28,
+        "battingAverage": 0.231,
+        "onBasePercentage": 0.311,
+        "sluggingPercentage": 0.333,
+        "ops": 0.644,
+        "atBats": 108,
+        "runs": 8,
+        "hits": 25,
+        "doubles": 5,
+        "triples": 0,
+        "homeRuns": 2,
+        "runsBattedIn": 13,
+        "totalBases": 36,
+        "walks": 11,
+        "hitByPitch": 2,
+        "strikeouts": 50,
+        "intentionalWalks": 0,
+        "groundedIntoDoublePlay": 4,
+        "sacrificeFlies": 1,
+        "sacrificeHits": 0,
+        "stolenBases": 1,
+        "stolenBasesAttempts": 1,
+        "putouts": 187,
+        "assists": 0,
+        "errors": 3,
+        "plateAppearances": 123,
+        "caughtStealing": 0,
+        "pickedOff": 0
+      },
+      "pitchingStats": null,
+      "fieldingStats": {
+        "rosterBioId": "6718",
+        "name": "Matt Carrano",
+        "normalizedName": "matt carrano",
+        "jersey": "25",
+        "profileUrl": "https://usfdons.com/sports/baseball/roster/matt-carrano/6718",
+        "imageUrl": "https://usfdons.com/images/2026/4/22/usfdonslogo.png",
+        "gamesPlayed": 30,
+        "gamesStarted": 25,
+        "putouts": 187,
+        "assists": 23,
+        "errors": 3,
+        "fieldingPercentage": 0.986,
+        "doublePlays": 6,
+        "stolenBasesAgainst": 17,
+        "caughtStealingBy": 10,
+        "stolenBasesPercentage": null,
+        "passedBalls": 1,
+        "catchersInterference": 0,
+        "totalChances": 213
+      },
+      "evaluation": {
+        "score": 8,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "components": {
+          "On-base": 17.222222222222207,
+          "Power": 3.421052631578951,
+          "Contact": 6.875000000000006,
+          "Discipline": 2.222222222222221,
+          "Speed": 3.3333333333333335
+        },
+        "summary": "Matt Carrano gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG .231",
+          "OBP .311",
+          "SLG .333"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": ".231"
+          },
+          {
+            "label": "OBP",
+            "value": ".311"
+          },
+          {
+            "label": "SLG",
+            "value": ".333"
+          },
+          {
+            "label": "HR",
+            "value": "2"
+          },
+          {
+            "label": "RBI",
+            "value": "13"
+          },
+          {
+            "label": "SB",
+            "value": "1"
+          }
+        ],
+        "metaLine": "JR / N/A",
+        "detailBadges": [
+          "C/INF",
+          "JR",
+          "N/A",
+          "Hitter"
+        ],
+        "sourceSummary": "San Francisco Athletics roster + San Francisco cumulative stats"
+      }
+    },
+    {
+      "id": "san-francisco-6730",
+      "schoolSlug": "san-francisco",
+      "school": "San Francisco",
+      "schoolLongName": "University of San Francisco",
+      "name": "Evan Noble",
+      "normalizedName": "evan noble",
+      "compositeRole": "Hitter",
+      "role": "Hitter",
+      "position": "INF",
+      "positionLong": "",
+      "classYear": "RS",
+      "handedness": "N/A",
+      "jersey": "26",
+      "hometown": "Las Vegas, Nev.",
+      "highSchool": "Shadow Ridge High School",
+      "previousSchool": "",
+      "hometownHighSchool": "Las Vegas, Nev. / Shadow Ridge High School",
+      "profileUrl": "https://usfdons.com/sports/baseball/roster/evan-noble/6730",
+      "imageUrl": "https://usfdons.com/images/2026/4/22/usfdonslogo.png",
+      "espnAthleteId": "",
+      "espnSlug": "",
+      "espnDisplayHeight": "",
+      "espnDisplayWeight": "",
+      "espnBats": "",
+      "espnThrows": "",
+      "rosterBioId": "6730",
+      "sources": [
+        "San Francisco Athletics roster",
+        "San Francisco cumulative stats"
+      ],
+      "hittingStats": {
+        "rosterBioId": "6730",
+        "name": "Evan Noble",
+        "normalizedName": "evan noble",
         "jersey": "26",
-        "profileUrl": "https://usfdons.com/sports/baseball/roster/jayden-garrison/6507",
-        "imageUrl": "https://usfdons.com/images/2026/2/5/26_Jayden_Garrison_OAUv1.png",
+        "profileUrl": "https://usfdons.com/sports/baseball/roster/evan-noble/6730",
+        "imageUrl": "https://usfdons.com/images/2026/4/22/usfdonslogo.png",
         "gamesPlayed": 50,
         "gamesStarted": 50,
         "battingAverage": 0.202,
@@ -1528,12 +3270,12 @@ window.__BASEBALL_DATASETS__.san-francisco2026 = {
       },
       "pitchingStats": null,
       "fieldingStats": {
-        "rosterBioId": "6507",
-        "name": "Jayden Garrison",
-        "normalizedName": "jayden garrison",
+        "rosterBioId": "6730",
+        "name": "Evan Noble",
+        "normalizedName": "evan noble",
         "jersey": "26",
-        "profileUrl": "https://usfdons.com/sports/baseball/roster/jayden-garrison/6507",
-        "imageUrl": "https://usfdons.com/images/2026/2/5/26_Jayden_Garrison_OAUv1.png",
+        "profileUrl": "https://usfdons.com/sports/baseball/roster/evan-noble/6730",
+        "imageUrl": "https://usfdons.com/images/2026/4/22/usfdonslogo.png",
         "gamesPlayed": 48,
         "gamesStarted": 48,
         "putouts": 127,
@@ -1561,7 +3303,7 @@ window.__BASEBALL_DATASETS__.san-francisco2026 = {
           "Discipline": 23.633156966490294,
           "Speed": 16.666666666666664
         },
-        "summary": "Jayden Garrison gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summary": "Evan Noble gives Toledo a live offensive snapshot from the public cumulative stats feed.",
         "summaryMetrics": [
           "AVG .202",
           "OBP .318",
@@ -1593,12 +3335,154 @@ window.__BASEBALL_DATASETS__.san-francisco2026 = {
             "value": "5"
           }
         ],
-        "metaLine": "SO / N/A",
+        "metaLine": "RS / N/A",
         "detailBadges": [
-          "OF",
-          "SO",
+          "INF",
+          "RS",
           "N/A",
           "Hitter"
+        ],
+        "sourceSummary": "San Francisco Athletics roster + San Francisco cumulative stats"
+      }
+    },
+    {
+      "id": "san-francisco-6729",
+      "schoolSlug": "san-francisco",
+      "school": "San Francisco",
+      "schoolLongName": "University of San Francisco",
+      "name": "Devin Morganfield",
+      "normalizedName": "devin morganfield",
+      "compositeRole": "Pitcher",
+      "role": "Pitcher",
+      "position": "RHP",
+      "positionLong": "",
+      "classYear": "FR",
+      "handedness": "N/A",
+      "jersey": "27",
+      "hometown": "Chandler, Ariz.",
+      "highSchool": "Valley Christian",
+      "previousSchool": "",
+      "hometownHighSchool": "Chandler, Ariz. / Valley Christian",
+      "profileUrl": "https://usfdons.com/sports/baseball/roster/devin-morganfield/6729",
+      "imageUrl": "https://usfdons.com/images/2026/4/22/usfdonslogo.png",
+      "espnAthleteId": "",
+      "espnSlug": "",
+      "espnDisplayHeight": "",
+      "espnDisplayWeight": "",
+      "espnBats": "",
+      "espnThrows": "",
+      "rosterBioId": "6729",
+      "sources": [
+        "San Francisco Athletics roster",
+        "San Francisco cumulative stats"
+      ],
+      "hittingStats": null,
+      "pitchingStats": {
+        "rosterBioId": "6729",
+        "name": "Devin Morganfield",
+        "normalizedName": "devin morganfield",
+        "jersey": "27",
+        "profileUrl": "https://usfdons.com/sports/baseball/roster/devin-morganfield/6729",
+        "imageUrl": "https://usfdons.com/images/2026/4/22/usfdonslogo.png",
+        "gamesPlayed": 18,
+        "gamesStarted": 0,
+        "appearances": 18,
+        "gamesCompleted": 0,
+        "earnedRunAverage": 6.49,
+        "whip": 1.67,
+        "wins": 0,
+        "losses": 1,
+        "saves": 0,
+        "shutouts": 0,
+        "inningsPitched": 26.333333333333332,
+        "inningsPitchedDisplay": "26.1",
+        "hitsAllowed": 34,
+        "runsAllowed": 21,
+        "earnedRunsAllowed": 19,
+        "walksAllowed": 10,
+        "strikeouts": 14,
+        "doublesAllowed": 7,
+        "triplesAllowed": 1,
+        "homeRunsAllowed": 5,
+        "opponentsAtBats": 104,
+        "wildPitches": 3,
+        "hitBatters": 1,
+        "balks": 0,
+        "opponentsBattingAverage": 0.327,
+        "walksHits": 0
+      },
+      "fieldingStats": {
+        "rosterBioId": "6729",
+        "name": "Devin Morganfield",
+        "normalizedName": "devin morganfield",
+        "jersey": "27",
+        "profileUrl": "https://usfdons.com/sports/baseball/roster/devin-morganfield/6729",
+        "imageUrl": "https://usfdons.com/images/2026/4/22/usfdonslogo.png",
+        "gamesPlayed": 8,
+        "gamesStarted": 0,
+        "putouts": 3,
+        "assists": 5,
+        "errors": 1,
+        "fieldingPercentage": 0.889,
+        "doublePlays": 1,
+        "stolenBasesAgainst": 1,
+        "caughtStealingBy": 0,
+        "stolenBasesPercentage": null,
+        "passedBalls": 0,
+        "catchersInterference": 0,
+        "totalChances": 9
+      },
+      "evaluation": {
+        "score": 3,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 7.134637514384355,
+          "Command": 8.000000000000004,
+          "Damage suppression": 0
+        },
+        "summary": "Devin Morganfield gives Toledo a live pitching snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "ERA 6.49",
+          "WHIP 1.67",
+          "K/9 4.8"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "6.49"
+          },
+          {
+            "label": "WHIP",
+            "value": "1.67"
+          },
+          {
+            "label": "K/9",
+            "value": "4.8"
+          },
+          {
+            "label": "BB/9",
+            "value": "3.4"
+          },
+          {
+            "label": "HR/9",
+            "value": "1.71"
+          },
+          {
+            "label": "IP",
+            "value": "26.3"
+          }
+        ],
+        "metaLine": "FR / N/A",
+        "detailBadges": [
+          "RHP",
+          "FR",
+          "N/A",
+          "Pitcher"
         ],
         "sourceSummary": "San Francisco Athletics roster + San Francisco cumulative stats"
       }
@@ -1746,43 +3630,43 @@ window.__BASEBALL_DATASETS__.san-francisco2026 = {
       }
     },
     {
-      "id": "san-francisco-6525",
+      "id": "san-francisco-6724",
       "schoolSlug": "san-francisco",
       "school": "San Francisco",
       "schoolLongName": "University of San Francisco",
-      "name": "Wyatt Davis",
-      "normalizedName": "wyatt davis",
-      "compositeRole": "Hitter",
-      "role": "Hitter",
-      "position": "OF",
+      "name": "Rowan Haynes",
+      "normalizedName": "rowan haynes",
+      "compositeRole": "Pitcher",
+      "role": "Pitcher",
+      "position": "LHP",
       "positionLong": "",
-      "classYear": "SR",
+      "classYear": "JR",
       "handedness": "N/A",
       "jersey": "29",
-      "hometown": "Petaluma, Calif.",
+      "hometown": "San Diego, Calif.",
       "highSchool": "",
-      "previousSchool": "College of Marin",
-      "hometownHighSchool": "Petaluma, Calif.",
-      "profileUrl": "https://usfdons.com/sports/baseball/roster/wyatt-davis/6525",
-      "imageUrl": "https://usfdons.com/images/2026/2/5/29_Wyatt_GO8vs.png",
+      "previousSchool": "Grossmont College",
+      "hometownHighSchool": "San Diego, Calif.",
+      "profileUrl": "https://usfdons.com/sports/baseball/roster/rowan-haynes/6724",
+      "imageUrl": "https://usfdons.com/images/2026/4/22/usfdonslogo.png",
       "espnAthleteId": "",
       "espnSlug": "",
       "espnDisplayHeight": "",
       "espnDisplayWeight": "",
       "espnBats": "",
       "espnThrows": "",
-      "rosterBioId": "6525",
+      "rosterBioId": "6724",
       "sources": [
         "San Francisco Athletics roster",
         "San Francisco cumulative stats"
       ],
       "hittingStats": {
-        "rosterBioId": "6525",
-        "name": "Wyatt Davis",
-        "normalizedName": "wyatt davis",
+        "rosterBioId": "6724",
+        "name": "Rowan Haynes",
+        "normalizedName": "rowan haynes",
         "jersey": "29",
-        "profileUrl": "https://usfdons.com/sports/baseball/roster/wyatt-davis/6525",
-        "imageUrl": "https://usfdons.com/images/2026/2/5/29_Wyatt_GO8vs.png",
+        "profileUrl": "https://usfdons.com/sports/baseball/roster/rowan-haynes/6724",
+        "imageUrl": "https://usfdons.com/images/2026/4/22/usfdonslogo.png",
         "gamesPlayed": 22,
         "gamesStarted": 17,
         "battingAverage": 0.19,
@@ -1815,12 +3699,12 @@ window.__BASEBALL_DATASETS__.san-francisco2026 = {
       },
       "pitchingStats": null,
       "fieldingStats": {
-        "rosterBioId": "6525",
-        "name": "Wyatt Davis",
-        "normalizedName": "wyatt davis",
+        "rosterBioId": "6724",
+        "name": "Rowan Haynes",
+        "normalizedName": "rowan haynes",
         "jersey": "29",
-        "profileUrl": "https://usfdons.com/sports/baseball/roster/wyatt-davis/6525",
-        "imageUrl": "https://usfdons.com/images/2026/2/5/29_Wyatt_GO8vs.png",
+        "profileUrl": "https://usfdons.com/sports/baseball/roster/rowan-haynes/6724",
+        "imageUrl": "https://usfdons.com/images/2026/4/22/usfdonslogo.png",
         "gamesPlayed": 6,
         "gamesStarted": 6,
         "putouts": 7,
@@ -1836,56 +3720,266 @@ window.__BASEBALL_DATASETS__.san-francisco2026 = {
         "totalChances": 7
       },
       "evaluation": {
-        "score": 2,
+        "score": 0,
         "fit": {
           "label": "Depth",
           "className": "fit-depth"
         },
         "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 11.111111111111107,
-          "Speed": 3.3333333333333335
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
         },
-        "summary": "Wyatt Davis gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summary": "Rowan Haynes looks like a LHP option who throws enough strikes.",
         "summaryMetrics": [
-          "AVG .190",
-          "OBP .265",
-          "SLG .276"
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
         ],
         "statCards": [
           {
-            "label": "AVG",
-            "value": ".190"
+            "label": "ERA",
+            "value": "--"
           },
           {
-            "label": "OBP",
-            "value": ".265"
+            "label": "WHIP",
+            "value": "--"
           },
           {
-            "label": "SLG",
-            "value": ".276"
+            "label": "K/9",
+            "value": "0.0"
           },
           {
-            "label": "HR",
-            "value": "1"
+            "label": "BB/9",
+            "value": "0.0"
           },
           {
-            "label": "RBI",
-            "value": "12"
+            "label": "HR/9",
+            "value": "0.00"
           },
           {
-            "label": "SB",
-            "value": "1"
+            "label": "IP",
+            "value": "0.0"
           }
         ],
-        "metaLine": "SR / N/A",
+        "metaLine": "JR / N/A",
         "detailBadges": [
-          "OF",
-          "SR",
+          "LHP",
+          "JR",
           "N/A",
-          "Hitter"
+          "Pitcher"
+        ],
+        "sourceSummary": "San Francisco Athletics roster + San Francisco cumulative stats"
+      }
+    },
+    {
+      "id": "san-francisco-6722",
+      "schoolSlug": "san-francisco",
+      "school": "San Francisco",
+      "schoolLongName": "University of San Francisco",
+      "name": "Will Grizzle",
+      "normalizedName": "will grizzle",
+      "compositeRole": "Pitcher",
+      "role": "Pitcher",
+      "position": "RHP",
+      "positionLong": "",
+      "classYear": "R-JR",
+      "handedness": "N/A",
+      "jersey": "30",
+      "hometown": "Meridian, Idaho",
+      "highSchool": "",
+      "previousSchool": "College of Southern Idaho",
+      "hometownHighSchool": "Meridian, Idaho",
+      "profileUrl": "https://usfdons.com/sports/baseball/roster/will-grizzle/6722",
+      "imageUrl": "https://usfdons.com/images/2026/4/22/usfdonslogo.png",
+      "espnAthleteId": "",
+      "espnSlug": "",
+      "espnDisplayHeight": "",
+      "espnDisplayWeight": "",
+      "espnBats": "",
+      "espnThrows": "",
+      "rosterBioId": "6722",
+      "sources": [
+        "San Francisco Athletics roster"
+      ],
+      "hittingStats": null,
+      "pitchingStats": null,
+      "fieldingStats": null,
+      "evaluation": {
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "summary": "Will Grizzle looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "metaLine": "R-JR / N/A",
+        "detailBadges": [
+          "RHP",
+          "R-JR",
+          "N/A",
+          "Pitcher"
+        ],
+        "sourceSummary": "San Francisco Athletics roster"
+      }
+    },
+    {
+      "id": "san-francisco-6717",
+      "schoolSlug": "san-francisco",
+      "school": "San Francisco",
+      "schoolLongName": "University of San Francisco",
+      "name": "Evan Bilter",
+      "normalizedName": "evan bilter",
+      "compositeRole": "Pitcher",
+      "role": "Pitcher",
+      "position": "UTL",
+      "positionLong": "",
+      "classYear": "R-SR",
+      "handedness": "N/A",
+      "jersey": "31",
+      "hometown": "Pleasanton, Calif.",
+      "highSchool": "Foothill High School",
+      "previousSchool": "Colorado School of Mines",
+      "hometownHighSchool": "Pleasanton, Calif. / Foothill High School",
+      "profileUrl": "https://usfdons.com/sports/baseball/roster/evan-bilter/6717",
+      "imageUrl": "https://usfdons.com/images/2026/4/22/usfdonslogo.png",
+      "espnAthleteId": "",
+      "espnSlug": "",
+      "espnDisplayHeight": "",
+      "espnDisplayWeight": "",
+      "espnBats": "",
+      "espnThrows": "",
+      "rosterBioId": "6717",
+      "sources": [
+        "San Francisco Athletics roster",
+        "San Francisco cumulative stats"
+      ],
+      "hittingStats": null,
+      "pitchingStats": {
+        "rosterBioId": "6717",
+        "name": "Evan Bilter",
+        "normalizedName": "evan bilter",
+        "jersey": "31",
+        "profileUrl": "https://usfdons.com/sports/baseball/roster/evan-bilter/6717",
+        "imageUrl": "https://usfdons.com/images/2026/4/22/usfdonslogo.png",
+        "gamesPlayed": 1,
+        "gamesStarted": 0,
+        "appearances": 1,
+        "gamesCompleted": 0,
+        "earnedRunAverage": 99,
+        "whip": 0,
+        "wins": 0,
+        "losses": 0,
+        "saves": 0,
+        "shutouts": 0,
+        "inningsPitched": 0,
+        "inningsPitchedDisplay": "0.0",
+        "hitsAllowed": 0,
+        "runsAllowed": 3,
+        "earnedRunsAllowed": 3,
+        "walksAllowed": 3,
+        "strikeouts": 0,
+        "doublesAllowed": 0,
+        "triplesAllowed": 0,
+        "homeRunsAllowed": 0,
+        "opponentsAtBats": 0,
+        "wildPitches": 0,
+        "hitBatters": 0,
+        "balks": 0,
+        "opponentsBattingAverage": 0,
+        "walksHits": 0
+      },
+      "fieldingStats": null,
+      "evaluation": {
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "summary": "Evan Bilter looks like a UTL option who throws enough strikes and keeps traffic under control.",
+        "summaryMetrics": [
+          "ERA 99.00",
+          "WHIP 0.00",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "99.00"
+          },
+          {
+            "label": "WHIP",
+            "value": "0.00"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "metaLine": "R-SR / N/A",
+        "detailBadges": [
+          "UTL",
+          "R-SR",
+          "N/A",
+          "Pitcher"
         ],
         "sourceSummary": "San Francisco Athletics roster + San Francisco cumulative stats"
       }
@@ -2214,94 +4308,94 @@ window.__BASEBALL_DATASETS__.san-francisco2026 = {
       }
     },
     {
-      "id": "san-francisco-6548",
+      "id": "san-francisco-6716",
       "schoolSlug": "san-francisco",
       "school": "San Francisco",
       "schoolLongName": "University of San Francisco",
-      "name": "Alex Gomez",
-      "normalizedName": "alex gomez",
+      "name": "Sebastian Alvarez",
+      "normalizedName": "sebastian alvarez",
       "compositeRole": "Pitcher",
       "role": "Pitcher",
       "position": "RHP",
       "positionLong": "",
-      "classYear": "SR",
+      "classYear": "FR",
       "handedness": "N/A",
-      "jersey": "34",
-      "hometown": "San Leandro, Calif.",
-      "highSchool": "",
-      "previousSchool": "Laney JC",
-      "hometownHighSchool": "San Leandro, Calif.",
-      "profileUrl": "https://usfdons.com/sports/baseball/roster/alex-gomez/6548",
-      "imageUrl": "https://usfdons.com/images/2026/2/5/34_Alex_WSWlo.png",
+      "jersey": "35",
+      "hometown": "Pleasant Hill",
+      "highSchool": "College Park High School",
+      "previousSchool": "",
+      "hometownHighSchool": "Pleasant Hill / College Park High School",
+      "profileUrl": "https://usfdons.com/sports/baseball/roster/sebastian-alvarez/6716",
+      "imageUrl": "https://usfdons.com/images/2026/4/22/usfdonslogo.png",
       "espnAthleteId": "",
       "espnSlug": "",
       "espnDisplayHeight": "",
       "espnDisplayWeight": "",
       "espnBats": "",
       "espnThrows": "",
-      "rosterBioId": "6548",
+      "rosterBioId": "6716",
       "sources": [
         "San Francisco Athletics roster",
         "San Francisco cumulative stats"
       ],
       "hittingStats": null,
       "pitchingStats": {
-        "rosterBioId": "6548",
-        "name": "Alex Gomez",
-        "normalizedName": "alex gomez",
-        "jersey": "34",
-        "profileUrl": "https://usfdons.com/sports/baseball/roster/alex-gomez/6548",
-        "imageUrl": "https://usfdons.com/images/2026/2/5/34_Alex_WSWlo.png",
-        "gamesPlayed": 11,
+        "rosterBioId": "6716",
+        "name": "Sebastian Alvarez",
+        "normalizedName": "sebastian alvarez",
+        "jersey": "35",
+        "profileUrl": "https://usfdons.com/sports/baseball/roster/sebastian-alvarez/6716",
+        "imageUrl": "https://usfdons.com/images/2026/4/22/usfdonslogo.png",
+        "gamesPlayed": 20,
         "gamesStarted": 0,
-        "appearances": 11,
+        "appearances": 20,
         "gamesCompleted": 0,
-        "earnedRunAverage": 10.95,
-        "whip": 2.19,
-        "wins": 0,
-        "losses": 0,
-        "saves": 0,
+        "earnedRunAverage": 3.31,
+        "whip": 1.07,
+        "wins": 4,
+        "losses": 1,
+        "saves": 1,
         "shutouts": 0,
-        "inningsPitched": 12.333333333333334,
-        "inningsPitchedDisplay": "12.1",
-        "hitsAllowed": 14,
-        "runsAllowed": 17,
-        "earnedRunsAllowed": 15,
-        "walksAllowed": 13,
-        "strikeouts": 10,
+        "inningsPitched": 32.666666666666664,
+        "inningsPitchedDisplay": "32.2",
+        "hitsAllowed": 18,
+        "runsAllowed": 12,
+        "earnedRunsAllowed": 12,
+        "walksAllowed": 17,
+        "strikeouts": 34,
         "doublesAllowed": 2,
         "triplesAllowed": 0,
-        "homeRunsAllowed": 4,
-        "opponentsAtBats": 48,
-        "wildPitches": 3,
+        "homeRunsAllowed": 3,
+        "opponentsAtBats": 108,
+        "wildPitches": 1,
         "hitBatters": 2,
         "balks": 0,
-        "opponentsBattingAverage": 0.292,
+        "opponentsBattingAverage": 0.167,
         "walksHits": 0
       },
       "fieldingStats": {
-        "rosterBioId": "6548",
-        "name": "Alex Gomez",
-        "normalizedName": "alex gomez",
-        "jersey": "34",
-        "profileUrl": "https://usfdons.com/sports/baseball/roster/alex-gomez/6548",
-        "imageUrl": "https://usfdons.com/images/2026/2/5/34_Alex_WSWlo.png",
-        "gamesPlayed": 1,
+        "rosterBioId": "6716",
+        "name": "Sebastian Alvarez",
+        "normalizedName": "sebastian alvarez",
+        "jersey": "35",
+        "profileUrl": "https://usfdons.com/sports/baseball/roster/sebastian-alvarez/6716",
+        "imageUrl": "https://usfdons.com/images/2026/4/22/usfdonslogo.png",
+        "gamesPlayed": 6,
         "gamesStarted": 0,
-        "putouts": 0,
-        "assists": 0,
+        "putouts": 4,
+        "assists": 2,
         "errors": 1,
-        "fieldingPercentage": 0,
+        "fieldingPercentage": 0.857,
         "doublePlays": 0,
         "stolenBasesAgainst": 0,
         "caughtStealingBy": 0,
         "stolenBasesPercentage": null,
         "passedBalls": 0,
         "catchersInterference": 0,
-        "totalChances": 1
+        "totalChances": 7
       },
       "evaluation": {
-        "score": 6,
+        "score": 13,
         "fit": {
           "label": "Depth",
           "className": "fit-depth"
@@ -2309,46 +4403,46 @@ window.__BASEBALL_DATASETS__.san-francisco2026 = {
         "components": {
           "Run prevention": 0,
           "Traffic control": 0,
-          "Miss bats": 29.975429975429975,
-          "Command": 0,
+          "Miss bats": 48.79406307977737,
+          "Command": 20,
           "Damage suppression": 0
         },
-        "summary": "Alex Gomez gives Toledo a live pitching snapshot from the public cumulative stats feed.",
+        "summary": "Sebastian Alvarez looks like a RHP option who limits runs and misses bats and keeps traffic under control.",
         "summaryMetrics": [
-          "ERA 10.95",
-          "WHIP 2.19",
-          "K/9 7.3"
+          "ERA 3.31",
+          "WHIP 1.07",
+          "K/9 9.4"
         ],
         "statCards": [
           {
             "label": "ERA",
-            "value": "10.95"
+            "value": "3.31"
           },
           {
             "label": "WHIP",
-            "value": "2.19"
+            "value": "1.07"
           },
           {
             "label": "K/9",
-            "value": "7.3"
+            "value": "9.4"
           },
           {
             "label": "BB/9",
-            "value": "9.5"
+            "value": "4.7"
           },
           {
             "label": "HR/9",
-            "value": "2.92"
+            "value": "0.83"
           },
           {
             "label": "IP",
-            "value": "12.3"
+            "value": "32.7"
           }
         ],
-        "metaLine": "SR / N/A",
+        "metaLine": "FR / N/A",
         "detailBadges": [
           "RHP",
-          "SR",
+          "FR",
           "N/A",
           "Pitcher"
         ],
@@ -2356,43 +4450,43 @@ window.__BASEBALL_DATASETS__.san-francisco2026 = {
       }
     },
     {
-      "id": "san-francisco-6515",
+      "id": "san-francisco-6732",
       "schoolSlug": "san-francisco",
       "school": "San Francisco",
       "schoolLongName": "University of San Francisco",
-      "name": "Brady Luyben",
-      "normalizedName": "brady luyben",
+      "name": "Blake Porter",
+      "normalizedName": "blake porter",
       "compositeRole": "Hitter",
       "role": "Hitter",
-      "position": "C",
+      "position": "N/A",
       "positionLong": "",
-      "classYear": "SO",
+      "classYear": "FR",
       "handedness": "N/A",
       "jersey": "37",
-      "hometown": "Murrieta, Calif.",
-      "highSchool": "Vista Murrieta HS",
+      "hometown": "Napa, Calif.",
+      "highSchool": "Vintage HS",
       "previousSchool": "",
-      "hometownHighSchool": "Murrieta, Calif. / Vista Murrieta HS",
-      "profileUrl": "https://usfdons.com/sports/baseball/roster/brady-luyben/6515",
-      "imageUrl": "https://usfdons.com/images/2026/2/5/37_Brady_Luyben_u9emy.png",
+      "hometownHighSchool": "Napa, Calif. / Vintage HS",
+      "profileUrl": "https://usfdons.com/sports/baseball/roster/blake-porter/6732",
+      "imageUrl": "https://usfdons.com/images/2026/4/22/usfdonslogo.png",
       "espnAthleteId": "",
       "espnSlug": "",
       "espnDisplayHeight": "",
       "espnDisplayWeight": "",
       "espnBats": "",
       "espnThrows": "",
-      "rosterBioId": "6515",
+      "rosterBioId": "6732",
       "sources": [
         "San Francisco Athletics roster",
         "San Francisco cumulative stats"
       ],
       "hittingStats": {
-        "rosterBioId": "6515",
-        "name": "Brady Luyben",
-        "normalizedName": "brady luyben",
+        "rosterBioId": "6732",
+        "name": "Blake Porter",
+        "normalizedName": "blake porter",
         "jersey": "37",
-        "profileUrl": "https://usfdons.com/sports/baseball/roster/brady-luyben/6515",
-        "imageUrl": "https://usfdons.com/images/2026/2/5/37_Brady_Luyben_u9emy.png",
+        "profileUrl": "https://usfdons.com/sports/baseball/roster/blake-porter/6732",
+        "imageUrl": "https://usfdons.com/images/2026/4/22/usfdonslogo.png",
         "gamesPlayed": 5,
         "gamesStarted": 2,
         "battingAverage": 0.167,
@@ -2425,12 +4519,12 @@ window.__BASEBALL_DATASETS__.san-francisco2026 = {
       },
       "pitchingStats": null,
       "fieldingStats": {
-        "rosterBioId": "6515",
-        "name": "Brady Luyben",
-        "normalizedName": "brady luyben",
+        "rosterBioId": "6732",
+        "name": "Blake Porter",
+        "normalizedName": "blake porter",
         "jersey": "37",
-        "profileUrl": "https://usfdons.com/sports/baseball/roster/brady-luyben/6515",
-        "imageUrl": "https://usfdons.com/images/2026/2/5/37_Brady_Luyben_u9emy.png",
+        "profileUrl": "https://usfdons.com/sports/baseball/roster/blake-porter/6732",
+        "imageUrl": "https://usfdons.com/images/2026/4/22/usfdonslogo.png",
         "gamesPlayed": 4,
         "gamesStarted": 2,
         "putouts": 15,
@@ -2458,7 +4552,7 @@ window.__BASEBALL_DATASETS__.san-francisco2026 = {
           "Discipline": 88.88888888888889,
           "Speed": 0
         },
-        "summary": "Brady Luyben profiles as a C piece who controls at-bats.",
+        "summary": "Blake Porter profiles as a BAT piece who controls at-bats.",
         "summaryMetrics": [
           "AVG .167",
           "OBP .286",
@@ -2490,10 +4584,10 @@ window.__BASEBALL_DATASETS__.san-francisco2026 = {
             "value": "0"
           }
         ],
-        "metaLine": "SO / N/A",
+        "metaLine": "FR / N/A",
         "detailBadges": [
-          "C",
-          "SO",
+          "N/A",
+          "FR",
           "N/A",
           "Hitter"
         ],
@@ -2501,186 +4595,44 @@ window.__BASEBALL_DATASETS__.san-francisco2026 = {
       }
     },
     {
-      "id": "san-francisco-6519",
+      "id": "san-francisco-6728",
       "schoolSlug": "san-francisco",
       "school": "San Francisco",
       "schoolLongName": "University of San Francisco",
-      "name": "Gino Rossi",
-      "normalizedName": "gino rossi",
+      "name": "Gabriel Larocque",
+      "normalizedName": "gabriel larocque",
       "compositeRole": "Pitcher",
       "role": "Pitcher",
       "position": "RHP",
       "positionLong": "",
-      "classYear": "SR",
-      "handedness": "N/A",
-      "jersey": "38",
-      "hometown": "Pinole, Calif.",
-      "highSchool": "",
-      "previousSchool": "College of San Mateo",
-      "hometownHighSchool": "Pinole, Calif.",
-      "profileUrl": "https://usfdons.com/sports/baseball/roster/gino-rossi/6519",
-      "imageUrl": "https://usfdons.com/images/2026/2/5/38_Gino_G7Oe1.png",
-      "espnAthleteId": "",
-      "espnSlug": "",
-      "espnDisplayHeight": "",
-      "espnDisplayWeight": "",
-      "espnBats": "",
-      "espnThrows": "",
-      "rosterBioId": "6519",
-      "sources": [
-        "San Francisco Athletics roster",
-        "San Francisco cumulative stats"
-      ],
-      "hittingStats": null,
-      "pitchingStats": {
-        "rosterBioId": "6519",
-        "name": "Gino Rossi",
-        "normalizedName": "gino rossi",
-        "jersey": "38",
-        "profileUrl": "https://usfdons.com/sports/baseball/roster/gino-rossi/6519",
-        "imageUrl": "https://usfdons.com/images/2026/2/5/38_Gino_G7Oe1.png",
-        "gamesPlayed": 12,
-        "gamesStarted": 0,
-        "appearances": 12,
-        "gamesCompleted": 0,
-        "earnedRunAverage": 5.14,
-        "whip": 1.86,
-        "wins": 0,
-        "losses": 1,
-        "saves": 0,
-        "shutouts": 0,
-        "inningsPitched": 14,
-        "inningsPitchedDisplay": "14.0",
-        "hitsAllowed": 17,
-        "runsAllowed": 8,
-        "earnedRunsAllowed": 8,
-        "walksAllowed": 9,
-        "strikeouts": 13,
-        "doublesAllowed": 3,
-        "triplesAllowed": 0,
-        "homeRunsAllowed": 1,
-        "opponentsAtBats": 60,
-        "wildPitches": 2,
-        "hitBatters": 4,
-        "balks": 0,
-        "opponentsBattingAverage": 0.283,
-        "walksHits": 0
-      },
-      "fieldingStats": {
-        "rosterBioId": "6519",
-        "name": "Gino Rossi",
-        "normalizedName": "gino rossi",
-        "jersey": "38",
-        "profileUrl": "https://usfdons.com/sports/baseball/roster/gino-rossi/6519",
-        "imageUrl": "https://usfdons.com/images/2026/2/5/38_Gino_G7Oe1.png",
-        "gamesPlayed": 2,
-        "gamesStarted": 0,
-        "putouts": 0,
-        "assists": 1,
-        "errors": 0,
-        "fieldingPercentage": 1,
-        "doublePlays": 0,
-        "stolenBasesAgainst": 3,
-        "caughtStealingBy": 0,
-        "stolenBasesPercentage": null,
-        "passedBalls": 0,
-        "catchersInterference": 0,
-        "totalChances": 1
-      },
-      "evaluation": {
-        "score": 9,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 39.61038961038961,
-          "Command": 8.888888888888893,
-          "Damage suppression": 0
-        },
-        "summary": "Gino Rossi gives Toledo a live pitching snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "ERA 5.14",
-          "WHIP 1.86",
-          "K/9 8.4"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "5.14"
-          },
-          {
-            "label": "WHIP",
-            "value": "1.86"
-          },
-          {
-            "label": "K/9",
-            "value": "8.4"
-          },
-          {
-            "label": "BB/9",
-            "value": "5.8"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.64"
-          },
-          {
-            "label": "IP",
-            "value": "14.0"
-          }
-        ],
-        "metaLine": "SR / N/A",
-        "detailBadges": [
-          "RHP",
-          "SR",
-          "N/A",
-          "Pitcher"
-        ],
-        "sourceSummary": "San Francisco Athletics roster + San Francisco cumulative stats"
-      }
-    },
-    {
-      "id": "san-francisco-6529",
-      "schoolSlug": "san-francisco",
-      "school": "San Francisco",
-      "schoolLongName": "University of San Francisco",
-      "name": "Alan Gonzalez",
-      "normalizedName": "alan gonzalez",
-      "compositeRole": "Pitcher",
-      "role": "Pitcher",
-      "position": "RHP",
-      "positionLong": "",
-      "classYear": "SO",
+      "classYear": "FR",
       "handedness": "N/A",
       "jersey": "39",
-      "hometown": "Salinas, Calif.",
-      "highSchool": "Palma HS",
+      "hometown": "Azilda, Ontario",
+      "highSchool": "St. Charles College (HS)",
       "previousSchool": "",
-      "hometownHighSchool": "Salinas, Calif. / Palma HS",
-      "profileUrl": "https://usfdons.com/sports/baseball/roster/alan-gonzalez/6529",
-      "imageUrl": "https://usfdons.com/images/2026/2/5/39_Alan_Gonzalez_8As9X.png",
+      "hometownHighSchool": "Azilda, Ontario / St. Charles College (HS)",
+      "profileUrl": "https://usfdons.com/sports/baseball/roster/gabriel-larocque/6728",
+      "imageUrl": "https://usfdons.com/images/2026/4/22/usfdonslogo.png",
       "espnAthleteId": "",
       "espnSlug": "",
       "espnDisplayHeight": "",
       "espnDisplayWeight": "",
       "espnBats": "",
       "espnThrows": "",
-      "rosterBioId": "6529",
+      "rosterBioId": "6728",
       "sources": [
         "San Francisco Athletics roster",
         "San Francisco cumulative stats"
       ],
       "hittingStats": null,
       "pitchingStats": {
-        "rosterBioId": "6529",
-        "name": "Alan Gonzalez",
-        "normalizedName": "alan gonzalez",
+        "rosterBioId": "6728",
+        "name": "Gabriel Larocque",
+        "normalizedName": "gabriel larocque",
         "jersey": "39",
-        "profileUrl": "https://usfdons.com/sports/baseball/roster/alan-gonzalez/6529",
-        "imageUrl": "https://usfdons.com/images/2026/2/5/39_Alan_Gonzalez_8As9X.png",
+        "profileUrl": "https://usfdons.com/sports/baseball/roster/gabriel-larocque/6728",
+        "imageUrl": "https://usfdons.com/images/2026/4/22/usfdonslogo.png",
         "gamesPlayed": 19,
         "gamesStarted": 4,
         "appearances": 19,
@@ -2709,12 +4661,12 @@ window.__BASEBALL_DATASETS__.san-francisco2026 = {
         "walksHits": 0
       },
       "fieldingStats": {
-        "rosterBioId": "6529",
-        "name": "Alan Gonzalez",
-        "normalizedName": "alan gonzalez",
+        "rosterBioId": "6728",
+        "name": "Gabriel Larocque",
+        "normalizedName": "gabriel larocque",
         "jersey": "39",
-        "profileUrl": "https://usfdons.com/sports/baseball/roster/alan-gonzalez/6529",
-        "imageUrl": "https://usfdons.com/images/2026/2/5/39_Alan_Gonzalez_8As9X.png",
+        "profileUrl": "https://usfdons.com/sports/baseball/roster/gabriel-larocque/6728",
+        "imageUrl": "https://usfdons.com/images/2026/4/22/usfdonslogo.png",
         "gamesPlayed": 4,
         "gamesStarted": 1,
         "putouts": 1,
@@ -2742,7 +4694,7 @@ window.__BASEBALL_DATASETS__.san-francisco2026 = {
           "Command": 17.500000000000004,
           "Damage suppression": 0
         },
-        "summary": "Alan Gonzalez gives Toledo a live pitching snapshot from the public cumulative stats feed.",
+        "summary": "Gabriel Larocque gives Toledo a live pitching snapshot from the public cumulative stats feed.",
         "summaryMetrics": [
           "ERA 4.71",
           "WHIP 1.48",
@@ -2774,14 +4726,102 @@ window.__BASEBALL_DATASETS__.san-francisco2026 = {
             "value": "21.0"
           }
         ],
-        "metaLine": "SO / N/A",
+        "metaLine": "FR / N/A",
         "detailBadges": [
           "RHP",
-          "SO",
+          "FR",
           "N/A",
           "Pitcher"
         ],
         "sourceSummary": "San Francisco Athletics roster + San Francisco cumulative stats"
+      }
+    },
+    {
+      "id": "san-francisco-6720",
+      "schoolSlug": "san-francisco",
+      "school": "San Francisco",
+      "schoolLongName": "University of San Francisco",
+      "name": "Harrison Falk",
+      "normalizedName": "harrison falk",
+      "compositeRole": "Rostered",
+      "role": "Hitter",
+      "position": "OF",
+      "positionLong": "",
+      "classYear": "FR",
+      "handedness": "N/A",
+      "jersey": "41",
+      "hometown": "Minnesota",
+      "highSchool": "Cretin-Derham Hall High School",
+      "previousSchool": "",
+      "hometownHighSchool": "Minnesota / Cretin-Derham Hall High School",
+      "profileUrl": "https://usfdons.com/sports/baseball/roster/harrison-falk/6720",
+      "imageUrl": "https://usfdons.com/images/2026/4/22/usfdonslogo.png",
+      "espnAthleteId": "",
+      "espnSlug": "",
+      "espnDisplayHeight": "",
+      "espnDisplayWeight": "",
+      "espnBats": "",
+      "espnThrows": "",
+      "rosterBioId": "6720",
+      "sources": [
+        "San Francisco Athletics roster"
+      ],
+      "hittingStats": null,
+      "pitchingStats": null,
+      "fieldingStats": null,
+      "evaluation": {
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "summary": "Harrison Falk gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "metaLine": "FR / N/A",
+        "detailBadges": [
+          "OF",
+          "FR",
+          "N/A",
+          "Rostered"
+        ],
+        "sourceSummary": "San Francisco Athletics roster"
       }
     },
     {
@@ -3073,15 +5113,157 @@ window.__BASEBALL_DATASETS__.san-francisco2026 = {
         ],
         "sourceSummary": "San Francisco Athletics roster + San Francisco cumulative stats"
       }
+    },
+    {
+      "id": "san-francisco-6723",
+      "schoolSlug": "san-francisco",
+      "school": "San Francisco",
+      "schoolLongName": "University of San Francisco",
+      "name": "Isaac Hallam",
+      "normalizedName": "isaac hallam",
+      "compositeRole": "Pitcher",
+      "role": "Pitcher",
+      "position": "RHP",
+      "positionLong": "",
+      "classYear": "JR",
+      "handedness": "N/A",
+      "jersey": "52",
+      "hometown": "Issaquah, WA",
+      "highSchool": "Issaquah High School",
+      "previousSchool": "Seattle University",
+      "hometownHighSchool": "Issaquah, WA / Issaquah High School",
+      "profileUrl": "https://usfdons.com/sports/baseball/roster/isaac-hallam/6723",
+      "imageUrl": "https://usfdons.com/images/2026/4/22/usfdonslogo.png",
+      "espnAthleteId": "",
+      "espnSlug": "",
+      "espnDisplayHeight": "",
+      "espnDisplayWeight": "",
+      "espnBats": "",
+      "espnThrows": "",
+      "rosterBioId": "6723",
+      "sources": [
+        "San Francisco Athletics roster",
+        "San Francisco cumulative stats"
+      ],
+      "hittingStats": null,
+      "pitchingStats": {
+        "rosterBioId": "6723",
+        "name": "Isaac Hallam",
+        "normalizedName": "isaac hallam",
+        "jersey": "52",
+        "profileUrl": "https://usfdons.com/sports/baseball/roster/isaac-hallam/6723",
+        "imageUrl": "https://usfdons.com/images/2026/4/22/usfdonslogo.png",
+        "gamesPlayed": 5,
+        "gamesStarted": 0,
+        "appearances": 5,
+        "gamesCompleted": 0,
+        "earnedRunAverage": 11.57,
+        "whip": 2.57,
+        "wins": 0,
+        "losses": 0,
+        "saves": 0,
+        "shutouts": 0,
+        "inningsPitched": 4.666666666666667,
+        "inningsPitchedDisplay": "4.2",
+        "hitsAllowed": 8,
+        "runsAllowed": 6,
+        "earnedRunsAllowed": 6,
+        "walksAllowed": 4,
+        "strikeouts": 1,
+        "doublesAllowed": 0,
+        "triplesAllowed": 0,
+        "homeRunsAllowed": 1,
+        "opponentsAtBats": 18,
+        "wildPitches": 0,
+        "hitBatters": 1,
+        "balks": 0,
+        "opponentsBattingAverage": 0.444,
+        "walksHits": 0
+      },
+      "fieldingStats": {
+        "rosterBioId": "6723",
+        "name": "Isaac Hallam",
+        "normalizedName": "isaac hallam",
+        "jersey": "52",
+        "profileUrl": "https://usfdons.com/sports/baseball/roster/isaac-hallam/6723",
+        "imageUrl": "https://usfdons.com/images/2026/4/22/usfdonslogo.png",
+        "gamesPlayed": 1,
+        "gamesStarted": 0,
+        "putouts": 0,
+        "assists": 0,
+        "errors": 0,
+        "fieldingPercentage": 0,
+        "doublePlays": 0,
+        "stolenBasesAgainst": 0,
+        "caughtStealingBy": 1,
+        "stolenBasesPercentage": null,
+        "passedBalls": 0,
+        "catchersInterference": 0,
+        "totalChances": 0
+      },
+      "evaluation": {
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "summary": "Isaac Hallam gives Toledo a live pitching snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "ERA 11.57",
+          "WHIP 2.57",
+          "K/9 1.9"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "11.57"
+          },
+          {
+            "label": "WHIP",
+            "value": "2.57"
+          },
+          {
+            "label": "K/9",
+            "value": "1.9"
+          },
+          {
+            "label": "BB/9",
+            "value": "7.7"
+          },
+          {
+            "label": "HR/9",
+            "value": "1.93"
+          },
+          {
+            "label": "IP",
+            "value": "4.7"
+          }
+        ],
+        "metaLine": "JR / N/A",
+        "detailBadges": [
+          "RHP",
+          "JR",
+          "N/A",
+          "Pitcher"
+        ],
+        "sourceSummary": "San Francisco Athletics roster + San Francisco cumulative stats"
+      }
     }
   ],
   "playerBoard": {
     "source": "San Francisco Athletics roster + cumulative stats / ESPN roster",
     "note": "This San Francisco-first dataset is built from public school-site roster and cumulative stats pages. ESPN was checked too, but San Francisco's public ESPN roster feed did not line up cleanly with the current school-site roster.",
-    "totalPlayers": 20,
+    "totalPlayers": 37,
     "roleCounts": {
-      "Hitter": 12,
-      "Pitcher": 8
+      "Hitter": 14,
+      "Pitcher": 23
     },
     "players": [
       {
@@ -3223,11 +5405,11 @@ window.__BASEBALL_DATASETS__.san-francisco2026 = {
         "espnAthleteId": ""
       },
       {
-        "id": "san-francisco-6556",
-        "name": "Zach Nagy",
+        "id": "san-francisco-6507",
+        "name": "Jayden Garrison",
         "school": "San Francisco",
         "role": "Hitter",
-        "position": "INF",
+        "position": "OF",
         "classYear": "SO",
         "handedness": "N/A",
         "score": 2,
@@ -3235,7 +5417,7 @@ window.__BASEBALL_DATASETS__.san-francisco2026 = {
           "label": "Depth",
           "className": "fit-depth"
         },
-        "summary": "Zach Nagy gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summary": "Jayden Garrison gives Toledo a live offensive snapshot from the public cumulative stats feed.",
         "summaryMetrics": [
           "AVG .204",
           "OBP .245",
@@ -3276,7 +5458,7 @@ window.__BASEBALL_DATASETS__.san-francisco2026 = {
         },
         "metaLine": "SO / N/A",
         "detailBadges": [
-          "INF",
+          "OF",
           "SO",
           "N/A",
           "Hitter"
@@ -3288,7 +5470,76 @@ window.__BASEBALL_DATASETS__.san-francisco2026 = {
         "sourceSummary": "San Francisco Athletics roster + San Francisco cumulative stats",
         "schoolSlug": "san-francisco",
         "compositeRole": "Hitter",
-        "profileUrl": "https://usfdons.com/sports/baseball/roster/zach-nagy/6556",
+        "profileUrl": "https://usfdons.com/sports/baseball/roster/jayden-garrison/6507",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "san-francisco-6719",
+        "name": "Macen Collura",
+        "school": "San Francisco",
+        "role": "Hitter",
+        "position": "INF",
+        "classYear": "FR",
+        "handedness": "N/A",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Macen Collura gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG .176",
+          "OBP .222",
+          "SLG .235"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": ".176"
+          },
+          {
+            "label": "OBP",
+            "value": ".222"
+          },
+          {
+            "label": "SLG",
+            "value": ".235"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "3"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "FR / N/A",
+        "detailBadges": [
+          "INF",
+          "FR",
+          "N/A",
+          "Hitter"
+        ],
+        "leaderboards": [
+          "San Francisco Athletics roster",
+          "San Francisco cumulative stats"
+        ],
+        "sourceSummary": "San Francisco Athletics roster + San Francisco cumulative stats",
+        "schoolSlug": "san-francisco",
+        "compositeRole": "Hitter",
+        "profileUrl": "https://usfdons.com/sports/baseball/roster/macen-collura/6719",
         "espnAthleteId": ""
       },
       {
@@ -3499,19 +5750,364 @@ window.__BASEBALL_DATASETS__.san-francisco2026 = {
         "espnAthleteId": ""
       },
       {
-        "id": "san-francisco-6562",
-        "name": "Paul Wheeler",
+        "id": "san-francisco-6556",
+        "name": "Zach Nagy",
+        "school": "San Francisco",
+        "role": "Pitcher",
+        "position": "INF",
+        "classYear": "SO",
+        "handedness": "N/A",
+        "score": 14,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Zach Nagy looks like a INF option who limits runs and misses bats and keeps traffic under control.",
+        "summaryMetrics": [
+          "ERA 3.42",
+          "WHIP 1.14",
+          "K/9 9.7"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "3.42"
+          },
+          {
+            "label": "WHIP",
+            "value": "1.14"
+          },
+          {
+            "label": "K/9",
+            "value": "9.7"
+          },
+          {
+            "label": "BB/9",
+            "value": "4.6"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.76"
+          },
+          {
+            "label": "IP",
+            "value": "47.3"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 51.79257362355953,
+          "Command": 22.499999999999993,
+          "Damage suppression": 0
+        },
+        "metaLine": "SO / N/A",
+        "detailBadges": [
+          "INF",
+          "SO",
+          "N/A",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "San Francisco Athletics roster",
+          "San Francisco cumulative stats"
+        ],
+        "sourceSummary": "San Francisco Athletics roster + San Francisco cumulative stats",
+        "schoolSlug": "san-francisco",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://usfdons.com/sports/baseball/roster/zach-nagy/6556",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "san-francisco-6548",
+        "name": "Alex Gomez",
+        "school": "San Francisco",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "SR",
+        "handedness": "N/A",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Alex Gomez looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "SR / N/A",
+        "detailBadges": [
+          "RHP",
+          "SR",
+          "N/A",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "San Francisco Athletics roster",
+          "San Francisco cumulative stats"
+        ],
+        "sourceSummary": "San Francisco Athletics roster + San Francisco cumulative stats",
+        "schoolSlug": "san-francisco",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://usfdons.com/sports/baseball/roster/alex-gomez/6548",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "san-francisco-6529",
+        "name": "Alan Gonzalez",
+        "school": "San Francisco",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "SO",
+        "handedness": "N/A",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Alan Gonzalez looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "SO / N/A",
+        "detailBadges": [
+          "RHP",
+          "SO",
+          "N/A",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "San Francisco Athletics roster",
+          "San Francisco cumulative stats"
+        ],
+        "sourceSummary": "San Francisco Athletics roster + San Francisco cumulative stats",
+        "schoolSlug": "san-francisco",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://usfdons.com/sports/baseball/roster/alan-gonzalez/6529",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "san-francisco-6726",
+        "name": "Jake Hiner",
         "school": "San Francisco",
         "role": "Pitcher",
         "position": "LHP",
-        "classYear": "JR",
+        "classYear": "R-SR",
         "handedness": "N/A",
         "score": 9,
         "fit": {
           "label": "Depth",
           "className": "fit-depth"
         },
-        "summary": "Paul Wheeler looks like a LHP option who misses bats.",
+        "summary": "Jake Hiner looks like a LHP option who limits runs.",
+        "summaryMetrics": [
+          "ERA 3.99",
+          "WHIP 1.57",
+          "K/9 7.1"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "3.99"
+          },
+          {
+            "label": "WHIP",
+            "value": "1.57"
+          },
+          {
+            "label": "K/9",
+            "value": "7.1"
+          },
+          {
+            "label": "BB/9",
+            "value": "3.4"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.92"
+          },
+          {
+            "label": "IP",
+            "value": "29.3"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 27.78925619834711,
+          "Command": 21.818181818181827,
+          "Damage suppression": 0
+        },
+        "metaLine": "R-SR / N/A",
+        "detailBadges": [
+          "LHP",
+          "R-SR",
+          "N/A",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "San Francisco Athletics roster",
+          "San Francisco cumulative stats"
+        ],
+        "sourceSummary": "San Francisco Athletics roster + San Francisco cumulative stats",
+        "schoolSlug": "san-francisco",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://usfdons.com/sports/baseball/roster/jake-hiner/6726",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "san-francisco-6735",
+        "name": "Nate Tichy",
+        "school": "San Francisco",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "R-SO",
+        "handedness": "N/A",
+        "score": 12,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Nate Tichy looks like a RHP option who misses bats.",
+        "summaryMetrics": [
+          "ERA 12.54",
+          "WHIP 2.46",
+          "K/9 10.6"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "12.54"
+          },
+          {
+            "label": "WHIP",
+            "value": "2.46"
+          },
+          {
+            "label": "K/9",
+            "value": "10.6"
+          },
+          {
+            "label": "BB/9",
+            "value": "10.6"
+          },
+          {
+            "label": "HR/9",
+            "value": "1.93"
+          },
+          {
+            "label": "IP",
+            "value": "9.3"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 60.06493506493506,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "R-SO / N/A",
+        "detailBadges": [
+          "RHP",
+          "R-SO",
+          "N/A",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "San Francisco Athletics roster",
+          "San Francisco cumulative stats"
+        ],
+        "sourceSummary": "San Francisco Athletics roster + San Francisco cumulative stats",
+        "schoolSlug": "san-francisco",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://usfdons.com/sports/baseball/roster/nate-tichy/6735",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "san-francisco-6731",
+        "name": "Nicolas O'Rourke",
+        "school": "San Francisco",
+        "role": "Pitcher",
+        "position": "LHP",
+        "classYear": "SR",
+        "handedness": "N/A",
+        "score": 9,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Nicolas O'Rourke looks like a LHP option who misses bats.",
         "summaryMetrics": [
           "ERA 6.23",
           "WHIP 2.23",
@@ -3550,10 +6146,10 @@ window.__BASEBALL_DATASETS__.san-francisco2026 = {
           "Command": 0,
           "Damage suppression": 0
         },
-        "metaLine": "JR / N/A",
+        "metaLine": "SR / N/A",
         "detailBadges": [
           "LHP",
-          "JR",
+          "SR",
           "N/A",
           "Pitcher"
         ],
@@ -3564,7 +6160,7 @@ window.__BASEBALL_DATASETS__.san-francisco2026 = {
         "sourceSummary": "San Francisco Athletics roster + San Francisco cumulative stats",
         "schoolSlug": "san-francisco",
         "compositeRole": "Pitcher",
-        "profileUrl": "https://usfdons.com/sports/baseball/roster/paul-wheeler/6562",
+        "profileUrl": "https://usfdons.com/sports/baseball/roster/nicolas-orourke/6731",
         "espnAthleteId": ""
       },
       {
@@ -3637,6 +6233,213 @@ window.__BASEBALL_DATASETS__.san-francisco2026 = {
         "espnAthleteId": ""
       },
       {
+        "id": "san-francisco-6733",
+        "name": "Cole Rogers",
+        "school": "San Francisco",
+        "role": "Pitcher",
+        "position": "OF",
+        "classYear": "JR",
+        "handedness": "N/A",
+        "score": 5,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Cole Rogers gives Toledo a live pitching snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "ERA 9.33",
+          "WHIP 2.13",
+          "K/9 6.9"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "9.33"
+          },
+          {
+            "label": "WHIP",
+            "value": "2.13"
+          },
+          {
+            "label": "K/9",
+            "value": "6.9"
+          },
+          {
+            "label": "BB/9",
+            "value": "7.9"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.98"
+          },
+          {
+            "label": "IP",
+            "value": "18.3"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 26.115702479338847,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "JR / N/A",
+        "detailBadges": [
+          "OF",
+          "JR",
+          "N/A",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "San Francisco Athletics roster",
+          "San Francisco cumulative stats"
+        ],
+        "sourceSummary": "San Francisco Athletics roster + San Francisco cumulative stats",
+        "schoolSlug": "san-francisco",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://usfdons.com/sports/baseball/roster/cole-rogers/6733",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "san-francisco-6519",
+        "name": "Gino Rossi",
+        "school": "San Francisco",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "SR",
+        "handedness": "N/A",
+        "score": 10,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Gino Rossi looks like a RHP option who limits runs.",
+        "summaryMetrics": [
+          "ERA 2.52",
+          "WHIP 1.44",
+          "K/9 8.6"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "2.52"
+          },
+          {
+            "label": "WHIP",
+            "value": "1.44"
+          },
+          {
+            "label": "K/9",
+            "value": "8.6"
+          },
+          {
+            "label": "BB/9",
+            "value": "6.5"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.36"
+          },
+          {
+            "label": "IP",
+            "value": "25.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 42.18181818181819,
+          "Command": 6.666666666666665,
+          "Damage suppression": 0
+        },
+        "metaLine": "SR / N/A",
+        "detailBadges": [
+          "RHP",
+          "SR",
+          "N/A",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "San Francisco Athletics roster",
+          "San Francisco cumulative stats"
+        ],
+        "sourceSummary": "San Francisco Athletics roster + San Francisco cumulative stats",
+        "schoolSlug": "san-francisco",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://usfdons.com/sports/baseball/roster/gino-rossi/6519",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "san-francisco-6725",
+        "name": "Dylan Henson",
+        "school": "San Francisco",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "JR",
+        "handedness": "N/A",
+        "score": 6,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Dylan Henson gives Toledo a live pitching snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "ERA 4.99",
+          "WHIP 1.35",
+          "K/9 6.5"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "4.99"
+          },
+          {
+            "label": "WHIP",
+            "value": "1.35"
+          },
+          {
+            "label": "K/9",
+            "value": "6.5"
+          },
+          {
+            "label": "BB/9",
+            "value": "4.7"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.64"
+          },
+          {
+            "label": "IP",
+            "value": "70.3"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 22.964239551917284,
+          "Command": 7.567567567567571,
+          "Damage suppression": 0
+        },
+        "metaLine": "JR / N/A",
+        "detailBadges": [
+          "RHP",
+          "JR",
+          "N/A",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "San Francisco Athletics roster",
+          "San Francisco cumulative stats"
+        ],
+        "sourceSummary": "San Francisco Athletics roster + San Francisco cumulative stats",
+        "schoolSlug": "san-francisco",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://usfdons.com/sports/baseball/roster/dylan-henson/6725",
+        "espnAthleteId": ""
+      },
+      {
         "id": "san-francisco-6541",
         "name": "Tino Vasell",
         "school": "San Francisco",
@@ -3706,19 +6509,294 @@ window.__BASEBALL_DATASETS__.san-francisco2026 = {
         "espnAthleteId": ""
       },
       {
-        "id": "san-francisco-6507",
-        "name": "Jayden Garrison",
+        "id": "san-francisco-6727",
+        "name": "Lorent Hoti",
+        "school": "San Francisco",
+        "role": "Pitcher",
+        "position": "LHP",
+        "classYear": "R-SR",
+        "handedness": "N/A",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Lorent Hoti looks like a LHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "R-SR / N/A",
+        "detailBadges": [
+          "LHP",
+          "R-SR",
+          "N/A",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "San Francisco Athletics roster",
+          "San Francisco cumulative stats"
+        ],
+        "sourceSummary": "San Francisco Athletics roster + San Francisco cumulative stats",
+        "schoolSlug": "san-francisco",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://usfdons.com/sports/baseball/roster/lorent-hoti/6727",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "san-francisco-6734",
+        "name": "Jarren Sanderson",
+        "school": "San Francisco",
+        "role": "Pitcher",
+        "position": "UTL",
+        "classYear": "SR",
+        "handedness": "N/A",
+        "score": 1,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Jarren Sanderson gives Toledo a live pitching snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "ERA 22.50",
+          "WHIP 4.00",
+          "K/9 4.5"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "22.50"
+          },
+          {
+            "label": "WHIP",
+            "value": "4.00"
+          },
+          {
+            "label": "K/9",
+            "value": "4.5"
+          },
+          {
+            "label": "BB/9",
+            "value": "4.5"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "2.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 4.545454545454546,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "SR / N/A",
+        "detailBadges": [
+          "UTL",
+          "SR",
+          "N/A",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "San Francisco Athletics roster",
+          "San Francisco cumulative stats"
+        ],
+        "sourceSummary": "San Francisco Athletics roster + San Francisco cumulative stats",
+        "schoolSlug": "san-francisco",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://usfdons.com/sports/baseball/roster/jarren-sanderson/6734",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "san-francisco-6721",
+        "name": "Patrick Fernandez",
+        "school": "San Francisco",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "SR",
+        "handedness": "N/A",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Patrick Fernandez looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "SR / N/A",
+        "detailBadges": [
+          "RHP",
+          "SR",
+          "N/A",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "San Francisco Athletics roster"
+        ],
+        "sourceSummary": "San Francisco Athletics roster",
+        "schoolSlug": "san-francisco",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://usfdons.com/sports/baseball/roster/patrick-fernandez/6721",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "san-francisco-6718",
+        "name": "Matt Carrano",
         "school": "San Francisco",
         "role": "Hitter",
-        "position": "OF",
-        "classYear": "SO",
+        "position": "C/INF",
+        "classYear": "JR",
+        "handedness": "N/A",
+        "score": 8,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Matt Carrano gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG .231",
+          "OBP .311",
+          "SLG .333"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": ".231"
+          },
+          {
+            "label": "OBP",
+            "value": ".311"
+          },
+          {
+            "label": "SLG",
+            "value": ".333"
+          },
+          {
+            "label": "HR",
+            "value": "2"
+          },
+          {
+            "label": "RBI",
+            "value": "13"
+          },
+          {
+            "label": "SB",
+            "value": "1"
+          }
+        ],
+        "components": {
+          "On-base": 17.222222222222207,
+          "Power": 3.421052631578951,
+          "Contact": 6.875000000000006,
+          "Discipline": 2.222222222222221,
+          "Speed": 3.3333333333333335
+        },
+        "metaLine": "JR / N/A",
+        "detailBadges": [
+          "C/INF",
+          "JR",
+          "N/A",
+          "Hitter"
+        ],
+        "leaderboards": [
+          "San Francisco Athletics roster",
+          "San Francisco cumulative stats"
+        ],
+        "sourceSummary": "San Francisco Athletics roster + San Francisco cumulative stats",
+        "schoolSlug": "san-francisco",
+        "compositeRole": "Hitter",
+        "profileUrl": "https://usfdons.com/sports/baseball/roster/matt-carrano/6718",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "san-francisco-6730",
+        "name": "Evan Noble",
+        "school": "San Francisco",
+        "role": "Hitter",
+        "position": "INF",
+        "classYear": "RS",
         "handedness": "N/A",
         "score": 13,
         "fit": {
           "label": "Depth",
           "className": "fit-depth"
         },
-        "summary": "Jayden Garrison gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summary": "Evan Noble gives Toledo a live offensive snapshot from the public cumulative stats feed.",
         "summaryMetrics": [
           "AVG .202",
           "OBP .318",
@@ -3757,10 +6835,10 @@ window.__BASEBALL_DATASETS__.san-francisco2026 = {
           "Discipline": 23.633156966490294,
           "Speed": 16.666666666666664
         },
-        "metaLine": "SO / N/A",
+        "metaLine": "RS / N/A",
         "detailBadges": [
-          "OF",
-          "SO",
+          "INF",
+          "RS",
           "N/A",
           "Hitter"
         ],
@@ -3771,7 +6849,76 @@ window.__BASEBALL_DATASETS__.san-francisco2026 = {
         "sourceSummary": "San Francisco Athletics roster + San Francisco cumulative stats",
         "schoolSlug": "san-francisco",
         "compositeRole": "Hitter",
-        "profileUrl": "https://usfdons.com/sports/baseball/roster/jayden-garrison/6507",
+        "profileUrl": "https://usfdons.com/sports/baseball/roster/evan-noble/6730",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "san-francisco-6729",
+        "name": "Devin Morganfield",
+        "school": "San Francisco",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "FR",
+        "handedness": "N/A",
+        "score": 3,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Devin Morganfield gives Toledo a live pitching snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "ERA 6.49",
+          "WHIP 1.67",
+          "K/9 4.8"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "6.49"
+          },
+          {
+            "label": "WHIP",
+            "value": "1.67"
+          },
+          {
+            "label": "K/9",
+            "value": "4.8"
+          },
+          {
+            "label": "BB/9",
+            "value": "3.4"
+          },
+          {
+            "label": "HR/9",
+            "value": "1.71"
+          },
+          {
+            "label": "IP",
+            "value": "26.3"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 7.134637514384355,
+          "Command": 8.000000000000004,
+          "Damage suppression": 0
+        },
+        "metaLine": "FR / N/A",
+        "detailBadges": [
+          "RHP",
+          "FR",
+          "N/A",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "San Francisco Athletics roster",
+          "San Francisco cumulative stats"
+        ],
+        "sourceSummary": "San Francisco Athletics roster + San Francisco cumulative stats",
+        "schoolSlug": "san-francisco",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://usfdons.com/sports/baseball/roster/devin-morganfield/6729",
         "espnAthleteId": ""
       },
       {
@@ -3844,63 +6991,63 @@ window.__BASEBALL_DATASETS__.san-francisco2026 = {
         "espnAthleteId": ""
       },
       {
-        "id": "san-francisco-6525",
-        "name": "Wyatt Davis",
+        "id": "san-francisco-6724",
+        "name": "Rowan Haynes",
         "school": "San Francisco",
-        "role": "Hitter",
-        "position": "OF",
-        "classYear": "SR",
+        "role": "Pitcher",
+        "position": "LHP",
+        "classYear": "JR",
         "handedness": "N/A",
-        "score": 2,
+        "score": 0,
         "fit": {
           "label": "Depth",
           "className": "fit-depth"
         },
-        "summary": "Wyatt Davis gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summary": "Rowan Haynes looks like a LHP option who throws enough strikes.",
         "summaryMetrics": [
-          "AVG .190",
-          "OBP .265",
-          "SLG .276"
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
         ],
         "statCards": [
           {
-            "label": "AVG",
-            "value": ".190"
+            "label": "ERA",
+            "value": "--"
           },
           {
-            "label": "OBP",
-            "value": ".265"
+            "label": "WHIP",
+            "value": "--"
           },
           {
-            "label": "SLG",
-            "value": ".276"
+            "label": "K/9",
+            "value": "0.0"
           },
           {
-            "label": "HR",
-            "value": "1"
+            "label": "BB/9",
+            "value": "0.0"
           },
           {
-            "label": "RBI",
-            "value": "12"
+            "label": "HR/9",
+            "value": "0.00"
           },
           {
-            "label": "SB",
-            "value": "1"
+            "label": "IP",
+            "value": "0.0"
           }
         ],
         "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 11.111111111111107,
-          "Speed": 3.3333333333333335
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
         },
-        "metaLine": "SR / N/A",
+        "metaLine": "JR / N/A",
         "detailBadges": [
-          "OF",
-          "SR",
+          "LHP",
+          "JR",
           "N/A",
-          "Hitter"
+          "Pitcher"
         ],
         "leaderboards": [
           "San Francisco Athletics roster",
@@ -3908,8 +7055,145 @@ window.__BASEBALL_DATASETS__.san-francisco2026 = {
         ],
         "sourceSummary": "San Francisco Athletics roster + San Francisco cumulative stats",
         "schoolSlug": "san-francisco",
-        "compositeRole": "Hitter",
-        "profileUrl": "https://usfdons.com/sports/baseball/roster/wyatt-davis/6525",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://usfdons.com/sports/baseball/roster/rowan-haynes/6724",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "san-francisco-6722",
+        "name": "Will Grizzle",
+        "school": "San Francisco",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "R-JR",
+        "handedness": "N/A",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Will Grizzle looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "R-JR / N/A",
+        "detailBadges": [
+          "RHP",
+          "R-JR",
+          "N/A",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "San Francisco Athletics roster"
+        ],
+        "sourceSummary": "San Francisco Athletics roster",
+        "schoolSlug": "san-francisco",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://usfdons.com/sports/baseball/roster/will-grizzle/6722",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "san-francisco-6717",
+        "name": "Evan Bilter",
+        "school": "San Francisco",
+        "role": "Pitcher",
+        "position": "UTL",
+        "classYear": "R-SR",
+        "handedness": "N/A",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Evan Bilter looks like a UTL option who throws enough strikes and keeps traffic under control.",
+        "summaryMetrics": [
+          "ERA 99.00",
+          "WHIP 0.00",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "99.00"
+          },
+          {
+            "label": "WHIP",
+            "value": "0.00"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "R-SR / N/A",
+        "detailBadges": [
+          "UTL",
+          "R-SR",
+          "N/A",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "San Francisco Athletics roster",
+          "San Francisco cumulative stats"
+        ],
+        "sourceSummary": "San Francisco Athletics roster + San Francisco cumulative stats",
+        "schoolSlug": "san-francisco",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://usfdons.com/sports/baseball/roster/evan-bilter/6717",
         "espnAthleteId": ""
       },
       {
@@ -4051,61 +7335,61 @@ window.__BASEBALL_DATASETS__.san-francisco2026 = {
         "espnAthleteId": ""
       },
       {
-        "id": "san-francisco-6548",
-        "name": "Alex Gomez",
+        "id": "san-francisco-6716",
+        "name": "Sebastian Alvarez",
         "school": "San Francisco",
         "role": "Pitcher",
         "position": "RHP",
-        "classYear": "SR",
+        "classYear": "FR",
         "handedness": "N/A",
-        "score": 6,
+        "score": 13,
         "fit": {
           "label": "Depth",
           "className": "fit-depth"
         },
-        "summary": "Alex Gomez gives Toledo a live pitching snapshot from the public cumulative stats feed.",
+        "summary": "Sebastian Alvarez looks like a RHP option who limits runs and misses bats and keeps traffic under control.",
         "summaryMetrics": [
-          "ERA 10.95",
-          "WHIP 2.19",
-          "K/9 7.3"
+          "ERA 3.31",
+          "WHIP 1.07",
+          "K/9 9.4"
         ],
         "statCards": [
           {
             "label": "ERA",
-            "value": "10.95"
+            "value": "3.31"
           },
           {
             "label": "WHIP",
-            "value": "2.19"
+            "value": "1.07"
           },
           {
             "label": "K/9",
-            "value": "7.3"
+            "value": "9.4"
           },
           {
             "label": "BB/9",
-            "value": "9.5"
+            "value": "4.7"
           },
           {
             "label": "HR/9",
-            "value": "2.92"
+            "value": "0.83"
           },
           {
             "label": "IP",
-            "value": "12.3"
+            "value": "32.7"
           }
         ],
         "components": {
           "Run prevention": 0,
           "Traffic control": 0,
-          "Miss bats": 29.975429975429975,
-          "Command": 0,
+          "Miss bats": 48.79406307977737,
+          "Command": 20,
           "Damage suppression": 0
         },
-        "metaLine": "SR / N/A",
+        "metaLine": "FR / N/A",
         "detailBadges": [
           "RHP",
-          "SR",
+          "FR",
           "N/A",
           "Pitcher"
         ],
@@ -4116,23 +7400,23 @@ window.__BASEBALL_DATASETS__.san-francisco2026 = {
         "sourceSummary": "San Francisco Athletics roster + San Francisco cumulative stats",
         "schoolSlug": "san-francisco",
         "compositeRole": "Pitcher",
-        "profileUrl": "https://usfdons.com/sports/baseball/roster/alex-gomez/6548",
+        "profileUrl": "https://usfdons.com/sports/baseball/roster/sebastian-alvarez/6716",
         "espnAthleteId": ""
       },
       {
-        "id": "san-francisco-6515",
-        "name": "Brady Luyben",
+        "id": "san-francisco-6732",
+        "name": "Blake Porter",
         "school": "San Francisco",
         "role": "Hitter",
-        "position": "C",
-        "classYear": "SO",
+        "position": "N/A",
+        "classYear": "FR",
         "handedness": "N/A",
         "score": 14,
         "fit": {
           "label": "Depth",
           "className": "fit-depth"
         },
-        "summary": "Brady Luyben profiles as a C piece who controls at-bats.",
+        "summary": "Blake Porter profiles as a BAT piece who controls at-bats.",
         "summaryMetrics": [
           "AVG .167",
           "OBP .286",
@@ -4171,10 +7455,10 @@ window.__BASEBALL_DATASETS__.san-francisco2026 = {
           "Discipline": 88.88888888888889,
           "Speed": 0
         },
-        "metaLine": "SO / N/A",
+        "metaLine": "FR / N/A",
         "detailBadges": [
-          "C",
-          "SO",
+          "N/A",
+          "FR",
           "N/A",
           "Hitter"
         ],
@@ -4185,92 +7469,23 @@ window.__BASEBALL_DATASETS__.san-francisco2026 = {
         "sourceSummary": "San Francisco Athletics roster + San Francisco cumulative stats",
         "schoolSlug": "san-francisco",
         "compositeRole": "Hitter",
-        "profileUrl": "https://usfdons.com/sports/baseball/roster/brady-luyben/6515",
+        "profileUrl": "https://usfdons.com/sports/baseball/roster/blake-porter/6732",
         "espnAthleteId": ""
       },
       {
-        "id": "san-francisco-6519",
-        "name": "Gino Rossi",
+        "id": "san-francisco-6728",
+        "name": "Gabriel Larocque",
         "school": "San Francisco",
         "role": "Pitcher",
         "position": "RHP",
-        "classYear": "SR",
-        "handedness": "N/A",
-        "score": 9,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Gino Rossi gives Toledo a live pitching snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "ERA 5.14",
-          "WHIP 1.86",
-          "K/9 8.4"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "5.14"
-          },
-          {
-            "label": "WHIP",
-            "value": "1.86"
-          },
-          {
-            "label": "K/9",
-            "value": "8.4"
-          },
-          {
-            "label": "BB/9",
-            "value": "5.8"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.64"
-          },
-          {
-            "label": "IP",
-            "value": "14.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 39.61038961038961,
-          "Command": 8.888888888888893,
-          "Damage suppression": 0
-        },
-        "metaLine": "SR / N/A",
-        "detailBadges": [
-          "RHP",
-          "SR",
-          "N/A",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "San Francisco Athletics roster",
-          "San Francisco cumulative stats"
-        ],
-        "sourceSummary": "San Francisco Athletics roster + San Francisco cumulative stats",
-        "schoolSlug": "san-francisco",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://usfdons.com/sports/baseball/roster/gino-rossi/6519",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "san-francisco-6529",
-        "name": "Alan Gonzalez",
-        "school": "San Francisco",
-        "role": "Pitcher",
-        "position": "RHP",
-        "classYear": "SO",
+        "classYear": "FR",
         "handedness": "N/A",
         "score": 7,
         "fit": {
           "label": "Depth",
           "className": "fit-depth"
         },
-        "summary": "Alan Gonzalez gives Toledo a live pitching snapshot from the public cumulative stats feed.",
+        "summary": "Gabriel Larocque gives Toledo a live pitching snapshot from the public cumulative stats feed.",
         "summaryMetrics": [
           "ERA 4.71",
           "WHIP 1.48",
@@ -4309,10 +7524,10 @@ window.__BASEBALL_DATASETS__.san-francisco2026 = {
           "Command": 17.500000000000004,
           "Damage suppression": 0
         },
-        "metaLine": "SO / N/A",
+        "metaLine": "FR / N/A",
         "detailBadges": [
           "RHP",
-          "SO",
+          "FR",
           "N/A",
           "Pitcher"
         ],
@@ -4323,7 +7538,75 @@ window.__BASEBALL_DATASETS__.san-francisco2026 = {
         "sourceSummary": "San Francisco Athletics roster + San Francisco cumulative stats",
         "schoolSlug": "san-francisco",
         "compositeRole": "Pitcher",
-        "profileUrl": "https://usfdons.com/sports/baseball/roster/alan-gonzalez/6529",
+        "profileUrl": "https://usfdons.com/sports/baseball/roster/gabriel-larocque/6728",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "san-francisco-6720",
+        "name": "Harrison Falk",
+        "school": "San Francisco",
+        "role": "Hitter",
+        "position": "OF",
+        "classYear": "FR",
+        "handedness": "N/A",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Harrison Falk gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "FR / N/A",
+        "detailBadges": [
+          "OF",
+          "FR",
+          "N/A",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "San Francisco Athletics roster"
+        ],
+        "sourceSummary": "San Francisco Athletics roster",
+        "schoolSlug": "san-francisco",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://usfdons.com/sports/baseball/roster/harrison-falk/6720",
         "espnAthleteId": ""
       },
       {
@@ -4462,6 +7745,75 @@ window.__BASEBALL_DATASETS__.san-francisco2026 = {
         "schoolSlug": "san-francisco",
         "compositeRole": "Hitter",
         "profileUrl": "https://usfdons.com/sports/baseball/roster/trevor-harmon/6550",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "san-francisco-6723",
+        "name": "Isaac Hallam",
+        "school": "San Francisco",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "JR",
+        "handedness": "N/A",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Isaac Hallam gives Toledo a live pitching snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "ERA 11.57",
+          "WHIP 2.57",
+          "K/9 1.9"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "11.57"
+          },
+          {
+            "label": "WHIP",
+            "value": "2.57"
+          },
+          {
+            "label": "K/9",
+            "value": "1.9"
+          },
+          {
+            "label": "BB/9",
+            "value": "7.7"
+          },
+          {
+            "label": "HR/9",
+            "value": "1.93"
+          },
+          {
+            "label": "IP",
+            "value": "4.7"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "JR / N/A",
+        "detailBadges": [
+          "RHP",
+          "JR",
+          "N/A",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "San Francisco Athletics roster",
+          "San Francisco cumulative stats"
+        ],
+        "sourceSummary": "San Francisco Athletics roster + San Francisco cumulative stats",
+        "schoolSlug": "san-francisco",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://usfdons.com/sports/baseball/roster/isaac-hallam/6723",
         "espnAthleteId": ""
       }
     ]

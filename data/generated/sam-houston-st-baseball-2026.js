@@ -1,6 +1,6 @@
 window.__BASEBALL_DATASETS__ = window.__BASEBALL_DATASETS__ || {};
 window.__BASEBALL_DATASETS__.sam-houston-st2026 = {
-  "generatedAt": "2026-12-04T19:01:40.841Z",
+  "generatedAt": "2026-12-05T10:17:41.026Z",
   "season": 2026,
   "school": {
     "slug": "sam-houston-st",
@@ -26,7 +26,7 @@ window.__BASEBALL_DATASETS__.sam-houston-st2026 = {
     "ncaa": "NCAA school index"
   },
   "coverage": {
-    "rosterPlayers": 36,
+    "rosterPlayers": 34,
     "espnRosterPlayers": 100,
     "playersWithHittingStats": 0,
     "playersWithPitchingStats": 0,
@@ -38,6 +38,7 @@ window.__BASEBALL_DATASETS__.sam-houston-st2026 = {
         "Ryan Franden",
         "Jace Martinez",
         "Easton Dean",
+        "Kirby Orth",
         "Ty Marthiljohni",
         "Addison Smith",
         "Parker Blackman",
@@ -64,6 +65,7 @@ window.__BASEBALL_DATASETS__.sam-houston-st2026 = {
         "Jace Martinez",
         "Ryan Franden",
         "Ryan Peterson",
+        "Kirby Orth",
         "Blake Brown",
         "Addison Smith",
         "Connor Zaruba"
@@ -155,182 +157,6 @@ window.__BASEBALL_DATASETS__.sam-houston-st2026 = {
     }
   },
   "players": [
-    {
-      "id": "sam-houston-st-12203",
-      "schoolSlug": "sam-houston-st",
-      "school": "Sam Houston",
-      "schoolLongName": "Sam Houston State University",
-      "name": "Cohl McCoy",
-      "normalizedName": "cohl mccoy",
-      "compositeRole": "Rostered",
-      "role": "Hitter",
-      "position": "IF",
-      "positionLong": "",
-      "classYear": "JR",
-      "handedness": "R/R",
-      "jersey": "1",
-      "hometown": "Fort Worth, Texas",
-      "highSchool": "Arlington Martin HS / Seminole State College",
-      "previousSchool": "",
-      "hometownHighSchool": "Fort Worth, Texas / Arlington Martin HS / Seminole State College",
-      "profileUrl": "https://gobearkats.com/sports/baseball/roster/cohl-mccoy/12203",
-      "imageUrl": "https://gobearkats.com/images/2026/9/1/Edited_McCoy_Cohl_gUraF.jpg",
-      "espnAthleteId": "",
-      "espnSlug": "",
-      "espnDisplayHeight": "",
-      "espnDisplayWeight": "",
-      "espnBats": "",
-      "espnThrows": "",
-      "rosterBioId": "12203",
-      "sources": [
-        "Sam Houston Athletics roster"
-      ],
-      "hittingStats": null,
-      "pitchingStats": null,
-      "fieldingStats": null,
-      "evaluation": {
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "summary": "Cohl McCoy gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "metaLine": "JR / R/R",
-        "detailBadges": [
-          "IF",
-          "JR",
-          "R/R",
-          "Rostered"
-        ],
-        "sourceSummary": "Sam Houston Athletics roster"
-      }
-    },
-    {
-      "id": "sam-houston-st-12163",
-      "schoolSlug": "sam-houston-st",
-      "school": "Sam Houston",
-      "schoolLongName": "Sam Houston State University",
-      "name": "Kirby Orth",
-      "normalizedName": "kirby orth",
-      "compositeRole": "Pitcher",
-      "role": "Pitcher",
-      "position": "OF/LHP",
-      "positionLong": "",
-      "classYear": "SO",
-      "handedness": "L/L",
-      "jersey": "2",
-      "hometown": "Sugar Land, Texas",
-      "highSchool": "Houston Christian HS",
-      "previousSchool": "",
-      "hometownHighSchool": "Sugar Land, Texas / Houston Christian HS",
-      "profileUrl": "https://gobearkats.com/sports/baseball/roster/kirby-orth/12163",
-      "imageUrl": "https://gobearkats.com/images/2026/9/1/Edited_Orth_V18IF.jpg",
-      "espnAthleteId": "",
-      "espnSlug": "",
-      "espnDisplayHeight": "",
-      "espnDisplayWeight": "",
-      "espnBats": "",
-      "espnThrows": "",
-      "rosterBioId": "12163",
-      "sources": [
-        "Sam Houston Athletics roster"
-      ],
-      "hittingStats": null,
-      "pitchingStats": null,
-      "fieldingStats": null,
-      "evaluation": {
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "summary": "Kirby Orth looks like a OF/LHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "metaLine": "SO / L/L",
-        "detailBadges": [
-          "OF/LHP",
-          "SO",
-          "L/L",
-          "Pitcher"
-        ],
-        "sourceSummary": "Sam Houston Athletics roster"
-      }
-    },
     {
       "id": "sam-houston-st-12201",
       "schoolSlug": "sam-houston-st",
@@ -3327,148 +3153,12 @@ window.__BASEBALL_DATASETS__.sam-houston-st2026 = {
   "playerBoard": {
     "source": "Sam Houston Athletics roster + cumulative stats / ESPN roster",
     "note": "This Sam Houston-first dataset is built from public school-site roster and cumulative stats pages. ESPN was checked too, but Sam Houston's public ESPN roster feed did not line up cleanly with the current school-site roster.",
-    "totalPlayers": 36,
+    "totalPlayers": 34,
     "roleCounts": {
-      "Hitter": 16,
-      "Pitcher": 20
+      "Hitter": 15,
+      "Pitcher": 19
     },
     "players": [
-      {
-        "id": "sam-houston-st-12203",
-        "name": "Cohl McCoy",
-        "school": "Sam Houston",
-        "role": "Hitter",
-        "position": "IF",
-        "classYear": "JR",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Cohl McCoy gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "JR / R/R",
-        "detailBadges": [
-          "IF",
-          "JR",
-          "R/R",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Sam Houston Athletics roster"
-        ],
-        "sourceSummary": "Sam Houston Athletics roster",
-        "schoolSlug": "sam-houston-st",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://gobearkats.com/sports/baseball/roster/cohl-mccoy/12203",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "sam-houston-st-12163",
-        "name": "Kirby Orth",
-        "school": "Sam Houston",
-        "role": "Pitcher",
-        "position": "OF/LHP",
-        "classYear": "SO",
-        "handedness": "L/L",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Kirby Orth looks like a OF/LHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "SO / L/L",
-        "detailBadges": [
-          "OF/LHP",
-          "SO",
-          "L/L",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Sam Houston Athletics roster"
-        ],
-        "sourceSummary": "Sam Houston Athletics roster",
-        "schoolSlug": "sam-houston-st",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://gobearkats.com/sports/baseball/roster/kirby-orth/12163",
-        "espnAthleteId": ""
-      },
       {
         "id": "sam-houston-st-12201",
         "name": "Kolt Larsen",

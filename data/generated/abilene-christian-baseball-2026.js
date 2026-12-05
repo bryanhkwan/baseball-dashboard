@@ -1,6 +1,6 @@
 window.__BASEBALL_DATASETS__ = window.__BASEBALL_DATASETS__ || {};
 window.__BASEBALL_DATASETS__.abilene-christian2026 = {
-  "generatedAt": "2026-12-04T19:01:44.324Z",
+  "generatedAt": "2026-12-05T10:17:46.765Z",
   "season": 2026,
   "school": {
     "slug": "abilene-christian",
@@ -2552,94 +2552,6 @@ window.__BASEBALL_DATASETS__.abilene-christian2026 = {
       }
     },
     {
-      "id": "abilene-christian-16306",
-      "schoolSlug": "abilene-christian",
-      "school": "Abilene Christian",
-      "schoolLongName": "Abilene Christian University",
-      "name": "Cade Julius",
-      "normalizedName": "cade julius",
-      "compositeRole": "Pitcher",
-      "role": "Pitcher",
-      "position": "RHP",
-      "positionLong": "Right-Handed Pitcher",
-      "classYear": "SO",
-      "handedness": "R/R",
-      "jersey": "29",
-      "hometown": "Mansfield, Texas",
-      "highSchool": "Mansfield HS",
-      "previousSchool": "Tyler JC",
-      "hometownHighSchool": "Mansfield, Texas / Mansfield HS",
-      "profileUrl": "https://acusports.com/sports/baseball/roster/cade-julius/16306",
-      "imageUrl": "https://acusports.com/images/2026/9/9/_AKA4525.jpg",
-      "espnAthleteId": "",
-      "espnSlug": "",
-      "espnDisplayHeight": "",
-      "espnDisplayWeight": "",
-      "espnBats": "",
-      "espnThrows": "",
-      "rosterBioId": "16306",
-      "sources": [
-        "Abilene Christian Athletics roster"
-      ],
-      "hittingStats": null,
-      "pitchingStats": null,
-      "fieldingStats": null,
-      "evaluation": {
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "summary": "Cade Julius looks like a RHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "metaLine": "SO / R/R",
-        "detailBadges": [
-          "RHP",
-          "SO",
-          "R/R",
-          "Pitcher"
-        ],
-        "sourceSummary": "Abilene Christian Athletics roster"
-      }
-    },
-    {
       "id": "abilene-christian-16305",
       "schoolSlug": "abilene-christian",
       "school": "Abilene Christian",
@@ -2722,6 +2634,94 @@ window.__BASEBALL_DATASETS__.abilene-christian2026 = {
           "LHP",
           "FR",
           "L/L",
+          "Pitcher"
+        ],
+        "sourceSummary": "Abilene Christian Athletics roster"
+      }
+    },
+    {
+      "id": "abilene-christian-16306",
+      "schoolSlug": "abilene-christian",
+      "school": "Abilene Christian",
+      "schoolLongName": "Abilene Christian University",
+      "name": "Cade Julius",
+      "normalizedName": "cade julius",
+      "compositeRole": "Pitcher",
+      "role": "Pitcher",
+      "position": "RHP",
+      "positionLong": "Right-Handed Pitcher",
+      "classYear": "SO",
+      "handedness": "R/R",
+      "jersey": "30",
+      "hometown": "Mansfield, Texas",
+      "highSchool": "Mansfield HS",
+      "previousSchool": "Tyler JC",
+      "hometownHighSchool": "Mansfield, Texas / Mansfield HS",
+      "profileUrl": "https://acusports.com/sports/baseball/roster/cade-julius/16306",
+      "imageUrl": "https://acusports.com/images/2026/9/9/_AKA4525.jpg",
+      "espnAthleteId": "",
+      "espnSlug": "",
+      "espnDisplayHeight": "",
+      "espnDisplayWeight": "",
+      "espnBats": "",
+      "espnThrows": "",
+      "rosterBioId": "16306",
+      "sources": [
+        "Abilene Christian Athletics roster"
+      ],
+      "hittingStats": null,
+      "pitchingStats": null,
+      "fieldingStats": null,
+      "evaluation": {
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "summary": "Cade Julius looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "metaLine": "SO / R/R",
+        "detailBadges": [
+          "RHP",
+          "SO",
+          "R/R",
           "Pitcher"
         ],
         "sourceSummary": "Abilene Christian Athletics roster"
@@ -5190,74 +5190,6 @@ window.__BASEBALL_DATASETS__.abilene-christian2026 = {
         "espnAthleteId": ""
       },
       {
-        "id": "abilene-christian-16306",
-        "name": "Cade Julius",
-        "school": "Abilene Christian",
-        "role": "Pitcher",
-        "position": "RHP",
-        "classYear": "SO",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Cade Julius looks like a RHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "SO / R/R",
-        "detailBadges": [
-          "RHP",
-          "SO",
-          "R/R",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Abilene Christian Athletics roster"
-        ],
-        "sourceSummary": "Abilene Christian Athletics roster",
-        "schoolSlug": "abilene-christian",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://acusports.com/sports/baseball/roster/cade-julius/16306",
-        "espnAthleteId": ""
-      },
-      {
         "id": "abilene-christian-16305",
         "name": "Owen Settle",
         "school": "Abilene Christian",
@@ -5323,6 +5255,74 @@ window.__BASEBALL_DATASETS__.abilene-christian2026 = {
         "schoolSlug": "abilene-christian",
         "compositeRole": "Pitcher",
         "profileUrl": "https://acusports.com/sports/baseball/roster/owen-settle/16305",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "abilene-christian-16306",
+        "name": "Cade Julius",
+        "school": "Abilene Christian",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "SO",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Cade Julius looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "SO / R/R",
+        "detailBadges": [
+          "RHP",
+          "SO",
+          "R/R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Abilene Christian Athletics roster"
+        ],
+        "sourceSummary": "Abilene Christian Athletics roster",
+        "schoolSlug": "abilene-christian",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://acusports.com/sports/baseball/roster/cade-julius/16306",
         "espnAthleteId": ""
       },
       {
