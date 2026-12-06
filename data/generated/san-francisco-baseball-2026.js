@@ -1,6 +1,6 @@
 window.__BASEBALL_DATASETS__ = window.__BASEBALL_DATASETS__ || {};
 window.__BASEBALL_DATASETS__.san-francisco2026 = {
-  "generatedAt": "2026-12-05T10:18:43.817Z",
+  "generatedAt": "2026-12-06T10:18:27.059Z",
   "season": 2026,
   "school": {
     "slug": "san-francisco",
