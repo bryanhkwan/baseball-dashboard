@@ -1,6 +1,6 @@
 export default {
   "source": "Mid-American Conference standings page",
-  "fetchedAt": "2026-11-30T12:03:25.026Z",
+  "fetchedAt": "2026-12-07T12:03:13.536Z",
   "conference": {
     "id": "mac",
     "name": "Mid-American Conference",
