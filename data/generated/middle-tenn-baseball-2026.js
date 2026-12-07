@@ -1,6 +1,6 @@
 window.__BASEBALL_DATASETS__ = window.__BASEBALL_DATASETS__ || {};
 window.__BASEBALL_DATASETS__.middle-tenn2026 = {
-  "generatedAt": "2026-12-03T12:34:15.932Z",
+  "generatedAt": "2026-12-07T10:18:47.650Z",
   "season": 2026,
   "school": {
     "slug": "middle-tenn",
@@ -26,7 +26,7 @@ window.__BASEBALL_DATASETS__.middle-tenn2026 = {
     "ncaa": "NCAA school index"
   },
   "coverage": {
-    "rosterPlayers": 37,
+    "rosterPlayers": 38,
     "espnRosterPlayers": 88,
     "playersWithHittingStats": 0,
     "playersWithPitchingStats": 0,
@@ -40,7 +40,6 @@ window.__BASEBALL_DATASETS__.middle-tenn2026 = {
         "Owen Nowak",
         "Brett Rogers",
         "Tyler Minnick",
-        "Dean O'Neill",
         "Clay Badylak",
         "Calvin Cook",
         "Grant Snider",
@@ -67,7 +66,6 @@ window.__BASEBALL_DATASETS__.middle-tenn2026 = {
         "Cale Vinson",
         "Calvin Cook",
         "Tyler Minnick",
-        "Dean O'Neill",
         "Layne Akers",
         "Cooper Clapp",
         "Brett Rogers",
@@ -3418,14 +3416,102 @@ window.__BASEBALL_DATASETS__.middle-tenn2026 = {
         ],
         "sourceSummary": "Middle Tennessee Athletics roster"
       }
+    },
+    {
+      "id": "middle-tenn-15502",
+      "schoolSlug": "middle-tenn",
+      "school": "Middle Tennessee",
+      "schoolLongName": "Middle Tennessee State University",
+      "name": "Dean O'Neill",
+      "normalizedName": "dean o neill",
+      "compositeRole": "Rostered",
+      "role": "Hitter",
+      "position": "C",
+      "positionLong": "",
+      "classYear": "5TH",
+      "handedness": "N/A",
+      "jersey": "",
+      "hometown": "West Chester, Pa.",
+      "highSchool": "West Chester Henderson High School",
+      "previousSchool": "Maine University",
+      "hometownHighSchool": "West Chester, Pa. / West Chester Henderson High School",
+      "profileUrl": "https://goblueraiders.com/sports/baseball/roster/dean-oneill/15502",
+      "imageUrl": "https://goblueraiders.com/images/2026/9/22/O_Neill__Dean_Web.png",
+      "espnAthleteId": "",
+      "espnSlug": "",
+      "espnDisplayHeight": "",
+      "espnDisplayWeight": "",
+      "espnBats": "",
+      "espnThrows": "",
+      "rosterBioId": "15502",
+      "sources": [
+        "Middle Tennessee Athletics roster"
+      ],
+      "hittingStats": null,
+      "pitchingStats": null,
+      "fieldingStats": null,
+      "evaluation": {
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "summary": "Dean O'Neill gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "metaLine": "5TH / N/A",
+        "detailBadges": [
+          "C",
+          "5TH",
+          "N/A",
+          "Rostered"
+        ],
+        "sourceSummary": "Middle Tennessee Athletics roster"
+      }
     }
   ],
   "playerBoard": {
     "source": "Middle Tennessee Athletics roster + cumulative stats / ESPN roster",
     "note": "This Middle Tennessee-first dataset is built from public school-site roster and cumulative stats pages. ESPN was checked too, but Middle Tennessee's public ESPN roster feed did not line up cleanly with the current school-site roster.",
-    "totalPlayers": 37,
+    "totalPlayers": 38,
     "roleCounts": {
-      "Hitter": 15,
+      "Hitter": 16,
       "Pitcher": 22
     },
     "players": [
@@ -5943,6 +6029,74 @@ window.__BASEBALL_DATASETS__.middle-tenn2026 = {
         "schoolSlug": "middle-tenn",
         "compositeRole": "Pitcher",
         "profileUrl": "https://goblueraiders.com/sports/baseball/roster/john-michael-pickens/15450",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "middle-tenn-15502",
+        "name": "Dean O'Neill",
+        "school": "Middle Tennessee",
+        "role": "Hitter",
+        "position": "C",
+        "classYear": "5TH",
+        "handedness": "N/A",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Dean O'Neill gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "5TH / N/A",
+        "detailBadges": [
+          "C",
+          "5TH",
+          "N/A",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Middle Tennessee Athletics roster"
+        ],
+        "sourceSummary": "Middle Tennessee Athletics roster",
+        "schoolSlug": "middle-tenn",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://goblueraiders.com/sports/baseball/roster/dean-oneill/15502",
         "espnAthleteId": ""
       }
     ]
