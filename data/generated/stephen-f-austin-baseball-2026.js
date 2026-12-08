@@ -1,6 +1,6 @@
 window.__BASEBALL_DATASETS__ = window.__BASEBALL_DATASETS__ || {};
 window.__BASEBALL_DATASETS__.stephen-f-austin2026 = {
-  "generatedAt": "2026-12-07T10:20:10.758Z",
+  "generatedAt": "2026-12-08T10:20:02.563Z",
   "season": 2026,
   "school": {
     "slug": "stephen-f-austin",

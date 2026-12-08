@@ -1,6 +1,6 @@
 window.__BASEBALL_DATASETS__ = window.__BASEBALL_DATASETS__ || {};
 window.__BASEBALL_DATASETS__.toledo2026 = {
-  "generatedAt": "2026-12-07T10:18:53.377Z",
+  "generatedAt": "2026-12-08T10:18:46.712Z",
   "season": 2026,
   "school": {
     "slug": "toledo",
@@ -27,7 +27,7 @@ window.__BASEBALL_DATASETS__.toledo2026 = {
   },
   "coverage": {
     "rosterPlayers": 36,
-    "espnRosterPlayers": 26,
+    "espnRosterPlayers": 0,
     "playersWithHittingStats": 0,
     "playersWithPitchingStats": 0,
     "playersWithFieldingStats": 0,

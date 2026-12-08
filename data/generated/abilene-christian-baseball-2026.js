@@ -1,6 +1,6 @@
 window.__BASEBALL_DATASETS__ = window.__BASEBALL_DATASETS__ || {};
 window.__BASEBALL_DATASETS__.abilene-christian2026 = {
-  "generatedAt": "2026-12-07T10:18:55.647Z",
+  "generatedAt": "2026-12-08T10:18:49.098Z",
   "season": 2026,
   "school": {
     "slug": "abilene-christian",
@@ -191,7 +191,7 @@ window.__BASEBALL_DATASETS__.abilene-christian2026 = {
       "jersey": "1",
       "hometown": "Round Rock, Texas",
       "highSchool": "Round Rock HS",
-      "previousSchool": "UDallas",
+      "previousSchool": "University of Dallas",
       "hometownHighSchool": "Round Rock, Texas / Round Rock HS",
       "profileUrl": "https://acusports.com/sports/baseball/roster/dylan-goddard/16284",
       "imageUrl": "https://acusports.com/images/2026/9/9/_AKA4460.jpg",

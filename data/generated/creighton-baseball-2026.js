@@ -1,6 +1,6 @@
 window.__BASEBALL_DATASETS__ = window.__BASEBALL_DATASETS__ || {};
 window.__BASEBALL_DATASETS__.creighton2026 = {
-  "generatedAt": "2026-12-07T10:19:14.582Z",
+  "generatedAt": "2026-12-08T10:19:08.781Z",
   "season": 2026,
   "school": {
     "slug": "creighton",
@@ -25,7 +25,7 @@ window.__BASEBALL_DATASETS__.creighton2026 = {
     "ncaa": "NCAA school index"
   },
   "coverage": {
-    "rosterPlayers": 36,
+    "rosterPlayers": 35,
     "espnRosterPlayers": 0,
     "playersWithHittingStats": 0,
     "playersWithPitchingStats": 0,
@@ -247,94 +247,6 @@ window.__BASEBALL_DATASETS__.creighton2026 = {
           "INF",
           "SO",
           "L/R",
-          "Rostered"
-        ],
-        "sourceSummary": "Creighton Athletics roster"
-      }
-    },
-    {
-      "id": "creighton-9464",
-      "schoolSlug": "creighton",
-      "school": "Creighton",
-      "schoolLongName": "Creighton University",
-      "name": "Brady Blake",
-      "normalizedName": "brady blake",
-      "compositeRole": "Rostered",
-      "role": "Hitter",
-      "position": "INF",
-      "positionLong": "Infielder",
-      "classYear": "SR",
-      "handedness": "N/A",
-      "jersey": "2",
-      "hometown": "Indianaola, Iowa",
-      "highSchool": "Kirkwood CC",
-      "previousSchool": "",
-      "hometownHighSchool": "Indianaola, Iowa / Kirkwood CC",
-      "profileUrl": "https://gocreighton.com/sports/baseball/roster/brady-blake/9464",
-      "imageUrl": "",
-      "espnAthleteId": "",
-      "espnSlug": "",
-      "espnDisplayHeight": "",
-      "espnDisplayWeight": "",
-      "espnBats": "",
-      "espnThrows": "",
-      "rosterBioId": "9464",
-      "sources": [
-        "Creighton Athletics roster"
-      ],
-      "hittingStats": null,
-      "pitchingStats": null,
-      "fieldingStats": null,
-      "evaluation": {
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "summary": "Brady Blake gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "metaLine": "SR / N/A",
-        "detailBadges": [
-          "INF",
-          "SR",
-          "N/A",
           "Rostered"
         ],
         "sourceSummary": "Creighton Athletics roster"
@@ -3336,9 +3248,9 @@ window.__BASEBALL_DATASETS__.creighton2026 = {
   "playerBoard": {
     "source": "Creighton Athletics roster + cumulative stats / ESPN roster",
     "note": "This Creighton-first dataset is built from public school-site roster and cumulative stats pages. ESPN was checked too, but Creighton's public ESPN roster feed did not line up cleanly with the current school-site roster.",
-    "totalPlayers": 36,
+    "totalPlayers": 35,
     "roleCounts": {
-      "Hitter": 19,
+      "Hitter": 18,
       "Pitcher": 17
     },
     "players": [
@@ -3408,74 +3320,6 @@ window.__BASEBALL_DATASETS__.creighton2026 = {
         "schoolSlug": "creighton",
         "compositeRole": "Rostered",
         "profileUrl": "https://gocreighton.com/sports/baseball/roster/joe-washburn/9460",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "creighton-9464",
-        "name": "Brady Blake",
-        "school": "Creighton",
-        "role": "Hitter",
-        "position": "INF",
-        "classYear": "SR",
-        "handedness": "N/A",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Brady Blake gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "SR / N/A",
-        "detailBadges": [
-          "INF",
-          "SR",
-          "N/A",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Creighton Athletics roster"
-        ],
-        "sourceSummary": "Creighton Athletics roster",
-        "schoolSlug": "creighton",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://gocreighton.com/sports/baseball/roster/brady-blake/9464",
         "espnAthleteId": ""
       },
       {

@@ -1,6 +1,6 @@
 window.__BASEBALL_DATASETS__ = window.__BASEBALL_DATASETS__ || {};
 window.__BASEBALL_DATASETS__.james-madison2026 = {
-  "generatedAt": "2026-12-07T10:19:29.829Z",
+  "generatedAt": "2026-12-08T10:19:22.020Z",
   "season": 2026,
   "school": {
     "slug": "james-madison",

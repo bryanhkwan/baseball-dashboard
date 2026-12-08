@@ -1,6 +1,6 @@
 window.__BASEBALL_DATASETS__ = window.__BASEBALL_DATASETS__ || {};
 window.__BASEBALL_DATASETS__.houston2026 = {
-  "generatedAt": "2026-12-07T10:18:46.314Z",
+  "generatedAt": "2026-12-08T10:18:40.106Z",
   "season": 2026,
   "school": {
     "slug": "houston",
@@ -27,7 +27,7 @@ window.__BASEBALL_DATASETS__.houston2026 = {
   },
   "coverage": {
     "rosterPlayers": 43,
-    "espnRosterPlayers": 100,
+    "espnRosterPlayers": 0,
     "playersWithHittingStats": 0,
     "playersWithPitchingStats": 0,
     "playersWithFieldingStats": 0,

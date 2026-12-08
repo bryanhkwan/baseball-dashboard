@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T10:20:45.142Z",
+  "generatedAt": "2026-12-08T10:20:36.993Z",
   "season": 2026,
   "source": "Generated Sidearm baseball roster pool",
   "note": "This compact roster-only pool captures public school-site baseball rosters so non-appearing players can still enter coverage before they log a reachable NCAA boxscore.",
@@ -86,7 +86,7 @@
       "slug": "creighton",
       "name": "Creighton",
       "longName": "Creighton University",
-      "rosterPlayers": 36,
+      "rosterPlayers": 35,
       "rosterUrl": "https://gocreighton.com/sports/baseball/roster"
     },
     {
@@ -472,9 +472,9 @@
     "schoolsRequested": 73,
     "schoolsLoaded": 66,
     "schoolsFailed": 7,
-    "totalPlayers": 2536,
+    "totalPlayers": 2535,
     "roleCounts": {
-      "Hitter": 1250,
+      "Hitter": 1249,
       "Pitcher": 1286
     },
     "failures": [
@@ -3705,7 +3705,7 @@
       "1",
       "Round Rock, Texas",
       "Round Rock HS",
-      "UDallas",
+      "University of Dallas",
       "https://acusports.com/sports/baseball/roster/dylan-goddard/16284"
     ],
     [
@@ -9587,20 +9587,6 @@
       "Saint Joseph HS",
       "",
       "https://gocreighton.com/sports/baseball/roster/joe-washburn/9460"
-    ],
-    [
-      "creighton-9464",
-      "creighton",
-      "Brady Blake",
-      "Hitter",
-      "INF",
-      "SR",
-      "",
-      "2",
-      "Indianaola, Iowa",
-      "Kirkwood CC",
-      "",
-      "https://gocreighton.com/sports/baseball/roster/brady-blake/9464"
     ],
     [
       "creighton-9535",

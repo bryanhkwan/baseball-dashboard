@@ -1,6 +1,6 @@
 window.__BASEBALL_DATASETS__ = window.__BASEBALL_DATASETS__ || {};
 window.__BASEBALL_DATASETS__.sam-houston-st2026 = {
-  "generatedAt": "2026-12-07T10:18:50.079Z",
+  "generatedAt": "2026-12-08T10:18:44.465Z",
   "season": 2026,
   "school": {
     "slug": "sam-houston-st",
@@ -27,7 +27,7 @@ window.__BASEBALL_DATASETS__.sam-houston-st2026 = {
   },
   "coverage": {
     "rosterPlayers": 34,
-    "espnRosterPlayers": 100,
+    "espnRosterPlayers": 0,
     "playersWithHittingStats": 0,
     "playersWithPitchingStats": 0,
     "playersWithFieldingStats": 0,

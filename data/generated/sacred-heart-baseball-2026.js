@@ -1,6 +1,6 @@
 window.__BASEBALL_DATASETS__ = window.__BASEBALL_DATASETS__ || {};
 window.__BASEBALL_DATASETS__.sacred-heart2026 = {
-  "generatedAt": "2026-12-07T10:20:02.895Z",
+  "generatedAt": "2026-12-08T10:19:55.690Z",
   "season": 2026,
   "school": {
     "slug": "sacred-heart",

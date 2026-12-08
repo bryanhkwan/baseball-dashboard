@@ -1,6 +1,6 @@
 window.__BASEBALL_DATASETS__ = window.__BASEBALL_DATASETS__ || {};
 window.__BASEBALL_DATASETS__.middle-tenn2026 = {
-  "generatedAt": "2026-12-07T10:18:47.650Z",
+  "generatedAt": "2026-12-08T10:18:41.650Z",
   "season": 2026,
   "school": {
     "slug": "middle-tenn",
@@ -27,7 +27,7 @@ window.__BASEBALL_DATASETS__.middle-tenn2026 = {
   },
   "coverage": {
     "rosterPlayers": 38,
-    "espnRosterPlayers": 88,
+    "espnRosterPlayers": 0,
     "playersWithHittingStats": 0,
     "playersWithPitchingStats": 0,
     "playersWithFieldingStats": 0,

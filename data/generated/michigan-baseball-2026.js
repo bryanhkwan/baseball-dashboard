@@ -1,6 +1,6 @@
 window.__BASEBALL_DATASETS__ = window.__BASEBALL_DATASETS__ || {};
 window.__BASEBALL_DATASETS__.michigan2026 = {
-  "generatedAt": "2026-12-07T10:19:42.591Z",
+  "generatedAt": "2026-12-08T10:19:35.429Z",
   "season": 2026,
   "school": {
     "slug": "michigan",
@@ -3504,7 +3504,7 @@ window.__BASEBALL_DATASETS__.michigan2026 = {
       "compositeRole": "Pitcher",
       "role": "Pitcher",
       "position": "RHP",
-      "positionLong": "R",
+      "positionLong": "Right-Handed Pitcher",
       "classYear": "FR",
       "handedness": "N/A",
       "jersey": "45",
@@ -3680,7 +3680,7 @@ window.__BASEBALL_DATASETS__.michigan2026 = {
       "compositeRole": "Pitcher",
       "role": "Pitcher",
       "position": "RHP",
-      "positionLong": "R",
+      "positionLong": "Right-Handed Pitcher",
       "classYear": "FR",
       "handedness": "N/A",
       "jersey": "48",
