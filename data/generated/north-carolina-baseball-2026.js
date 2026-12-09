@@ -1,6 +1,6 @@
 window.__BASEBALL_DATASETS__ = window.__BASEBALL_DATASETS__ || {};
 window.__BASEBALL_DATASETS__.north-carolina2026 = {
-  "generatedAt": "2026-12-08T10:19:38.639Z",
+  "generatedAt": "2026-12-09T10:22:49.254Z",
   "season": 2026,
   "school": {
     "slug": "north-carolina",
@@ -25,7 +25,7 @@ window.__BASEBALL_DATASETS__.north-carolina2026 = {
     "ncaa": "NCAA school index"
   },
   "coverage": {
-    "rosterPlayers": 40,
+    "rosterPlayers": 39,
     "espnRosterPlayers": 0,
     "playersWithHittingStats": 0,
     "playersWithPitchingStats": 0,
@@ -2724,10 +2724,10 @@ window.__BASEBALL_DATASETS__.north-carolina2026 = {
       "classYear": "FR",
       "handedness": "S/R",
       "jersey": "41",
-      "hometown": "Hamstead, N.C.",
+      "hometown": "Hampstead, N.C.",
       "highSchool": "Topsail HS",
       "previousSchool": "",
-      "hometownHighSchool": "Hamstead, N.C. / Topsail HS",
+      "hometownHighSchool": "Hampstead, N.C. / Topsail HS",
       "profileUrl": "https://goheels.com/sports/baseball/roster/rhett-britt/28714",
       "imageUrl": "https://goheels.com/images/2026/10/5/Britt_Rhett.2027.bb.152.jpg",
       "espnAthleteId": "",
@@ -3503,94 +3503,6 @@ window.__BASEBALL_DATASETS__.north-carolina2026 = {
       }
     },
     {
-      "id": "north-carolina-28633",
-      "schoolSlug": "north-carolina",
-      "school": "North Carolina",
-      "schoolLongName": "University of North Carolina",
-      "name": "Tim Lawson",
-      "normalizedName": "tim lawson",
-      "compositeRole": "Pitcher",
-      "role": "Pitcher",
-      "position": "LHP",
-      "positionLong": "Left-Handed Pitcher",
-      "classYear": "JR",
-      "handedness": "L/L",
-      "jersey": "51",
-      "hometown": "Fort Myers, Fla.",
-      "highSchool": "Bishop Verot",
-      "previousSchool": "",
-      "hometownHighSchool": "Fort Myers, Fla. / Bishop Verot",
-      "profileUrl": "https://goheels.com/sports/baseball/roster/tim-lawson/28633",
-      "imageUrl": "https://goheels.com/images/2026/10/5/Lawson_Tim.2027.bb.185.jpg",
-      "espnAthleteId": "",
-      "espnSlug": "",
-      "espnDisplayHeight": "",
-      "espnDisplayWeight": "",
-      "espnBats": "",
-      "espnThrows": "",
-      "rosterBioId": "28633",
-      "sources": [
-        "North Carolina Athletics roster"
-      ],
-      "hittingStats": null,
-      "pitchingStats": null,
-      "fieldingStats": null,
-      "evaluation": {
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "summary": "Tim Lawson looks like a LHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "metaLine": "JR / L/L",
-        "detailBadges": [
-          "LHP",
-          "JR",
-          "L/L",
-          "Pitcher"
-        ],
-        "sourceSummary": "North Carolina Athletics roster"
-      }
-    },
-    {
       "id": "north-carolina-28719",
       "schoolSlug": "north-carolina",
       "school": "North Carolina",
@@ -3682,10 +3594,10 @@ window.__BASEBALL_DATASETS__.north-carolina2026 = {
   "playerBoard": {
     "source": "North Carolina Athletics roster + cumulative stats / ESPN roster",
     "note": "This North Carolina-first dataset is built from public school-site roster and cumulative stats pages. ESPN was checked too, but North Carolina's public ESPN roster feed did not line up cleanly with the current school-site roster.",
-    "totalPlayers": 40,
+    "totalPlayers": 39,
     "roleCounts": {
       "Hitter": 18,
-      "Pitcher": 22
+      "Pitcher": 21
     },
     "players": [
       {
@@ -6270,74 +6182,6 @@ window.__BASEBALL_DATASETS__.north-carolina2026 = {
         "schoolSlug": "north-carolina",
         "compositeRole": "Pitcher",
         "profileUrl": "https://goheels.com/sports/baseball/roster/tim-tyler/28718",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "north-carolina-28633",
-        "name": "Tim Lawson",
-        "school": "North Carolina",
-        "role": "Pitcher",
-        "position": "LHP",
-        "classYear": "JR",
-        "handedness": "L/L",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Tim Lawson looks like a LHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "JR / L/L",
-        "detailBadges": [
-          "LHP",
-          "JR",
-          "L/L",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "North Carolina Athletics roster"
-        ],
-        "sourceSummary": "North Carolina Athletics roster",
-        "schoolSlug": "north-carolina",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://goheels.com/sports/baseball/roster/tim-lawson/28633",
         "espnAthleteId": ""
       },
       {

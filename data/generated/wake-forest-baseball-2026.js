@@ -1,6 +1,6 @@
 window.__BASEBALL_DATASETS__ = window.__BASEBALL_DATASETS__ || {};
 window.__BASEBALL_DATASETS__.wake-forest2026 = {
-  "generatedAt": "2026-12-08T10:18:48.077Z",
+  "generatedAt": "2026-12-09T10:22:06.586Z",
   "season": 2026,
   "school": {
     "slug": "wake-forest",
@@ -27,7 +27,7 @@ window.__BASEBALL_DATASETS__.wake-forest2026 = {
   },
   "coverage": {
     "rosterPlayers": 35,
-    "espnRosterPlayers": 0,
+    "espnRosterPlayers": 34,
     "playersWithHittingStats": 0,
     "playersWithPitchingStats": 0,
     "playersWithFieldingStats": 0,

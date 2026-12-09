@@ -1,6 +1,6 @@
 window.__BASEBALL_DATASETS__ = window.__BASEBALL_DATASETS__ || {};
 window.__BASEBALL_DATASETS__.bowling-green2026 = {
-  "generatedAt": "2026-12-08T10:18:57.375Z",
+  "generatedAt": "2026-12-09T10:22:14.303Z",
   "season": 2026,
   "school": {
     "slug": "bowling-green",
@@ -1316,8 +1316,8 @@ window.__BASEBALL_DATASETS__.bowling-green2026 = {
       "schoolSlug": "bowling-green",
       "school": "Bowling Green",
       "schoolLongName": "Bowling Green State University",
-      "name": "Jaden Saavedre",
-      "normalizedName": "jaden saavedre",
+      "name": "Jaden Saavedra",
+      "normalizedName": "jaden saavedra",
       "compositeRole": "Pitcher",
       "role": "Pitcher",
       "position": "C",
@@ -1329,7 +1329,7 @@ window.__BASEBALL_DATASETS__.bowling-green2026 = {
       "highSchool": "South Lyon East",
       "previousSchool": "",
       "hometownHighSchool": "South Lyon, Mich. / South Lyon East",
-      "profileUrl": "https://bgsufalcons.com/sports/baseball/roster/jaden-saavedre/20397",
+      "profileUrl": "https://bgsufalcons.com/sports/baseball/roster/jaden-saavedra/20397",
       "imageUrl": "https://bgsufalcons.com/images/2026/9/24/Saavedra_cropped_hs.png",
       "espnAthleteId": "",
       "espnSlug": "",
@@ -1345,10 +1345,10 @@ window.__BASEBALL_DATASETS__.bowling-green2026 = {
       "hittingStats": null,
       "pitchingStats": {
         "rosterBioId": "20397",
-        "name": "Jaden Saavedre",
-        "normalizedName": "jaden saavedre",
+        "name": "Jaden Saavedra",
+        "normalizedName": "jaden saavedra",
         "jersey": "13",
-        "profileUrl": "https://bgsufalcons.com/sports/baseball/roster/jaden-saavedre/20397",
+        "profileUrl": "https://bgsufalcons.com/sports/baseball/roster/jaden-saavedra/20397",
         "imageUrl": "https://bgsufalcons.com/images/2026/9/24/Saavedra_cropped_hs.png",
         "gamesPlayed": 22,
         "gamesStarted": 0,
@@ -1379,10 +1379,10 @@ window.__BASEBALL_DATASETS__.bowling-green2026 = {
       },
       "fieldingStats": {
         "rosterBioId": "20397",
-        "name": "Jaden Saavedre",
-        "normalizedName": "jaden saavedre",
+        "name": "Jaden Saavedra",
+        "normalizedName": "jaden saavedra",
         "jersey": "13",
-        "profileUrl": "https://bgsufalcons.com/sports/baseball/roster/jaden-saavedre/20397",
+        "profileUrl": "https://bgsufalcons.com/sports/baseball/roster/jaden-saavedra/20397",
         "imageUrl": "https://bgsufalcons.com/images/2026/9/24/Saavedra_cropped_hs.png",
         "gamesPlayed": 8,
         "gamesStarted": 0,
@@ -1411,7 +1411,7 @@ window.__BASEBALL_DATASETS__.bowling-green2026 = {
           "Command": 34.285714285714285,
           "Damage suppression": 0
         },
-        "summary": "Jaden Saavedre gives Toledo a live pitching snapshot from the public cumulative stats feed.",
+        "summary": "Jaden Saavedra gives Toledo a live pitching snapshot from the public cumulative stats feed.",
         "summaryMetrics": [
           "ERA 4.46",
           "WHIP 1.57",
@@ -5607,7 +5607,7 @@ window.__BASEBALL_DATASETS__.bowling-green2026 = {
       },
       {
         "id": "bowling-green-20397",
-        "name": "Jaden Saavedre",
+        "name": "Jaden Saavedra",
         "school": "Bowling Green",
         "role": "Pitcher",
         "position": "C",
@@ -5618,7 +5618,7 @@ window.__BASEBALL_DATASETS__.bowling-green2026 = {
           "label": "Depth",
           "className": "fit-depth"
         },
-        "summary": "Jaden Saavedre gives Toledo a live pitching snapshot from the public cumulative stats feed.",
+        "summary": "Jaden Saavedra gives Toledo a live pitching snapshot from the public cumulative stats feed.",
         "summaryMetrics": [
           "ERA 4.46",
           "WHIP 1.57",
@@ -5671,7 +5671,7 @@ window.__BASEBALL_DATASETS__.bowling-green2026 = {
         "sourceSummary": "Bowling Green Athletics roster + Bowling Green cumulative stats",
         "schoolSlug": "bowling-green",
         "compositeRole": "Pitcher",
-        "profileUrl": "https://bgsufalcons.com/sports/baseball/roster/jaden-saavedre/20397",
+        "profileUrl": "https://bgsufalcons.com/sports/baseball/roster/jaden-saavedra/20397",
         "espnAthleteId": ""
       },
       {

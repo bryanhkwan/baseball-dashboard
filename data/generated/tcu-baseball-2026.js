@@ -1,6 +1,6 @@
 window.__BASEBALL_DATASETS__ = window.__BASEBALL_DATASETS__ || {};
 window.__BASEBALL_DATASETS__.tcu2026 = {
-  "generatedAt": "2026-12-08T10:18:45.475Z",
+  "generatedAt": "2026-12-09T10:22:04.369Z",
   "season": 2026,
   "school": {
     "slug": "tcu",
@@ -27,7 +27,7 @@ window.__BASEBALL_DATASETS__.tcu2026 = {
   },
   "coverage": {
     "rosterPlayers": 41,
-    "espnRosterPlayers": 0,
+    "espnRosterPlayers": 100,
     "playersWithHittingStats": 0,
     "playersWithPitchingStats": 0,
     "playersWithFieldingStats": 0,

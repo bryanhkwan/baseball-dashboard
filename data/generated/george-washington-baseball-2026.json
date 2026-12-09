@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T10:19:17.866Z",
+  "generatedAt": "2026-12-09T10:22:30.259Z",
   "season": 2026,
   "school": {
     "slug": "george-washington",
@@ -840,94 +840,6 @@
         "detailBadges": [
           "RHP",
           "1ST",
-          "N/A",
-          "Pitcher"
-        ],
-        "sourceSummary": "George Washington Athletics roster"
-      }
-    },
-    {
-      "id": "george-washington-10741",
-      "schoolSlug": "george-washington",
-      "school": "George Washington",
-      "schoolLongName": "George Washington University",
-      "name": "Richie LaCien",
-      "normalizedName": "richie lacien",
-      "compositeRole": "Pitcher",
-      "role": "Pitcher",
-      "position": "RHP",
-      "positionLong": "Right-Handed Pitcher",
-      "classYear": "GR",
-      "handedness": "N/A",
-      "jersey": "9",
-      "hometown": "Mokena, IL",
-      "highSchool": "Lincoln-Way Central",
-      "previousSchool": "Illinois",
-      "hometownHighSchool": "Mokena, IL / Lincoln-Way Central",
-      "profileUrl": "https://gwsports.com/sports/baseball/roster/richie-lacien/10741",
-      "imageUrl": "https://gwsports.com/images/2026/10/27/Richie_LaCien_4X5a7.jpg",
-      "espnAthleteId": "",
-      "espnSlug": "",
-      "espnDisplayHeight": "",
-      "espnDisplayWeight": "",
-      "espnBats": "",
-      "espnThrows": "",
-      "rosterBioId": "10741",
-      "sources": [
-        "George Washington Athletics roster"
-      ],
-      "hittingStats": null,
-      "pitchingStats": null,
-      "fieldingStats": null,
-      "evaluation": {
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "summary": "Richie LaCien looks like a RHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "metaLine": "GR / N/A",
-        "detailBadges": [
-          "RHP",
-          "GR",
           "N/A",
           "Pitcher"
         ],
@@ -2871,6 +2783,94 @@
       }
     },
     {
+      "id": "george-washington-10741",
+      "schoolSlug": "george-washington",
+      "school": "George Washington",
+      "schoolLongName": "George Washington University",
+      "name": "Richie LaCien",
+      "normalizedName": "richie lacien",
+      "compositeRole": "Pitcher",
+      "role": "Pitcher",
+      "position": "RHP",
+      "positionLong": "Right-Handed Pitcher",
+      "classYear": "GR",
+      "handedness": "N/A",
+      "jersey": "36",
+      "hometown": "Mokena, IL",
+      "highSchool": "Lincoln-Way Central",
+      "previousSchool": "Illinois",
+      "hometownHighSchool": "Mokena, IL / Lincoln-Way Central",
+      "profileUrl": "https://gwsports.com/sports/baseball/roster/richie-lacien/10741",
+      "imageUrl": "https://gwsports.com/images/2026/10/27/Richie_LaCien_4X5a7.jpg",
+      "espnAthleteId": "",
+      "espnSlug": "",
+      "espnDisplayHeight": "",
+      "espnDisplayWeight": "",
+      "espnBats": "",
+      "espnThrows": "",
+      "rosterBioId": "10741",
+      "sources": [
+        "George Washington Athletics roster"
+      ],
+      "hittingStats": null,
+      "pitchingStats": null,
+      "fieldingStats": null,
+      "evaluation": {
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "summary": "Richie LaCien looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "metaLine": "GR / N/A",
+        "detailBadges": [
+          "RHP",
+          "GR",
+          "N/A",
+          "Pitcher"
+        ],
+        "sourceSummary": "George Washington Athletics roster"
+      }
+    },
+    {
       "id": "george-washington-10380",
       "schoolSlug": "george-washington",
       "school": "George Washington",
@@ -3950,74 +3950,6 @@
         "schoolSlug": "george-washington",
         "compositeRole": "Pitcher",
         "profileUrl": "https://gwsports.com/sports/baseball/roster/cameron-croci/10432",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "george-washington-10741",
-        "name": "Richie LaCien",
-        "school": "George Washington",
-        "role": "Pitcher",
-        "position": "RHP",
-        "classYear": "GR",
-        "handedness": "N/A",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Richie LaCien looks like a RHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "GR / N/A",
-        "detailBadges": [
-          "RHP",
-          "GR",
-          "N/A",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "George Washington Athletics roster"
-        ],
-        "sourceSummary": "George Washington Athletics roster",
-        "schoolSlug": "george-washington",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://gwsports.com/sports/baseball/roster/richie-lacien/10741",
         "espnAthleteId": ""
       },
       {
@@ -5514,6 +5446,74 @@
         "schoolSlug": "george-washington",
         "compositeRole": "Pitcher",
         "profileUrl": "https://gwsports.com/sports/baseball/roster/ayden-alexander/10401",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "george-washington-10741",
+        "name": "Richie LaCien",
+        "school": "George Washington",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "GR",
+        "handedness": "N/A",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Richie LaCien looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "GR / N/A",
+        "detailBadges": [
+          "RHP",
+          "GR",
+          "N/A",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "George Washington Athletics roster"
+        ],
+        "sourceSummary": "George Washington Athletics roster",
+        "schoolSlug": "george-washington",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://gwsports.com/sports/baseball/roster/richie-lacien/10741",
         "espnAthleteId": ""
       },
       {

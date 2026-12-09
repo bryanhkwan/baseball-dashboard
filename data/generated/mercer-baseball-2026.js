@@ -1,6 +1,6 @@
 window.__BASEBALL_DATASETS__ = window.__BASEBALL_DATASETS__ || {};
 window.__BASEBALL_DATASETS__.mercer2026 = {
-  "generatedAt": "2026-12-08T10:19:32.571Z",
+  "generatedAt": "2026-12-09T10:22:43.212Z",
   "season": 2026,
   "school": {
     "slug": "mercer",
@@ -25,7 +25,7 @@ window.__BASEBALL_DATASETS__.mercer2026 = {
     "ncaa": "NCAA school index"
   },
   "coverage": {
-    "rosterPlayers": 37,
+    "rosterPlayers": 38,
     "espnRosterPlayers": 0,
     "playersWithHittingStats": 0,
     "playersWithPitchingStats": 0,
@@ -3163,6 +3163,94 @@ window.__BASEBALL_DATASETS__.mercer2026 = {
       }
     },
     {
+      "id": "mercer-12926",
+      "schoolSlug": "mercer",
+      "school": "Mercer",
+      "schoolLongName": "Mercer University",
+      "name": "Tommy Szczepanski",
+      "normalizedName": "tommy szczepanski",
+      "compositeRole": "Pitcher",
+      "role": "Pitcher",
+      "position": "RHP",
+      "positionLong": "Right-Handed Pitcher",
+      "classYear": "5TH",
+      "handedness": "R/R",
+      "jersey": "41",
+      "hometown": "Essexviille, Mich.",
+      "highSchool": "Garber HS",
+      "previousSchool": "Michigan State",
+      "hometownHighSchool": "Essexviille, Mich. / Garber HS",
+      "profileUrl": "https://mercerbears.com/sports/baseball/roster/tommy-szczepanski/12926",
+      "imageUrl": "",
+      "espnAthleteId": "",
+      "espnSlug": "",
+      "espnDisplayHeight": "",
+      "espnDisplayWeight": "",
+      "espnBats": "",
+      "espnThrows": "",
+      "rosterBioId": "12926",
+      "sources": [
+        "Mercer Athletics roster"
+      ],
+      "hittingStats": null,
+      "pitchingStats": null,
+      "fieldingStats": null,
+      "evaluation": {
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "summary": "Tommy Szczepanski looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "metaLine": "5TH / R/R",
+        "detailBadges": [
+          "RHP",
+          "5TH",
+          "R/R",
+          "Pitcher"
+        ],
+        "sourceSummary": "Mercer Athletics roster"
+      }
+    },
+    {
       "id": "mercer-12855",
       "schoolSlug": "mercer",
       "school": "Mercer",
@@ -3430,10 +3518,10 @@ window.__BASEBALL_DATASETS__.mercer2026 = {
   "playerBoard": {
     "source": "Mercer Athletics roster + cumulative stats / ESPN roster",
     "note": "This Mercer-first dataset is built from public school-site roster and cumulative stats pages. ESPN was checked too, but Mercer's public ESPN roster feed did not line up cleanly with the current school-site roster.",
-    "totalPlayers": 37,
+    "totalPlayers": 38,
     "roleCounts": {
       "Hitter": 17,
-      "Pitcher": 20
+      "Pitcher": 21
     },
     "players": [
       {
@@ -5746,6 +5834,74 @@ window.__BASEBALL_DATASETS__.mercer2026 = {
         "schoolSlug": "mercer",
         "compositeRole": "Pitcher",
         "profileUrl": "https://mercerbears.com/sports/baseball/roster/grant-edwards/12854",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "mercer-12926",
+        "name": "Tommy Szczepanski",
+        "school": "Mercer",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "5TH",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Tommy Szczepanski looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "5TH / R/R",
+        "detailBadges": [
+          "RHP",
+          "5TH",
+          "R/R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Mercer Athletics roster"
+        ],
+        "sourceSummary": "Mercer Athletics roster",
+        "schoolSlug": "mercer",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://mercerbears.com/sports/baseball/roster/tommy-szczepanski/12926",
         "espnAthleteId": ""
       },
       {
