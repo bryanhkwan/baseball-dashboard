@@ -1,6 +1,6 @@
 window.__BASEBALL_DATASETS__ = window.__BASEBALL_DATASETS__ || {};
 window.__BASEBALL_DATASETS__.uab2026 = {
-  "generatedAt": "2026-12-09T10:23:17.924Z",
+  "generatedAt": "2026-12-10T10:23:20.604Z",
   "season": 2026,
   "school": {
     "slug": "uab",
@@ -1566,10 +1566,10 @@ window.__BASEBALL_DATASETS__.uab2026 = {
       "classYear": "FR",
       "handedness": "N/A",
       "jersey": "16",
-      "hometown": "Memphis, Tenn.",
+      "hometown": "Germantown, Tenn.",
       "highSchool": "Houston HS",
       "previousSchool": "",
-      "hometownHighSchool": "Memphis, Tenn. / Houston HS",
+      "hometownHighSchool": "Germantown, Tenn. / Houston HS",
       "profileUrl": "https://uabsports.com/sports/baseball/roster/isaiah-ludlow/12333",
       "imageUrl": "https://uabsports.com/images/2026/8/26/Ludlow_xq1XN.jpg",
       "espnAthleteId": "",
@@ -3326,10 +3326,10 @@ window.__BASEBALL_DATASETS__.uab2026 = {
       "classYear": "FR",
       "handedness": "N/A",
       "jersey": "42",
-      "hometown": "Memphis, Tenn.",
+      "hometown": "Bartlett, Tenn.",
       "highSchool": "Evangelical Christian School",
       "previousSchool": "",
-      "hometownHighSchool": "Memphis, Tenn. / Evangelical Christian School",
+      "hometownHighSchool": "Bartlett, Tenn. / Evangelical Christian School",
       "profileUrl": "https://uabsports.com/sports/baseball/roster/caiden-caldera/12330",
       "imageUrl": "https://uabsports.com/images/2026/8/26/Caldera_iyxyY.jpg",
       "espnAthleteId": "",

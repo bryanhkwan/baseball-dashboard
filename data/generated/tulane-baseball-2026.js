@@ -1,6 +1,6 @@
 window.__BASEBALL_DATASETS__ = window.__BASEBALL_DATASETS__ || {};
 window.__BASEBALL_DATASETS__.tulane2026 = {
-  "generatedAt": "2026-12-09T10:23:16.501Z",
+  "generatedAt": "2026-12-10T10:23:19.674Z",
   "season": 2026,
   "school": {
     "slug": "tulane",
@@ -1663,94 +1663,6 @@ window.__BASEBALL_DATASETS__.tulane2026 = {
       }
     },
     {
-      "id": "tulane-17362",
-      "schoolSlug": "tulane",
-      "school": "Tulane",
-      "schoolLongName": "Tulane University",
-      "name": "Kieran Kostanoski",
-      "normalizedName": "kieran kostanoski",
-      "compositeRole": "Pitcher",
-      "role": "Pitcher",
-      "position": "LHP",
-      "positionLong": "",
-      "classYear": "SO",
-      "handedness": "L/L",
-      "jersey": "23",
-      "hometown": "Selkirk, NY",
-      "highSchool": "",
-      "previousSchool": "Coastal Alabama CC",
-      "hometownHighSchool": "Selkirk, NY",
-      "profileUrl": "https://tulanegreenwave.com/sports/baseball/roster/kieran-kostanoski/17362",
-      "imageUrl": "https://tulanegreenwave.com/images/2026/8/26/Kieran_Kostanoski_HS.jpg",
-      "espnAthleteId": "",
-      "espnSlug": "",
-      "espnDisplayHeight": "",
-      "espnDisplayWeight": "",
-      "espnBats": "",
-      "espnThrows": "",
-      "rosterBioId": "17362",
-      "sources": [
-        "Tulane Athletics roster"
-      ],
-      "hittingStats": null,
-      "pitchingStats": null,
-      "fieldingStats": null,
-      "evaluation": {
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "summary": "Kieran Kostanoski looks like a LHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "metaLine": "SO / L/L",
-        "detailBadges": [
-          "LHP",
-          "SO",
-          "L/L",
-          "Pitcher"
-        ],
-        "sourceSummary": "Tulane Athletics roster"
-      }
-    },
-    {
       "id": "tulane-17366",
       "schoolSlug": "tulane",
       "school": "Tulane",
@@ -2713,6 +2625,94 @@ window.__BASEBALL_DATASETS__.tulane2026 = {
           "RHP",
           "JR",
           "R/R",
+          "Pitcher"
+        ],
+        "sourceSummary": "Tulane Athletics roster"
+      }
+    },
+    {
+      "id": "tulane-17362",
+      "schoolSlug": "tulane",
+      "school": "Tulane",
+      "schoolLongName": "Tulane University",
+      "name": "Kieran Kostanoski",
+      "normalizedName": "kieran kostanoski",
+      "compositeRole": "Pitcher",
+      "role": "Pitcher",
+      "position": "LHP",
+      "positionLong": "",
+      "classYear": "SO",
+      "handedness": "L/L",
+      "jersey": "39",
+      "hometown": "Selkirk, NY",
+      "highSchool": "",
+      "previousSchool": "Coastal Alabama CC",
+      "hometownHighSchool": "Selkirk, NY",
+      "profileUrl": "https://tulanegreenwave.com/sports/baseball/roster/kieran-kostanoski/17362",
+      "imageUrl": "https://tulanegreenwave.com/images/2026/8/26/Kieran_Kostanoski_HS.jpg",
+      "espnAthleteId": "",
+      "espnSlug": "",
+      "espnDisplayHeight": "",
+      "espnDisplayWeight": "",
+      "espnBats": "",
+      "espnThrows": "",
+      "rosterBioId": "17362",
+      "sources": [
+        "Tulane Athletics roster"
+      ],
+      "hittingStats": null,
+      "pitchingStats": null,
+      "fieldingStats": null,
+      "evaluation": {
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "summary": "Kieran Kostanoski looks like a LHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "metaLine": "SO / L/L",
+        "detailBadges": [
+          "LHP",
+          "SO",
+          "L/L",
           "Pitcher"
         ],
         "sourceSummary": "Tulane Athletics roster"
@@ -4325,74 +4325,6 @@ window.__BASEBALL_DATASETS__.tulane2026 = {
         "espnAthleteId": ""
       },
       {
-        "id": "tulane-17362",
-        "name": "Kieran Kostanoski",
-        "school": "Tulane",
-        "role": "Pitcher",
-        "position": "LHP",
-        "classYear": "SO",
-        "handedness": "L/L",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Kieran Kostanoski looks like a LHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "SO / L/L",
-        "detailBadges": [
-          "LHP",
-          "SO",
-          "L/L",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Tulane Athletics roster"
-        ],
-        "sourceSummary": "Tulane Athletics roster",
-        "schoolSlug": "tulane",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://tulanegreenwave.com/sports/baseball/roster/kieran-kostanoski/17362",
-        "espnAthleteId": ""
-      },
-      {
         "id": "tulane-17366",
         "name": "Braden Place",
         "school": "Tulane",
@@ -5138,6 +5070,74 @@ window.__BASEBALL_DATASETS__.tulane2026 = {
         "schoolSlug": "tulane",
         "compositeRole": "Pitcher",
         "profileUrl": "https://tulanegreenwave.com/sports/baseball/roster/conner-connell/17373",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "tulane-17362",
+        "name": "Kieran Kostanoski",
+        "school": "Tulane",
+        "role": "Pitcher",
+        "position": "LHP",
+        "classYear": "SO",
+        "handedness": "L/L",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Kieran Kostanoski looks like a LHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "SO / L/L",
+        "detailBadges": [
+          "LHP",
+          "SO",
+          "L/L",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Tulane Athletics roster"
+        ],
+        "sourceSummary": "Tulane Athletics roster",
+        "schoolSlug": "tulane",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://tulanegreenwave.com/sports/baseball/roster/kieran-kostanoski/17362",
         "espnAthleteId": ""
       },
       {
