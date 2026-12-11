@@ -1,6 +1,6 @@
 window.__BASEBALL_DATASETS__ = window.__BASEBALL_DATASETS__ || {};
 window.__BASEBALL_DATASETS__.oklahoma2026 = {
-  "generatedAt": "2026-12-10T10:22:48.821Z",
+  "generatedAt": "2026-12-11T10:21:53.844Z",
   "season": 2026,
   "school": {
     "slug": "oklahoma",
@@ -1841,94 +1841,6 @@ window.__BASEBALL_DATASETS__.oklahoma2026 = {
       }
     },
     {
-      "id": "oklahoma-21060",
-      "schoolSlug": "oklahoma",
-      "school": "Oklahoma",
-      "schoolLongName": "University of Oklahoma",
-      "name": "AJ Grizzaffi",
-      "normalizedName": "aj grizzaffi",
-      "compositeRole": "Pitcher",
-      "role": "Pitcher",
-      "position": "LHP",
-      "positionLong": "Left Handed Pitcher",
-      "classYear": "SO",
-      "handedness": "L/L",
-      "jersey": "20",
-      "hometown": "Boerne, Texas",
-      "highSchool": "Boerne Samuel V. Champion HS",
-      "previousSchool": "Mclennan CC",
-      "hometownHighSchool": "Boerne, Texas / Boerne Samuel V. Champion HS",
-      "profileUrl": "https://soonersports.com/sports/baseball/roster/aj-grizzaffi/21060",
-      "imageUrl": "https://soonersports.com/images/2026/9/2/Grizzaffi__AJ_Suit_web.jpg",
-      "espnAthleteId": "",
-      "espnSlug": "",
-      "espnDisplayHeight": "",
-      "espnDisplayWeight": "",
-      "espnBats": "",
-      "espnThrows": "",
-      "rosterBioId": "21060",
-      "sources": [
-        "Oklahoma Athletics roster"
-      ],
-      "hittingStats": null,
-      "pitchingStats": null,
-      "fieldingStats": null,
-      "evaluation": {
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "summary": "AJ Grizzaffi looks like a LHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "metaLine": "SO / L/L",
-        "detailBadges": [
-          "LHP",
-          "SO",
-          "L/L",
-          "Pitcher"
-        ],
-        "sourceSummary": "Oklahoma Athletics roster"
-      }
-    },
-    {
       "id": "oklahoma-21061",
       "schoolSlug": "oklahoma",
       "school": "Oklahoma",
@@ -3601,6 +3513,94 @@ window.__BASEBALL_DATASETS__.oklahoma2026 = {
       }
     },
     {
+      "id": "oklahoma-21060",
+      "schoolSlug": "oklahoma",
+      "school": "Oklahoma",
+      "schoolLongName": "University of Oklahoma",
+      "name": "AJ Grizzaffi",
+      "normalizedName": "aj grizzaffi",
+      "compositeRole": "Pitcher",
+      "role": "Pitcher",
+      "position": "LHP",
+      "positionLong": "Left Handed Pitcher",
+      "classYear": "SO",
+      "handedness": "L/L",
+      "jersey": "53",
+      "hometown": "Boerne, Texas",
+      "highSchool": "Boerne Samuel V. Champion HS",
+      "previousSchool": "Mclennan CC",
+      "hometownHighSchool": "Boerne, Texas / Boerne Samuel V. Champion HS",
+      "profileUrl": "https://soonersports.com/sports/baseball/roster/aj-grizzaffi/21060",
+      "imageUrl": "https://soonersports.com/images/2026/9/2/Grizzaffi__AJ_Suit_web.jpg",
+      "espnAthleteId": "",
+      "espnSlug": "",
+      "espnDisplayHeight": "",
+      "espnDisplayWeight": "",
+      "espnBats": "",
+      "espnThrows": "",
+      "rosterBioId": "21060",
+      "sources": [
+        "Oklahoma Athletics roster"
+      ],
+      "hittingStats": null,
+      "pitchingStats": null,
+      "fieldingStats": null,
+      "evaluation": {
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "summary": "AJ Grizzaffi looks like a LHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "metaLine": "SO / L/L",
+        "detailBadges": [
+          "LHP",
+          "SO",
+          "L/L",
+          "Pitcher"
+        ],
+        "sourceSummary": "Oklahoma Athletics roster"
+      }
+    },
+    {
       "id": "oklahoma-21045",
       "schoolSlug": "oklahoma",
       "school": "Oklahoma",
@@ -4991,74 +4991,6 @@ window.__BASEBALL_DATASETS__.oklahoma2026 = {
         "espnAthleteId": ""
       },
       {
-        "id": "oklahoma-21060",
-        "name": "AJ Grizzaffi",
-        "school": "Oklahoma",
-        "role": "Pitcher",
-        "position": "LHP",
-        "classYear": "SO",
-        "handedness": "L/L",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "AJ Grizzaffi looks like a LHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "SO / L/L",
-        "detailBadges": [
-          "LHP",
-          "SO",
-          "L/L",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Oklahoma Athletics roster"
-        ],
-        "sourceSummary": "Oklahoma Athletics roster",
-        "schoolSlug": "oklahoma",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://soonersports.com/sports/baseball/roster/aj-grizzaffi/21060",
-        "espnAthleteId": ""
-      },
-      {
         "id": "oklahoma-21061",
         "name": "Grayson Childers",
         "school": "Oklahoma",
@@ -6348,6 +6280,74 @@ window.__BASEBALL_DATASETS__.oklahoma2026 = {
         "schoolSlug": "oklahoma",
         "compositeRole": "Rostered",
         "profileUrl": "https://soonersports.com/sports/baseball/roster/cameron-jackson/21075",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "oklahoma-21060",
+        "name": "AJ Grizzaffi",
+        "school": "Oklahoma",
+        "role": "Pitcher",
+        "position": "LHP",
+        "classYear": "SO",
+        "handedness": "L/L",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "AJ Grizzaffi looks like a LHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "SO / L/L",
+        "detailBadges": [
+          "LHP",
+          "SO",
+          "L/L",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Oklahoma Athletics roster"
+        ],
+        "sourceSummary": "Oklahoma Athletics roster",
+        "schoolSlug": "oklahoma",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://soonersports.com/sports/baseball/roster/aj-grizzaffi/21060",
         "espnAthleteId": ""
       },
       {

@@ -1,6 +1,6 @@
 window.__BASEBALL_DATASETS__ = window.__BASEBALL_DATASETS__ || {};
 window.__BASEBALL_DATASETS__.stephen-f-austin2026 = {
-  "generatedAt": "2026-12-10T10:23:11.696Z",
+  "generatedAt": "2026-12-11T10:22:11.390Z",
   "season": 2026,
   "school": {
     "slug": "stephen-f-austin",
@@ -25,7 +25,7 @@ window.__BASEBALL_DATASETS__.stephen-f-austin2026 = {
     "ncaa": "NCAA school index"
   },
   "coverage": {
-    "rosterPlayers": 39,
+    "rosterPlayers": 38,
     "espnRosterPlayers": 0,
     "playersWithHittingStats": 5,
     "playersWithPitchingStats": 6,
@@ -2056,94 +2056,6 @@ window.__BASEBALL_DATASETS__.stephen-f-austin2026 = {
           "RS",
           "R/R",
           "Pitcher"
-        ],
-        "sourceSummary": "Stephen F. Austin Athletics roster"
-      }
-    },
-    {
-      "id": "stephen-f-austin-8467",
-      "schoolSlug": "stephen-f-austin",
-      "school": "Stephen F. Austin",
-      "schoolLongName": "Stephen F. Austin State University",
-      "name": "Austin Hardy",
-      "normalizedName": "austin hardy",
-      "compositeRole": "Rostered",
-      "role": "Hitter",
-      "position": "INF",
-      "positionLong": "",
-      "classYear": "RS",
-      "handedness": "R/R",
-      "jersey": "",
-      "hometown": "Spring, Texas",
-      "highSchool": "",
-      "previousSchool": "Panola",
-      "hometownHighSchool": "Spring, Texas",
-      "profileUrl": "https://sfajacks.com/sports/baseball/roster/austin-hardy/8467",
-      "imageUrl": "",
-      "espnAthleteId": "",
-      "espnSlug": "",
-      "espnDisplayHeight": "",
-      "espnDisplayWeight": "",
-      "espnBats": "",
-      "espnThrows": "",
-      "rosterBioId": "8467",
-      "sources": [
-        "Stephen F. Austin Athletics roster"
-      ],
-      "hittingStats": null,
-      "pitchingStats": null,
-      "fieldingStats": null,
-      "evaluation": {
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "summary": "Austin Hardy gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "metaLine": "RS / R/R",
-        "detailBadges": [
-          "INF",
-          "RS",
-          "R/R",
-          "Rostered"
         ],
         "sourceSummary": "Stephen F. Austin Athletics roster"
       }
@@ -4201,9 +4113,9 @@ window.__BASEBALL_DATASETS__.stephen-f-austin2026 = {
   "playerBoard": {
     "source": "Stephen F. Austin Athletics roster + cumulative stats / ESPN roster",
     "note": "This Stephen F. Austin-first dataset is built from public school-site roster and cumulative stats pages. ESPN was checked too, but Stephen F. Austin's public ESPN roster feed did not line up cleanly with the current school-site roster.",
-    "totalPlayers": 39,
+    "totalPlayers": 38,
     "roleCounts": {
-      "Hitter": 19,
+      "Hitter": 18,
       "Pitcher": 20
     },
     "players": [
@@ -5368,74 +5280,6 @@ window.__BASEBALL_DATASETS__.stephen-f-austin2026 = {
         "schoolSlug": "stephen-f-austin",
         "compositeRole": "Pitcher",
         "profileUrl": "https://sfajacks.com/sports/baseball/roster/jack-hanna/8463",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "stephen-f-austin-8467",
-        "name": "Austin Hardy",
-        "school": "Stephen F. Austin",
-        "role": "Hitter",
-        "position": "INF",
-        "classYear": "RS",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Austin Hardy gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "RS / R/R",
-        "detailBadges": [
-          "INF",
-          "RS",
-          "R/R",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Stephen F. Austin Athletics roster"
-        ],
-        "sourceSummary": "Stephen F. Austin Athletics roster",
-        "schoolSlug": "stephen-f-austin",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://sfajacks.com/sports/baseball/roster/austin-hardy/8467",
         "espnAthleteId": ""
       },
       {

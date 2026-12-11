@@ -1,6 +1,6 @@
 window.__BASEBALL_DATASETS__ = window.__BASEBALL_DATASETS__ || {};
 window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
-  "generatedAt": "2026-12-10T10:23:27.736Z",
+  "generatedAt": "2026-12-11T10:22:24.995Z",
   "season": 2026,
   "source": "Generated Sidearm baseball school-site pool",
   "note": "This generated free player pool combines verified public roster and cumulative stats pages from multiple Sidearm baseball programs. It is broader than Toledo alone, but still not a full every-school national directory yet.",
@@ -726,10 +726,10 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
       "name": "Stephen F. Austin",
       "longName": "Stephen F. Austin State University",
       "record": "29-27, 15-15",
-      "totalPlayers": 39,
-      "hitters": 19,
+      "totalPlayers": 38,
+      "hitters": 18,
       "pitchers": 20,
-      "rosterPlayers": 39,
+      "rosterPlayers": 38,
       "playersWithAnyStats": 10,
       "statsUrl": "https://sfajacks.com/sports/baseball/stats/2026",
       "rosterUrl": "https://sfajacks.com/sports/baseball/roster"
@@ -866,17 +866,17 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
     }
   ],
   "coverage": {
-    "totalPlayers": 2538,
-    "totalHitters": 1157,
+    "totalPlayers": 2537,
+    "totalHitters": 1156,
     "totalPitchers": 1381,
     "schoolsCovered": 66
   },
   "playerBoard": {
     "source": "Generated Sidearm baseball school-site pool",
     "note": "This free generated pool comes from verified public school-site roster and cumulative stats pages across multiple Sidearm baseball programs.",
-    "totalPlayers": 2538,
+    "totalPlayers": 2537,
     "roleCounts": {
-      "Hitter": 1157,
+      "Hitter": 1156,
       "Pitcher": 1381
     },
     "players": [
@@ -112875,74 +112875,6 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
         "espnAthleteId": ""
       },
       {
-        "id": "oklahoma-21060",
-        "name": "AJ Grizzaffi",
-        "school": "Oklahoma",
-        "role": "Pitcher",
-        "position": "LHP",
-        "classYear": "SO",
-        "handedness": "L/L",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "AJ Grizzaffi looks like a LHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "SO / L/L",
-        "detailBadges": [
-          "LHP",
-          "SO",
-          "L/L",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Oklahoma Athletics roster"
-        ],
-        "sourceSummary": "Oklahoma Athletics roster",
-        "schoolSlug": "oklahoma",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://soonersports.com/sports/baseball/roster/aj-grizzaffi/21060",
-        "espnAthleteId": ""
-      },
-      {
         "id": "oklahoma-21061",
         "name": "Grayson Childers",
         "school": "Oklahoma",
@@ -114232,6 +114164,74 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
         "schoolSlug": "oklahoma",
         "compositeRole": "Rostered",
         "profileUrl": "https://soonersports.com/sports/baseball/roster/cameron-jackson/21075",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "oklahoma-21060",
+        "name": "AJ Grizzaffi",
+        "school": "Oklahoma",
+        "role": "Pitcher",
+        "position": "LHP",
+        "classYear": "SO",
+        "handedness": "L/L",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "AJ Grizzaffi looks like a LHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "SO / L/L",
+        "detailBadges": [
+          "LHP",
+          "SO",
+          "L/L",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Oklahoma Athletics roster"
+        ],
+        "sourceSummary": "Oklahoma Athletics roster",
+        "schoolSlug": "oklahoma",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://soonersports.com/sports/baseball/roster/aj-grizzaffi/21060",
         "espnAthleteId": ""
       },
       {
@@ -116075,7 +116075,7 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
         "name": "Danny Cook",
         "school": "Pepperdine",
         "role": "Hitter",
-        "position": "INF",
+        "position": "OF",
         "classYear": "JR",
         "handedness": "R/R",
         "score": 0,
@@ -116124,7 +116124,7 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
         },
         "metaLine": "JR / R/R",
         "detailBadges": [
-          "INF",
+          "OF",
           "JR",
           "R/R",
           "Rostered"
@@ -116272,6 +116272,74 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
         "schoolSlug": "pepperdine",
         "compositeRole": "Pitcher",
         "profileUrl": "https://pepperdinewaves.com/sports/baseball/roster/trevor-stowe/6185",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "pepperdine-6194",
+        "name": "Braydon Boop",
+        "school": "Pepperdine",
+        "role": "Hitter",
+        "position": "C",
+        "classYear": "FR",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Braydon Boop gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "FR / R/R",
+        "detailBadges": [
+          "C",
+          "FR",
+          "R/R",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Pepperdine Athletics roster"
+        ],
+        "sourceSummary": "Pepperdine Athletics roster",
+        "schoolSlug": "pepperdine",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://pepperdinewaves.com/sports/baseball/roster/braydon-boop/6194",
         "espnAthleteId": ""
       },
       {
@@ -116544,74 +116612,6 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
         "schoolSlug": "pepperdine",
         "compositeRole": "Rostered",
         "profileUrl": "https://pepperdinewaves.com/sports/baseball/roster/aidan-martinez/6156",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "pepperdine-6194",
-        "name": "Braydon Boop",
-        "school": "Pepperdine",
-        "role": "Hitter",
-        "position": "C",
-        "classYear": "FR",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Braydon Boop gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "FR / R/R",
-        "detailBadges": [
-          "C",
-          "FR",
-          "R/R",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Pepperdine Athletics roster"
-        ],
-        "sourceSummary": "Pepperdine Athletics roster",
-        "schoolSlug": "pepperdine",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://pepperdinewaves.com/sports/baseball/roster/braydon-boop/6194",
         "espnAthleteId": ""
       },
       {
@@ -146162,74 +146162,6 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
         "schoolSlug": "stephen-f-austin",
         "compositeRole": "Pitcher",
         "profileUrl": "https://sfajacks.com/sports/baseball/roster/jack-hanna/8463",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "stephen-f-austin-8467",
-        "name": "Austin Hardy",
-        "school": "Stephen F. Austin",
-        "role": "Hitter",
-        "position": "INF",
-        "classYear": "RS",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Austin Hardy gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "RS / R/R",
-        "detailBadges": [
-          "INF",
-          "RS",
-          "R/R",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Stephen F. Austin Athletics roster"
-        ],
-        "sourceSummary": "Stephen F. Austin Athletics roster",
-        "schoolSlug": "stephen-f-austin",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://sfajacks.com/sports/baseball/roster/austin-hardy/8467",
         "espnAthleteId": ""
       },
       {

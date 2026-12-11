@@ -1,6 +1,6 @@
 window.__BASEBALL_DATASETS__ = window.__BASEBALL_DATASETS__ || {};
 window.__BASEBALL_DATASETS__.boston-college2026 = {
-  "generatedAt": "2026-12-10T10:22:00.485Z",
+  "generatedAt": "2026-12-11T10:21:12.207Z",
   "season": 2026,
   "school": {
     "slug": "boston-college",
@@ -2817,7 +2817,7 @@ window.__BASEBALL_DATASETS__.boston-college2026 = {
       "previousSchool": "",
       "hometownHighSchool": "Princeton, N.J. / The Hun School",
       "profileUrl": "https://bceagles.com/sports/baseball/roster/asher-delue/27485",
-      "imageUrl": "",
+      "imageUrl": "https://bceagles.com/images/2026/12/10/Asher_DeLue.png",
       "espnAthleteId": "",
       "espnSlug": "",
       "espnDisplayHeight": "",

@@ -1,6 +1,6 @@
 window.__BASEBALL_DATASETS__ = window.__BASEBALL_DATASETS__ || {};
 window.__BASEBALL_DATASETS__.creighton2026 = {
-  "generatedAt": "2026-12-10T10:22:14.121Z",
+  "generatedAt": "2026-12-11T10:21:22.832Z",
   "season": 2026,
   "school": {
     "slug": "creighton",
@@ -2026,10 +2026,10 @@ window.__BASEBALL_DATASETS__.creighton2026 = {
       "classYear": "SO",
       "handedness": "N/A",
       "jersey": "28",
-      "hometown": "Levis, Quebec, Candada",
+      "hometown": "Levis, Quebec, Canada",
       "highSchool": "Washington State",
       "previousSchool": "",
-      "hometownHighSchool": "Levis, Quebec, Candada / Washington State",
+      "hometownHighSchool": "Levis, Quebec, Canada / Washington State",
       "profileUrl": "https://gocreighton.com/sports/baseball/roster/alexandre-giguere/9547",
       "imageUrl": "https://gocreighton.com/images/2026/12/3/Alexandre_Giguere.jpg",
       "espnAthleteId": "",
@@ -2292,7 +2292,7 @@ window.__BASEBALL_DATASETS__.creighton2026 = {
       "jersey": "32",
       "hometown": "Omaha, Neb.",
       "highSchool": "Millard West HS",
-      "previousSchool": "",
+      "previousSchool": "Auburn",
       "hometownHighSchool": "Omaha, Neb. / Millard West HS",
       "profileUrl": "https://gocreighton.com/sports/baseball/roster/mason-koch/9465",
       "imageUrl": "https://gocreighton.com/images/2026/12/3/Mason_Koch.jpg",

@@ -1,6 +1,6 @@
 window.__BASEBALL_DATASETS__ = window.__BASEBALL_DATASETS__ || {};
 window.__BASEBALL_DATASETS__.sam-houston-st2026 = {
-  "generatedAt": "2026-12-10T10:21:50.239Z",
+  "generatedAt": "2026-12-11T10:21:01.480Z",
   "season": 2026,
   "school": {
     "slug": "sam-houston-st",

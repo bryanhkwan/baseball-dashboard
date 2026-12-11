@@ -1,6 +1,6 @@
 window.__BASEBALL_DATASETS__ = window.__BASEBALL_DATASETS__ || {};
 window.__BASEBALL_DATASETS__.pepperdine2026 = {
-  "generatedAt": "2026-12-10T10:22:51.650Z",
+  "generatedAt": "2026-12-11T10:21:56.423Z",
   "season": 2026,
   "school": {
     "slug": "pepperdine",
@@ -790,7 +790,7 @@ window.__BASEBALL_DATASETS__.pepperdine2026 = {
       "previousSchool": "Seattle/San Diego",
       "hometownHighSchool": "Mill Creek, Wash. / Henry M. Jackson",
       "profileUrl": "https://pepperdinewaves.com/sports/baseball/roster/hunter-komine/6187",
-      "imageUrl": "https://pepperdinewaves.com/images/2026/12/9/Hunter_Komine.png",
+      "imageUrl": "https://pepperdinewaves.com/images/2026/12/10/Hunter_Komine.png",
       "espnAthleteId": "",
       "espnSlug": "",
       "espnDisplayHeight": "",
@@ -1406,7 +1406,7 @@ window.__BASEBALL_DATASETS__.pepperdine2026 = {
       "previousSchool": "",
       "hometownHighSchool": "Madera, Calif. / Madera",
       "profileUrl": "https://pepperdinewaves.com/sports/baseball/roster/eric-nelson/6157",
-      "imageUrl": "https://pepperdinewaves.com/images/2020/7/23/P_Headshot.jpg",
+      "imageUrl": "https://pepperdinewaves.com/images/2026/12/10/Eric_Nelson.png",
       "espnAthleteId": "",
       "espnSlug": "",
       "espnDisplayHeight": "",
@@ -2198,7 +2198,7 @@ window.__BASEBALL_DATASETS__.pepperdine2026 = {
       "previousSchool": "",
       "hometownHighSchool": "Thousand Oaks, Calif. / Thousand Oaks",
       "profileUrl": "https://pepperdinewaves.com/sports/baseball/roster/jameson-berigan/6153",
-      "imageUrl": "https://pepperdinewaves.com/images/2020/7/23/P_Headshot.jpg",
+      "imageUrl": "https://pepperdinewaves.com/images/2026/12/10/Jameson_Berigan.png",
       "espnAthleteId": "",
       "espnSlug": "",
       "espnDisplayHeight": "",
@@ -2452,8 +2452,8 @@ window.__BASEBALL_DATASETS__.pepperdine2026 = {
       "normalizedName": "danny cook",
       "compositeRole": "Rostered",
       "role": "Hitter",
-      "position": "INF",
-      "positionLong": "Infielder",
+      "position": "OF",
+      "positionLong": "Outfielder",
       "classYear": "JR",
       "handedness": "R/R",
       "jersey": "27",
@@ -2523,7 +2523,7 @@ window.__BASEBALL_DATASETS__.pepperdine2026 = {
         ],
         "metaLine": "JR / R/R",
         "detailBadges": [
-          "INF",
+          "OF",
           "JR",
           "R/R",
           "Rostered"
@@ -2703,6 +2703,94 @@ window.__BASEBALL_DATASETS__.pepperdine2026 = {
           "GR",
           "R/R",
           "Pitcher"
+        ],
+        "sourceSummary": "Pepperdine Athletics roster"
+      }
+    },
+    {
+      "id": "pepperdine-6194",
+      "schoolSlug": "pepperdine",
+      "school": "Pepperdine",
+      "schoolLongName": "Pepperdine University",
+      "name": "Braydon Boop",
+      "normalizedName": "braydon boop",
+      "compositeRole": "Rostered",
+      "role": "Hitter",
+      "position": "C",
+      "positionLong": "Catcher",
+      "classYear": "FR",
+      "handedness": "R/R",
+      "jersey": "31",
+      "hometown": "Newport Beach, Calif.",
+      "highSchool": "JSerra Catholic",
+      "previousSchool": "",
+      "hometownHighSchool": "Newport Beach, Calif. / JSerra Catholic",
+      "profileUrl": "https://pepperdinewaves.com/sports/baseball/roster/braydon-boop/6194",
+      "imageUrl": "https://pepperdinewaves.com/images/2026/12/9/Braydon_Boop.png",
+      "espnAthleteId": "",
+      "espnSlug": "",
+      "espnDisplayHeight": "",
+      "espnDisplayWeight": "",
+      "espnBats": "",
+      "espnThrows": "",
+      "rosterBioId": "6194",
+      "sources": [
+        "Pepperdine Athletics roster"
+      ],
+      "hittingStats": null,
+      "pitchingStats": null,
+      "fieldingStats": null,
+      "evaluation": {
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "summary": "Braydon Boop gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "metaLine": "FR / R/R",
+        "detailBadges": [
+          "C",
+          "FR",
+          "R/R",
+          "Rostered"
         ],
         "sourceSummary": "Pepperdine Athletics roster"
       }
@@ -2990,7 +3078,7 @@ window.__BASEBALL_DATASETS__.pepperdine2026 = {
       "previousSchool": "",
       "hometownHighSchool": "Scottsdale, Ariz. / Notre Dame Prep",
       "profileUrl": "https://pepperdinewaves.com/sports/baseball/roster/aidan-martinez/6156",
-      "imageUrl": "https://pepperdinewaves.com/images/2020/7/23/P_Headshot.jpg",
+      "imageUrl": "https://pepperdinewaves.com/images/2026/12/10/Aidan_Martinez.png",
       "espnAthleteId": "",
       "espnSlug": "",
       "espnDisplayHeight": "",
@@ -3054,94 +3142,6 @@ window.__BASEBALL_DATASETS__.pepperdine2026 = {
           "OF",
           "FR",
           "L/R",
-          "Rostered"
-        ],
-        "sourceSummary": "Pepperdine Athletics roster"
-      }
-    },
-    {
-      "id": "pepperdine-6194",
-      "schoolSlug": "pepperdine",
-      "school": "Pepperdine",
-      "schoolLongName": "Pepperdine University",
-      "name": "Braydon Boop",
-      "normalizedName": "braydon boop",
-      "compositeRole": "Rostered",
-      "role": "Hitter",
-      "position": "C",
-      "positionLong": "Catcher",
-      "classYear": "FR",
-      "handedness": "R/R",
-      "jersey": "38",
-      "hometown": "Newport Beach, Calif.",
-      "highSchool": "JSerra Catholic",
-      "previousSchool": "",
-      "hometownHighSchool": "Newport Beach, Calif. / JSerra Catholic",
-      "profileUrl": "https://pepperdinewaves.com/sports/baseball/roster/braydon-boop/6194",
-      "imageUrl": "https://pepperdinewaves.com/images/2026/12/9/Braydon_Boop.png",
-      "espnAthleteId": "",
-      "espnSlug": "",
-      "espnDisplayHeight": "",
-      "espnDisplayWeight": "",
-      "espnBats": "",
-      "espnThrows": "",
-      "rosterBioId": "6194",
-      "sources": [
-        "Pepperdine Athletics roster"
-      ],
-      "hittingStats": null,
-      "pitchingStats": null,
-      "fieldingStats": null,
-      "evaluation": {
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "summary": "Braydon Boop gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "metaLine": "FR / R/R",
-        "detailBadges": [
-          "C",
-          "FR",
-          "R/R",
           "Rostered"
         ],
         "sourceSummary": "Pepperdine Athletics roster"
@@ -5194,7 +5194,7 @@ window.__BASEBALL_DATASETS__.pepperdine2026 = {
         "name": "Danny Cook",
         "school": "Pepperdine",
         "role": "Hitter",
-        "position": "INF",
+        "position": "OF",
         "classYear": "JR",
         "handedness": "R/R",
         "score": 0,
@@ -5243,7 +5243,7 @@ window.__BASEBALL_DATASETS__.pepperdine2026 = {
         },
         "metaLine": "JR / R/R",
         "detailBadges": [
-          "INF",
+          "OF",
           "JR",
           "R/R",
           "Rostered"
@@ -5391,6 +5391,74 @@ window.__BASEBALL_DATASETS__.pepperdine2026 = {
         "schoolSlug": "pepperdine",
         "compositeRole": "Pitcher",
         "profileUrl": "https://pepperdinewaves.com/sports/baseball/roster/trevor-stowe/6185",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "pepperdine-6194",
+        "name": "Braydon Boop",
+        "school": "Pepperdine",
+        "role": "Hitter",
+        "position": "C",
+        "classYear": "FR",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Braydon Boop gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "FR / R/R",
+        "detailBadges": [
+          "C",
+          "FR",
+          "R/R",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Pepperdine Athletics roster"
+        ],
+        "sourceSummary": "Pepperdine Athletics roster",
+        "schoolSlug": "pepperdine",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://pepperdinewaves.com/sports/baseball/roster/braydon-boop/6194",
         "espnAthleteId": ""
       },
       {
@@ -5663,74 +5731,6 @@ window.__BASEBALL_DATASETS__.pepperdine2026 = {
         "schoolSlug": "pepperdine",
         "compositeRole": "Rostered",
         "profileUrl": "https://pepperdinewaves.com/sports/baseball/roster/aidan-martinez/6156",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "pepperdine-6194",
-        "name": "Braydon Boop",
-        "school": "Pepperdine",
-        "role": "Hitter",
-        "position": "C",
-        "classYear": "FR",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Braydon Boop gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "FR / R/R",
-        "detailBadges": [
-          "C",
-          "FR",
-          "R/R",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Pepperdine Athletics roster"
-        ],
-        "sourceSummary": "Pepperdine Athletics roster",
-        "schoolSlug": "pepperdine",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://pepperdinewaves.com/sports/baseball/roster/braydon-boop/6194",
         "espnAthleteId": ""
       },
       {
