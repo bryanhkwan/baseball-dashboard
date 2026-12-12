@@ -1,6 +1,6 @@
 window.__BASEBALL_DATASETS__ = window.__BASEBALL_DATASETS__ || {};
 window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
-  "generatedAt": "2026-12-11T10:22:24.995Z",
+  "generatedAt": "2026-12-12T10:20:43.562Z",
   "season": 2026,
   "source": "Generated Sidearm baseball school-site pool",
   "note": "This generated free player pool combines verified public roster and cumulative stats pages from multiple Sidearm baseball programs. It is broader than Toledo alone, but still not a full every-school national directory yet.",
@@ -531,10 +531,10 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
       "name": "North Carolina",
       "longName": "University of North Carolina",
       "record": "54-14-1, 22-8",
-      "totalPlayers": 39,
+      "totalPlayers": 38,
       "hitters": 18,
-      "pitchers": 21,
-      "rosterPlayers": 39,
+      "pitchers": 20,
+      "rosterPlayers": 38,
       "playersWithAnyStats": 0,
       "statsUrl": "https://goheels.com/sports/baseball/stats/2026",
       "rosterUrl": "https://goheels.com/sports/baseball/roster"
@@ -866,18 +866,18 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
     }
   ],
   "coverage": {
-    "totalPlayers": 2537,
+    "totalPlayers": 2536,
     "totalHitters": 1156,
-    "totalPitchers": 1381,
+    "totalPitchers": 1380,
     "schoolsCovered": 66
   },
   "playerBoard": {
     "source": "Generated Sidearm baseball school-site pool",
     "note": "This free generated pool comes from verified public school-site roster and cumulative stats pages across multiple Sidearm baseball programs.",
-    "totalPlayers": 2537,
+    "totalPlayers": 2536,
     "roleCounts": {
       "Hitter": 1156,
-      "Pitcher": 1381
+      "Pitcher": 1380
     },
     "players": [
       {
@@ -107163,74 +107163,6 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
         "espnAthleteId": ""
       },
       {
-        "id": "north-carolina-28640",
-        "name": "Camron Seagraves",
-        "school": "North Carolina",
-        "role": "Pitcher",
-        "position": "RHP",
-        "classYear": "JR",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Camron Seagraves looks like a RHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "JR / R/R",
-        "detailBadges": [
-          "RHP",
-          "JR",
-          "R/R",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "North Carolina Athletics roster"
-        ],
-        "sourceSummary": "North Carolina Athletics roster",
-        "schoolSlug": "north-carolina",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://goheels.com/sports/baseball/roster/camron-seagraves/28640",
-        "espnAthleteId": ""
-      },
-      {
         "id": "north-carolina-28707",
         "name": "Will Myhand",
         "school": "North Carolina",
@@ -138045,7 +137977,7 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
         "role": "Hitter",
         "position": "UTIL",
         "classYear": "FR",
-        "handedness": "R/R",
+        "handedness": "L/R",
         "score": 0,
         "fit": {
           "label": "Depth",
@@ -138090,11 +138022,11 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
           "Discipline": 0,
           "Speed": 0
         },
-        "metaLine": "FR / R/R",
+        "metaLine": "FR / L/R",
         "detailBadges": [
           "UTIL",
           "FR",
-          "R/R",
+          "L/R",
           "Rostered"
         ],
         "leaderboards": [

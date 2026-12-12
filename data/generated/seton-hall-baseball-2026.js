@@ -1,6 +1,6 @@
 window.__BASEBALL_DATASETS__ = window.__BASEBALL_DATASETS__ || {};
 window.__BASEBALL_DATASETS__.seton-hall2026 = {
-  "generatedAt": "2026-12-11T10:22:07.210Z",
+  "generatedAt": "2026-12-12T10:20:24.138Z",
   "season": 2026,
   "school": {
     "slug": "seton-hall",
@@ -1308,7 +1308,7 @@ window.__BASEBALL_DATASETS__.seton-hall2026 = {
       "position": "UTIL",
       "positionLong": "Utility",
       "classYear": "FR",
-      "handedness": "R/R",
+      "handedness": "L/R",
       "jersey": "18",
       "hometown": "Sparta, N.J.",
       "highSchool": "Sparta",
@@ -1374,11 +1374,11 @@ window.__BASEBALL_DATASETS__.seton-hall2026 = {
             "value": "0"
           }
         ],
-        "metaLine": "FR / R/R",
+        "metaLine": "FR / L/R",
         "detailBadges": [
           "UTIL",
           "FR",
-          "R/R",
+          "L/R",
           "Rostered"
         ],
         "sourceSummary": "Seton Hall Athletics roster"
@@ -4573,7 +4573,7 @@ window.__BASEBALL_DATASETS__.seton-hall2026 = {
         "role": "Hitter",
         "position": "UTIL",
         "classYear": "FR",
-        "handedness": "R/R",
+        "handedness": "L/R",
         "score": 0,
         "fit": {
           "label": "Depth",
@@ -4618,11 +4618,11 @@ window.__BASEBALL_DATASETS__.seton-hall2026 = {
           "Discipline": 0,
           "Speed": 0
         },
-        "metaLine": "FR / R/R",
+        "metaLine": "FR / L/R",
         "detailBadges": [
           "UTIL",
           "FR",
-          "R/R",
+          "L/R",
           "Rostered"
         ],
         "leaderboards": [

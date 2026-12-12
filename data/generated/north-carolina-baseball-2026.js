@@ -1,6 +1,6 @@
 window.__BASEBALL_DATASETS__ = window.__BASEBALL_DATASETS__ || {};
 window.__BASEBALL_DATASETS__.north-carolina2026 = {
-  "generatedAt": "2026-12-11T10:21:49.898Z",
+  "generatedAt": "2026-12-12T10:20:05.010Z",
   "season": 2026,
   "school": {
     "slug": "north-carolina",
@@ -25,7 +25,7 @@ window.__BASEBALL_DATASETS__.north-carolina2026 = {
     "ncaa": "NCAA school index"
   },
   "coverage": {
-    "rosterPlayers": 39,
+    "rosterPlayers": 38,
     "espnRosterPlayers": 0,
     "playersWithHittingStats": 0,
     "playersWithPitchingStats": 0,
@@ -51,6 +51,7 @@ window.__BASEBALL_DATASETS__.north-carolina2026 = {
         "Kyle Percival",
         "Tom Chmielewski",
         "Matthew Matthijs",
+        "Camron Seagraves",
         "Cameron Padgett",
         "Talan Holiday"
       ],
@@ -61,6 +62,7 @@ window.__BASEBALL_DATASETS__.north-carolina2026 = {
         "AJ Terry",
         "Lee Sowers",
         "Tom Chmielewski",
+        "Camron Seagraves",
         "Riley Leatherman",
         "Macon Winslow",
         "Owen Hull",
@@ -1474,94 +1476,6 @@ window.__BASEBALL_DATASETS__.north-carolina2026 = {
           "GR",
           "L/R",
           "Rostered"
-        ],
-        "sourceSummary": "North Carolina Athletics roster"
-      }
-    },
-    {
-      "id": "north-carolina-28640",
-      "schoolSlug": "north-carolina",
-      "school": "North Carolina",
-      "schoolLongName": "University of North Carolina",
-      "name": "Camron Seagraves",
-      "normalizedName": "camron seagraves",
-      "compositeRole": "Pitcher",
-      "role": "Pitcher",
-      "position": "RHP",
-      "positionLong": "Right-Handed Pitcher",
-      "classYear": "JR",
-      "handedness": "R/R",
-      "jersey": "19",
-      "hometown": "Ellerbe, N.C.",
-      "highSchool": "Grace Christian Academy",
-      "previousSchool": "",
-      "hometownHighSchool": "Ellerbe, N.C. / Grace Christian Academy",
-      "profileUrl": "https://goheels.com/sports/baseball/roster/camron-seagraves/28640",
-      "imageUrl": "https://goheels.com/images/2026/10/5/Seagraves_Camron.2027.bb.161.jpg",
-      "espnAthleteId": "",
-      "espnSlug": "",
-      "espnDisplayHeight": "",
-      "espnDisplayWeight": "",
-      "espnBats": "",
-      "espnThrows": "",
-      "rosterBioId": "28640",
-      "sources": [
-        "North Carolina Athletics roster"
-      ],
-      "hittingStats": null,
-      "pitchingStats": null,
-      "fieldingStats": null,
-      "evaluation": {
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "summary": "Camron Seagraves looks like a RHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "metaLine": "JR / R/R",
-        "detailBadges": [
-          "RHP",
-          "JR",
-          "R/R",
-          "Pitcher"
         ],
         "sourceSummary": "North Carolina Athletics roster"
       }
@@ -3594,10 +3508,10 @@ window.__BASEBALL_DATASETS__.north-carolina2026 = {
   "playerBoard": {
     "source": "North Carolina Athletics roster + cumulative stats / ESPN roster",
     "note": "This North Carolina-first dataset is built from public school-site roster and cumulative stats pages. ESPN was checked too, but North Carolina's public ESPN roster feed did not line up cleanly with the current school-site roster.",
-    "totalPlayers": 39,
+    "totalPlayers": 38,
     "roleCounts": {
       "Hitter": 18,
-      "Pitcher": 21
+      "Pitcher": 20
     },
     "players": [
       {
@@ -4618,74 +4532,6 @@ window.__BASEBALL_DATASETS__.north-carolina2026 = {
         "schoolSlug": "north-carolina",
         "compositeRole": "Rostered",
         "profileUrl": "https://goheels.com/sports/baseball/roster/davis-baker/28706",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "north-carolina-28640",
-        "name": "Camron Seagraves",
-        "school": "North Carolina",
-        "role": "Pitcher",
-        "position": "RHP",
-        "classYear": "JR",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Camron Seagraves looks like a RHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "JR / R/R",
-        "detailBadges": [
-          "RHP",
-          "JR",
-          "R/R",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "North Carolina Athletics roster"
-        ],
-        "sourceSummary": "North Carolina Athletics roster",
-        "schoolSlug": "north-carolina",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://goheels.com/sports/baseball/roster/camron-seagraves/28640",
         "espnAthleteId": ""
       },
       {

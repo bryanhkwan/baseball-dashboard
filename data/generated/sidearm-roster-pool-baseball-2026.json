@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T10:22:37.331Z",
+  "generatedAt": "2026-12-12T10:21:01.881Z",
   "season": 2026,
   "source": "Generated Sidearm baseball roster pool",
   "note": "This compact roster-only pool captures public school-site baseball rosters so non-appearing players can still enter coverage before they log a reachable NCAA boxscore.",
@@ -261,7 +261,7 @@
       "slug": "north-carolina",
       "name": "North Carolina",
       "longName": "University of North Carolina",
-      "rosterPlayers": 39,
+      "rosterPlayers": 38,
       "rosterUrl": "https://goheels.com/sports/baseball/roster"
     },
     {
@@ -472,10 +472,10 @@
     "schoolsRequested": 73,
     "schoolsLoaded": 66,
     "schoolsFailed": 7,
-    "totalPlayers": 2537,
+    "totalPlayers": 2536,
     "roleCounts": {
       "Hitter": 1250,
-      "Pitcher": 1287
+      "Pitcher": 1286
     },
     "failures": [
       {
@@ -22371,20 +22371,6 @@
       "https://goheels.com/sports/baseball/roster/davis-baker/28706"
     ],
     [
-      "north-carolina-28640",
-      "north-carolina",
-      "Camron Seagraves",
-      "Pitcher",
-      "RHP",
-      "JR",
-      "R/R",
-      "19",
-      "Ellerbe, N.C.",
-      "Grace Christian Academy",
-      "",
-      "https://goheels.com/sports/baseball/roster/camron-seagraves/28640"
-    ],
-    [
       "north-carolina-28707",
       "north-carolina",
       "Will Myhand",
@@ -28705,7 +28691,7 @@
       "Hitter",
       "UTIL",
       "FR",
-      "R/R",
+      "L/R",
       "18",
       "Sparta, N.J.",
       "Sparta",
