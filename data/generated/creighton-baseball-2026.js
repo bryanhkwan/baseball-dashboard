@@ -1,6 +1,6 @@
 window.__BASEBALL_DATASETS__ = window.__BASEBALL_DATASETS__ || {};
 window.__BASEBALL_DATASETS__.creighton2026 = {
-  "generatedAt": "2026-12-12T10:19:32.790Z",
+  "generatedAt": "2026-12-13T10:19:59.827Z",
   "season": 2026,
   "school": {
     "slug": "creighton",
