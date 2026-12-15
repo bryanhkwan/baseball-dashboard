@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T10:21:54.673Z",
+  "generatedAt": "2026-12-15T10:21:54.716Z",
   "season": 2026,
   "school": {
     "slug": "tcu",
@@ -25,7 +25,7 @@
     "ncaa": "NCAA school index"
   },
   "coverage": {
-    "rosterPlayers": 41,
+    "rosterPlayers": 40,
     "espnRosterPlayers": 100,
     "playersWithHittingStats": 0,
     "playersWithPitchingStats": 0,
@@ -776,94 +776,6 @@
           "JR",
           "N/A",
           "Pitcher"
-        ],
-        "sourceSummary": "TCU Athletics roster"
-      }
-    },
-    {
-      "id": "tcu-19290",
-      "schoolSlug": "tcu",
-      "school": "TCU",
-      "schoolLongName": "Texas Christian University",
-      "name": "Bammer Maes",
-      "normalizedName": "bammer maes",
-      "compositeRole": "Rostered",
-      "role": "Hitter",
-      "position": "INF",
-      "positionLong": "",
-      "classYear": "SO",
-      "handedness": "N/A",
-      "jersey": "7",
-      "hometown": "McKinney, Texas",
-      "highSchool": "Rock Hill HS",
-      "previousSchool": "Midland College",
-      "hometownHighSchool": "McKinney, Texas / Rock Hill HS",
-      "profileUrl": "https://gofrogs.com/sports/baseball/roster/bammer-maes/19290",
-      "imageUrl": "https://gofrogs.com/images/2026/9/21/_0034_7_-_Bammer_Maes.jpg",
-      "espnAthleteId": "",
-      "espnSlug": "",
-      "espnDisplayHeight": "",
-      "espnDisplayWeight": "",
-      "espnBats": "",
-      "espnThrows": "",
-      "rosterBioId": "19290",
-      "sources": [
-        "TCU Athletics roster"
-      ],
-      "hittingStats": null,
-      "pitchingStats": null,
-      "fieldingStats": null,
-      "evaluation": {
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "summary": "Bammer Maes gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "metaLine": "SO / N/A",
-        "detailBadges": [
-          "INF",
-          "SO",
-          "N/A",
-          "Rostered"
         ],
         "sourceSummary": "TCU Athletics roster"
       }
@@ -3776,9 +3688,9 @@
   "playerBoard": {
     "source": "TCU Athletics roster + cumulative stats / ESPN roster",
     "note": "This TCU-first dataset is built from public school-site roster and cumulative stats pages. ESPN was checked too, but TCU's public ESPN roster feed did not line up cleanly with the current school-site roster.",
-    "totalPlayers": 41,
+    "totalPlayers": 40,
     "roleCounts": {
-      "Hitter": 18,
+      "Hitter": 17,
       "Pitcher": 23
     },
     "players": [
@@ -4256,74 +4168,6 @@
         "schoolSlug": "tcu",
         "compositeRole": "Pitcher",
         "profileUrl": "https://gofrogs.com/sports/baseball/roster/noah-franco/18354",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "tcu-19290",
-        "name": "Bammer Maes",
-        "school": "TCU",
-        "role": "Hitter",
-        "position": "INF",
-        "classYear": "SO",
-        "handedness": "N/A",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Bammer Maes gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "SO / N/A",
-        "detailBadges": [
-          "INF",
-          "SO",
-          "N/A",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "TCU Athletics roster"
-        ],
-        "sourceSummary": "TCU Athletics roster",
-        "schoolSlug": "tcu",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://gofrogs.com/sports/baseball/roster/bammer-maes/19290",
         "espnAthleteId": ""
       },
       {

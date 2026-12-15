@@ -1,6 +1,6 @@
 window.__BASEBALL_DATASETS__ = window.__BASEBALL_DATASETS__ || {};
 window.__BASEBALL_DATASETS__.ole-miss2026 = {
-  "generatedAt": "2026-12-14T10:22:56.735Z",
+  "generatedAt": "2026-12-15T10:22:51.601Z",
   "season": 2026,
   "school": {
     "slug": "ole-miss",
@@ -25,7 +25,7 @@ window.__BASEBALL_DATASETS__.ole-miss2026 = {
     "ncaa": "NCAA school index"
   },
   "coverage": {
-    "rosterPlayers": 42,
+    "rosterPlayers": 41,
     "espnRosterPlayers": 0,
     "playersWithHittingStats": 0,
     "playersWithPitchingStats": 0,
@@ -3151,94 +3151,6 @@ window.__BASEBALL_DATASETS__.ole-miss2026 = {
       }
     },
     {
-      "id": "ole-miss-6965",
-      "schoolSlug": "ole-miss",
-      "school": "Mississippi",
-      "schoolLongName": "University of Mississippi",
-      "name": "Evan Farrow",
-      "normalizedName": "evan farrow",
-      "compositeRole": "Pitcher",
-      "role": "Pitcher",
-      "position": "RHP",
-      "positionLong": "",
-      "classYear": "SO",
-      "handedness": "RS",
-      "jersey": "43",
-      "hometown": "Austin, Texas",
-      "highSchool": "Vandegrift",
-      "previousSchool": "",
-      "hometownHighSchool": "Austin, Texas / Vandegrift",
-      "profileUrl": "https://olemisssports.com/sports/baseball/roster/evan-farrow/6965",
-      "imageUrl": "https://olemisssports.com/images/2026/2/6/Evan_Farrow.jpg",
-      "espnAthleteId": "",
-      "espnSlug": "",
-      "espnDisplayHeight": "",
-      "espnDisplayWeight": "",
-      "espnBats": "",
-      "espnThrows": "",
-      "rosterBioId": "6965",
-      "sources": [
-        "Mississippi Athletics roster"
-      ],
-      "hittingStats": null,
-      "pitchingStats": null,
-      "fieldingStats": null,
-      "evaluation": {
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "summary": "Evan Farrow looks like a RHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "metaLine": "SO / RS",
-        "detailBadges": [
-          "RHP",
-          "SO",
-          "RS",
-          "Pitcher"
-        ],
-        "sourceSummary": "Mississippi Athletics roster"
-      }
-    },
-    {
       "id": "ole-miss-6979",
       "schoolSlug": "ole-miss",
       "school": "Mississippi",
@@ -3858,10 +3770,10 @@ window.__BASEBALL_DATASETS__.ole-miss2026 = {
   "playerBoard": {
     "source": "Mississippi Athletics roster + cumulative stats / ESPN roster",
     "note": "This Mississippi-first dataset is built from public school-site roster and cumulative stats pages. ESPN was checked too, but Mississippi's public ESPN roster feed did not line up cleanly with the current school-site roster.",
-    "totalPlayers": 42,
+    "totalPlayers": 41,
     "roleCounts": {
       "Hitter": 19,
-      "Pitcher": 23
+      "Pitcher": 22
     },
     "players": [
       {
@@ -6174,74 +6086,6 @@ window.__BASEBALL_DATASETS__.ole-miss2026 = {
         "schoolSlug": "ole-miss",
         "compositeRole": "Pitcher",
         "profileUrl": "https://olemisssports.com/sports/baseball/roster/jp-robertson/6980",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "ole-miss-6965",
-        "name": "Evan Farrow",
-        "school": "Mississippi",
-        "role": "Pitcher",
-        "position": "RHP",
-        "classYear": "SO",
-        "handedness": "RS",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Evan Farrow looks like a RHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "SO / RS",
-        "detailBadges": [
-          "RHP",
-          "SO",
-          "RS",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Mississippi Athletics roster"
-        ],
-        "sourceSummary": "Mississippi Athletics roster",
-        "schoolSlug": "ole-miss",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://olemisssports.com/sports/baseball/roster/evan-farrow/6965",
         "espnAthleteId": ""
       },
       {

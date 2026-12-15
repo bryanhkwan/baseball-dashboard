@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-14T10:24:32.881Z",
+  "generatedAt": "2026-12-15T10:23:38.303Z",
   "season": 2026,
   "source": "Generated Sidearm baseball school-site pool",
   "note": "This generated free player pool combines verified public roster and cumulative stats pages from multiple Sidearm baseball programs. It is broader than Toledo alone, but still not a full every-school national directory yet.",
-  "schoolCount": 64,
+  "schoolCount": 65,
   "schools": [
     {
       "slug": "houston",
@@ -36,10 +36,10 @@
       "name": "TCU",
       "longName": "Texas Christian University",
       "record": "33-21, 17-13",
-      "totalPlayers": 41,
-      "hitters": 18,
+      "totalPlayers": 40,
+      "hitters": 17,
       "pitchers": 23,
-      "rosterPlayers": 41,
+      "rosterPlayers": 40,
       "playersWithAnyStats": 0,
       "statsUrl": "https://gofrogs.com/sports/baseball/stats/2026",
       "rosterUrl": "https://gofrogs.com/sports/baseball/roster"
@@ -504,10 +504,10 @@
       "name": "Mississippi",
       "longName": "University of Mississippi",
       "record": "41-23, 15-15",
-      "totalPlayers": 42,
+      "totalPlayers": 41,
       "hitters": 19,
-      "pitchers": 23,
-      "rosterPlayers": 42,
+      "pitchers": 22,
+      "rosterPlayers": 41,
       "playersWithAnyStats": 0,
       "statsUrl": "https://olemisssports.com/sports/baseball/stats/2026",
       "rosterUrl": "https://olemisssports.com/sports/baseball/roster"
@@ -604,6 +604,19 @@
       "rosterUrl": "https://gobobcats.com/sports/baseball/roster"
     },
     {
+      "slug": "rice",
+      "name": "Rice",
+      "longName": "Rice University",
+      "record": "35-24, 16-11",
+      "totalPlayers": 42,
+      "hitters": 14,
+      "pitchers": 28,
+      "rosterPlayers": 42,
+      "playersWithAnyStats": 32,
+      "statsUrl": "https://riceowls.com/sports/baseball/stats/2026",
+      "rosterUrl": "https://riceowls.com/sports/baseball/roster"
+    },
+    {
       "slug": "richmond",
       "name": "Richmond",
       "longName": "University of Richmond",
@@ -686,11 +699,11 @@
       "name": "St. Thomas (MN)",
       "longName": "University of St. Thomas (Minn.)",
       "record": "12-38, 9-18",
-      "totalPlayers": 35,
-      "hitters": 14,
+      "totalPlayers": 40,
+      "hitters": 19,
       "pitchers": 21,
-      "rosterPlayers": 35,
-      "playersWithAnyStats": 27,
+      "rosterPlayers": 40,
+      "playersWithAnyStats": 0,
       "statsUrl": "https://tommiesports.com/sports/baseball/stats/2026",
       "rosterUrl": "https://tommiesports.com/sports/baseball/roster"
     },
@@ -839,18 +852,18 @@
     }
   ],
   "coverage": {
-    "totalPlayers": 2456,
-    "totalHitters": 1126,
-    "totalPitchers": 1330,
-    "schoolsCovered": 64
+    "totalPlayers": 2501,
+    "totalHitters": 1144,
+    "totalPitchers": 1357,
+    "schoolsCovered": 65
   },
   "playerBoard": {
     "source": "Generated Sidearm baseball school-site pool",
     "note": "This free generated pool comes from verified public school-site roster and cumulative stats pages across multiple Sidearm baseball programs.",
-    "totalPlayers": 2456,
+    "totalPlayers": 2501,
     "roleCounts": {
-      "Hitter": 1126,
-      "Pitcher": 1330
+      "Hitter": 1144,
+      "Pitcher": 1357
     },
     "players": [
       {
@@ -6563,74 +6576,6 @@
         "schoolSlug": "tcu",
         "compositeRole": "Pitcher",
         "profileUrl": "https://gofrogs.com/sports/baseball/roster/noah-franco/18354",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "tcu-19290",
-        "name": "Bammer Maes",
-        "school": "TCU",
-        "role": "Hitter",
-        "position": "INF",
-        "classYear": "SO",
-        "handedness": "N/A",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Bammer Maes gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "SO / N/A",
-        "detailBadges": [
-          "INF",
-          "SO",
-          "N/A",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "TCU Athletics roster"
-        ],
-        "sourceSummary": "TCU Athletics roster",
-        "schoolSlug": "tcu",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://gofrogs.com/sports/baseball/roster/bammer-maes/19290",
         "espnAthleteId": ""
       },
       {
@@ -102988,74 +102933,6 @@
         "espnAthleteId": ""
       },
       {
-        "id": "ole-miss-6965",
-        "name": "Evan Farrow",
-        "school": "Mississippi",
-        "role": "Pitcher",
-        "position": "RHP",
-        "classYear": "SO",
-        "handedness": "RS",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Evan Farrow looks like a RHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "SO / RS",
-        "detailBadges": [
-          "RHP",
-          "SO",
-          "RS",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Mississippi Athletics roster"
-        ],
-        "sourceSummary": "Mississippi Athletics roster",
-        "schoolSlug": "ole-miss",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://olemisssports.com/sports/baseball/roster/evan-farrow/6965",
-        "espnAthleteId": ""
-      },
-      {
         "id": "ole-miss-6979",
         "name": "Jake Reigert",
         "school": "Mississippi",
@@ -120977,6 +120854,2894 @@
         "espnAthleteId": ""
       },
       {
+        "id": "rice-11074",
+        "name": "Masa Chilcutt",
+        "school": "Rice",
+        "role": "Hitter",
+        "position": "C/UT",
+        "classYear": "SO",
+        "handedness": "R-R",
+        "score": 23,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Masa Chilcutt gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG .204",
+          "OBP .355",
+          "SLG .265"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": ".204"
+          },
+          {
+            "label": "OBP",
+            "value": ".355"
+          },
+          {
+            "label": "SLG",
+            "value": ".265"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "3"
+          },
+          {
+            "label": "SB",
+            "value": "1"
+          }
+        ],
+        "components": {
+          "On-base": 41.66666666666664,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 63.247863247863236,
+          "Speed": 3.3333333333333335
+        },
+        "metaLine": "SO / R-R",
+        "detailBadges": [
+          "C/UT",
+          "SO",
+          "R-R",
+          "Hitter"
+        ],
+        "leaderboards": [
+          "Rice Athletics roster",
+          "Rice cumulative stats"
+        ],
+        "sourceSummary": "Rice Athletics roster + Rice cumulative stats",
+        "schoolSlug": "rice",
+        "compositeRole": "Hitter",
+        "profileUrl": "https://riceowls.com/sports/baseball/roster/masa-chilcutt/11074",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "rice-11095",
+        "name": "Michael Zito",
+        "school": "Rice",
+        "role": "Hitter",
+        "position": "INF",
+        "classYear": "JR",
+        "handedness": "R-R",
+        "score": 35,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Michael Zito profiles as a INF piece who adds running-game pressure.",
+        "summaryMetrics": [
+          "AVG .290",
+          "OBP .356",
+          "SLG .451"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": ".290"
+          },
+          {
+            "label": "OBP",
+            "value": ".356"
+          },
+          {
+            "label": "SLG",
+            "value": ".451"
+          },
+          {
+            "label": "HR",
+            "value": "7"
+          },
+          {
+            "label": "RBI",
+            "value": "32"
+          },
+          {
+            "label": "SB",
+            "value": "9"
+          }
+        ],
+        "components": {
+          "On-base": 42.2222222222222,
+          "Power": 34.47368421052632,
+          "Contact": 43.749999999999986,
+          "Discipline": 11.111111111111107,
+          "Speed": 30
+        },
+        "metaLine": "JR / R-R",
+        "detailBadges": [
+          "INF",
+          "JR",
+          "R-R",
+          "Hitter"
+        ],
+        "leaderboards": [
+          "Rice Athletics roster",
+          "Rice cumulative stats"
+        ],
+        "sourceSummary": "Rice Athletics roster + Rice cumulative stats",
+        "schoolSlug": "rice",
+        "compositeRole": "Hitter",
+        "profileUrl": "https://riceowls.com/sports/baseball/roster/michael-zito/11095",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "rice-11221",
+        "name": "JC Davis",
+        "school": "Rice",
+        "role": "Hitter",
+        "position": "INF",
+        "classYear": "SR",
+        "handedness": "R-R",
+        "score": 53,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "JC Davis gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG .330",
+          "OBP .382",
+          "SLG .468"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": ".330"
+          },
+          {
+            "label": "OBP",
+            "value": ".382"
+          },
+          {
+            "label": "SLG",
+            "value": ".468"
+          },
+          {
+            "label": "HR",
+            "value": "5"
+          },
+          {
+            "label": "RBI",
+            "value": "38"
+          },
+          {
+            "label": "SB",
+            "value": "3"
+          }
+        ],
+        "components": {
+          "On-base": 56.66666666666666,
+          "Power": 38.947368421052644,
+          "Contact": 68.75000000000001,
+          "Discipline": 82.35294117647058,
+          "Speed": 10
+        },
+        "metaLine": "SR / R-R",
+        "detailBadges": [
+          "INF",
+          "SR",
+          "R-R",
+          "Hitter"
+        ],
+        "leaderboards": [
+          "Rice Athletics roster",
+          "Rice cumulative stats"
+        ],
+        "sourceSummary": "Rice Athletics roster + Rice cumulative stats",
+        "schoolSlug": "rice",
+        "compositeRole": "Hitter",
+        "profileUrl": "https://riceowls.com/sports/baseball/roster/jc-davis/11221",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "rice-11104",
+        "name": "Zachary Daigre",
+        "school": "Rice",
+        "role": "Hitter",
+        "position": "OF",
+        "classYear": "SR",
+        "handedness": "L-R",
+        "score": 66,
+        "fit": {
+          "label": "Monitor",
+          "className": "fit-monitor"
+        },
+        "summary": "Zachary Daigre profiles as a OF piece who gets on base at a high clip and adds running-game pressure.",
+        "summaryMetrics": [
+          "AVG .360",
+          "OBP .467",
+          "SLG .387"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": ".360"
+          },
+          {
+            "label": "OBP",
+            "value": ".467"
+          },
+          {
+            "label": "SLG",
+            "value": ".387"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "11"
+          },
+          {
+            "label": "SB",
+            "value": "9"
+          }
+        ],
+        "components": {
+          "On-base": 100,
+          "Power": 17.631578947368425,
+          "Contact": 87.49999999999999,
+          "Discipline": 73.01587301587298,
+          "Speed": 30
+        },
+        "metaLine": "SR / L-R",
+        "detailBadges": [
+          "OF",
+          "SR",
+          "L-R",
+          "Hitter"
+        ],
+        "leaderboards": [
+          "Rice Athletics roster",
+          "Rice cumulative stats"
+        ],
+        "sourceSummary": "Rice Athletics roster + Rice cumulative stats",
+        "schoolSlug": "rice",
+        "compositeRole": "Hitter",
+        "profileUrl": "https://riceowls.com/sports/baseball/roster/zachary-daigre/11104",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "rice-11076",
+        "name": "Landis Davila",
+        "school": "Rice",
+        "role": "Hitter",
+        "position": "OF",
+        "classYear": "JR",
+        "handedness": "L-R",
+        "score": 17,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Landis Davila gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG .246",
+          "OBP .326",
+          "SLG .339"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": ".246"
+          },
+          {
+            "label": "OBP",
+            "value": ".326"
+          },
+          {
+            "label": "SLG",
+            "value": ".339"
+          },
+          {
+            "label": "HR",
+            "value": "2"
+          },
+          {
+            "label": "RBI",
+            "value": "22"
+          },
+          {
+            "label": "SB",
+            "value": "5"
+          }
+        ],
+        "components": {
+          "On-base": 25.555555555555546,
+          "Power": 5.000000000000005,
+          "Contact": 16.249999999999996,
+          "Discipline": 21.256038647342994,
+          "Speed": 16.666666666666664
+        },
+        "metaLine": "JR / L-R",
+        "detailBadges": [
+          "OF",
+          "JR",
+          "L-R",
+          "Hitter"
+        ],
+        "leaderboards": [
+          "Rice Athletics roster",
+          "Rice cumulative stats"
+        ],
+        "sourceSummary": "Rice Athletics roster + Rice cumulative stats",
+        "schoolSlug": "rice",
+        "compositeRole": "Hitter",
+        "profileUrl": "https://riceowls.com/sports/baseball/roster/landis-davila/11076",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "rice-11381",
+        "name": "Judson Dowell",
+        "school": "Rice",
+        "role": "Hitter",
+        "position": "OF",
+        "classYear": "FR",
+        "handedness": "R-R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Judson Dowell gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "FR / R-R",
+        "detailBadges": [
+          "OF",
+          "FR",
+          "R-R",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Rice Athletics roster"
+        ],
+        "sourceSummary": "Rice Athletics roster",
+        "schoolSlug": "rice",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://riceowls.com/sports/baseball/roster/judson-dowell/11381",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "rice-11093",
+        "name": "Kutter-Gage Webb",
+        "school": "Rice",
+        "role": "Hitter",
+        "position": "INF",
+        "classYear": "R-SO",
+        "handedness": "L-R",
+        "score": 35,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Kutter-Gage Webb gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG .251",
+          "OBP .376",
+          "SLG .421"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": ".251"
+          },
+          {
+            "label": "OBP",
+            "value": ".376"
+          },
+          {
+            "label": "SLG",
+            "value": ".421"
+          },
+          {
+            "label": "HR",
+            "value": "8"
+          },
+          {
+            "label": "RBI",
+            "value": "37"
+          },
+          {
+            "label": "SB",
+            "value": "5"
+          }
+        ],
+        "components": {
+          "On-base": 53.33333333333332,
+          "Power": 26.57894736842105,
+          "Contact": 19.375,
+          "Discipline": 42.9951690821256,
+          "Speed": 16.666666666666664
+        },
+        "metaLine": "R-SO / L-R",
+        "detailBadges": [
+          "INF",
+          "R-SO",
+          "L-R",
+          "Hitter"
+        ],
+        "leaderboards": [
+          "Rice Athletics roster",
+          "Rice cumulative stats"
+        ],
+        "sourceSummary": "Rice Athletics roster + Rice cumulative stats",
+        "schoolSlug": "rice",
+        "compositeRole": "Hitter",
+        "profileUrl": "https://riceowls.com/sports/baseball/roster/kuttergage-webb/11093",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "rice-11383",
+        "name": "Kahaku Harrison",
+        "school": "Rice",
+        "role": "Hitter",
+        "position": "INF",
+        "classYear": "FR",
+        "handedness": "R-R",
+        "score": 1,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Kahaku Harrison gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG .167",
+          "OBP .286",
+          "SLG .278"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": ".167"
+          },
+          {
+            "label": "OBP",
+            "value": ".286"
+          },
+          {
+            "label": "SLG",
+            "value": ".278"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "1"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 3.3333333333333055,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 2.469135802469133,
+          "Speed": 0
+        },
+        "metaLine": "FR / R-R",
+        "detailBadges": [
+          "INF",
+          "FR",
+          "R-R",
+          "Hitter"
+        ],
+        "leaderboards": [
+          "Rice Athletics roster",
+          "Rice cumulative stats"
+        ],
+        "sourceSummary": "Rice Athletics roster + Rice cumulative stats",
+        "schoolSlug": "rice",
+        "compositeRole": "Hitter",
+        "profileUrl": "https://riceowls.com/sports/baseball/roster/kahaku-harrison/11383",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "rice-11084",
+        "name": "Colin Robson",
+        "school": "Rice",
+        "role": "Hitter",
+        "position": "OF",
+        "classYear": "R-JR",
+        "handedness": "L-R",
+        "score": 61,
+        "fit": {
+          "label": "Monitor",
+          "className": "fit-monitor"
+        },
+        "summary": "Colin Robson profiles as a OF piece who gets on base at a high clip and adds running-game pressure.",
+        "summaryMetrics": [
+          "AVG .301",
+          "OBP .430",
+          "SLG .511"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": ".301"
+          },
+          {
+            "label": "OBP",
+            "value": ".430"
+          },
+          {
+            "label": "SLG",
+            "value": ".511"
+          },
+          {
+            "label": "HR",
+            "value": "8"
+          },
+          {
+            "label": "RBI",
+            "value": "22"
+          },
+          {
+            "label": "SB",
+            "value": "9"
+          }
+        ],
+        "components": {
+          "On-base": 83.33333333333331,
+          "Power": 50.26315789473686,
+          "Contact": 50.624999999999986,
+          "Discipline": 66.09686609686607,
+          "Speed": 30
+        },
+        "metaLine": "R-JR / L-R",
+        "detailBadges": [
+          "OF",
+          "R-JR",
+          "L-R",
+          "Hitter"
+        ],
+        "leaderboards": [
+          "Rice Athletics roster",
+          "Rice cumulative stats"
+        ],
+        "sourceSummary": "Rice Athletics roster + Rice cumulative stats",
+        "schoolSlug": "rice",
+        "compositeRole": "Hitter",
+        "profileUrl": "https://riceowls.com/sports/baseball/roster/colin-robson/11084",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "rice-11079",
+        "name": "Austin Eppley",
+        "school": "Rice",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "GR",
+        "handedness": "L-R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Austin Eppley looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "GR / L-R",
+        "detailBadges": [
+          "RHP",
+          "GR",
+          "L-R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Rice Athletics roster"
+        ],
+        "sourceSummary": "Rice Athletics roster",
+        "schoolSlug": "rice",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://riceowls.com/sports/baseball/roster/austin-eppley/11079",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "rice-11082",
+        "name": "Carson Kuhn",
+        "school": "Rice",
+        "role": "Pitcher",
+        "position": "LHP",
+        "classYear": "SR",
+        "handedness": "L-L",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Carson Kuhn looks like a LHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "SR / L-L",
+        "detailBadges": [
+          "LHP",
+          "SR",
+          "L-L",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Rice Athletics roster",
+          "Rice cumulative stats"
+        ],
+        "sourceSummary": "Rice Athletics roster + Rice cumulative stats",
+        "schoolSlug": "rice",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://riceowls.com/sports/baseball/roster/carson-kuhn/11082",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "rice-11073",
+        "name": "Sullivan Brackin",
+        "school": "Rice",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "R-SR",
+        "handedness": "R-R",
+        "score": 9,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Sullivan Brackin looks like a RHP option who keeps traffic under control.",
+        "summaryMetrics": [
+          "ERA 4.60",
+          "WHIP 1.21",
+          "K/9 8.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "4.60"
+          },
+          {
+            "label": "WHIP",
+            "value": "1.21"
+          },
+          {
+            "label": "K/9",
+            "value": "8.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "5.2"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.57"
+          },
+          {
+            "label": "IP",
+            "value": "15.7"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 36.750483558994205,
+          "Command": 11.111111111111116,
+          "Damage suppression": 0
+        },
+        "metaLine": "R-SR / R-R",
+        "detailBadges": [
+          "RHP",
+          "R-SR",
+          "R-R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Rice Athletics roster",
+          "Rice cumulative stats"
+        ],
+        "sourceSummary": "Rice Athletics roster + Rice cumulative stats",
+        "schoolSlug": "rice",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://riceowls.com/sports/baseball/roster/sullivan-brackin/11073",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "rice-11116",
+        "name": "Paul Smith",
+        "school": "Rice",
+        "role": "Hitter",
+        "position": "1B/C",
+        "classYear": "GR",
+        "handedness": "S-R",
+        "score": 61,
+        "fit": {
+          "label": "Monitor",
+          "className": "fit-monitor"
+        },
+        "summary": "Paul Smith profiles as a 1B/C piece who gets on base at a high clip and brings real extra-base damage and controls at-bats.",
+        "summaryMetrics": [
+          "AVG .294",
+          "OBP .413",
+          "SLG .563"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": ".294"
+          },
+          {
+            "label": "OBP",
+            "value": ".413"
+          },
+          {
+            "label": "SLG",
+            "value": ".563"
+          },
+          {
+            "label": "HR",
+            "value": "13"
+          },
+          {
+            "label": "RBI",
+            "value": "49"
+          },
+          {
+            "label": "SB",
+            "value": "1"
+          }
+        ],
+        "components": {
+          "On-base": 73.88888888888886,
+          "Power": 63.947368421052616,
+          "Contact": 46.249999999999986,
+          "Discipline": 88.88888888888889,
+          "Speed": 3.3333333333333335
+        },
+        "metaLine": "GR / S-R",
+        "detailBadges": [
+          "1B/C",
+          "GR",
+          "S-R",
+          "Hitter"
+        ],
+        "leaderboards": [
+          "Rice Athletics roster",
+          "Rice cumulative stats"
+        ],
+        "sourceSummary": "Rice Athletics roster + Rice cumulative stats",
+        "schoolSlug": "rice",
+        "compositeRole": "Hitter",
+        "profileUrl": "https://riceowls.com/sports/baseball/roster/paul-smith/11116",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "rice-11085",
+        "name": "Ethan Sanders",
+        "school": "Rice",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "SO",
+        "handedness": "R-R",
+        "score": 11,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Ethan Sanders looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA 4.12",
+          "WHIP 1.37",
+          "K/9 6.9"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "4.12"
+          },
+          {
+            "label": "WHIP",
+            "value": "1.37"
+          },
+          {
+            "label": "K/9",
+            "value": "6.9"
+          },
+          {
+            "label": "BB/9",
+            "value": "2.5"
+          },
+          {
+            "label": "HR/9",
+            "value": "1.52"
+          },
+          {
+            "label": "IP",
+            "value": "83.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 26.725082146768898,
+          "Command": 35.65217391304348,
+          "Damage suppression": 0
+        },
+        "metaLine": "SO / R-R",
+        "detailBadges": [
+          "RHP",
+          "SO",
+          "R-R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Rice Athletics roster",
+          "Rice cumulative stats"
+        ],
+        "sourceSummary": "Rice Athletics roster + Rice cumulative stats",
+        "schoolSlug": "rice",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://riceowls.com/sports/baseball/roster/ethan-sanders/11085",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "rice-11123",
+        "name": "Tanner Wiggins",
+        "school": "Rice",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "R-JR",
+        "handedness": "R-R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Tanner Wiggins looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "R-JR / R-R",
+        "detailBadges": [
+          "RHP",
+          "R-JR",
+          "R-R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Rice Athletics roster",
+          "Rice cumulative stats"
+        ],
+        "sourceSummary": "Rice Athletics roster + Rice cumulative stats",
+        "schoolSlug": "rice",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://riceowls.com/sports/baseball/roster/tanner-wiggins/11123",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "rice-11101",
+        "name": "Garet Boehm",
+        "school": "Rice",
+        "role": "Hitter",
+        "position": "INF",
+        "classYear": "SR",
+        "handedness": "R-R",
+        "score": 24,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Garet Boehm gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG .266",
+          "OBP .316",
+          "SLG .437"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": ".266"
+          },
+          {
+            "label": "OBP",
+            "value": ".316"
+          },
+          {
+            "label": "SLG",
+            "value": ".437"
+          },
+          {
+            "label": "HR",
+            "value": "5"
+          },
+          {
+            "label": "RBI",
+            "value": "32"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 19.999999999999986,
+          "Power": 30.789473684210527,
+          "Contact": 28.750000000000007,
+          "Discipline": 29.059829059829056,
+          "Speed": 0
+        },
+        "metaLine": "SR / R-R",
+        "detailBadges": [
+          "INF",
+          "SR",
+          "R-R",
+          "Hitter"
+        ],
+        "leaderboards": [
+          "Rice Athletics roster",
+          "Rice cumulative stats"
+        ],
+        "sourceSummary": "Rice Athletics roster + Rice cumulative stats",
+        "schoolSlug": "rice",
+        "compositeRole": "Hitter",
+        "profileUrl": "https://riceowls.com/sports/baseball/roster/garet-boehm/11101",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "rice-11384",
+        "name": "Caden Mitchell",
+        "school": "Rice",
+        "role": "Pitcher",
+        "position": "C",
+        "classYear": "RS",
+        "handedness": "L-R",
+        "score": 11,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Caden Mitchell looks like a C option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA 4.10",
+          "WHIP 1.40",
+          "K/9 5.8"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "4.10"
+          },
+          {
+            "label": "WHIP",
+            "value": "1.40"
+          },
+          {
+            "label": "K/9",
+            "value": "5.8"
+          },
+          {
+            "label": "BB/9",
+            "value": "1.7"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.97"
+          },
+          {
+            "label": "IP",
+            "value": "83.3"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 16.65454545454546,
+          "Command": 47.5,
+          "Damage suppression": 0
+        },
+        "metaLine": "RS / L-R",
+        "detailBadges": [
+          "C",
+          "RS",
+          "L-R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Rice Athletics roster",
+          "Rice cumulative stats"
+        ],
+        "sourceSummary": "Rice Athletics roster + Rice cumulative stats",
+        "schoolSlug": "rice",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://riceowls.com/sports/baseball/roster/caden-mitchell/11384",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "rice-11385",
+        "name": "Grant Nicholson",
+        "school": "Rice",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "SO",
+        "handedness": "R-R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Grant Nicholson looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "SO / R-R",
+        "detailBadges": [
+          "RHP",
+          "SO",
+          "R-R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Rice Athletics roster",
+          "Rice cumulative stats"
+        ],
+        "sourceSummary": "Rice Athletics roster + Rice cumulative stats",
+        "schoolSlug": "rice",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://riceowls.com/sports/baseball/roster/grant-nicholson/11385",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "rice-11091",
+        "name": "Ryland Urbanczyk",
+        "school": "Rice",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "R-SR",
+        "handedness": "R-R",
+        "score": 3,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Ryland Urbanczyk looks like a RHP option who limits runs.",
+        "summaryMetrics": [
+          "ERA 2.83",
+          "WHIP 1.29",
+          "K/9 5.5"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "2.83"
+          },
+          {
+            "label": "WHIP",
+            "value": "1.29"
+          },
+          {
+            "label": "K/9",
+            "value": "5.5"
+          },
+          {
+            "label": "BB/9",
+            "value": "4.9"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.81"
+          },
+          {
+            "label": "IP",
+            "value": "66.7"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 13.954545454545448,
+          "Command": 2.777777777777777,
+          "Damage suppression": 0
+        },
+        "metaLine": "R-SR / R-R",
+        "detailBadges": [
+          "RHP",
+          "R-SR",
+          "R-R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Rice Athletics roster",
+          "Rice cumulative stats"
+        ],
+        "sourceSummary": "Rice Athletics roster + Rice cumulative stats",
+        "schoolSlug": "rice",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://riceowls.com/sports/baseball/roster/ryland-urbanczyk/11091",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "rice-11068",
+        "name": "Ethan Atchley",
+        "school": "Rice",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "JR",
+        "handedness": "R-R",
+        "score": 10,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Ethan Atchley gives Toledo a live pitching snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "ERA 6.06",
+          "WHIP 1.29",
+          "K/9 7.7"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "6.06"
+          },
+          {
+            "label": "WHIP",
+            "value": "1.29"
+          },
+          {
+            "label": "K/9",
+            "value": "7.7"
+          },
+          {
+            "label": "BB/9",
+            "value": "4.1"
+          },
+          {
+            "label": "HR/9",
+            "value": "1.10"
+          },
+          {
+            "label": "IP",
+            "value": "32.7"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 33.76623376623377,
+          "Command": 17.333333333333336,
+          "Damage suppression": 0
+        },
+        "metaLine": "JR / R-R",
+        "detailBadges": [
+          "RHP",
+          "JR",
+          "R-R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Rice Athletics roster",
+          "Rice cumulative stats"
+        ],
+        "sourceSummary": "Rice Athletics roster + Rice cumulative stats",
+        "schoolSlug": "rice",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://riceowls.com/sports/baseball/roster/ethan-atchley/11068",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "rice-11121",
+        "name": "Logan Voelz",
+        "school": "Rice",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "JR",
+        "handedness": "R-R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Logan Voelz looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "JR / R-R",
+        "detailBadges": [
+          "RHP",
+          "JR",
+          "R-R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Rice Athletics roster",
+          "Rice cumulative stats"
+        ],
+        "sourceSummary": "Rice Athletics roster + Rice cumulative stats",
+        "schoolSlug": "rice",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://riceowls.com/sports/baseball/roster/logan-voelz/11121",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "rice-11372",
+        "name": "Landon West",
+        "school": "Rice",
+        "role": "Hitter",
+        "position": "C/1B",
+        "classYear": "SR",
+        "handedness": "R-R",
+        "score": 3,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Landon West gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG .143",
+          "OBP .265",
+          "SLG .190"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": ".143"
+          },
+          {
+            "label": "OBP",
+            "value": ".265"
+          },
+          {
+            "label": "SLG",
+            "value": ".190"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "3"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 22.22222222222222,
+          "Speed": 0
+        },
+        "metaLine": "SR / R-R",
+        "detailBadges": [
+          "C/1B",
+          "SR",
+          "R-R",
+          "Hitter"
+        ],
+        "leaderboards": [
+          "Rice Athletics roster",
+          "Rice cumulative stats"
+        ],
+        "sourceSummary": "Rice Athletics roster + Rice cumulative stats",
+        "schoolSlug": "rice",
+        "compositeRole": "Hitter",
+        "profileUrl": "https://riceowls.com/sports/baseball/roster/landon-west/11372",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "rice-11386",
+        "name": "Brandon Creek",
+        "school": "Rice",
+        "role": "Pitcher",
+        "position": "INF",
+        "classYear": "SO",
+        "handedness": "R-R",
+        "score": 23,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Brandon Creek looks like a INF option who misses bats.",
+        "summaryMetrics": [
+          "ERA 6.00",
+          "WHIP 2.00",
+          "K/9 18.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "6.00"
+          },
+          {
+            "label": "WHIP",
+            "value": "2.00"
+          },
+          {
+            "label": "K/9",
+            "value": "18.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "9.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "3.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 100,
+          "Command": 20,
+          "Damage suppression": 0
+        },
+        "metaLine": "SO / R-R",
+        "detailBadges": [
+          "INF",
+          "SO",
+          "R-R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Rice Athletics roster",
+          "Rice cumulative stats"
+        ],
+        "sourceSummary": "Rice Athletics roster + Rice cumulative stats",
+        "schoolSlug": "rice",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://riceowls.com/sports/baseball/roster/brandon-creek/11386",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "rice-11387",
+        "name": "Rivers Kurland",
+        "school": "Rice",
+        "role": "Pitcher",
+        "position": "LHP",
+        "classYear": "R-FR",
+        "handedness": "L-L",
+        "score": 9,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Rivers Kurland gives Toledo a live pitching snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "ERA 5.71",
+          "WHIP 1.50",
+          "K/9 8.3"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "5.71"
+          },
+          {
+            "label": "WHIP",
+            "value": "1.50"
+          },
+          {
+            "label": "K/9",
+            "value": "8.3"
+          },
+          {
+            "label": "BB/9",
+            "value": "5.7"
+          },
+          {
+            "label": "HR/9",
+            "value": "1.04"
+          },
+          {
+            "label": "IP",
+            "value": "17.3"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 39.16083916083917,
+          "Command": 9.090909090909092,
+          "Damage suppression": 0
+        },
+        "metaLine": "R-FR / L-L",
+        "detailBadges": [
+          "LHP",
+          "R-FR",
+          "L-L",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Rice Athletics roster",
+          "Rice cumulative stats"
+        ],
+        "sourceSummary": "Rice Athletics roster + Rice cumulative stats",
+        "schoolSlug": "rice",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://riceowls.com/sports/baseball/roster/rivers-kurland/11387",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "rice-11118",
+        "name": "Ty Thames",
+        "school": "Rice",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "SO",
+        "handedness": "R-R",
+        "score": 8,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Ty Thames gives Toledo a live pitching snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "ERA 4.56",
+          "WHIP 1.35",
+          "K/9 7.4"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "4.56"
+          },
+          {
+            "label": "WHIP",
+            "value": "1.35"
+          },
+          {
+            "label": "K/9",
+            "value": "7.4"
+          },
+          {
+            "label": "BB/9",
+            "value": "4.9"
+          },
+          {
+            "label": "HR/9",
+            "value": "1.33"
+          },
+          {
+            "label": "IP",
+            "value": "47.3"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 31.04993597951344,
+          "Command": 9.999999999999995,
+          "Damage suppression": 0
+        },
+        "metaLine": "SO / R-R",
+        "detailBadges": [
+          "RHP",
+          "SO",
+          "R-R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Rice Athletics roster",
+          "Rice cumulative stats"
+        ],
+        "sourceSummary": "Rice Athletics roster + Rice cumulative stats",
+        "schoolSlug": "rice",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://riceowls.com/sports/baseball/roster/ty-thames/11118",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "rice-11388",
+        "name": "Zachary Gingrich",
+        "school": "Rice",
+        "role": "Pitcher",
+        "position": "OF",
+        "classYear": "SO",
+        "handedness": "L-R",
+        "score": 19,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Zachary Gingrich looks like a OF option who limits runs and misses bats.",
+        "summaryMetrics": [
+          "ERA 0.00",
+          "WHIP 1.50",
+          "K/9 13.5"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "0.00"
+          },
+          {
+            "label": "WHIP",
+            "value": "1.50"
+          },
+          {
+            "label": "K/9",
+            "value": "13.5"
+          },
+          {
+            "label": "BB/9",
+            "value": "9.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "2.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 86.36363636363636,
+          "Command": 10,
+          "Damage suppression": 0
+        },
+        "metaLine": "SO / L-R",
+        "detailBadges": [
+          "OF",
+          "SO",
+          "L-R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Rice Athletics roster",
+          "Rice cumulative stats"
+        ],
+        "sourceSummary": "Rice Athletics roster + Rice cumulative stats",
+        "schoolSlug": "rice",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://riceowls.com/sports/baseball/roster/zachary-gingrich/11388",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "rice-11107",
+        "name": "Anthony Diaz",
+        "school": "Rice",
+        "role": "Pitcher",
+        "position": "LHP",
+        "classYear": "SR",
+        "handedness": "R-L",
+        "score": 8,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Anthony Diaz gives Toledo a live pitching snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "ERA 5.30",
+          "WHIP 1.35",
+          "K/9 6.8"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "5.30"
+          },
+          {
+            "label": "WHIP",
+            "value": "1.35"
+          },
+          {
+            "label": "K/9",
+            "value": "6.8"
+          },
+          {
+            "label": "BB/9",
+            "value": "3.8"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.76"
+          },
+          {
+            "label": "IP",
+            "value": "35.7"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 25.57349192863212,
+          "Command": 16,
+          "Damage suppression": 0
+        },
+        "metaLine": "SR / R-L",
+        "detailBadges": [
+          "LHP",
+          "SR",
+          "R-L",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Rice Athletics roster",
+          "Rice cumulative stats"
+        ],
+        "sourceSummary": "Rice Athletics roster + Rice cumulative stats",
+        "schoolSlug": "rice",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://riceowls.com/sports/baseball/roster/anthony-diaz/11107",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "rice-11115",
+        "name": "Brayden Sharp",
+        "school": "Rice",
+        "role": "Pitcher",
+        "position": "LHP/OF",
+        "classYear": "R-JR",
+        "handedness": "L-L",
+        "score": 14,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Brayden Sharp looks like a LHP/OF option who misses bats.",
+        "summaryMetrics": [
+          "ERA 4.15",
+          "WHIP 1.48",
+          "K/9 10.6"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "4.15"
+          },
+          {
+            "label": "WHIP",
+            "value": "1.48"
+          },
+          {
+            "label": "K/9",
+            "value": "10.6"
+          },
+          {
+            "label": "BB/9",
+            "value": "6.2"
+          },
+          {
+            "label": "HR/9",
+            "value": "1.45"
+          },
+          {
+            "label": "IP",
+            "value": "43.3"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 59.930069930069926,
+          "Command": 13.999999999999998,
+          "Damage suppression": 0
+        },
+        "metaLine": "R-JR / L-L",
+        "detailBadges": [
+          "LHP/OF",
+          "R-JR",
+          "L-L",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Rice Athletics roster",
+          "Rice cumulative stats"
+        ],
+        "sourceSummary": "Rice Athletics roster + Rice cumulative stats",
+        "schoolSlug": "rice",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://riceowls.com/sports/baseball/roster/brayden-sharp/11115",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "rice-11088",
+        "name": "Preston Sullivan",
+        "school": "Rice",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "SO",
+        "handedness": "R-R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Preston Sullivan looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "SO / R-R",
+        "detailBadges": [
+          "RHP",
+          "SO",
+          "R-R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Rice Athletics roster"
+        ],
+        "sourceSummary": "Rice Athletics roster",
+        "schoolSlug": "rice",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://riceowls.com/sports/baseball/roster/preston-sullivan/11088",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "rice-11397",
+        "name": "Ethan Rivers",
+        "school": "Rice",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "FR",
+        "handedness": "R-R",
+        "score": 4,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Ethan Rivers gives Toledo a live pitching snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "ERA 8.31",
+          "WHIP 2.31",
+          "K/9 6.2"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "8.31"
+          },
+          {
+            "label": "WHIP",
+            "value": "2.31"
+          },
+          {
+            "label": "K/9",
+            "value": "6.2"
+          },
+          {
+            "label": "BB/9",
+            "value": "14.5"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "4.3"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 20.27972027972028,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "FR / R-R",
+        "detailBadges": [
+          "RHP",
+          "FR",
+          "R-R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Rice Athletics roster",
+          "Rice cumulative stats"
+        ],
+        "sourceSummary": "Rice Athletics roster + Rice cumulative stats",
+        "schoolSlug": "rice",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://riceowls.com/sports/baseball/roster/ethan-rivers/11397",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "rice-11389",
+        "name": "Parker Mitzel",
+        "school": "Rice",
+        "role": "Pitcher",
+        "position": "RHP/OF",
+        "classYear": "FR",
+        "handedness": "R-R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Parker Mitzel looks like a RHP/OF option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "FR / R-R",
+        "detailBadges": [
+          "RHP/OF",
+          "FR",
+          "R-R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Rice Athletics roster"
+        ],
+        "sourceSummary": "Rice Athletics roster",
+        "schoolSlug": "rice",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://riceowls.com/sports/baseball/roster/parker-mitzel/11389",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "rice-11067",
+        "name": "Jeremiah Arnett",
+        "school": "Rice",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "SR",
+        "handedness": "R-R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Jeremiah Arnett gives Toledo a live pitching snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "ERA 7.36",
+          "WHIP 1.87",
+          "K/9 3.9"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "7.36"
+          },
+          {
+            "label": "WHIP",
+            "value": "1.87"
+          },
+          {
+            "label": "K/9",
+            "value": "3.9"
+          },
+          {
+            "label": "BB/9",
+            "value": "4.2"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.70"
+          },
+          {
+            "label": "IP",
+            "value": "25.7"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "SR / R-R",
+        "detailBadges": [
+          "RHP",
+          "SR",
+          "R-R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Rice Athletics roster",
+          "Rice cumulative stats"
+        ],
+        "sourceSummary": "Rice Athletics roster + Rice cumulative stats",
+        "schoolSlug": "rice",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://riceowls.com/sports/baseball/roster/jeremiah-arnett/11067",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "rice-11391",
+        "name": "David Wilson",
+        "school": "Rice",
+        "role": "Pitcher",
+        "position": "LHP",
+        "classYear": "JR",
+        "handedness": "L-L",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "David Wilson looks like a LHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "JR / L-L",
+        "detailBadges": [
+          "LHP",
+          "JR",
+          "L-L",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Rice Athletics roster"
+        ],
+        "sourceSummary": "Rice Athletics roster",
+        "schoolSlug": "rice",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://riceowls.com/sports/baseball/roster/david-wilson/11391",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "rice-11392",
+        "name": "Isaac Robles",
+        "school": "Rice",
+        "role": "Pitcher",
+        "position": "RHP/INF",
+        "classYear": "FR",
+        "handedness": "R-R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Isaac Robles looks like a RHP/INF option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "FR / R-R",
+        "detailBadges": [
+          "RHP/INF",
+          "FR",
+          "R-R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Rice Athletics roster"
+        ],
+        "sourceSummary": "Rice Athletics roster",
+        "schoolSlug": "rice",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://riceowls.com/sports/baseball/roster/isaac-robles/11392",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "rice-11071",
+        "name": "Hiram Bocachica Jr.",
+        "school": "Rice",
+        "role": "Hitter",
+        "position": "INF",
+        "classYear": "JR",
+        "handedness": "R-R",
+        "score": 20,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Hiram Bocachica Jr. gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG .213",
+          "OBP .329",
+          "SLG .326"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": ".213"
+          },
+          {
+            "label": "OBP",
+            "value": ".329"
+          },
+          {
+            "label": "SLG",
+            "value": ".326"
+          },
+          {
+            "label": "HR",
+            "value": "2"
+          },
+          {
+            "label": "RBI",
+            "value": "15"
+          },
+          {
+            "label": "SB",
+            "value": "3"
+          }
+        ],
+        "components": {
+          "On-base": 27.222222222222214,
+          "Power": 1.5789473684210544,
+          "Contact": 0,
+          "Discipline": 69.56521739130433,
+          "Speed": 10
+        },
+        "metaLine": "JR / R-R",
+        "detailBadges": [
+          "INF",
+          "JR",
+          "R-R",
+          "Hitter"
+        ],
+        "leaderboards": [
+          "Rice Athletics roster",
+          "Rice cumulative stats"
+        ],
+        "sourceSummary": "Rice Athletics roster + Rice cumulative stats",
+        "schoolSlug": "rice",
+        "compositeRole": "Hitter",
+        "profileUrl": "https://riceowls.com/sports/baseball/roster/hiram-bocachica-jr/11071",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "rice-11394",
+        "name": "Gabe Rozenfeld",
+        "school": "Rice",
+        "role": "Pitcher",
+        "position": "LHP",
+        "classYear": "FR",
+        "handedness": "L-L",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Gabe Rozenfeld looks like a LHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "FR / L-L",
+        "detailBadges": [
+          "LHP",
+          "FR",
+          "L-L",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Rice Athletics roster"
+        ],
+        "sourceSummary": "Rice Athletics roster",
+        "schoolSlug": "rice",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://riceowls.com/sports/baseball/roster/gabe-rozenfeld/11394",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "rice-11110",
+        "name": "Zachary Fetchel",
+        "school": "Rice",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "SR",
+        "handedness": "R-R",
+        "score": 20,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Zachary Fetchel looks like a RHP option who misses bats and throws enough strikes.",
+        "summaryMetrics": [
+          "ERA 9.82",
+          "WHIP 2.18",
+          "K/9 9.8"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "9.82"
+          },
+          {
+            "label": "WHIP",
+            "value": "2.18"
+          },
+          {
+            "label": "K/9",
+            "value": "9.8"
+          },
+          {
+            "label": "BB/9",
+            "value": "2.5"
+          },
+          {
+            "label": "HR/9",
+            "value": "1.23"
+          },
+          {
+            "label": "IP",
+            "value": "7.3"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 52.892561983471076,
+          "Command": 60,
+          "Damage suppression": 0
+        },
+        "metaLine": "SR / R-R",
+        "detailBadges": [
+          "RHP",
+          "SR",
+          "R-R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Rice Athletics roster",
+          "Rice cumulative stats"
+        ],
+        "sourceSummary": "Rice Athletics roster + Rice cumulative stats",
+        "schoolSlug": "rice",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://riceowls.com/sports/baseball/roster/zachary-fetchel/11110",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "rice-11395",
+        "name": "Juliocesar Hernandez",
+        "school": "Rice",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "FR",
+        "handedness": "R-R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Juliocesar Hernandez looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "FR / R-R",
+        "detailBadges": [
+          "RHP",
+          "FR",
+          "R-R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Rice Athletics roster"
+        ],
+        "sourceSummary": "Rice Athletics roster",
+        "schoolSlug": "rice",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://riceowls.com/sports/baseball/roster/juliocesar-hernandez/11395",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "rice-11396",
+        "name": "Silas Newport",
+        "school": "Rice",
+        "role": "Hitter",
+        "position": "OF",
+        "classYear": "FR",
+        "handedness": "L-L",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Silas Newport gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "FR / L-L",
+        "detailBadges": [
+          "OF",
+          "FR",
+          "L-L",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Rice Athletics roster"
+        ],
+        "sourceSummary": "Rice Athletics roster",
+        "schoolSlug": "rice",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://riceowls.com/sports/baseball/roster/silas-newport/11396",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "rice-11109",
+        "name": "Robert Fernandez",
+        "school": "Rice",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "GR",
+        "handedness": "R-R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Robert Fernandez looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "GR / R-R",
+        "detailBadges": [
+          "RHP",
+          "GR",
+          "R-R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Rice Athletics roster"
+        ],
+        "sourceSummary": "Rice Athletics roster",
+        "schoolSlug": "rice",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://riceowls.com/sports/baseball/roster/robert-fernandez/11109",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "rice-11098",
+        "name": "Ty Baker",
+        "school": "Rice",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "R-JR",
+        "handedness": "R-R",
+        "score": 6,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Ty Baker looks like a RHP option who limits runs.",
+        "summaryMetrics": [
+          "ERA 3.57",
+          "WHIP 1.64",
+          "K/9 7.1"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "3.57"
+          },
+          {
+            "label": "WHIP",
+            "value": "1.64"
+          },
+          {
+            "label": "K/9",
+            "value": "7.1"
+          },
+          {
+            "label": "BB/9",
+            "value": "9.7"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.51"
+          },
+          {
+            "label": "IP",
+            "value": "17.7"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 28.473413379073754,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "R-JR / R-R",
+        "detailBadges": [
+          "RHP",
+          "R-JR",
+          "R-R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Rice Athletics roster",
+          "Rice cumulative stats"
+        ],
+        "sourceSummary": "Rice Athletics roster + Rice cumulative stats",
+        "schoolSlug": "rice",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://riceowls.com/sports/baseball/roster/ty-baker/11098",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "rice-11099",
+        "name": "Jackson Blank",
+        "school": "Rice",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "SR",
+        "handedness": "R-R",
+        "score": 7,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Jackson Blank gives Toledo a live pitching snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "ERA 8.53",
+          "WHIP 2.26",
+          "K/9 8.1"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "8.53"
+          },
+          {
+            "label": "WHIP",
+            "value": "2.26"
+          },
+          {
+            "label": "K/9",
+            "value": "8.1"
+          },
+          {
+            "label": "BB/9",
+            "value": "8.1"
+          },
+          {
+            "label": "HR/9",
+            "value": "1.89"
+          },
+          {
+            "label": "IP",
+            "value": "19.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 36.84210526315789,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "SR / R-R",
+        "detailBadges": [
+          "RHP",
+          "SR",
+          "R-R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Rice Athletics roster",
+          "Rice cumulative stats"
+        ],
+        "sourceSummary": "Rice Athletics roster + Rice cumulative stats",
+        "schoolSlug": "rice",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://riceowls.com/sports/baseball/roster/jackson-blank/11099",
+        "espnAthleteId": ""
+      },
+      {
         "id": "richmond-7808",
         "name": "PJ Hughes",
         "school": "Richmond",
@@ -137028,12 +139793,12 @@
         "espnAthleteId": ""
       },
       {
-        "id": "st-thomas-mn-11579",
+        "id": "st-thomas-mn-12286",
         "name": "Sean Marlow",
         "school": "St. Thomas (MN)",
         "role": "Hitter",
         "position": "C/UTIL",
-        "classYear": "R-SO",
+        "classYear": "3RD",
         "handedness": "R/R",
         "score": 0,
         "fit": {
@@ -137042,22 +139807,22 @@
         },
         "summary": "Sean Marlow gives Toledo a live offensive snapshot from the public cumulative stats feed.",
         "summaryMetrics": [
-          "AVG .143",
-          "OBP .143",
-          "SLG .143"
+          "AVG --",
+          "OBP --",
+          "SLG --"
         ],
         "statCards": [
           {
             "label": "AVG",
-            "value": ".143"
+            "value": "--"
           },
           {
             "label": "OBP",
-            "value": ".143"
+            "value": "--"
           },
           {
             "label": "SLG",
-            "value": ".143"
+            "value": "--"
           },
           {
             "label": "HR",
@@ -137065,11 +139830,11 @@
           },
           {
             "label": "RBI",
-            "value": "1"
+            "value": "0"
           },
           {
             "label": "SB",
-            "value": "1"
+            "value": "0"
           }
         ],
         "components": {
@@ -137077,56 +139842,123 @@
           "Power": 0,
           "Contact": 0,
           "Discipline": 0,
-          "Speed": 3.3333333333333335
+          "Speed": 0
         },
-        "metaLine": "R-SO / R/R",
+        "metaLine": "3RD / R/R",
         "detailBadges": [
           "C/UTIL",
-          "R-SO",
+          "3RD",
           "R/R",
-          "Hitter"
+          "Rostered"
         ],
         "leaderboards": [
-          "St. Thomas (MN) Athletics roster",
-          "St. Thomas (MN) cumulative stats"
+          "St. Thomas (MN) Athletics roster"
         ],
-        "sourceSummary": "St. Thomas (MN) Athletics roster + St. Thomas (MN) cumulative stats",
+        "sourceSummary": "St. Thomas (MN) Athletics roster",
         "schoolSlug": "st-thomas-mn",
-        "compositeRole": "Hitter",
-        "profileUrl": "https://tommiesports.com/sports/baseball/roster/sean-marlow/11579",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://tommiesports.com/sports/baseball/roster/sean-marlow/12286",
         "espnAthleteId": ""
       },
       {
-        "id": "st-thomas-mn-11592",
+        "id": "st-thomas-mn-12312",
+        "name": "Joe Fenlon",
+        "school": "St. Thomas (MN)",
+        "role": "Hitter",
+        "position": "INF",
+        "classYear": "1ST",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Joe Fenlon gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "1ST / R/R",
+        "detailBadges": [
+          "INF",
+          "1ST",
+          "R/R",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "St. Thomas (MN) Athletics roster"
+        ],
+        "sourceSummary": "St. Thomas (MN) Athletics roster",
+        "schoolSlug": "st-thomas-mn",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://tommiesports.com/sports/baseball/roster/joe-fenlon/12312",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "st-thomas-mn-12308",
         "name": "Zan Von Schlegell",
         "school": "St. Thomas (MN)",
         "role": "Hitter",
         "position": "INF",
-        "classYear": "JR",
+        "classYear": "4TH",
         "handedness": "R/R",
-        "score": 30,
+        "score": 0,
         "fit": {
           "label": "Depth",
           "className": "fit-depth"
         },
         "summary": "Zan Von Schlegell gives Toledo a live offensive snapshot from the public cumulative stats feed.",
         "summaryMetrics": [
-          "AVG .243",
-          "OBP .374",
-          "SLG .329"
+          "AVG --",
+          "OBP --",
+          "SLG --"
         ],
         "statCards": [
           {
             "label": "AVG",
-            "value": ".243"
+            "value": "--"
           },
           {
             "label": "OBP",
-            "value": ".374"
+            "value": "--"
           },
           {
             "label": "SLG",
-            "value": ".329"
+            "value": "--"
           },
           {
             "label": "HR",
@@ -137134,137 +139966,67 @@
           },
           {
             "label": "RBI",
-            "value": "10"
+            "value": "0"
           },
           {
             "label": "SB",
-            "value": "1"
+            "value": "0"
           }
         ],
         "components": {
-          "On-base": 52.222222222222214,
-          "Power": 2.3684210526315814,
-          "Contact": 14.374999999999996,
-          "Discipline": 66.66666666666666,
-          "Speed": 3.3333333333333335
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
         },
-        "metaLine": "JR / R/R",
+        "metaLine": "4TH / R/R",
         "detailBadges": [
           "INF",
-          "JR",
+          "4TH",
           "R/R",
-          "Hitter"
+          "Rostered"
         ],
         "leaderboards": [
-          "St. Thomas (MN) Athletics roster",
-          "St. Thomas (MN) cumulative stats"
+          "St. Thomas (MN) Athletics roster"
         ],
-        "sourceSummary": "St. Thomas (MN) Athletics roster + St. Thomas (MN) cumulative stats",
+        "sourceSummary": "St. Thomas (MN) Athletics roster",
         "schoolSlug": "st-thomas-mn",
-        "compositeRole": "Hitter",
-        "profileUrl": "https://tommiesports.com/sports/baseball/roster/zan-von-schlegell/11592",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://tommiesports.com/sports/baseball/roster/zan-von-schlegell/12308",
         "espnAthleteId": ""
       },
       {
-        "id": "st-thomas-mn-11575",
+        "id": "st-thomas-mn-12278",
         "name": "Easton Fritcher",
         "school": "St. Thomas (MN)",
-        "role": "Pitcher",
-        "position": "LHP/OF",
-        "classYear": "R-JR",
+        "role": "Hitter",
+        "position": "OF",
+        "classYear": "4TH",
         "handedness": "L/L",
         "score": 0,
         "fit": {
           "label": "Depth",
           "className": "fit-depth"
         },
-        "summary": "Easton Fritcher looks like a LHP/OF option who throws enough strikes.",
+        "summary": "Easton Fritcher gives Toledo a live offensive snapshot from the public cumulative stats feed.",
         "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "R-JR / L/L",
-        "detailBadges": [
-          "LHP/OF",
-          "R-JR",
-          "L/L",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "St. Thomas (MN) Athletics roster",
-          "St. Thomas (MN) cumulative stats"
-        ],
-        "sourceSummary": "St. Thomas (MN) Athletics roster + St. Thomas (MN) cumulative stats",
-        "schoolSlug": "st-thomas-mn",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://tommiesports.com/sports/baseball/roster/easton-fritcher/11575",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "st-thomas-mn-11609",
-        "name": "Nolan Welke",
-        "school": "St. Thomas (MN)",
-        "role": "Hitter",
-        "position": "OF",
-        "classYear": "FR",
-        "handedness": "L/R",
-        "score": 47,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Nolan Welke profiles as a OF piece who gets on base at a high clip.",
-        "summaryMetrics": [
-          "AVG .294",
-          "OBP .419",
-          "SLG .412"
+          "AVG --",
+          "OBP --",
+          "SLG --"
         ],
         "statCards": [
           {
             "label": "AVG",
-            "value": ".294"
+            "value": "--"
           },
           {
             "label": "OBP",
-            "value": ".419"
+            "value": "--"
           },
           {
             "label": "SLG",
-            "value": ".412"
+            "value": "--"
           },
           {
             "label": "HR",
@@ -137272,182 +140034,383 @@
           },
           {
             "label": "RBI",
-            "value": "11"
+            "value": "0"
           },
           {
             "label": "SB",
-            "value": "1"
+            "value": "0"
           }
         ],
         "components": {
-          "On-base": 77.2222222222222,
-          "Power": 24.21052631578947,
-          "Contact": 46.249999999999986,
-          "Discipline": 54.166666666666664,
-          "Speed": 3.3333333333333335
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
         },
-        "metaLine": "FR / L/R",
+        "metaLine": "4TH / L/L",
         "detailBadges": [
           "OF",
-          "FR",
-          "L/R",
-          "Hitter"
+          "4TH",
+          "L/L",
+          "Rostered"
         ],
         "leaderboards": [
-          "St. Thomas (MN) Athletics roster",
-          "St. Thomas (MN) cumulative stats"
+          "St. Thomas (MN) Athletics roster"
         ],
-        "sourceSummary": "St. Thomas (MN) Athletics roster + St. Thomas (MN) cumulative stats",
+        "sourceSummary": "St. Thomas (MN) Athletics roster",
         "schoolSlug": "st-thomas-mn",
-        "compositeRole": "Hitter",
-        "profileUrl": "https://tommiesports.com/sports/baseball/roster/nolan-welke/11609",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://tommiesports.com/sports/baseball/roster/easton-fritcher/12278",
         "espnAthleteId": ""
       },
       {
-        "id": "st-thomas-mn-11580",
-        "name": "Matthew Maulik",
+        "id": "st-thomas-mn-12313",
+        "name": "Sam Abrahamson",
         "school": "St. Thomas (MN)",
         "role": "Hitter",
         "position": "INF",
-        "classYear": "JR",
+        "classYear": "1ST",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Sam Abrahamson gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "1ST / R/R",
+        "detailBadges": [
+          "INF",
+          "1ST",
+          "R/R",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "St. Thomas (MN) Athletics roster"
+        ],
+        "sourceSummary": "St. Thomas (MN) Athletics roster",
+        "schoolSlug": "st-thomas-mn",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://tommiesports.com/sports/baseball/roster/sam-abrahamson/12313",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "st-thomas-mn-12309",
+        "name": "Nolan Welke",
+        "school": "St. Thomas (MN)",
+        "role": "Hitter",
+        "position": "OF",
+        "classYear": "2ND",
         "handedness": "L/R",
-        "score": 21,
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Nolan Welke gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "2ND / L/R",
+        "detailBadges": [
+          "OF",
+          "2ND",
+          "L/R",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "St. Thomas (MN) Athletics roster"
+        ],
+        "sourceSummary": "St. Thomas (MN) Athletics roster",
+        "schoolSlug": "st-thomas-mn",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://tommiesports.com/sports/baseball/roster/nolan-welke/12309",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "st-thomas-mn-12288",
+        "name": "Matthew Maulik",
+        "school": "St. Thomas (MN)",
+        "role": "Hitter",
+        "position": "OF",
+        "classYear": "4TH",
+        "handedness": "L/R",
+        "score": 0,
         "fit": {
           "label": "Depth",
           "className": "fit-depth"
         },
         "summary": "Matthew Maulik gives Toledo a live offensive snapshot from the public cumulative stats feed.",
         "summaryMetrics": [
-          "AVG .273",
-          "OBP .302",
-          "SLG .448"
+          "AVG --",
+          "OBP --",
+          "SLG --"
         ],
         "statCards": [
           {
             "label": "AVG",
-            "value": ".273"
+            "value": "--"
           },
           {
             "label": "OBP",
-            "value": ".302"
+            "value": "--"
           },
           {
             "label": "SLG",
-            "value": ".448"
+            "value": "--"
           },
           {
             "label": "HR",
-            "value": "6"
+            "value": "0"
           },
           {
             "label": "RBI",
-            "value": "35"
+            "value": "0"
           },
           {
             "label": "SB",
-            "value": "5"
+            "value": "0"
           }
         ],
         "components": {
-          "On-base": 12.222222222222202,
-          "Power": 33.684210526315795,
-          "Contact": 33.12500000000001,
-          "Discipline": 3.9215686274509785,
-          "Speed": 16.666666666666664
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
         },
-        "metaLine": "JR / L/R",
+        "metaLine": "4TH / L/R",
         "detailBadges": [
-          "INF",
-          "JR",
+          "OF",
+          "4TH",
           "L/R",
-          "Hitter"
+          "Rostered"
         ],
         "leaderboards": [
-          "St. Thomas (MN) Athletics roster",
-          "St. Thomas (MN) cumulative stats"
+          "St. Thomas (MN) Athletics roster"
         ],
-        "sourceSummary": "St. Thomas (MN) Athletics roster + St. Thomas (MN) cumulative stats",
+        "sourceSummary": "St. Thomas (MN) Athletics roster",
         "schoolSlug": "st-thomas-mn",
-        "compositeRole": "Hitter",
-        "profileUrl": "https://tommiesports.com/sports/baseball/roster/matthew-maulik/11580",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://tommiesports.com/sports/baseball/roster/matthew-maulik/12288",
         "espnAthleteId": ""
       },
       {
-        "id": "st-thomas-mn-11587",
-        "name": "Adam Puder",
+        "id": "st-thomas-mn-12314",
+        "name": "Brodie McIntire",
         "school": "St. Thomas (MN)",
         "role": "Hitter",
         "position": "INF",
-        "classYear": "R-SO",
+        "classYear": "1ST",
         "handedness": "R/R",
-        "score": 40,
+        "score": 0,
         "fit": {
           "label": "Depth",
           "className": "fit-depth"
         },
-        "summary": "Adam Puder profiles as a INF piece who adds running-game pressure.",
+        "summary": "Brodie McIntire gives Toledo a live offensive snapshot from the public cumulative stats feed.",
         "summaryMetrics": [
-          "AVG .297",
-          "OBP .361",
-          "SLG .431"
+          "AVG --",
+          "OBP --",
+          "SLG --"
         ],
         "statCards": [
           {
             "label": "AVG",
-            "value": ".297"
+            "value": "--"
           },
           {
             "label": "OBP",
-            "value": ".361"
+            "value": "--"
           },
           {
             "label": "SLG",
-            "value": ".431"
+            "value": "--"
           },
           {
             "label": "HR",
-            "value": "3"
+            "value": "0"
           },
           {
             "label": "RBI",
-            "value": "26"
+            "value": "0"
           },
           {
             "label": "SB",
-            "value": "18"
+            "value": "0"
           }
         ],
         "components": {
-          "On-base": 44.99999999999998,
-          "Power": 29.210526315789476,
-          "Contact": 48.12499999999999,
-          "Discipline": 22.22222222222222,
-          "Speed": 60
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
         },
-        "metaLine": "R-SO / R/R",
+        "metaLine": "1ST / R/R",
         "detailBadges": [
           "INF",
-          "R-SO",
+          "1ST",
           "R/R",
-          "Hitter"
+          "Rostered"
         ],
         "leaderboards": [
-          "St. Thomas (MN) Athletics roster",
-          "St. Thomas (MN) cumulative stats"
+          "St. Thomas (MN) Athletics roster"
         ],
-        "sourceSummary": "St. Thomas (MN) Athletics roster + St. Thomas (MN) cumulative stats",
+        "sourceSummary": "St. Thomas (MN) Athletics roster",
         "schoolSlug": "st-thomas-mn",
-        "compositeRole": "Hitter",
-        "profileUrl": "https://tommiesports.com/sports/baseball/roster/adam-puder/11587",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://tommiesports.com/sports/baseball/roster/brodie-mcintire/12314",
         "espnAthleteId": ""
       },
       {
-        "id": "st-thomas-mn-11576",
-        "name": "Alex Hendrickson",
+        "id": "st-thomas-mn-12298",
+        "name": "Adam Puder",
         "school": "St. Thomas (MN)",
         "role": "Hitter",
         "position": "INF",
-        "classYear": "SO",
+        "classYear": "3RD",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Adam Puder gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "3RD / R/R",
+        "detailBadges": [
+          "INF",
+          "3RD",
+          "R/R",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "St. Thomas (MN) Athletics roster"
+        ],
+        "sourceSummary": "St. Thomas (MN) Athletics roster",
+        "schoolSlug": "st-thomas-mn",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://tommiesports.com/sports/baseball/roster/adam-puder/12298",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "st-thomas-mn-12280",
+        "name": "Alex Hendrickson",
+        "school": "St. Thomas (MN)",
+        "role": "Hitter",
+        "position": "INF/OF",
+        "classYear": "3RD",
         "handedness": "L/R",
         "score": 0,
         "fit": {
@@ -137493,10 +140456,10 @@
           "Discipline": 0,
           "Speed": 0
         },
-        "metaLine": "SO / L/R",
+        "metaLine": "3RD / L/R",
         "detailBadges": [
-          "INF",
-          "SO",
+          "INF/OF",
+          "3RD",
           "L/R",
           "Rostered"
         ],
@@ -137506,178 +140469,244 @@
         "sourceSummary": "St. Thomas (MN) Athletics roster",
         "schoolSlug": "st-thomas-mn",
         "compositeRole": "Rostered",
-        "profileUrl": "https://tommiesports.com/sports/baseball/roster/alex-hendrickson/11576",
+        "profileUrl": "https://tommiesports.com/sports/baseball/roster/alex-hendrickson/12280",
         "espnAthleteId": ""
       },
       {
-        "id": "st-thomas-mn-11570",
+        "id": "st-thomas-mn-12270",
         "name": "Easton Bobb",
         "school": "St. Thomas (MN)",
         "role": "Pitcher",
         "position": "LHP",
-        "classYear": "SO",
+        "classYear": "3RD",
         "handedness": "L/L",
-        "score": 6,
+        "score": 0,
         "fit": {
           "label": "Depth",
           "className": "fit-depth"
         },
-        "summary": "Easton Bobb gives Toledo a live pitching snapshot from the public cumulative stats feed.",
+        "summary": "Easton Bobb looks like a LHP option who throws enough strikes.",
         "summaryMetrics": [
-          "ERA 12.00",
-          "WHIP 2.11",
-          "K/9 7.0"
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
         ],
         "statCards": [
           {
             "label": "ERA",
-            "value": "12.00"
+            "value": "--"
           },
           {
             "label": "WHIP",
-            "value": "2.11"
+            "value": "--"
           },
           {
             "label": "K/9",
-            "value": "7.0"
+            "value": "0.0"
           },
           {
             "label": "BB/9",
-            "value": "6.0"
+            "value": "0.0"
           },
           {
             "label": "HR/9",
-            "value": "2.00"
+            "value": "0.00"
           },
           {
             "label": "IP",
-            "value": "9.0"
+            "value": "0.0"
           }
         ],
         "components": {
           "Run prevention": 0,
           "Traffic control": 0,
-          "Miss bats": 27.27272727272727,
-          "Command": 3.333333333333335,
+          "Miss bats": 0,
+          "Command": 0,
           "Damage suppression": 0
         },
-        "metaLine": "SO / L/L",
+        "metaLine": "3RD / L/L",
         "detailBadges": [
           "LHP",
-          "SO",
+          "3RD",
           "L/L",
           "Pitcher"
         ],
         "leaderboards": [
-          "St. Thomas (MN) Athletics roster",
-          "St. Thomas (MN) cumulative stats"
+          "St. Thomas (MN) Athletics roster"
         ],
-        "sourceSummary": "St. Thomas (MN) Athletics roster + St. Thomas (MN) cumulative stats",
+        "sourceSummary": "St. Thomas (MN) Athletics roster",
         "schoolSlug": "st-thomas-mn",
         "compositeRole": "Pitcher",
-        "profileUrl": "https://tommiesports.com/sports/baseball/roster/easton-bobb/11570",
+        "profileUrl": "https://tommiesports.com/sports/baseball/roster/easton-bobb/12270",
         "espnAthleteId": ""
       },
       {
-        "id": "st-thomas-mn-11602",
-        "name": "Brayden Olson",
+        "id": "st-thomas-mn-12315",
+        "name": "JD Dobis",
         "school": "St. Thomas (MN)",
         "role": "Pitcher",
         "position": "RHP",
-        "classYear": "JR",
+        "classYear": "3RD",
         "handedness": "R/R",
-        "score": 11,
+        "score": 0,
         "fit": {
           "label": "Depth",
           "className": "fit-depth"
         },
-        "summary": "Brayden Olson gives Toledo a live pitching snapshot from the public cumulative stats feed.",
+        "summary": "JD Dobis looks like a RHP option who throws enough strikes.",
         "summaryMetrics": [
-          "ERA 5.91",
-          "WHIP 1.67",
-          "K/9 8.5"
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
         ],
         "statCards": [
           {
             "label": "ERA",
-            "value": "5.91"
+            "value": "--"
           },
           {
             "label": "WHIP",
-            "value": "1.67"
+            "value": "--"
           },
           {
             "label": "K/9",
-            "value": "8.5"
+            "value": "0.0"
           },
           {
             "label": "BB/9",
-            "value": "4.9"
+            "value": "0.0"
           },
           {
             "label": "HR/9",
-            "value": "1.03"
+            "value": "0.00"
           },
           {
             "label": "IP",
-            "value": "70.0"
+            "value": "0.0"
           }
         ],
         "components": {
           "Run prevention": 0,
           "Traffic control": 0,
-          "Miss bats": 40.77922077922078,
-          "Command": 14.736842105263154,
+          "Miss bats": 0,
+          "Command": 0,
           "Damage suppression": 0
         },
-        "metaLine": "JR / R/R",
+        "metaLine": "3RD / R/R",
         "detailBadges": [
           "RHP",
-          "JR",
+          "3RD",
           "R/R",
-          "Two-Way"
+          "Pitcher"
         ],
         "leaderboards": [
-          "St. Thomas (MN) Athletics roster",
-          "St. Thomas (MN) cumulative stats"
+          "St. Thomas (MN) Athletics roster"
         ],
-        "sourceSummary": "St. Thomas (MN) Athletics roster + St. Thomas (MN) cumulative stats",
+        "sourceSummary": "St. Thomas (MN) Athletics roster",
         "schoolSlug": "st-thomas-mn",
-        "compositeRole": "Two-Way",
-        "profileUrl": "https://tommiesports.com/sports/baseball/roster/brayden-olson/11602",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://tommiesports.com/sports/baseball/roster/jd-dobis/12315",
         "espnAthleteId": ""
       },
       {
-        "id": "st-thomas-mn-11604",
+        "id": "st-thomas-mn-12294",
+        "name": "Brayden Olson",
+        "school": "St. Thomas (MN)",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "4TH",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Brayden Olson looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "4TH / R/R",
+        "detailBadges": [
+          "RHP",
+          "4TH",
+          "R/R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "St. Thomas (MN) Athletics roster"
+        ],
+        "sourceSummary": "St. Thomas (MN) Athletics roster",
+        "schoolSlug": "st-thomas-mn",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://tommiesports.com/sports/baseball/roster/brayden-olson/12294",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "st-thomas-mn-12299",
         "name": "Evan Raabe",
         "school": "St. Thomas (MN)",
         "role": "Hitter",
         "position": "OF",
-        "classYear": "FR",
+        "classYear": "2ND",
         "handedness": "L/R",
-        "score": 29,
+        "score": 0,
         "fit": {
           "label": "Depth",
           "className": "fit-depth"
         },
         "summary": "Evan Raabe gives Toledo a live offensive snapshot from the public cumulative stats feed.",
         "summaryMetrics": [
-          "AVG .269",
-          "OBP .387",
-          "SLG .308"
+          "AVG --",
+          "OBP --",
+          "SLG --"
         ],
         "statCards": [
           {
             "label": "AVG",
-            "value": ".269"
+            "value": "--"
           },
           {
             "label": "OBP",
-            "value": ".387"
+            "value": "--"
           },
           {
             "label": "SLG",
-            "value": ".308"
+            "value": "--"
           },
           {
             "label": "HR",
@@ -137685,120 +140714,50 @@
           },
           {
             "label": "RBI",
-            "value": "3"
+            "value": "0"
           },
           {
             "label": "SB",
-            "value": "3"
+            "value": "0"
           }
         ],
         "components": {
-          "On-base": 59.444444444444436,
+          "On-base": 0,
           "Power": 0,
-          "Contact": 30.625000000000007,
-          "Discipline": 22.22222222222222,
-          "Speed": 10
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
         },
-        "metaLine": "FR / L/R",
+        "metaLine": "2ND / L/R",
         "detailBadges": [
           "OF",
-          "FR",
+          "2ND",
           "L/R",
-          "Hitter"
+          "Rostered"
         ],
         "leaderboards": [
-          "St. Thomas (MN) Athletics roster",
-          "St. Thomas (MN) cumulative stats"
+          "St. Thomas (MN) Athletics roster"
         ],
-        "sourceSummary": "St. Thomas (MN) Athletics roster + St. Thomas (MN) cumulative stats",
+        "sourceSummary": "St. Thomas (MN) Athletics roster",
         "schoolSlug": "st-thomas-mn",
-        "compositeRole": "Hitter",
-        "profileUrl": "https://tommiesports.com/sports/baseball/roster/evan-raabe/11604",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://tommiesports.com/sports/baseball/roster/evan-raabe/12299",
         "espnAthleteId": ""
       },
       {
-        "id": "st-thomas-mn-11590",
-        "name": "Joe Roder",
-        "school": "St. Thomas (MN)",
-        "role": "Hitter",
-        "position": "1B/RF",
-        "classYear": "SR",
-        "handedness": "L/L",
-        "score": 36,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Joe Roder gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG .266",
-          "OBP .377",
-          "SLG .424"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": ".266"
-          },
-          {
-            "label": "OBP",
-            "value": ".377"
-          },
-          {
-            "label": "SLG",
-            "value": ".424"
-          },
-          {
-            "label": "HR",
-            "value": "6"
-          },
-          {
-            "label": "RBI",
-            "value": "42"
-          },
-          {
-            "label": "SB",
-            "value": "2"
-          }
-        ],
-        "components": {
-          "On-base": 53.88888888888887,
-          "Power": 27.368421052631575,
-          "Contact": 28.750000000000007,
-          "Discipline": 40.404040404040394,
-          "Speed": 6.666666666666667
-        },
-        "metaLine": "SR / L/L",
-        "detailBadges": [
-          "1B/RF",
-          "SR",
-          "L/L",
-          "Hitter"
-        ],
-        "leaderboards": [
-          "St. Thomas (MN) Athletics roster",
-          "St. Thomas (MN) cumulative stats"
-        ],
-        "sourceSummary": "St. Thomas (MN) Athletics roster + St. Thomas (MN) cumulative stats",
-        "schoolSlug": "st-thomas-mn",
-        "compositeRole": "Hitter",
-        "profileUrl": "https://tommiesports.com/sports/baseball/roster/joe-roder/11590",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "st-thomas-mn-11610",
-        "name": "Nathan Thode",
+        "id": "st-thomas-mn-12316",
+        "name": "Culley Ohm",
         "school": "St. Thomas (MN)",
         "role": "Hitter",
         "position": "INF",
-        "classYear": "FR",
-        "handedness": "R/R",
+        "classYear": "1ST",
+        "handedness": "L/R",
         "score": 0,
         "fit": {
           "label": "Depth",
           "className": "fit-depth"
         },
-        "summary": "Nathan Thode gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summary": "Culley Ohm gives Toledo a live offensive snapshot from the public cumulative stats feed.",
         "summaryMetrics": [
           "AVG --",
           "OBP --",
@@ -137837,11 +140796,11 @@
           "Discipline": 0,
           "Speed": 0
         },
-        "metaLine": "FR / R/R",
+        "metaLine": "1ST / L/R",
         "detailBadges": [
           "INF",
-          "FR",
-          "R/R",
+          "1ST",
+          "L/R",
           "Rostered"
         ],
         "leaderboards": [
@@ -137850,40 +140809,108 @@
         "sourceSummary": "St. Thomas (MN) Athletics roster",
         "schoolSlug": "st-thomas-mn",
         "compositeRole": "Rostered",
-        "profileUrl": "https://tommiesports.com/sports/baseball/roster/nathan-thode/11610",
+        "profileUrl": "https://tommiesports.com/sports/baseball/roster/culley-ohm/12316",
         "espnAthleteId": ""
       },
       {
-        "id": "st-thomas-mn-11593",
+        "id": "st-thomas-mn-12317",
+        "name": "Mitch Iliff",
+        "school": "St. Thomas (MN)",
+        "role": "Hitter",
+        "position": "1B",
+        "classYear": "4TH",
+        "handedness": "L/L",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Mitch Iliff gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "4TH / L/L",
+        "detailBadges": [
+          "1B",
+          "4TH",
+          "L/L",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "St. Thomas (MN) Athletics roster"
+        ],
+        "sourceSummary": "St. Thomas (MN) Athletics roster",
+        "schoolSlug": "st-thomas-mn",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://tommiesports.com/sports/baseball/roster/mitch-iliff/12317",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "st-thomas-mn-12269",
         "name": "Max Berrisford",
         "school": "St. Thomas (MN)",
         "role": "Hitter",
-        "position": "C/INF",
-        "classYear": "FR",
+        "position": "C",
+        "classYear": "2ND",
         "handedness": "R/R",
-        "score": 23,
+        "score": 0,
         "fit": {
           "label": "Depth",
           "className": "fit-depth"
         },
         "summary": "Max Berrisford gives Toledo a live offensive snapshot from the public cumulative stats feed.",
         "summaryMetrics": [
-          "AVG .239",
-          "OBP .351",
-          "SLG .301"
+          "AVG --",
+          "OBP --",
+          "SLG --"
         ],
         "statCards": [
           {
             "label": "AVG",
-            "value": ".239"
+            "value": "--"
           },
           {
             "label": "OBP",
-            "value": ".351"
+            "value": "--"
           },
           {
             "label": "SLG",
-            "value": ".301"
+            "value": "--"
           },
           {
             "label": "HR",
@@ -137891,7 +140918,7 @@
           },
           {
             "label": "RBI",
-            "value": "12"
+            "value": "0"
           },
           {
             "label": "SB",
@@ -137899,319 +140926,42 @@
           }
         ],
         "components": {
-          "On-base": 39.44444444444442,
+          "On-base": 0,
           "Power": 0,
-          "Contact": 11.874999999999993,
-          "Discipline": 59.64912280701752,
+          "Contact": 0,
+          "Discipline": 0,
           "Speed": 0
         },
-        "metaLine": "FR / R/R",
+        "metaLine": "2ND / R/R",
         "detailBadges": [
-          "C/INF",
-          "FR",
+          "C",
+          "2ND",
           "R/R",
-          "Hitter"
+          "Rostered"
         ],
         "leaderboards": [
-          "St. Thomas (MN) Athletics roster",
-          "St. Thomas (MN) cumulative stats"
+          "St. Thomas (MN) Athletics roster"
         ],
-        "sourceSummary": "St. Thomas (MN) Athletics roster + St. Thomas (MN) cumulative stats",
+        "sourceSummary": "St. Thomas (MN) Athletics roster",
         "schoolSlug": "st-thomas-mn",
-        "compositeRole": "Hitter",
-        "profileUrl": "https://tommiesports.com/sports/baseball/roster/max-berrisford/11593",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://tommiesports.com/sports/baseball/roster/max-berrisford/12269",
         "espnAthleteId": ""
       },
       {
-        "id": "st-thomas-mn-11581",
+        "id": "st-thomas-mn-12289",
         "name": "Lucas McNellis",
         "school": "St. Thomas (MN)",
         "role": "Hitter",
         "position": "C",
-        "classYear": "SO",
-        "handedness": "R/R",
-        "score": 9,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Lucas McNellis gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG .246",
-          "OBP .300",
-          "SLG .356"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": ".246"
-          },
-          {
-            "label": "OBP",
-            "value": ".300"
-          },
-          {
-            "label": "SLG",
-            "value": ".356"
-          },
-          {
-            "label": "HR",
-            "value": "3"
-          },
-          {
-            "label": "RBI",
-            "value": "18"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 11.111111111111091,
-          "Power": 9.47368421052631,
-          "Contact": 16.249999999999996,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "SO / R/R",
-        "detailBadges": [
-          "C",
-          "SO",
-          "R/R",
-          "Hitter"
-        ],
-        "leaderboards": [
-          "St. Thomas (MN) Athletics roster",
-          "St. Thomas (MN) cumulative stats"
-        ],
-        "sourceSummary": "St. Thomas (MN) Athletics roster + St. Thomas (MN) cumulative stats",
-        "schoolSlug": "st-thomas-mn",
-        "compositeRole": "Hitter",
-        "profileUrl": "https://tommiesports.com/sports/baseball/roster/lucas-mcnellis/11581",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "st-thomas-mn-11573",
-        "name": "Evan Esch",
-        "school": "St. Thomas (MN)",
-        "role": "Pitcher",
-        "position": "LHP",
-        "classYear": "GR",
-        "handedness": "L/L",
-        "score": 1,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Evan Esch gives Toledo a live pitching snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "ERA 7.50",
-          "WHIP 1.83",
-          "K/9 4.8"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "7.50"
-          },
-          {
-            "label": "WHIP",
-            "value": "1.83"
-          },
-          {
-            "label": "K/9",
-            "value": "4.8"
-          },
-          {
-            "label": "BB/9",
-            "value": "5.4"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.60"
-          },
-          {
-            "label": "IP",
-            "value": "30.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 7.272727272727271,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "GR / L/L",
-        "detailBadges": [
-          "LHP",
-          "GR",
-          "L/L",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "St. Thomas (MN) Athletics roster",
-          "St. Thomas (MN) cumulative stats"
-        ],
-        "sourceSummary": "St. Thomas (MN) Athletics roster + St. Thomas (MN) cumulative stats",
-        "schoolSlug": "st-thomas-mn",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://tommiesports.com/sports/baseball/roster/evan-esch/11573",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "st-thomas-mn-11597",
-        "name": "Chris Knowles",
-        "school": "St. Thomas (MN)",
-        "role": "Hitter",
-        "position": "UT",
-        "classYear": "GR",
-        "handedness": "N/A",
-        "score": 23,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Chris Knowles gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG .259",
-          "OBP .331",
-          "SLG .339"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": ".259"
-          },
-          {
-            "label": "OBP",
-            "value": ".331"
-          },
-          {
-            "label": "SLG",
-            "value": ".339"
-          },
-          {
-            "label": "HR",
-            "value": "1"
-          },
-          {
-            "label": "RBI",
-            "value": "10"
-          },
-          {
-            "label": "SB",
-            "value": "3"
-          }
-        ],
-        "components": {
-          "On-base": 28.33333333333333,
-          "Power": 5.000000000000005,
-          "Contact": 24.375000000000004,
-          "Discipline": 49.67320261437908,
-          "Speed": 10
-        },
-        "metaLine": "GR / N/A",
-        "detailBadges": [
-          "UT",
-          "GR",
-          "N/A",
-          "Hitter"
-        ],
-        "leaderboards": [
-          "St. Thomas (MN) Athletics roster",
-          "St. Thomas (MN) cumulative stats"
-        ],
-        "sourceSummary": "St. Thomas (MN) Athletics roster + St. Thomas (MN) cumulative stats",
-        "schoolSlug": "st-thomas-mn",
-        "compositeRole": "Hitter",
-        "profileUrl": "https://tommiesports.com/sports/baseball/roster/chris-knowles/11597",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "st-thomas-mn-11591",
-        "name": "Max Skilbeck",
-        "school": "St. Thomas (MN)",
-        "role": "Pitcher",
-        "position": "RHP",
-        "classYear": "SR",
-        "handedness": "L/R",
-        "score": 14,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Max Skilbeck looks like a RHP option who misses bats.",
-        "summaryMetrics": [
-          "ERA 10.03",
-          "WHIP 2.10",
-          "K/9 10.4"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "10.03"
-          },
-          {
-            "label": "WHIP",
-            "value": "2.10"
-          },
-          {
-            "label": "K/9",
-            "value": "10.4"
-          },
-          {
-            "label": "BB/9",
-            "value": "6.6"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.77"
-          },
-          {
-            "label": "IP",
-            "value": "23.3"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 58.311688311688314,
-          "Command": 11.76470588235294,
-          "Damage suppression": 0
-        },
-        "metaLine": "SR / L/R",
-        "detailBadges": [
-          "RHP",
-          "SR",
-          "L/R",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "St. Thomas (MN) Athletics roster",
-          "St. Thomas (MN) cumulative stats"
-        ],
-        "sourceSummary": "St. Thomas (MN) Athletics roster + St. Thomas (MN) cumulative stats",
-        "schoolSlug": "st-thomas-mn",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://tommiesports.com/sports/baseball/roster/max-skilbeck/11591",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "st-thomas-mn-10824",
-        "name": "Colin Lewandowski",
-        "school": "St. Thomas (MN)",
-        "role": "Hitter",
-        "position": "INF",
-        "classYear": "R-SO",
+        "classYear": "3RD",
         "handedness": "R/R",
         "score": 0,
         "fit": {
           "label": "Depth",
           "className": "fit-depth"
         },
-        "summary": "Colin Lewandowski gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summary": "Lucas McNellis gives Toledo a live offensive snapshot from the public cumulative stats feed.",
         "summaryMetrics": [
           "AVG --",
           "OBP --",
@@ -138250,10 +141000,10 @@
           "Discipline": 0,
           "Speed": 0
         },
-        "metaLine": "R-SO / R/R",
+        "metaLine": "3RD / R/R",
         "detailBadges": [
-          "INF",
-          "R-SO",
+          "C",
+          "3RD",
           "R/R",
           "Rostered"
         ],
@@ -138263,16 +141013,288 @@
         "sourceSummary": "St. Thomas (MN) Athletics roster",
         "schoolSlug": "st-thomas-mn",
         "compositeRole": "Rostered",
-        "profileUrl": "https://tommiesports.com/sports/baseball/roster/colin-lewandowski/10824",
+        "profileUrl": "https://tommiesports.com/sports/baseball/roster/lucas-mcnellis/12289",
         "espnAthleteId": ""
       },
       {
-        "id": "st-thomas-mn-11584",
+        "id": "st-thomas-mn-12318",
+        "name": "Wilson Guse",
+        "school": "St. Thomas (MN)",
+        "role": "Hitter",
+        "position": "INF",
+        "classYear": "1ST",
+        "handedness": "L/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Wilson Guse gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "1ST / L/R",
+        "detailBadges": [
+          "INF",
+          "1ST",
+          "L/R",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "St. Thomas (MN) Athletics roster"
+        ],
+        "sourceSummary": "St. Thomas (MN) Athletics roster",
+        "schoolSlug": "st-thomas-mn",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://tommiesports.com/sports/baseball/roster/wilson-guse/12318",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "st-thomas-mn-12319",
+        "name": "Jake Quinn",
+        "school": "St. Thomas (MN)",
+        "role": "Hitter",
+        "position": "OF",
+        "classYear": "2ND",
+        "handedness": "L/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Jake Quinn gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "2ND / L/R",
+        "detailBadges": [
+          "OF",
+          "2ND",
+          "L/R",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "St. Thomas (MN) Athletics roster"
+        ],
+        "sourceSummary": "St. Thomas (MN) Athletics roster",
+        "schoolSlug": "st-thomas-mn",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://tommiesports.com/sports/baseball/roster/jake-quinn/12319",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "st-thomas-mn-12320",
+        "name": "Matt Mieras",
+        "school": "St. Thomas (MN)",
+        "role": "Hitter",
+        "position": "C/INF",
+        "classYear": "1ST",
+        "handedness": "L/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Matt Mieras gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "1ST / L/R",
+        "detailBadges": [
+          "C/INF",
+          "1ST",
+          "L/R",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "St. Thomas (MN) Athletics roster"
+        ],
+        "sourceSummary": "St. Thomas (MN) Athletics roster",
+        "schoolSlug": "st-thomas-mn",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://tommiesports.com/sports/baseball/roster/matt-mieras/12320",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "st-thomas-mn-12321",
+        "name": "Lucas Langin",
+        "school": "St. Thomas (MN)",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "1ST",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Lucas Langin looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "1ST / R/R",
+        "detailBadges": [
+          "RHP",
+          "1ST",
+          "R/R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "St. Thomas (MN) Athletics roster"
+        ],
+        "sourceSummary": "St. Thomas (MN) Athletics roster",
+        "schoolSlug": "st-thomas-mn",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://tommiesports.com/sports/baseball/roster/lucas-langin/12321",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "st-thomas-mn-12293",
         "name": "Preston Ohm",
         "school": "St. Thomas (MN)",
         "role": "Pitcher",
         "position": "LHP",
-        "classYear": "R-FR",
+        "classYear": "2ND",
         "handedness": "L/L",
         "score": 0,
         "fit": {
@@ -138318,10 +141340,10 @@
           "Command": 0,
           "Damage suppression": 0
         },
-        "metaLine": "R-FR / L/L",
+        "metaLine": "2ND / L/L",
         "detailBadges": [
           "LHP",
-          "R-FR",
+          "2ND",
           "L/L",
           "Pitcher"
         ],
@@ -138331,81 +141353,12 @@
         "sourceSummary": "St. Thomas (MN) Athletics roster",
         "schoolSlug": "st-thomas-mn",
         "compositeRole": "Pitcher",
-        "profileUrl": "https://tommiesports.com/sports/baseball/roster/preston-ohm/11584",
+        "profileUrl": "https://tommiesports.com/sports/baseball/roster/preston-ohm/12293",
         "espnAthleteId": ""
       },
       {
-        "id": "st-thomas-mn-11599",
+        "id": "st-thomas-mn-12285",
         "name": "Landon Majerus",
-        "school": "St. Thomas (MN)",
-        "role": "Pitcher",
-        "position": "RHP",
-        "classYear": "FR",
-        "handedness": "R/R",
-        "score": 5,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Landon Majerus gives Toledo a live pitching snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "ERA 20.25",
-          "WHIP 3.25",
-          "K/9 6.8"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "20.25"
-          },
-          {
-            "label": "WHIP",
-            "value": "3.25"
-          },
-          {
-            "label": "K/9",
-            "value": "6.8"
-          },
-          {
-            "label": "BB/9",
-            "value": "16.9"
-          },
-          {
-            "label": "HR/9",
-            "value": "1.13"
-          },
-          {
-            "label": "IP",
-            "value": "8.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 25,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "FR / R/R",
-        "detailBadges": [
-          "RHP",
-          "FR",
-          "R/R",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "St. Thomas (MN) Athletics roster",
-          "St. Thomas (MN) cumulative stats"
-        ],
-        "sourceSummary": "St. Thomas (MN) Athletics roster + St. Thomas (MN) cumulative stats",
-        "schoolSlug": "st-thomas-mn",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://tommiesports.com/sports/baseball/roster/landon-majerus/11599",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "st-thomas-mn-11598",
-        "name": "Nelson Koenig",
         "school": "St. Thomas (MN)",
         "role": "Pitcher",
         "position": "RHP",
@@ -138416,20 +141369,20 @@
           "label": "Depth",
           "className": "fit-depth"
         },
-        "summary": "Nelson Koenig gives Toledo a live pitching snapshot from the public cumulative stats feed.",
+        "summary": "Landon Majerus looks like a RHP option who throws enough strikes.",
         "summaryMetrics": [
-          "ERA 27.00",
-          "WHIP 2.40",
+          "ERA --",
+          "WHIP --",
           "K/9 0.0"
         ],
         "statCards": [
           {
             "label": "ERA",
-            "value": "27.00"
+            "value": "--"
           },
           {
             "label": "WHIP",
-            "value": "2.40"
+            "value": "--"
           },
           {
             "label": "K/9",
@@ -138437,7 +141390,7 @@
           },
           {
             "label": "BB/9",
-            "value": "16.2"
+            "value": "0.0"
           },
           {
             "label": "HR/9",
@@ -138445,7 +141398,7 @@
           },
           {
             "label": "IP",
-            "value": "1.7"
+            "value": "0.0"
           }
         ],
         "components": {
@@ -138460,163 +141413,296 @@
           "RHP",
           "SO",
           "R/R",
-          "Two-Way"
+          "Pitcher"
         ],
         "leaderboards": [
-          "St. Thomas (MN) Athletics roster",
-          "St. Thomas (MN) cumulative stats"
+          "St. Thomas (MN) Athletics roster"
         ],
-        "sourceSummary": "St. Thomas (MN) Athletics roster + St. Thomas (MN) cumulative stats",
+        "sourceSummary": "St. Thomas (MN) Athletics roster",
         "schoolSlug": "st-thomas-mn",
-        "compositeRole": "Two-Way",
-        "profileUrl": "https://tommiesports.com/sports/baseball/roster/nelson-koenig/11598",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://tommiesports.com/sports/baseball/roster/landon-majerus/12285",
         "espnAthleteId": ""
       },
       {
-        "id": "st-thomas-mn-11605",
+        "id": "st-thomas-mn-12322",
+        "name": "Jack Morris",
+        "school": "St. Thomas (MN)",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "2ND",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Jack Morris looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "2ND / R/R",
+        "detailBadges": [
+          "RHP",
+          "2ND",
+          "R/R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "St. Thomas (MN) Athletics roster"
+        ],
+        "sourceSummary": "St. Thomas (MN) Athletics roster",
+        "schoolSlug": "st-thomas-mn",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://tommiesports.com/sports/baseball/roster/jack-morris/12322",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "st-thomas-mn-12300",
         "name": "AJ Rasmussen",
         "school": "St. Thomas (MN)",
         "role": "Pitcher",
         "position": "RHP",
-        "classYear": "R-SO",
+        "classYear": "3RD",
         "handedness": "R/R",
-        "score": 6,
+        "score": 0,
         "fit": {
           "label": "Depth",
           "className": "fit-depth"
         },
-        "summary": "AJ Rasmussen gives Toledo a live pitching snapshot from the public cumulative stats feed.",
+        "summary": "AJ Rasmussen looks like a RHP option who throws enough strikes.",
         "summaryMetrics": [
-          "ERA 11.91",
-          "WHIP 2.56",
-          "K/9 7.1"
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
         ],
         "statCards": [
           {
             "label": "ERA",
-            "value": "11.91"
+            "value": "--"
           },
           {
             "label": "WHIP",
-            "value": "2.56"
+            "value": "--"
           },
           {
             "label": "K/9",
-            "value": "7.1"
+            "value": "0.0"
           },
           {
             "label": "BB/9",
-            "value": "9.5"
+            "value": "0.0"
           },
           {
             "label": "HR/9",
-            "value": "1.59"
+            "value": "0.00"
           },
           {
             "label": "IP",
-            "value": "11.3"
+            "value": "0.0"
           }
         ],
         "components": {
           "Run prevention": 0,
           "Traffic control": 0,
-          "Miss bats": 28.609625668449194,
+          "Miss bats": 0,
           "Command": 0,
           "Damage suppression": 0
         },
-        "metaLine": "R-SO / R/R",
+        "metaLine": "3RD / R/R",
         "detailBadges": [
           "RHP",
-          "R-SO",
+          "3RD",
           "R/R",
           "Pitcher"
         ],
         "leaderboards": [
-          "St. Thomas (MN) Athletics roster",
-          "St. Thomas (MN) cumulative stats"
+          "St. Thomas (MN) Athletics roster"
         ],
-        "sourceSummary": "St. Thomas (MN) Athletics roster + St. Thomas (MN) cumulative stats",
+        "sourceSummary": "St. Thomas (MN) Athletics roster",
         "schoolSlug": "st-thomas-mn",
         "compositeRole": "Pitcher",
-        "profileUrl": "https://tommiesports.com/sports/baseball/roster/aj-rasmussen/11605",
+        "profileUrl": "https://tommiesports.com/sports/baseball/roster/aj-rasmussen/12300",
         "espnAthleteId": ""
       },
       {
-        "id": "st-thomas-mn-11585",
+        "id": "st-thomas-mn-12295",
         "name": "Chris Petersen",
         "school": "St. Thomas (MN)",
         "role": "Pitcher",
         "position": "RHP",
-        "classYear": "SO",
+        "classYear": "3RD",
         "handedness": "R/R",
-        "score": 4,
+        "score": 0,
         "fit": {
           "label": "Depth",
           "className": "fit-depth"
         },
-        "summary": "Chris Petersen gives Toledo a live pitching snapshot from the public cumulative stats feed.",
+        "summary": "Chris Petersen looks like a RHP option who throws enough strikes.",
         "summaryMetrics": [
-          "ERA 11.51",
-          "WHIP 2.21",
-          "K/9 6.4"
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
         ],
         "statCards": [
           {
             "label": "ERA",
-            "value": "11.51"
+            "value": "--"
           },
           {
             "label": "WHIP",
-            "value": "2.21"
+            "value": "--"
           },
           {
             "label": "K/9",
-            "value": "6.4"
+            "value": "0.0"
           },
           {
             "label": "BB/9",
-            "value": "6.0"
+            "value": "0.0"
           },
           {
             "label": "HR/9",
-            "value": "1.99"
+            "value": "0.00"
           },
           {
             "label": "IP",
-            "value": "22.7"
+            "value": "0.0"
           }
         ],
         "components": {
           "Run prevention": 0,
           "Traffic control": 0,
-          "Miss bats": 21.3903743315508,
-          "Command": 1.333333333333333,
+          "Miss bats": 0,
+          "Command": 0,
           "Damage suppression": 0
         },
-        "metaLine": "SO / R/R",
+        "metaLine": "3RD / R/R",
         "detailBadges": [
           "RHP",
-          "SO",
+          "3RD",
           "R/R",
           "Pitcher"
         ],
         "leaderboards": [
-          "St. Thomas (MN) Athletics roster",
-          "St. Thomas (MN) cumulative stats"
+          "St. Thomas (MN) Athletics roster"
         ],
-        "sourceSummary": "St. Thomas (MN) Athletics roster + St. Thomas (MN) cumulative stats",
+        "sourceSummary": "St. Thomas (MN) Athletics roster",
         "schoolSlug": "st-thomas-mn",
         "compositeRole": "Pitcher",
-        "profileUrl": "https://tommiesports.com/sports/baseball/roster/chris-petersen/11585",
+        "profileUrl": "https://tommiesports.com/sports/baseball/roster/chris-petersen/12295",
         "espnAthleteId": ""
       },
       {
-        "id": "st-thomas-mn-11574",
+        "id": "st-thomas-mn-11610",
+        "name": "Nathan Thode",
+        "school": "St. Thomas (MN)",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "RS",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Nathan Thode looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "RS / R/R",
+        "detailBadges": [
+          "RHP",
+          "RS",
+          "R/R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "St. Thomas (MN) Athletics roster"
+        ],
+        "sourceSummary": "St. Thomas (MN) Athletics roster",
+        "schoolSlug": "st-thomas-mn",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://tommiesports.com/sports/baseball/roster/nathan-thode/11610",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "st-thomas-mn-12277",
         "name": "Ezra Formaneck",
         "school": "St. Thomas (MN)",
         "role": "Pitcher",
         "position": "RHP",
-        "classYear": "R-SO",
+        "classYear": "3RD",
         "handedness": "R/R",
         "score": 0,
         "fit": {
@@ -138662,10 +141748,10 @@
           "Command": 0,
           "Damage suppression": 0
         },
-        "metaLine": "R-SO / R/R",
+        "metaLine": "3RD / R/R",
         "detailBadges": [
           "RHP",
-          "R-SO",
+          "3RD",
           "R/R",
           "Pitcher"
         ],
@@ -138675,16 +141761,16 @@
         "sourceSummary": "St. Thomas (MN) Athletics roster",
         "schoolSlug": "st-thomas-mn",
         "compositeRole": "Pitcher",
-        "profileUrl": "https://tommiesports.com/sports/baseball/roster/ezra-formaneck/11574",
+        "profileUrl": "https://tommiesports.com/sports/baseball/roster/ezra-formaneck/12277",
         "espnAthleteId": ""
       },
       {
-        "id": "st-thomas-mn-11596",
+        "id": "st-thomas-mn-12279",
         "name": "Noah Hahn",
         "school": "St. Thomas (MN)",
         "role": "Hitter",
-        "position": "INF",
-        "classYear": "FR",
+        "position": "OF",
+        "classYear": "1ST",
         "handedness": "R/R",
         "score": 0,
         "fit": {
@@ -138730,10 +141816,10 @@
           "Discipline": 0,
           "Speed": 0
         },
-        "metaLine": "FR / R/R",
+        "metaLine": "1ST / R/R",
         "detailBadges": [
-          "INF",
-          "FR",
+          "OF",
+          "1ST",
           "R/R",
           "Rostered"
         ],
@@ -138743,85 +141829,16 @@
         "sourceSummary": "St. Thomas (MN) Athletics roster",
         "schoolSlug": "st-thomas-mn",
         "compositeRole": "Rostered",
-        "profileUrl": "https://tommiesports.com/sports/baseball/roster/noah-hahn/11596",
+        "profileUrl": "https://tommiesports.com/sports/baseball/roster/noah-hahn/12279",
         "espnAthleteId": ""
       },
       {
-        "id": "st-thomas-mn-11572",
-        "name": "Zak Endres",
-        "school": "St. Thomas (MN)",
-        "role": "Pitcher",
-        "position": "RHP",
-        "classYear": "SR",
-        "handedness": "L/R",
-        "score": 14,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Zak Endres looks like a RHP option who misses bats.",
-        "summaryMetrics": [
-          "ERA 4.05",
-          "WHIP 1.35",
-          "K/9 9.4"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "4.05"
-          },
-          {
-            "label": "WHIP",
-            "value": "1.35"
-          },
-          {
-            "label": "K/9",
-            "value": "9.4"
-          },
-          {
-            "label": "BB/9",
-            "value": "4.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.90"
-          },
-          {
-            "label": "IP",
-            "value": "20.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 49.54545454545454,
-          "Command": 26.66666666666667,
-          "Damage suppression": 0
-        },
-        "metaLine": "SR / L/R",
-        "detailBadges": [
-          "RHP",
-          "SR",
-          "L/R",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "St. Thomas (MN) Athletics roster",
-          "St. Thomas (MN) cumulative stats"
-        ],
-        "sourceSummary": "St. Thomas (MN) Athletics roster + St. Thomas (MN) cumulative stats",
-        "schoolSlug": "st-thomas-mn",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://tommiesports.com/sports/baseball/roster/zak-endres/11572",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "st-thomas-mn-11595",
+        "id": "st-thomas-mn-12274",
         "name": "Issac Crosby",
         "school": "St. Thomas (MN)",
         "role": "Pitcher",
         "position": "RHP",
-        "classYear": "FR",
+        "classYear": "1ST",
         "handedness": "R/R",
         "score": 0,
         "fit": {
@@ -138867,10 +141884,10 @@
           "Command": 0,
           "Damage suppression": 0
         },
-        "metaLine": "FR / R/R",
+        "metaLine": "1ST / R/R",
         "detailBadges": [
           "RHP",
-          "FR",
+          "1ST",
           "R/R",
           "Pitcher"
         ],
@@ -138880,182 +141897,180 @@
         "sourceSummary": "St. Thomas (MN) Athletics roster",
         "schoolSlug": "st-thomas-mn",
         "compositeRole": "Pitcher",
-        "profileUrl": "https://tommiesports.com/sports/baseball/roster/issac-crosby/11595",
+        "profileUrl": "https://tommiesports.com/sports/baseball/roster/issac-crosby/12274",
         "espnAthleteId": ""
       },
       {
-        "id": "st-thomas-mn-11607",
+        "id": "st-thomas-mn-12305",
         "name": "Sam Stockman",
         "school": "St. Thomas (MN)",
         "role": "Pitcher",
         "position": "LHP",
-        "classYear": "SO",
+        "classYear": "3RD",
         "handedness": "L/L",
-        "score": 4,
+        "score": 0,
         "fit": {
           "label": "Depth",
           "className": "fit-depth"
         },
-        "summary": "Sam Stockman gives Toledo a live pitching snapshot from the public cumulative stats feed.",
+        "summary": "Sam Stockman looks like a LHP option who throws enough strikes.",
         "summaryMetrics": [
-          "ERA 5.71",
-          "WHIP 1.60",
-          "K/9 5.9"
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
         ],
         "statCards": [
           {
             "label": "ERA",
-            "value": "5.71"
+            "value": "--"
           },
           {
             "label": "WHIP",
-            "value": "1.60"
+            "value": "--"
           },
           {
             "label": "K/9",
-            "value": "5.9"
+            "value": "0.0"
           },
           {
             "label": "BB/9",
-            "value": "5.2"
+            "value": "0.0"
           },
           {
             "label": "HR/9",
-            "value": "0.69"
+            "value": "0.00"
           },
           {
             "label": "IP",
-            "value": "52.0"
+            "value": "0.0"
           }
         ],
         "components": {
           "Run prevention": 0,
           "Traffic control": 0,
-          "Miss bats": 17.132867132867137,
-          "Command": 2.666666666666666,
+          "Miss bats": 0,
+          "Command": 0,
           "Damage suppression": 0
         },
-        "metaLine": "SO / L/L",
+        "metaLine": "3RD / L/L",
         "detailBadges": [
           "LHP",
-          "SO",
+          "3RD",
           "L/L",
           "Pitcher"
         ],
         "leaderboards": [
-          "St. Thomas (MN) Athletics roster",
-          "St. Thomas (MN) cumulative stats"
+          "St. Thomas (MN) Athletics roster"
         ],
-        "sourceSummary": "St. Thomas (MN) Athletics roster + St. Thomas (MN) cumulative stats",
+        "sourceSummary": "St. Thomas (MN) Athletics roster",
         "schoolSlug": "st-thomas-mn",
         "compositeRole": "Pitcher",
-        "profileUrl": "https://tommiesports.com/sports/baseball/roster/sam-stockman/11607",
+        "profileUrl": "https://tommiesports.com/sports/baseball/roster/sam-stockman/12305",
         "espnAthleteId": ""
       },
       {
-        "id": "st-thomas-mn-11594",
+        "id": "st-thomas-mn-12272",
         "name": "Warren Bowe",
         "school": "St. Thomas (MN)",
         "role": "Pitcher",
         "position": "LHP",
-        "classYear": "FR",
+        "classYear": "2ND",
         "handedness": "L/L",
-        "score": 10,
+        "score": 0,
         "fit": {
           "label": "Depth",
           "className": "fit-depth"
         },
-        "summary": "Warren Bowe looks like a LHP option who misses bats.",
+        "summary": "Warren Bowe looks like a LHP option who throws enough strikes.",
         "summaryMetrics": [
-          "ERA 20.25",
-          "WHIP 4.29",
-          "K/9 9.6"
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
         ],
         "statCards": [
           {
             "label": "ERA",
-            "value": "20.25"
+            "value": "--"
           },
           {
             "label": "WHIP",
-            "value": "4.29"
+            "value": "--"
           },
           {
             "label": "K/9",
-            "value": "9.6"
+            "value": "0.0"
           },
           {
             "label": "BB/9",
-            "value": "19.3"
+            "value": "0.0"
           },
           {
             "label": "HR/9",
-            "value": "0.96"
+            "value": "0.00"
           },
           {
             "label": "IP",
-            "value": "9.3"
+            "value": "0.0"
           }
         ],
         "components": {
           "Run prevention": 0,
           "Traffic control": 0,
-          "Miss bats": 51.298701298701296,
+          "Miss bats": 0,
           "Command": 0,
           "Damage suppression": 0
         },
-        "metaLine": "FR / L/L",
+        "metaLine": "2ND / L/L",
         "detailBadges": [
           "LHP",
-          "FR",
+          "2ND",
           "L/L",
           "Pitcher"
         ],
         "leaderboards": [
-          "St. Thomas (MN) Athletics roster",
-          "St. Thomas (MN) cumulative stats"
+          "St. Thomas (MN) Athletics roster"
         ],
-        "sourceSummary": "St. Thomas (MN) Athletics roster + St. Thomas (MN) cumulative stats",
+        "sourceSummary": "St. Thomas (MN) Athletics roster",
         "schoolSlug": "st-thomas-mn",
         "compositeRole": "Pitcher",
-        "profileUrl": "https://tommiesports.com/sports/baseball/roster/warren-bowe/11594",
+        "profileUrl": "https://tommiesports.com/sports/baseball/roster/warren-bowe/12272",
         "espnAthleteId": ""
       },
       {
-        "id": "st-thomas-mn-11601",
+        "id": "st-thomas-mn-12292",
         "name": "Max Nelson",
         "school": "St. Thomas (MN)",
         "role": "Pitcher",
         "position": "RHP",
-        "classYear": "R-FR",
+        "classYear": "2ND",
         "handedness": "R/R",
-        "score": 20,
+        "score": 0,
         "fit": {
           "label": "Depth",
           "className": "fit-depth"
         },
-        "summary": "Max Nelson looks like a RHP option who misses bats.",
+        "summary": "Max Nelson looks like a RHP option who throws enough strikes.",
         "summaryMetrics": [
-          "ERA 18.00",
-          "WHIP 4.00",
-          "K/9 18.0"
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
         ],
         "statCards": [
           {
             "label": "ERA",
-            "value": "18.00"
+            "value": "--"
           },
           {
             "label": "WHIP",
-            "value": "4.00"
+            "value": "--"
           },
           {
             "label": "K/9",
-            "value": "18.0"
+            "value": "0.0"
           },
           {
             "label": "BB/9",
-            "value": "18.0"
+            "value": "0.0"
           },
           {
             "label": "HR/9",
@@ -139063,68 +142078,135 @@
           },
           {
             "label": "IP",
-            "value": "1.0"
+            "value": "0.0"
           }
         ],
         "components": {
           "Run prevention": 0,
           "Traffic control": 0,
-          "Miss bats": 100,
+          "Miss bats": 0,
           "Command": 0,
           "Damage suppression": 0
         },
-        "metaLine": "R-FR / R/R",
+        "metaLine": "2ND / R/R",
         "detailBadges": [
           "RHP",
-          "R-FR",
+          "2ND",
           "R/R",
           "Pitcher"
         ],
         "leaderboards": [
-          "St. Thomas (MN) Athletics roster",
-          "St. Thomas (MN) cumulative stats"
+          "St. Thomas (MN) Athletics roster"
         ],
-        "sourceSummary": "St. Thomas (MN) Athletics roster + St. Thomas (MN) cumulative stats",
+        "sourceSummary": "St. Thomas (MN) Athletics roster",
         "schoolSlug": "st-thomas-mn",
         "compositeRole": "Pitcher",
-        "profileUrl": "https://tommiesports.com/sports/baseball/roster/max-nelson/11601",
+        "profileUrl": "https://tommiesports.com/sports/baseball/roster/max-nelson/12292",
         "espnAthleteId": ""
       },
       {
-        "id": "st-thomas-mn-11586",
+        "id": "st-thomas-mn-12324",
+        "name": "Isaiah Walker",
+        "school": "St. Thomas (MN)",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "1ST",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Isaiah Walker looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "1ST / R/R",
+        "detailBadges": [
+          "RHP",
+          "1ST",
+          "R/R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "St. Thomas (MN) Athletics roster"
+        ],
+        "sourceSummary": "St. Thomas (MN) Athletics roster",
+        "schoolSlug": "st-thomas-mn",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://tommiesports.com/sports/baseball/roster/isaiah-walker/12324",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "st-thomas-mn-12296",
         "name": "Nolan Phillips",
         "school": "St. Thomas (MN)",
         "role": "Pitcher",
         "position": "RHP",
-        "classYear": "JR",
+        "classYear": "4TH",
         "handedness": "R/R",
-        "score": 5,
+        "score": 0,
         "fit": {
           "label": "Depth",
           "className": "fit-depth"
         },
-        "summary": "Nolan Phillips gives Toledo a live pitching snapshot from the public cumulative stats feed.",
+        "summary": "Nolan Phillips looks like a RHP option who throws enough strikes.",
         "summaryMetrics": [
-          "ERA 16.88",
-          "WHIP 3.94",
-          "K/9 6.8"
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
         ],
         "statCards": [
           {
             "label": "ERA",
-            "value": "16.88"
+            "value": "--"
           },
           {
             "label": "WHIP",
-            "value": "3.94"
+            "value": "--"
           },
           {
             "label": "K/9",
-            "value": "6.8"
+            "value": "0.0"
           },
           {
             "label": "BB/9",
-            "value": "25.3"
+            "value": "0.0"
           },
           {
             "label": "HR/9",
@@ -139132,137 +142214,67 @@
           },
           {
             "label": "IP",
-            "value": "5.3"
+            "value": "0.0"
           }
         ],
         "components": {
           "Run prevention": 0,
           "Traffic control": 0,
-          "Miss bats": 25,
+          "Miss bats": 0,
           "Command": 0,
           "Damage suppression": 0
         },
-        "metaLine": "JR / R/R",
+        "metaLine": "4TH / R/R",
         "detailBadges": [
           "RHP",
-          "JR",
+          "4TH",
           "R/R",
           "Pitcher"
         ],
         "leaderboards": [
-          "St. Thomas (MN) Athletics roster",
-          "St. Thomas (MN) cumulative stats"
+          "St. Thomas (MN) Athletics roster"
         ],
-        "sourceSummary": "St. Thomas (MN) Athletics roster + St. Thomas (MN) cumulative stats",
+        "sourceSummary": "St. Thomas (MN) Athletics roster",
         "schoolSlug": "st-thomas-mn",
         "compositeRole": "Pitcher",
-        "profileUrl": "https://tommiesports.com/sports/baseball/roster/nolan-phillips/11586",
+        "profileUrl": "https://tommiesports.com/sports/baseball/roster/nolan-phillips/12296",
         "espnAthleteId": ""
       },
       {
-        "id": "st-thomas-mn-11577",
-        "name": "Nolan Kemp",
+        "id": "st-thomas-mn-12325",
+        "name": "Colton Arndt",
         "school": "St. Thomas (MN)",
         "role": "Pitcher",
         "position": "RHP",
-        "classYear": "SR",
+        "classYear": "1ST",
         "handedness": "R/R",
-        "score": 4,
+        "score": 0,
         "fit": {
           "label": "Depth",
           "className": "fit-depth"
         },
-        "summary": "Nolan Kemp gives Toledo a live pitching snapshot from the public cumulative stats feed.",
+        "summary": "Colton Arndt looks like a RHP option who throws enough strikes.",
         "summaryMetrics": [
-          "ERA 9.42",
-          "WHIP 2.06",
-          "K/9 6.3"
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
         ],
         "statCards": [
           {
             "label": "ERA",
-            "value": "9.42"
+            "value": "--"
           },
           {
             "label": "WHIP",
-            "value": "2.06"
+            "value": "--"
           },
           {
             "label": "K/9",
-            "value": "6.3"
+            "value": "0.0"
           },
           {
             "label": "BB/9",
-            "value": "6.6"
-          },
-          {
-            "label": "HR/9",
-            "value": "1.88"
-          },
-          {
-            "label": "IP",
-            "value": "28.7"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 20.71881606765327,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "SR / R/R",
-        "detailBadges": [
-          "RHP",
-          "SR",
-          "R/R",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "St. Thomas (MN) Athletics roster",
-          "St. Thomas (MN) cumulative stats"
-        ],
-        "sourceSummary": "St. Thomas (MN) Athletics roster + St. Thomas (MN) cumulative stats",
-        "schoolSlug": "st-thomas-mn",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://tommiesports.com/sports/baseball/roster/nolan-kemp/11577",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "st-thomas-mn-11606",
-        "name": "Jack Scanlon",
-        "school": "St. Thomas (MN)",
-        "role": "Pitcher",
-        "position": "RHP",
-        "classYear": "FR",
-        "handedness": "R/R",
-        "score": 5,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Jack Scanlon gives Toledo a live pitching snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "ERA 8.10",
-          "WHIP 2.10",
-          "K/9 6.8"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "8.10"
-          },
-          {
-            "label": "WHIP",
-            "value": "2.10"
-          },
-          {
-            "label": "K/9",
-            "value": "6.8"
-          },
-          {
-            "label": "BB/9",
-            "value": "12.1"
+            "value": "0.0"
           },
           {
             "label": "HR/9",
@@ -139270,109 +142282,175 @@
           },
           {
             "label": "IP",
-            "value": "6.7"
+            "value": "0.0"
           }
         ],
         "components": {
           "Run prevention": 0,
           "Traffic control": 0,
-          "Miss bats": 25,
+          "Miss bats": 0,
           "Command": 0,
           "Damage suppression": 0
         },
-        "metaLine": "FR / R/R",
+        "metaLine": "1ST / R/R",
         "detailBadges": [
           "RHP",
-          "FR",
+          "1ST",
           "R/R",
           "Pitcher"
         ],
         "leaderboards": [
-          "St. Thomas (MN) Athletics roster",
-          "St. Thomas (MN) cumulative stats"
+          "St. Thomas (MN) Athletics roster"
         ],
-        "sourceSummary": "St. Thomas (MN) Athletics roster + St. Thomas (MN) cumulative stats",
+        "sourceSummary": "St. Thomas (MN) Athletics roster",
         "schoolSlug": "st-thomas-mn",
         "compositeRole": "Pitcher",
-        "profileUrl": "https://tommiesports.com/sports/baseball/roster/jack-scanlon/11606",
+        "profileUrl": "https://tommiesports.com/sports/baseball/roster/colton-arndt/12325",
         "espnAthleteId": ""
       },
       {
-        "id": "st-thomas-mn-11582",
+        "id": "st-thomas-mn-12326",
+        "name": "Teagan Yotter",
+        "school": "St. Thomas (MN)",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "3RD",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Teagan Yotter looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "3RD / R/R",
+        "detailBadges": [
+          "RHP",
+          "3RD",
+          "R/R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "St. Thomas (MN) Athletics roster"
+        ],
+        "sourceSummary": "St. Thomas (MN) Athletics roster",
+        "schoolSlug": "st-thomas-mn",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://tommiesports.com/sports/baseball/roster/teagan-yotter/12326",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "st-thomas-mn-12290",
         "name": "Ben Moser",
         "school": "St. Thomas (MN)",
         "role": "Pitcher",
         "position": "RHP",
-        "classYear": "SO",
+        "classYear": "3RD",
         "handedness": "R/R",
-        "score": 4,
+        "score": 0,
         "fit": {
           "label": "Depth",
           "className": "fit-depth"
         },
-        "summary": "Ben Moser gives Toledo a live pitching snapshot from the public cumulative stats feed.",
+        "summary": "Ben Moser looks like a RHP option who throws enough strikes.",
         "summaryMetrics": [
-          "ERA 11.57",
-          "WHIP 2.23",
-          "K/9 6.2"
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
         ],
         "statCards": [
           {
             "label": "ERA",
-            "value": "11.57"
+            "value": "--"
           },
           {
             "label": "WHIP",
-            "value": "2.23"
+            "value": "--"
           },
           {
             "label": "K/9",
-            "value": "6.2"
+            "value": "0.0"
           },
           {
             "label": "BB/9",
-            "value": "6.9"
+            "value": "0.0"
           },
           {
             "label": "HR/9",
-            "value": "2.31"
+            "value": "0.00"
           },
           {
             "label": "IP",
-            "value": "11.7"
+            "value": "0.0"
           }
         ],
         "components": {
           "Run prevention": 0,
           "Traffic control": 0,
-          "Miss bats": 19.740259740259745,
+          "Miss bats": 0,
           "Command": 0,
           "Damage suppression": 0
         },
-        "metaLine": "SO / R/R",
+        "metaLine": "3RD / R/R",
         "detailBadges": [
           "RHP",
-          "SO",
+          "3RD",
           "R/R",
           "Pitcher"
         ],
         "leaderboards": [
-          "St. Thomas (MN) Athletics roster",
-          "St. Thomas (MN) cumulative stats"
+          "St. Thomas (MN) Athletics roster"
         ],
-        "sourceSummary": "St. Thomas (MN) Athletics roster + St. Thomas (MN) cumulative stats",
+        "sourceSummary": "St. Thomas (MN) Athletics roster",
         "schoolSlug": "st-thomas-mn",
         "compositeRole": "Pitcher",
-        "profileUrl": "https://tommiesports.com/sports/baseball/roster/ben-moser/11582",
+        "profileUrl": "https://tommiesports.com/sports/baseball/roster/ben-moser/12290",
         "espnAthleteId": ""
       },
       {
-        "id": "st-thomas-mn-11583",
+        "id": "st-thomas-mn-12291",
         "name": "Chase Nelson",
         "school": "St. Thomas (MN)",
         "role": "Pitcher",
         "position": "RHP",
-        "classYear": "SO",
+        "classYear": "3RD",
         "handedness": "R/R",
         "score": 0,
         "fit": {
@@ -139418,10 +142496,10 @@
           "Command": 0,
           "Damage suppression": 0
         },
-        "metaLine": "SO / R/R",
+        "metaLine": "3RD / R/R",
         "detailBadges": [
           "RHP",
-          "SO",
+          "3RD",
           "R/R",
           "Pitcher"
         ],
@@ -139431,7 +142509,7 @@
         "sourceSummary": "St. Thomas (MN) Athletics roster",
         "schoolSlug": "st-thomas-mn",
         "compositeRole": "Pitcher",
-        "profileUrl": "https://tommiesports.com/sports/baseball/roster/chase-nelson/11583",
+        "profileUrl": "https://tommiesports.com/sports/baseball/roster/chase-nelson/12291",
         "espnAthleteId": ""
       },
       {
