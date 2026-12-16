@@ -1,6 +1,6 @@
 window.__BASEBALL_DATASETS__ = window.__BASEBALL_DATASETS__ || {};
 window.__BASEBALL_DATASETS__.ole-miss2026 = {
-  "generatedAt": "2026-12-15T10:22:51.601Z",
+  "generatedAt": "2026-12-16T10:18:34.556Z",
   "season": 2026,
   "school": {
     "slug": "ole-miss",

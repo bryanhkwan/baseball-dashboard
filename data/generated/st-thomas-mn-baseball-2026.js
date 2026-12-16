@@ -1,6 +1,6 @@
 window.__BASEBALL_DATASETS__ = window.__BASEBALL_DATASETS__ || {};
 window.__BASEBALL_DATASETS__.st-thomas-mn2026 = {
-  "generatedAt": "2026-12-15T10:23:20.892Z",
+  "generatedAt": "2026-12-16T10:18:55.625Z",
   "season": 2026,
   "school": {
     "slug": "st-thomas-mn",

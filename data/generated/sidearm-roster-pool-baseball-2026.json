@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T10:23:59.794Z",
+  "generatedAt": "2026-12-16T10:19:29.668Z",
   "season": 2026,
   "source": "Generated Sidearm baseball roster pool",
   "note": "This compact roster-only pool captures public school-site baseball rosters so non-appearing players can still enter coverage before they log a reachable NCAA boxscore.",
@@ -247,7 +247,7 @@
       "slug": "minnesota",
       "name": "Minnesota",
       "longName": "University of Minnesota",
-      "rosterPlayers": 35,
+      "rosterPlayers": 39,
       "rosterUrl": "https://gophersports.com/sports/baseball/roster"
     },
     {
@@ -415,7 +415,7 @@
       "slug": "troy",
       "name": "Troy",
       "longName": "Troy University",
-      "rosterPlayers": 35,
+      "rosterPlayers": 34,
       "rosterUrl": "https://troytrojans.com/sports/baseball/roster"
     },
     {
@@ -472,9 +472,9 @@
     "schoolsRequested": 73,
     "schoolsLoaded": 66,
     "schoolsFailed": 7,
-    "totalPlayers": 2539,
+    "totalPlayers": 2542,
     "roleCounts": {
-      "Hitter": 1253,
+      "Hitter": 1256,
       "Pitcher": 1286
     },
     "failures": [
@@ -8175,6 +8175,20 @@
       "https://charlotte49ers.com/sports/baseball/roster/jack-wajda/13607"
     ],
     [
+      "charlotte-13608",
+      "charlotte",
+      "Drew Koenen",
+      "Pitcher",
+      "RHP",
+      "SR",
+      "R/R",
+      "29",
+      "Park Ridge, Ill.",
+      "Maine South",
+      "Dartmouth / Virginia",
+      "https://charlotte49ers.com/sports/baseball/roster/drew-koenen/13608"
+    ],
+    [
       "charlotte-13584",
       "charlotte",
       "Eddie Copper",
@@ -8369,20 +8383,6 @@
       "The Burlington School",
       "Arkansas / Gaston / UNCG",
       "https://charlotte49ers.com/sports/baseball/roster/tucker-holland/13619"
-    ],
-    [
-      "charlotte-13583",
-      "charlotte",
-      "Andrew Alberts",
-      "Pitcher",
-      "LHP",
-      "SR",
-      "L/L",
-      "51",
-      "Jupiter, Fla.",
-      "Pinnacle",
-      "Olympia College / Manhattan",
-      "https://charlotte49ers.com/sports/baseball/roster/andrew-alberts/13583"
     ],
     [
       "charlotte-13620",
@@ -21090,11 +21090,25 @@
       "UTL",
       "SR",
       "L/R",
-      "3",
+      "2",
       "Lakeville, MN",
       "",
       "St. Thomas",
       "https://gophersports.com/sports/baseball/roster/tanner-recchio/24418"
+    ],
+    [
+      "minnesota-24655",
+      "minnesota",
+      "Makani Tanaka",
+      "Hitter",
+      "OF",
+      "5TH",
+      "L/R",
+      "2",
+      "Honolulu, Hawai'i",
+      "Iolani HS",
+      "Oral Roberts",
+      "https://gophersports.com/sports/baseball/roster/makani-tanaka/24655"
     ],
     [
       "minnesota-24419",
@@ -21151,6 +21165,20 @@
       "",
       "Arizona State",
       "https://gophersports.com/sports/baseball/roster/max-arlich/24422"
+    ],
+    [
+      "minnesota-24328",
+      "minnesota",
+      "Davis Hamilton",
+      "Hitter",
+      "INF",
+      "5TH",
+      "L/R",
+      "9",
+      "Sun Prairie, Wis.",
+      "",
+      "NDSU",
+      "https://gophersports.com/sports/baseball/roster/davis-hamilton/24328"
     ],
     [
       "minnesota-24423",
@@ -21377,6 +21405,20 @@
       "https://gophersports.com/sports/baseball/roster/blake-eckerle/24433"
     ],
     [
+      "minnesota-24334",
+      "minnesota",
+      "Joe Sperry",
+      "Hitter",
+      "RHP/DH",
+      "5TH",
+      "R/R",
+      "33",
+      "Rochester, MN",
+      "",
+      "South Carolina Lancaster",
+      "https://gophersports.com/sports/baseball/roster/joe-sperry/24334"
+    ],
+    [
       "minnesota-24434",
       "minnesota",
       "Jake Swartz",
@@ -21473,6 +21515,20 @@
       "Cannon Falls HS",
       "",
       "https://gophersports.com/sports/baseball/roster/ryan-hjellming/24436"
+    ],
+    [
+      "minnesota-24330",
+      "minnesota",
+      "Josh Kirchhoff",
+      "Pitcher",
+      "RHP",
+      "5TH",
+      "L/R",
+      "43",
+      "Little Canada, Minn.",
+      "",
+      "Mizzou",
+      "https://gophersports.com/sports/baseball/roster/josh-kirchhoff/24330"
     ],
     [
       "minnesota-24437",
@@ -32477,20 +32533,6 @@
       "West Jessamine HS",
       "Kentucky",
       "https://troytrojans.com/sports/baseball/roster/hayden-smith/12380"
-    ],
-    [
-      "troy-12387",
-      "troy",
-      "Grady Bivens",
-      "Pitcher",
-      "RHP",
-      "4TH",
-      "R/R",
-      "17",
-      "Marietta, Ga.",
-      "Pope HS",
-      "Eckerd / East Georgia State",
-      "https://troytrojans.com/sports/baseball/roster/grady-bivens/12387"
     ],
     [
       "troy-12378",

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T10:23:29.263Z",
+  "generatedAt": "2026-12-16T10:19:02.940Z",
   "season": 2026,
   "school": {
     "slug": "troy",
@@ -24,7 +24,7 @@
     "ncaa": "NCAA school index"
   },
   "coverage": {
-    "rosterPlayers": 35,
+    "rosterPlayers": 34,
     "espnRosterPlayers": 0,
     "playersWithHittingStats": 0,
     "playersWithPitchingStats": 0,
@@ -1213,94 +1213,6 @@
           "LHP",
           "5TH",
           "L/L",
-          "Pitcher"
-        ],
-        "sourceSummary": "Troy Athletics roster"
-      }
-    },
-    {
-      "id": "troy-12387",
-      "schoolSlug": "troy",
-      "school": "Troy",
-      "schoolLongName": "Troy University",
-      "name": "Grady Bivens",
-      "normalizedName": "grady bivens",
-      "compositeRole": "Pitcher",
-      "role": "Pitcher",
-      "position": "RHP",
-      "positionLong": "",
-      "classYear": "4TH",
-      "handedness": "R/R",
-      "jersey": "17",
-      "hometown": "Marietta, Ga.",
-      "highSchool": "Pope HS",
-      "previousSchool": "Eckerd / East Georgia State",
-      "hometownHighSchool": "Marietta, Ga. / Pope HS",
-      "profileUrl": "https://troytrojans.com/sports/baseball/roster/grady-bivens/12387",
-      "imageUrl": "https://troytrojans.com/images/2026/9/11/Bivens_Grady_JM_1.png",
-      "espnAthleteId": "",
-      "espnSlug": "",
-      "espnDisplayHeight": "",
-      "espnDisplayWeight": "",
-      "espnBats": "",
-      "espnThrows": "",
-      "rosterBioId": "12387",
-      "sources": [
-        "Troy Athletics roster"
-      ],
-      "hittingStats": null,
-      "pitchingStats": null,
-      "fieldingStats": null,
-      "evaluation": {
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "summary": "Grady Bivens looks like a RHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "metaLine": "4TH / R/R",
-        "detailBadges": [
-          "RHP",
-          "4TH",
-          "R/R",
           "Pitcher"
         ],
         "sourceSummary": "Troy Athletics roster"
@@ -3246,10 +3158,10 @@
   "playerBoard": {
     "source": "Troy Athletics roster + cumulative stats / ESPN roster",
     "note": "This Troy-first dataset is built from public school-site roster and cumulative stats pages. ESPN was checked too, but Troy's public ESPN roster feed did not line up cleanly with the current school-site roster.",
-    "totalPlayers": 35,
+    "totalPlayers": 34,
     "roleCounts": {
       "Hitter": 14,
-      "Pitcher": 21
+      "Pitcher": 20
     },
     "players": [
       {
@@ -4066,74 +3978,6 @@
         "schoolSlug": "troy",
         "compositeRole": "Pitcher",
         "profileUrl": "https://troytrojans.com/sports/baseball/roster/hayden-smith/12380",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "troy-12387",
-        "name": "Grady Bivens",
-        "school": "Troy",
-        "role": "Pitcher",
-        "position": "RHP",
-        "classYear": "4TH",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Grady Bivens looks like a RHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "4TH / R/R",
-        "detailBadges": [
-          "RHP",
-          "4TH",
-          "R/R",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Troy Athletics roster"
-        ],
-        "sourceSummary": "Troy Athletics roster",
-        "schoolSlug": "troy",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://troytrojans.com/sports/baseball/roster/grady-bivens/12387",
         "espnAthleteId": ""
       },
       {

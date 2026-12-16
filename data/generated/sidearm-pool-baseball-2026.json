@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T10:23:38.303Z",
+  "generatedAt": "2026-12-16T10:19:12.508Z",
   "season": 2026,
   "source": "Generated Sidearm baseball school-site pool",
   "note": "This generated free player pool combines verified public roster and cumulative stats pages from multiple Sidearm baseball programs. It is broader than Toledo alone, but still not a full every-school national directory yet.",
@@ -491,10 +491,10 @@
       "name": "Minnesota",
       "longName": "University of Minnesota",
       "record": "30-23, 11-19",
-      "totalPlayers": 35,
-      "hitters": 15,
-      "pitchers": 20,
-      "rosterPlayers": 35,
+      "totalPlayers": 39,
+      "hitters": 17,
+      "pitchers": 22,
+      "rosterPlayers": 39,
       "playersWithAnyStats": 0,
       "statsUrl": "https://gophersports.com/sports/baseball/stats/2026",
       "rosterUrl": "https://gophersports.com/sports/baseball/roster"
@@ -764,10 +764,10 @@
       "name": "Troy",
       "longName": "Troy University",
       "record": "39-32, 17-13",
-      "totalPlayers": 35,
+      "totalPlayers": 34,
       "hitters": 14,
-      "pitchers": 21,
-      "rosterPlayers": 35,
+      "pitchers": 20,
+      "rosterPlayers": 34,
       "playersWithAnyStats": 0,
       "statsUrl": "https://troytrojans.com/sports/baseball/stats/2026",
       "rosterUrl": "https://troytrojans.com/sports/baseball/roster"
@@ -852,18 +852,18 @@
     }
   ],
   "coverage": {
-    "totalPlayers": 2501,
-    "totalHitters": 1144,
-    "totalPitchers": 1357,
+    "totalPlayers": 2504,
+    "totalHitters": 1146,
+    "totalPitchers": 1358,
     "schoolsCovered": 65
   },
   "playerBoard": {
     "source": "Generated Sidearm baseball school-site pool",
     "note": "This free generated pool comes from verified public school-site roster and cumulative stats pages across multiple Sidearm baseball programs.",
-    "totalPlayers": 2501,
+    "totalPlayers": 2504,
     "roleCounts": {
-      "Hitter": 1144,
-      "Pitcher": 1357
+      "Hitter": 1146,
+      "Pitcher": 1358
     },
     "players": [
       {
@@ -35545,6 +35545,74 @@
         "espnAthleteId": ""
       },
       {
+        "id": "charlotte-13608",
+        "name": "Drew Koenen",
+        "school": "Charlotte",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "SR",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Drew Koenen looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "SR / R/R",
+        "detailBadges": [
+          "RHP",
+          "SR",
+          "R/R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Charlotte Athletics roster"
+        ],
+        "sourceSummary": "Charlotte Athletics roster",
+        "schoolSlug": "charlotte",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://charlotte49ers.com/sports/baseball/roster/drew-koenen/13608",
+        "espnAthleteId": ""
+      },
+      {
         "id": "charlotte-13584",
         "name": "Eddie Copper",
         "school": "Charlotte",
@@ -36494,74 +36562,6 @@
         "schoolSlug": "charlotte",
         "compositeRole": "Pitcher",
         "profileUrl": "https://charlotte49ers.com/sports/baseball/roster/tucker-holland/13619",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "charlotte-13583",
-        "name": "Andrew Alberts",
-        "school": "Charlotte",
-        "role": "Pitcher",
-        "position": "LHP",
-        "classYear": "SR",
-        "handedness": "L/L",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Andrew Alberts looks like a LHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "SR / L/L",
-        "detailBadges": [
-          "LHP",
-          "SR",
-          "L/L",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Charlotte Athletics roster"
-        ],
-        "sourceSummary": "Charlotte Athletics roster",
-        "schoolSlug": "charlotte",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://charlotte49ers.com/sports/baseball/roster/andrew-alberts/13583",
         "espnAthleteId": ""
       },
       {
@@ -98377,6 +98377,74 @@
         "espnAthleteId": ""
       },
       {
+        "id": "minnesota-24655",
+        "name": "Makani Tanaka",
+        "school": "Minnesota",
+        "role": "Hitter",
+        "position": "OF",
+        "classYear": "5TH",
+        "handedness": "L/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Makani Tanaka gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "5TH / L/R",
+        "detailBadges": [
+          "OF",
+          "5TH",
+          "L/R",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Minnesota Athletics roster"
+        ],
+        "sourceSummary": "Minnesota Athletics roster",
+        "schoolSlug": "minnesota",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://gophersports.com/sports/baseball/roster/makani-tanaka/24655",
+        "espnAthleteId": ""
+      },
+      {
         "id": "minnesota-24419",
         "name": "Bennett Skinner",
         "school": "Minnesota",
@@ -98646,6 +98714,74 @@
         "schoolSlug": "minnesota",
         "compositeRole": "Pitcher",
         "profileUrl": "https://gophersports.com/sports/baseball/roster/max-arlich/24422",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "minnesota-24328",
+        "name": "Davis Hamilton",
+        "school": "Minnesota",
+        "role": "Hitter",
+        "position": "INF",
+        "classYear": "5TH",
+        "handedness": "L/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Davis Hamilton gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "5TH / L/R",
+        "detailBadges": [
+          "INF",
+          "5TH",
+          "L/R",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Minnesota Athletics roster"
+        ],
+        "sourceSummary": "Minnesota Athletics roster",
+        "schoolSlug": "minnesota",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://gophersports.com/sports/baseball/roster/davis-hamilton/24328",
         "espnAthleteId": ""
       },
       {
@@ -99737,6 +99873,74 @@
         "espnAthleteId": ""
       },
       {
+        "id": "minnesota-24334",
+        "name": "Joe Sperry",
+        "school": "Minnesota",
+        "role": "Pitcher",
+        "position": "RHP/DH",
+        "classYear": "5TH",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Joe Sperry looks like a RHP/DH option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "5TH / R/R",
+        "detailBadges": [
+          "RHP/DH",
+          "5TH",
+          "R/R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Minnesota Athletics roster"
+        ],
+        "sourceSummary": "Minnesota Athletics roster",
+        "schoolSlug": "minnesota",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://gophersports.com/sports/baseball/roster/joe-sperry/24334",
+        "espnAthleteId": ""
+      },
+      {
         "id": "minnesota-24434",
         "name": "Jake Swartz",
         "school": "Minnesota",
@@ -100210,6 +100414,74 @@
         "schoolSlug": "minnesota",
         "compositeRole": "Pitcher",
         "profileUrl": "https://gophersports.com/sports/baseball/roster/ryan-hjellming/24436",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "minnesota-24330",
+        "name": "Josh Kirchhoff",
+        "school": "Minnesota",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "5TH",
+        "handedness": "L/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Josh Kirchhoff looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "5TH / L/R",
+        "detailBadges": [
+          "RHP",
+          "5TH",
+          "L/R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Minnesota Athletics roster"
+        ],
+        "sourceSummary": "Minnesota Athletics roster",
+        "schoolSlug": "minnesota",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://gophersports.com/sports/baseball/roster/josh-kirchhoff/24330",
         "espnAthleteId": ""
       },
       {
@@ -153808,74 +154080,6 @@
         "schoolSlug": "troy",
         "compositeRole": "Pitcher",
         "profileUrl": "https://troytrojans.com/sports/baseball/roster/hayden-smith/12380",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "troy-12387",
-        "name": "Grady Bivens",
-        "school": "Troy",
-        "role": "Pitcher",
-        "position": "RHP",
-        "classYear": "4TH",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Grady Bivens looks like a RHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "4TH / R/R",
-        "detailBadges": [
-          "RHP",
-          "4TH",
-          "R/R",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Troy Athletics roster"
-        ],
-        "sourceSummary": "Troy Athletics roster",
-        "schoolSlug": "troy",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://troytrojans.com/sports/baseball/roster/grady-bivens/12387",
         "espnAthleteId": ""
       },
       {

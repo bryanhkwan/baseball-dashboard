@@ -1,6 +1,6 @@
 window.__BASEBALL_DATASETS__ = window.__BASEBALL_DATASETS__ || {};
 window.__BASEBALL_DATASETS__.minnesota2026 = {
-  "generatedAt": "2026-12-15T10:22:49.922Z",
+  "generatedAt": "2026-12-16T10:18:33.377Z",
   "season": 2026,
   "school": {
     "slug": "minnesota",
@@ -25,7 +25,7 @@ window.__BASEBALL_DATASETS__.minnesota2026 = {
     "ncaa": "NCAA school index"
   },
   "coverage": {
-    "rosterPlayers": 35,
+    "rosterPlayers": 39,
     "espnRosterPlayers": 0,
     "playersWithHittingStats": 0,
     "playersWithPitchingStats": 0,
@@ -36,7 +36,6 @@ window.__BASEBALL_DATASETS__.minnesota2026 = {
       "hitting": [
         "Weber Neels",
         "Charlie Sutherland",
-        "Davis Hamilton",
         "Jack Spanier",
         "Jack Mosh",
         "Easton Richter",
@@ -52,9 +51,7 @@ window.__BASEBALL_DATASETS__.minnesota2026 = {
         "Isaac Morton",
         "Cole Selvig",
         "Jonathan Dobis",
-        "Josh Kirchhoff",
         "Logan Winkelman",
-        "Joe Sperry",
         "Caden Capomaccio",
         "Brandon Jaenke",
         "Marcus Kruzan",
@@ -67,8 +64,6 @@ window.__BASEBALL_DATASETS__.minnesota2026 = {
         "Cole Selvig",
         "Brayden Hellum",
         "Marcus Kruzan",
-        "Joe Sperry",
-        "Josh Kirchhoff",
         "Jonathan Dobis",
         "Caden Capomaccio",
         "Brandon Jaenke",
@@ -81,7 +76,6 @@ window.__BASEBALL_DATASETS__.minnesota2026 = {
         "Jameson Martin",
         "Easton Richter",
         "Jack Spanier",
-        "Davis Hamilton",
         "Logan Winkelman",
         "Isaac Morton",
         "Ben Gregory",
@@ -275,7 +269,7 @@ window.__BASEBALL_DATASETS__.minnesota2026 = {
       "positionLong": "Utility Player",
       "classYear": "SR",
       "handedness": "L/R",
-      "jersey": "3",
+      "jersey": "2",
       "hometown": "Lakeville, MN",
       "highSchool": "",
       "previousSchool": "St. Thomas",
@@ -344,6 +338,94 @@ window.__BASEBALL_DATASETS__.minnesota2026 = {
         "detailBadges": [
           "UTL",
           "SR",
+          "L/R",
+          "Rostered"
+        ],
+        "sourceSummary": "Minnesota Athletics roster"
+      }
+    },
+    {
+      "id": "minnesota-24655",
+      "schoolSlug": "minnesota",
+      "school": "Minnesota",
+      "schoolLongName": "University of Minnesota",
+      "name": "Makani Tanaka",
+      "normalizedName": "makani tanaka",
+      "compositeRole": "Rostered",
+      "role": "Hitter",
+      "position": "OF",
+      "positionLong": "Outfield",
+      "classYear": "5TH",
+      "handedness": "L/R",
+      "jersey": "2",
+      "hometown": "Honolulu, Hawai'i",
+      "highSchool": "Iolani HS",
+      "previousSchool": "Oral Roberts",
+      "hometownHighSchool": "Honolulu, Hawai'i / Iolani HS",
+      "profileUrl": "https://gophersports.com/sports/baseball/roster/makani-tanaka/24655",
+      "imageUrl": "https://gophersports.com/images/2020/8/7/Block_M_Roster_VBLFn.jpg",
+      "espnAthleteId": "",
+      "espnSlug": "",
+      "espnDisplayHeight": "",
+      "espnDisplayWeight": "",
+      "espnBats": "",
+      "espnThrows": "",
+      "rosterBioId": "24655",
+      "sources": [
+        "Minnesota Athletics roster"
+      ],
+      "hittingStats": null,
+      "pitchingStats": null,
+      "fieldingStats": null,
+      "evaluation": {
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "summary": "Makani Tanaka gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "metaLine": "5TH / L/R",
+        "detailBadges": [
+          "OF",
+          "5TH",
           "L/R",
           "Rostered"
         ],
@@ -698,6 +780,94 @@ window.__BASEBALL_DATASETS__.minnesota2026 = {
           "JR",
           "L/L",
           "Pitcher"
+        ],
+        "sourceSummary": "Minnesota Athletics roster"
+      }
+    },
+    {
+      "id": "minnesota-24328",
+      "schoolSlug": "minnesota",
+      "school": "Minnesota",
+      "schoolLongName": "University of Minnesota",
+      "name": "Davis Hamilton",
+      "normalizedName": "davis hamilton",
+      "compositeRole": "Rostered",
+      "role": "Hitter",
+      "position": "INF",
+      "positionLong": "Infielder",
+      "classYear": "5TH",
+      "handedness": "L/R",
+      "jersey": "9",
+      "hometown": "Sun Prairie, Wis.",
+      "highSchool": "",
+      "previousSchool": "NDSU",
+      "hometownHighSchool": "Sun Prairie, Wis.",
+      "profileUrl": "https://gophersports.com/sports/baseball/roster/davis-hamilton/24328",
+      "imageUrl": "https://gophersports.com/images/2026/12/15/Hamilton_Davis__035.jpg",
+      "espnAthleteId": "",
+      "espnSlug": "",
+      "espnDisplayHeight": "",
+      "espnDisplayWeight": "",
+      "espnBats": "",
+      "espnThrows": "",
+      "rosterBioId": "24328",
+      "sources": [
+        "Minnesota Athletics roster"
+      ],
+      "hittingStats": null,
+      "pitchingStats": null,
+      "fieldingStats": null,
+      "evaluation": {
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "summary": "Davis Hamilton gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "metaLine": "5TH / L/R",
+        "detailBadges": [
+          "INF",
+          "5TH",
+          "L/R",
+          "Rostered"
         ],
         "sourceSummary": "Minnesota Athletics roster"
       }
@@ -2111,6 +2281,94 @@ window.__BASEBALL_DATASETS__.minnesota2026 = {
       }
     },
     {
+      "id": "minnesota-24334",
+      "schoolSlug": "minnesota",
+      "school": "Minnesota",
+      "schoolLongName": "University of Minnesota",
+      "name": "Joe Sperry",
+      "normalizedName": "joe sperry",
+      "compositeRole": "Pitcher",
+      "role": "Pitcher",
+      "position": "RHP/DH",
+      "positionLong": "RHP/DH",
+      "classYear": "5TH",
+      "handedness": "R/R",
+      "jersey": "33",
+      "hometown": "Rochester, MN",
+      "highSchool": "",
+      "previousSchool": "South Carolina Lancaster",
+      "hometownHighSchool": "Rochester, MN",
+      "profileUrl": "https://gophersports.com/sports/baseball/roster/joe-sperry/24334",
+      "imageUrl": "https://gophersports.com/images/2026/12/15/Sperry_Joe__015.jpg",
+      "espnAthleteId": "",
+      "espnSlug": "",
+      "espnDisplayHeight": "",
+      "espnDisplayWeight": "",
+      "espnBats": "",
+      "espnThrows": "",
+      "rosterBioId": "24334",
+      "sources": [
+        "Minnesota Athletics roster"
+      ],
+      "hittingStats": null,
+      "pitchingStats": null,
+      "fieldingStats": null,
+      "evaluation": {
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "summary": "Joe Sperry looks like a RHP/DH option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "metaLine": "5TH / R/R",
+        "detailBadges": [
+          "RHP/DH",
+          "5TH",
+          "R/R",
+          "Pitcher"
+        ],
+        "sourceSummary": "Minnesota Athletics roster"
+      }
+    },
+    {
       "id": "minnesota-24434",
       "schoolSlug": "minnesota",
       "school": "Minnesota",
@@ -2727,6 +2985,94 @@ window.__BASEBALL_DATASETS__.minnesota2026 = {
       }
     },
     {
+      "id": "minnesota-24330",
+      "schoolSlug": "minnesota",
+      "school": "Minnesota",
+      "schoolLongName": "University of Minnesota",
+      "name": "Josh Kirchhoff",
+      "normalizedName": "josh kirchhoff",
+      "compositeRole": "Pitcher",
+      "role": "Pitcher",
+      "position": "RHP",
+      "positionLong": "Right Handed Pitcher",
+      "classYear": "5TH",
+      "handedness": "L/R",
+      "jersey": "43",
+      "hometown": "Little Canada, Minn.",
+      "highSchool": "",
+      "previousSchool": "Mizzou",
+      "hometownHighSchool": "Little Canada, Minn.",
+      "profileUrl": "https://gophersports.com/sports/baseball/roster/josh-kirchhoff/24330",
+      "imageUrl": "https://gophersports.com/images/2026/12/15/Kirchhoff_Josh__019.jpg",
+      "espnAthleteId": "",
+      "espnSlug": "",
+      "espnDisplayHeight": "",
+      "espnDisplayWeight": "",
+      "espnBats": "",
+      "espnThrows": "",
+      "rosterBioId": "24330",
+      "sources": [
+        "Minnesota Athletics roster"
+      ],
+      "hittingStats": null,
+      "pitchingStats": null,
+      "fieldingStats": null,
+      "evaluation": {
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "summary": "Josh Kirchhoff looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "metaLine": "5TH / L/R",
+        "detailBadges": [
+          "RHP",
+          "5TH",
+          "L/R",
+          "Pitcher"
+        ],
+        "sourceSummary": "Minnesota Athletics roster"
+      }
+    },
+    {
       "id": "minnesota-24437",
       "schoolSlug": "minnesota",
       "school": "Minnesota",
@@ -3258,10 +3604,10 @@ window.__BASEBALL_DATASETS__.minnesota2026 = {
   "playerBoard": {
     "source": "Minnesota Athletics roster + cumulative stats / ESPN roster",
     "note": "This Minnesota-first dataset is built from public school-site roster and cumulative stats pages. ESPN was checked too, but Minnesota's public ESPN roster feed did not line up cleanly with the current school-site roster.",
-    "totalPlayers": 35,
+    "totalPlayers": 39,
     "roleCounts": {
-      "Hitter": 15,
-      "Pitcher": 20
+      "Hitter": 17,
+      "Pitcher": 22
     },
     "players": [
       {
@@ -3398,6 +3744,74 @@ window.__BASEBALL_DATASETS__.minnesota2026 = {
         "schoolSlug": "minnesota",
         "compositeRole": "Rostered",
         "profileUrl": "https://gophersports.com/sports/baseball/roster/tanner-recchio/24418",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "minnesota-24655",
+        "name": "Makani Tanaka",
+        "school": "Minnesota",
+        "role": "Hitter",
+        "position": "OF",
+        "classYear": "5TH",
+        "handedness": "L/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Makani Tanaka gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "5TH / L/R",
+        "detailBadges": [
+          "OF",
+          "5TH",
+          "L/R",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Minnesota Athletics roster"
+        ],
+        "sourceSummary": "Minnesota Athletics roster",
+        "schoolSlug": "minnesota",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://gophersports.com/sports/baseball/roster/makani-tanaka/24655",
         "espnAthleteId": ""
       },
       {
@@ -3670,6 +4084,74 @@ window.__BASEBALL_DATASETS__.minnesota2026 = {
         "schoolSlug": "minnesota",
         "compositeRole": "Pitcher",
         "profileUrl": "https://gophersports.com/sports/baseball/roster/max-arlich/24422",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "minnesota-24328",
+        "name": "Davis Hamilton",
+        "school": "Minnesota",
+        "role": "Hitter",
+        "position": "INF",
+        "classYear": "5TH",
+        "handedness": "L/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Davis Hamilton gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "5TH / L/R",
+        "detailBadges": [
+          "INF",
+          "5TH",
+          "L/R",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Minnesota Athletics roster"
+        ],
+        "sourceSummary": "Minnesota Athletics roster",
+        "schoolSlug": "minnesota",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://gophersports.com/sports/baseball/roster/davis-hamilton/24328",
         "espnAthleteId": ""
       },
       {
@@ -4761,6 +5243,74 @@ window.__BASEBALL_DATASETS__.minnesota2026 = {
         "espnAthleteId": ""
       },
       {
+        "id": "minnesota-24334",
+        "name": "Joe Sperry",
+        "school": "Minnesota",
+        "role": "Pitcher",
+        "position": "RHP/DH",
+        "classYear": "5TH",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Joe Sperry looks like a RHP/DH option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "5TH / R/R",
+        "detailBadges": [
+          "RHP/DH",
+          "5TH",
+          "R/R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Minnesota Athletics roster"
+        ],
+        "sourceSummary": "Minnesota Athletics roster",
+        "schoolSlug": "minnesota",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://gophersports.com/sports/baseball/roster/joe-sperry/24334",
+        "espnAthleteId": ""
+      },
+      {
         "id": "minnesota-24434",
         "name": "Jake Swartz",
         "school": "Minnesota",
@@ -5234,6 +5784,74 @@ window.__BASEBALL_DATASETS__.minnesota2026 = {
         "schoolSlug": "minnesota",
         "compositeRole": "Pitcher",
         "profileUrl": "https://gophersports.com/sports/baseball/roster/ryan-hjellming/24436",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "minnesota-24330",
+        "name": "Josh Kirchhoff",
+        "school": "Minnesota",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "5TH",
+        "handedness": "L/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Josh Kirchhoff looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "5TH / L/R",
+        "detailBadges": [
+          "RHP",
+          "5TH",
+          "L/R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Minnesota Athletics roster"
+        ],
+        "sourceSummary": "Minnesota Athletics roster",
+        "schoolSlug": "minnesota",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://gophersports.com/sports/baseball/roster/josh-kirchhoff/24330",
         "espnAthleteId": ""
       },
       {

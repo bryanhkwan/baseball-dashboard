@@ -1,6 +1,6 @@
 window.__BASEBALL_DATASETS__ = window.__BASEBALL_DATASETS__ || {};
 window.__BASEBALL_DATASETS__.charlotte2026 = {
-  "generatedAt": "2026-12-15T10:22:13.371Z",
+  "generatedAt": "2026-12-16T10:18:02.310Z",
   "season": 2026,
   "school": {
     "slug": "charlotte",
@@ -1930,6 +1930,94 @@ window.__BASEBALL_DATASETS__.charlotte2026 = {
       }
     },
     {
+      "id": "charlotte-13608",
+      "schoolSlug": "charlotte",
+      "school": "Charlotte",
+      "schoolLongName": "UNC Charlotte",
+      "name": "Drew Koenen",
+      "normalizedName": "drew koenen",
+      "compositeRole": "Pitcher",
+      "role": "Pitcher",
+      "position": "RHP",
+      "positionLong": "RHP",
+      "classYear": "SR",
+      "handedness": "R/R",
+      "jersey": "29",
+      "hometown": "Park Ridge, Ill.",
+      "highSchool": "Maine South",
+      "previousSchool": "Dartmouth / Virginia",
+      "hometownHighSchool": "Park Ridge, Ill. / Maine South",
+      "profileUrl": "https://charlotte49ers.com/sports/baseball/roster/drew-koenen/13608",
+      "imageUrl": "https://charlotte49ers.com/images/2021/8/12/Logo.jpg",
+      "espnAthleteId": "",
+      "espnSlug": "",
+      "espnDisplayHeight": "",
+      "espnDisplayWeight": "",
+      "espnBats": "",
+      "espnThrows": "",
+      "rosterBioId": "13608",
+      "sources": [
+        "Charlotte Athletics roster"
+      ],
+      "hittingStats": null,
+      "pitchingStats": null,
+      "fieldingStats": null,
+      "evaluation": {
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "summary": "Drew Koenen looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "metaLine": "SR / R/R",
+        "detailBadges": [
+          "RHP",
+          "SR",
+          "R/R",
+          "Pitcher"
+        ],
+        "sourceSummary": "Charlotte Athletics roster"
+      }
+    },
+    {
       "id": "charlotte-13584",
       "schoolSlug": "charlotte",
       "school": "Charlotte",
@@ -3120,94 +3208,6 @@ window.__BASEBALL_DATASETS__.charlotte2026 = {
           "Damage suppression": 0
         },
         "summary": "Tucker Holland looks like a LHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "metaLine": "SR / L/L",
-        "detailBadges": [
-          "LHP",
-          "SR",
-          "L/L",
-          "Pitcher"
-        ],
-        "sourceSummary": "Charlotte Athletics roster"
-      }
-    },
-    {
-      "id": "charlotte-13583",
-      "schoolSlug": "charlotte",
-      "school": "Charlotte",
-      "schoolLongName": "UNC Charlotte",
-      "name": "Andrew Alberts",
-      "normalizedName": "andrew alberts",
-      "compositeRole": "Pitcher",
-      "role": "Pitcher",
-      "position": "LHP",
-      "positionLong": "LHP",
-      "classYear": "SR",
-      "handedness": "L/L",
-      "jersey": "51",
-      "hometown": "Jupiter, Fla.",
-      "highSchool": "Pinnacle",
-      "previousSchool": "Olympia College / Manhattan",
-      "hometownHighSchool": "Jupiter, Fla. / Pinnacle",
-      "profileUrl": "https://charlotte49ers.com/sports/baseball/roster/andrew-alberts/13583",
-      "imageUrl": "https://charlotte49ers.com/images/2026/9/17/Alberts_Andrew.png",
-      "espnAthleteId": "",
-      "espnSlug": "",
-      "espnDisplayHeight": "",
-      "espnDisplayWeight": "",
-      "espnBats": "",
-      "espnThrows": "",
-      "rosterBioId": "13583",
-      "sources": [
-        "Charlotte Athletics roster"
-      ],
-      "hittingStats": null,
-      "pitchingStats": null,
-      "fieldingStats": null,
-      "evaluation": {
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "summary": "Andrew Alberts looks like a LHP option who throws enough strikes.",
         "summaryMetrics": [
           "ERA --",
           "WHIP --",
@@ -4884,6 +4884,74 @@ window.__BASEBALL_DATASETS__.charlotte2026 = {
         "espnAthleteId": ""
       },
       {
+        "id": "charlotte-13608",
+        "name": "Drew Koenen",
+        "school": "Charlotte",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "SR",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Drew Koenen looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "SR / R/R",
+        "detailBadges": [
+          "RHP",
+          "SR",
+          "R/R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Charlotte Athletics roster"
+        ],
+        "sourceSummary": "Charlotte Athletics roster",
+        "schoolSlug": "charlotte",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://charlotte49ers.com/sports/baseball/roster/drew-koenen/13608",
+        "espnAthleteId": ""
+      },
+      {
         "id": "charlotte-13584",
         "name": "Eddie Copper",
         "school": "Charlotte",
@@ -5833,74 +5901,6 @@ window.__BASEBALL_DATASETS__.charlotte2026 = {
         "schoolSlug": "charlotte",
         "compositeRole": "Pitcher",
         "profileUrl": "https://charlotte49ers.com/sports/baseball/roster/tucker-holland/13619",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "charlotte-13583",
-        "name": "Andrew Alberts",
-        "school": "Charlotte",
-        "role": "Pitcher",
-        "position": "LHP",
-        "classYear": "SR",
-        "handedness": "L/L",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Andrew Alberts looks like a LHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "SR / L/L",
-        "detailBadges": [
-          "LHP",
-          "SR",
-          "L/L",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Charlotte Athletics roster"
-        ],
-        "sourceSummary": "Charlotte Athletics roster",
-        "schoolSlug": "charlotte",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://charlotte49ers.com/sports/baseball/roster/andrew-alberts/13583",
         "espnAthleteId": ""
       },
       {

@@ -1,6 +1,6 @@
 window.__BASEBALL_DATASETS__ = window.__BASEBALL_DATASETS__ || {};
 window.__BASEBALL_DATASETS__.delaware2026 = {
-  "generatedAt": "2026-12-15T10:22:22.595Z",
+  "generatedAt": "2026-12-16T10:18:10.041Z",
   "season": 2026,
   "school": {
     "slug": "delaware",
@@ -118,7 +118,7 @@ window.__BASEBALL_DATASETS__.delaware2026 = {
     },
     "pitching": {
       "orderOfAppearance": "0",
-      "wins": "18",
+      "wins": "19",
       "saves": "5",
       "losses": "35",
       "gamesStarted": "0",
