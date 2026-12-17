@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T10:19:29.668Z",
+  "generatedAt": "2026-12-17T10:19:03.163Z",
   "season": 2026,
   "source": "Generated Sidearm baseball roster pool",
   "note": "This compact roster-only pool captures public school-site baseball rosters so non-appearing players can still enter coverage before they log a reachable NCAA boxscore.",
@@ -86,7 +86,7 @@
       "slug": "creighton",
       "name": "Creighton",
       "longName": "Creighton University",
-      "rosterPlayers": 35,
+      "rosterPlayers": 34,
       "rosterUrl": "https://gocreighton.com/sports/baseball/roster"
     },
     {
@@ -472,9 +472,9 @@
     "schoolsRequested": 73,
     "schoolsLoaded": 66,
     "schoolsFailed": 7,
-    "totalPlayers": 2542,
+    "totalPlayers": 2541,
     "roleCounts": {
-      "Hitter": 1256,
+      "Hitter": 1255,
       "Pitcher": 1286
     },
     "failures": [
@@ -9581,7 +9581,7 @@
       "Hitter",
       "INF",
       "FR",
-      "",
+      "R/R",
       "3",
       "Victoria, Minn",
       "Chaska HS",
@@ -9595,10 +9595,10 @@
       "Hitter",
       "INF",
       "FR",
-      "",
+      "R/R",
       "4",
       "Morris, Minn",
-      "Morris Area",
+      "Morris Area HS",
       "",
       "https://gocreighton.com/sports/baseball/roster/riley-asmus/9536"
     ],
@@ -9609,11 +9609,11 @@
       "Hitter",
       "INF",
       "JR",
-      "",
+      "L/R",
       "6",
       "Sun Prairie, Wis",
+      "Sun Prairie East HS",
       "UW Milwaukee",
-      "",
       "https://gocreighton.com/sports/baseball/roster/john-hadley/9537"
     ],
     [
@@ -9665,11 +9665,11 @@
       "Hitter",
       "OF",
       "SR",
-      "",
+      "L/L",
       "11",
       "Pewaukee, Wis.",
+      "Kettle Moraine HS",
       "St. Thomas",
-      "",
       "https://gocreighton.com/sports/baseball/roster/owen-bond/9538"
     ],
     [
@@ -9707,11 +9707,11 @@
       "Hitter",
       "INF",
       "SO",
-      "",
+      "R/R",
       "15",
       "Columbia, Mo.",
+      "TNXL Academy",
       "Auburn",
-      "",
       "https://gocreighton.com/sports/baseball/roster/ty-thompson/9539"
     ],
     [
@@ -9721,11 +9721,11 @@
       "Pitcher",
       "RHP",
       "SR",
-      "",
+      "R/R",
       "16",
       "Viroqua, Wis.",
+      "Viroqua HS",
       "Iowa Western CC",
-      "",
       "https://gocreighton.com/sports/baseball/roster/casey-kowalczyk/9540"
     ],
     [
@@ -9735,7 +9735,7 @@
       "Hitter",
       "OF",
       "FR",
-      "",
+      "R/L",
       "17",
       "McMinnville, Ore.",
       "McMinnville HS",
@@ -9749,10 +9749,10 @@
       "Pitcher",
       "RHP",
       "FR",
-      "",
+      "R/R",
       "18",
       "Des Moines, Iowa",
-      "Des Moines Christian",
+      "Des Moines Christian HS",
       "",
       "https://gocreighton.com/sports/baseball/roster/brady-andrews/9542"
     ],
@@ -9763,7 +9763,7 @@
       "Pitcher",
       "RHP",
       "FR",
-      "",
+      "R/R",
       "19",
       "Stillwater, Minn.",
       "Stillwater HS",
@@ -9791,11 +9791,11 @@
       "Hitter",
       "OF",
       "GR",
-      "",
+      "R/R",
       "21",
       "Williamstown, N.J.",
+      "St. Augustine Prep",
       "Rider",
-      "",
       "https://gocreighton.com/sports/baseball/roster/kyle-neri/9544"
     ],
     [
@@ -9805,11 +9805,11 @@
       "Pitcher",
       "RHP",
       "JR",
-      "",
+      "R/R",
       "22",
       "Iowa Cita, Iowa",
+      "City HS",
       "Johnson Country CC",
-      "",
       "https://gocreighton.com/sports/baseball/roster/max-waldschmidt/9545"
     ],
     [
@@ -9833,11 +9833,11 @@
       "Hitter",
       "OF",
       "GR",
-      "",
+      "R/R",
       "24",
       "Richmond, Ky.",
+      "Madison Central HS",
       "Western Kentucky",
-      "",
       "https://gocreighton.com/sports/baseball/roster/hayden-robbins/9546"
     ],
     [
@@ -9861,11 +9861,11 @@
       "Hitter",
       "C",
       "SO",
-      "",
+      "R/R",
       "28",
       "Levis, Quebec, Canada",
+      "Ecole Pointe-Levy HS",
       "Washington State",
-      "",
       "https://gocreighton.com/sports/baseball/roster/alexandre-giguere/9547"
     ],
     [
@@ -9883,27 +9883,13 @@
       "https://gocreighton.com/sports/baseball/roster/eli-nissen/9454"
     ],
     [
-      "creighton-9548",
-      "creighton",
-      "Luka Stojakovic",
-      "Hitter",
-      "c",
-      "FR",
-      "",
-      "30",
-      "Park Ridge, Ill.",
-      "Maine Sout",
-      "",
-      "https://gocreighton.com/sports/baseball/roster/luka-stojakovic/9548"
-    ],
-    [
       "creighton-9465",
       "creighton",
       "Mason Koch",
       "Pitcher",
       "RHP",
       "5TH",
-      "",
+      "R/R",
       "32",
       "Omaha, Neb.",
       "Millard West HS",
@@ -9959,7 +9945,7 @@
       "Pitcher",
       "RHP",
       "FR",
-      "",
+      "R/R",
       "36",
       "Omaha, Neb.",
       "Creighton Prep",
@@ -9973,7 +9959,7 @@
       "Pitcher",
       "LHP",
       "FR",
-      "",
+      "L/L",
       "37",
       "Brownsburg, Ind.",
       "Brownsburg HS",
@@ -9987,11 +9973,11 @@
       "Pitcher",
       "RHP",
       "JR",
-      "",
+      "R/R",
       "38",
       "Janesville, Wis.",
+      "Milton HS",
       "Madison College",
-      "",
       "https://gocreighton.com/sports/baseball/roster/broden-jackson/9551"
     ],
     [
@@ -10001,11 +9987,11 @@
       "Pitcher",
       "RHP",
       "JR",
-      "",
+      "R/R",
       "39",
       "West Fargo, N.D.",
-      "Iowa Western C",
-      "",
+      "West Fargo HS",
+      "Iowa Western CC",
       "https://gocreighton.com/sports/baseball/roster/caleb-anderson/9552"
     ],
     [
@@ -10029,7 +10015,7 @@
       "Hitter",
       "INF",
       "FR",
-      "",
+      "L/R",
       "44",
       "Columbia, Ill",
       "Columbia HS",
@@ -18823,7 +18809,7 @@
       "JR",
       "R/R",
       "1",
-      "Chicago, Ill.",
+      "Palos Heights, Ill.",
       "Marist HS",
       "North Central College / John A Logan CC",
       "https://gotigersgo.com/sports/baseball/roster/justin-lang/12961"
@@ -18837,7 +18823,7 @@
       "SO",
       "R/R",
       "2",
-      "Calhoun, Ga.",
+      "Rome, Ga.",
       "Baylor School",
       "Tennessee",
       "https://gotigersgo.com/sports/baseball/roster/jax-bishop/12962"
@@ -18865,7 +18851,7 @@
       "JR",
       "R/R",
       "4",
-      "Lakeland, Tenn.",
+      "Arlington, Tenn.",
       "Arlington HS",
       "",
       "https://gotigersgo.com/sports/baseball/roster/jack-pitts/12955"
@@ -18921,7 +18907,7 @@
       "R-JR",
       "R/R",
       "11",
-      "Atlanta, Ga.",
+      "Lithia Springs, Ga.",
       "New Manchester HS",
       "",
       "https://gotigersgo.com/sports/baseball/roster/michael-bright/12947"
@@ -18963,7 +18949,7 @@
       "JR",
       "L/L",
       "14",
-      "Henderson, Nev.",
+      "Las Vegas, Nev.",
       "Palo Verde HS",
       "College of Southern Nevada",
       "https://gotigersgo.com/sports/baseball/roster/mayson-reichartz/12965"
@@ -19033,7 +19019,7 @@
       "SR",
       "L/R",
       "20",
-      "Northville, Mich.",
+      "Detroit, Mich.",
       "Detroit Catholic Central",
       "Ohio",
       "https://gotigersgo.com/sports/baseball/roster/trae-cassidy/12949"
@@ -19103,7 +19089,7 @@
       "SO",
       "R/R",
       "25",
-      "Chester, Va.",
+      "Richmond, Va.",
       "Manchester HS",
       "Miami",
       "https://gotigersgo.com/sports/baseball/roster/donavan-jeffery/12970"
@@ -19201,7 +19187,7 @@
       "SO",
       "R/R",
       "34",
-      "Wellington, Fla.",
+      "West Palm Beach, Fla.",
       "Saint Andrew's School",
       "Charlotte",
       "https://gotigersgo.com/sports/baseball/roster/aaron-orozco/12976"
@@ -19341,7 +19327,7 @@
       "FR",
       "R/R",
       "48",
-      "Crestview Hills, Ky.",
+      "Independence, Ky.",
       "TNXL Academy",
       "",
       "https://gotigersgo.com/sports/baseball/roster/logan-wermuth/12984"
@@ -19369,7 +19355,7 @@
       "FR",
       "R/R",
       "50",
-      "Detroit, Mich.",
+      "Birmingham, Mich.",
       "Birmingham Groves",
       "",
       "https://gotigersgo.com/sports/baseball/roster/sebastian-shorter/12986"

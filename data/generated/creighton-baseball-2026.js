@@ -1,6 +1,6 @@
 window.__BASEBALL_DATASETS__ = window.__BASEBALL_DATASETS__ || {};
 window.__BASEBALL_DATASETS__.creighton2026 = {
-  "generatedAt": "2026-12-16T10:18:06.671Z",
+  "generatedAt": "2026-12-17T10:17:49.625Z",
   "season": 2026,
   "school": {
     "slug": "creighton",
@@ -25,7 +25,7 @@ window.__BASEBALL_DATASETS__.creighton2026 = {
     "ncaa": "NCAA school index"
   },
   "coverage": {
-    "rosterPlayers": 35,
+    "rosterPlayers": 34,
     "espnRosterPlayers": 0,
     "playersWithHittingStats": 0,
     "playersWithPitchingStats": 0,
@@ -264,7 +264,7 @@ window.__BASEBALL_DATASETS__.creighton2026 = {
       "position": "INF",
       "positionLong": "Infielder",
       "classYear": "FR",
-      "handedness": "N/A",
+      "handedness": "R/R",
       "jersey": "3",
       "hometown": "Victoria, Minn",
       "highSchool": "Chaska HS",
@@ -330,11 +330,11 @@ window.__BASEBALL_DATASETS__.creighton2026 = {
             "value": "0"
           }
         ],
-        "metaLine": "FR / N/A",
+        "metaLine": "FR / R/R",
         "detailBadges": [
           "INF",
           "FR",
-          "N/A",
+          "R/R",
           "Rostered"
         ],
         "sourceSummary": "Creighton Athletics roster"
@@ -352,12 +352,12 @@ window.__BASEBALL_DATASETS__.creighton2026 = {
       "position": "INF",
       "positionLong": "Infielder",
       "classYear": "FR",
-      "handedness": "N/A",
+      "handedness": "R/R",
       "jersey": "4",
       "hometown": "Morris, Minn",
-      "highSchool": "Morris Area",
+      "highSchool": "Morris Area HS",
       "previousSchool": "",
-      "hometownHighSchool": "Morris, Minn / Morris Area",
+      "hometownHighSchool": "Morris, Minn / Morris Area HS",
       "profileUrl": "https://gocreighton.com/sports/baseball/roster/riley-asmus/9536",
       "imageUrl": "https://gocreighton.com/images/2026/12/3/Riley_Asmus.jpg",
       "espnAthleteId": "",
@@ -418,11 +418,11 @@ window.__BASEBALL_DATASETS__.creighton2026 = {
             "value": "0"
           }
         ],
-        "metaLine": "FR / N/A",
+        "metaLine": "FR / R/R",
         "detailBadges": [
           "INF",
           "FR",
-          "N/A",
+          "R/R",
           "Rostered"
         ],
         "sourceSummary": "Creighton Athletics roster"
@@ -440,12 +440,12 @@ window.__BASEBALL_DATASETS__.creighton2026 = {
       "position": "INF",
       "positionLong": "Infielder",
       "classYear": "JR",
-      "handedness": "N/A",
+      "handedness": "L/R",
       "jersey": "6",
       "hometown": "Sun Prairie, Wis",
-      "highSchool": "UW Milwaukee",
-      "previousSchool": "",
-      "hometownHighSchool": "Sun Prairie, Wis / UW Milwaukee",
+      "highSchool": "Sun Prairie East HS",
+      "previousSchool": "UW Milwaukee",
+      "hometownHighSchool": "Sun Prairie, Wis / Sun Prairie East HS",
       "profileUrl": "https://gocreighton.com/sports/baseball/roster/john-hadley/9537",
       "imageUrl": "https://gocreighton.com/images/2026/12/3/John_Hadley.jpg",
       "espnAthleteId": "",
@@ -506,11 +506,11 @@ window.__BASEBALL_DATASETS__.creighton2026 = {
             "value": "0"
           }
         ],
-        "metaLine": "JR / N/A",
+        "metaLine": "JR / L/R",
         "detailBadges": [
           "INF",
           "JR",
-          "N/A",
+          "L/R",
           "Rostered"
         ],
         "sourceSummary": "Creighton Athletics roster"
@@ -792,12 +792,12 @@ window.__BASEBALL_DATASETS__.creighton2026 = {
       "position": "OF",
       "positionLong": "Outfielder",
       "classYear": "SR",
-      "handedness": "N/A",
+      "handedness": "L/L",
       "jersey": "11",
       "hometown": "Pewaukee, Wis.",
-      "highSchool": "St. Thomas",
-      "previousSchool": "",
-      "hometownHighSchool": "Pewaukee, Wis. / St. Thomas",
+      "highSchool": "Kettle Moraine HS",
+      "previousSchool": "St. Thomas",
+      "hometownHighSchool": "Pewaukee, Wis. / Kettle Moraine HS",
       "profileUrl": "https://gocreighton.com/sports/baseball/roster/owen-bond/9538",
       "imageUrl": "https://gocreighton.com/images/2026/12/3/Owen_Bond.jpg",
       "espnAthleteId": "",
@@ -858,11 +858,11 @@ window.__BASEBALL_DATASETS__.creighton2026 = {
             "value": "0"
           }
         ],
-        "metaLine": "SR / N/A",
+        "metaLine": "SR / L/L",
         "detailBadges": [
           "OF",
           "SR",
-          "N/A",
+          "L/L",
           "Rostered"
         ],
         "sourceSummary": "Creighton Athletics roster"
@@ -1056,12 +1056,12 @@ window.__BASEBALL_DATASETS__.creighton2026 = {
       "position": "INF",
       "positionLong": "Infielder",
       "classYear": "SO",
-      "handedness": "N/A",
+      "handedness": "R/R",
       "jersey": "15",
       "hometown": "Columbia, Mo.",
-      "highSchool": "Auburn",
-      "previousSchool": "",
-      "hometownHighSchool": "Columbia, Mo. / Auburn",
+      "highSchool": "TNXL Academy",
+      "previousSchool": "Auburn",
+      "hometownHighSchool": "Columbia, Mo. / TNXL Academy",
       "profileUrl": "https://gocreighton.com/sports/baseball/roster/ty-thompson/9539",
       "imageUrl": "https://gocreighton.com/images/2026/12/3/Ty_Thompson.jpg",
       "espnAthleteId": "",
@@ -1122,11 +1122,11 @@ window.__BASEBALL_DATASETS__.creighton2026 = {
             "value": "0"
           }
         ],
-        "metaLine": "SO / N/A",
+        "metaLine": "SO / R/R",
         "detailBadges": [
           "INF",
           "SO",
-          "N/A",
+          "R/R",
           "Rostered"
         ],
         "sourceSummary": "Creighton Athletics roster"
@@ -1144,12 +1144,12 @@ window.__BASEBALL_DATASETS__.creighton2026 = {
       "position": "RHP",
       "positionLong": "Right Handed Pitcher",
       "classYear": "SR",
-      "handedness": "N/A",
+      "handedness": "R/R",
       "jersey": "16",
       "hometown": "Viroqua, Wis.",
-      "highSchool": "Iowa Western CC",
-      "previousSchool": "",
-      "hometownHighSchool": "Viroqua, Wis. / Iowa Western CC",
+      "highSchool": "Viroqua HS",
+      "previousSchool": "Iowa Western CC",
+      "hometownHighSchool": "Viroqua, Wis. / Viroqua HS",
       "profileUrl": "https://gocreighton.com/sports/baseball/roster/casey-kowalczyk/9540",
       "imageUrl": "https://gocreighton.com/images/2026/12/3/Casey_Kowalczyk.jpg",
       "espnAthleteId": "",
@@ -1210,11 +1210,11 @@ window.__BASEBALL_DATASETS__.creighton2026 = {
             "value": "0.0"
           }
         ],
-        "metaLine": "SR / N/A",
+        "metaLine": "SR / R/R",
         "detailBadges": [
           "RHP",
           "SR",
-          "N/A",
+          "R/R",
           "Pitcher"
         ],
         "sourceSummary": "Creighton Athletics roster"
@@ -1232,7 +1232,7 @@ window.__BASEBALL_DATASETS__.creighton2026 = {
       "position": "OF",
       "positionLong": "Outfielder",
       "classYear": "FR",
-      "handedness": "N/A",
+      "handedness": "R/L",
       "jersey": "17",
       "hometown": "McMinnville, Ore.",
       "highSchool": "McMinnville HS",
@@ -1298,11 +1298,11 @@ window.__BASEBALL_DATASETS__.creighton2026 = {
             "value": "0"
           }
         ],
-        "metaLine": "FR / N/A",
+        "metaLine": "FR / R/L",
         "detailBadges": [
           "OF",
           "FR",
-          "N/A",
+          "R/L",
           "Rostered"
         ],
         "sourceSummary": "Creighton Athletics roster"
@@ -1320,12 +1320,12 @@ window.__BASEBALL_DATASETS__.creighton2026 = {
       "position": "RHP",
       "positionLong": "Right Handed Pitcher",
       "classYear": "FR",
-      "handedness": "N/A",
+      "handedness": "R/R",
       "jersey": "18",
       "hometown": "Des Moines, Iowa",
-      "highSchool": "Des Moines Christian",
+      "highSchool": "Des Moines Christian HS",
       "previousSchool": "",
-      "hometownHighSchool": "Des Moines, Iowa / Des Moines Christian",
+      "hometownHighSchool": "Des Moines, Iowa / Des Moines Christian HS",
       "profileUrl": "https://gocreighton.com/sports/baseball/roster/brady-andrews/9542",
       "imageUrl": "https://gocreighton.com/images/2026/12/3/Brady_Andrews.jpg",
       "espnAthleteId": "",
@@ -1386,11 +1386,11 @@ window.__BASEBALL_DATASETS__.creighton2026 = {
             "value": "0.0"
           }
         ],
-        "metaLine": "FR / N/A",
+        "metaLine": "FR / R/R",
         "detailBadges": [
           "RHP",
           "FR",
-          "N/A",
+          "R/R",
           "Pitcher"
         ],
         "sourceSummary": "Creighton Athletics roster"
@@ -1408,7 +1408,7 @@ window.__BASEBALL_DATASETS__.creighton2026 = {
       "position": "RHP",
       "positionLong": "Right Handed Pitcher",
       "classYear": "FR",
-      "handedness": "N/A",
+      "handedness": "R/R",
       "jersey": "19",
       "hometown": "Stillwater, Minn.",
       "highSchool": "Stillwater HS",
@@ -1474,11 +1474,11 @@ window.__BASEBALL_DATASETS__.creighton2026 = {
             "value": "0.0"
           }
         ],
-        "metaLine": "FR / N/A",
+        "metaLine": "FR / R/R",
         "detailBadges": [
           "RHP",
           "FR",
-          "N/A",
+          "R/R",
           "Pitcher"
         ],
         "sourceSummary": "Creighton Athletics roster"
@@ -1584,12 +1584,12 @@ window.__BASEBALL_DATASETS__.creighton2026 = {
       "position": "OF",
       "positionLong": "Outfielder",
       "classYear": "GR",
-      "handedness": "N/A",
+      "handedness": "R/R",
       "jersey": "21",
       "hometown": "Williamstown, N.J.",
-      "highSchool": "Rider",
-      "previousSchool": "",
-      "hometownHighSchool": "Williamstown, N.J. / Rider",
+      "highSchool": "St. Augustine Prep",
+      "previousSchool": "Rider",
+      "hometownHighSchool": "Williamstown, N.J. / St. Augustine Prep",
       "profileUrl": "https://gocreighton.com/sports/baseball/roster/kyle-neri/9544",
       "imageUrl": "https://gocreighton.com/images/2026/12/3/Kyle_Nerri.jpg",
       "espnAthleteId": "",
@@ -1650,11 +1650,11 @@ window.__BASEBALL_DATASETS__.creighton2026 = {
             "value": "0"
           }
         ],
-        "metaLine": "GR / N/A",
+        "metaLine": "GR / R/R",
         "detailBadges": [
           "OF",
           "GR",
-          "N/A",
+          "R/R",
           "Rostered"
         ],
         "sourceSummary": "Creighton Athletics roster"
@@ -1672,12 +1672,12 @@ window.__BASEBALL_DATASETS__.creighton2026 = {
       "position": "RHP",
       "positionLong": "Right Handed Pitcher",
       "classYear": "JR",
-      "handedness": "N/A",
+      "handedness": "R/R",
       "jersey": "22",
       "hometown": "Iowa Cita, Iowa",
-      "highSchool": "Johnson Country CC",
-      "previousSchool": "",
-      "hometownHighSchool": "Iowa Cita, Iowa / Johnson Country CC",
+      "highSchool": "City HS",
+      "previousSchool": "Johnson Country CC",
+      "hometownHighSchool": "Iowa Cita, Iowa / City HS",
       "profileUrl": "https://gocreighton.com/sports/baseball/roster/max-waldschmidt/9545",
       "imageUrl": "https://gocreighton.com/images/2026/12/3/Max_Waldschmidt.jpg",
       "espnAthleteId": "",
@@ -1738,11 +1738,11 @@ window.__BASEBALL_DATASETS__.creighton2026 = {
             "value": "0.0"
           }
         ],
-        "metaLine": "JR / N/A",
+        "metaLine": "JR / R/R",
         "detailBadges": [
           "RHP",
           "JR",
-          "N/A",
+          "R/R",
           "Pitcher"
         ],
         "sourceSummary": "Creighton Athletics roster"
@@ -1848,12 +1848,12 @@ window.__BASEBALL_DATASETS__.creighton2026 = {
       "position": "OF",
       "positionLong": "Outfielder",
       "classYear": "GR",
-      "handedness": "N/A",
+      "handedness": "R/R",
       "jersey": "24",
       "hometown": "Richmond, Ky.",
-      "highSchool": "Western Kentucky",
-      "previousSchool": "",
-      "hometownHighSchool": "Richmond, Ky. / Western Kentucky",
+      "highSchool": "Madison Central HS",
+      "previousSchool": "Western Kentucky",
+      "hometownHighSchool": "Richmond, Ky. / Madison Central HS",
       "profileUrl": "https://gocreighton.com/sports/baseball/roster/hayden-robbins/9546",
       "imageUrl": "https://gocreighton.com/images/2026/12/3/Hayden_Robbins.jpg",
       "espnAthleteId": "",
@@ -1914,11 +1914,11 @@ window.__BASEBALL_DATASETS__.creighton2026 = {
             "value": "0"
           }
         ],
-        "metaLine": "GR / N/A",
+        "metaLine": "GR / R/R",
         "detailBadges": [
           "OF",
           "GR",
-          "N/A",
+          "R/R",
           "Rostered"
         ],
         "sourceSummary": "Creighton Athletics roster"
@@ -2024,12 +2024,12 @@ window.__BASEBALL_DATASETS__.creighton2026 = {
       "position": "C",
       "positionLong": "Catcher",
       "classYear": "SO",
-      "handedness": "N/A",
+      "handedness": "R/R",
       "jersey": "28",
       "hometown": "Levis, Quebec, Canada",
-      "highSchool": "Washington State",
-      "previousSchool": "",
-      "hometownHighSchool": "Levis, Quebec, Canada / Washington State",
+      "highSchool": "Ecole Pointe-Levy HS",
+      "previousSchool": "Washington State",
+      "hometownHighSchool": "Levis, Quebec, Canada / Ecole Pointe-Levy HS",
       "profileUrl": "https://gocreighton.com/sports/baseball/roster/alexandre-giguere/9547",
       "imageUrl": "https://gocreighton.com/images/2026/12/3/Alexandre_Giguere.jpg",
       "espnAthleteId": "",
@@ -2090,11 +2090,11 @@ window.__BASEBALL_DATASETS__.creighton2026 = {
             "value": "0"
           }
         ],
-        "metaLine": "SO / N/A",
+        "metaLine": "SO / R/R",
         "detailBadges": [
           "C",
           "SO",
-          "N/A",
+          "R/R",
           "Rostered"
         ],
         "sourceSummary": "Creighton Athletics roster"
@@ -2189,94 +2189,6 @@ window.__BASEBALL_DATASETS__.creighton2026 = {
       }
     },
     {
-      "id": "creighton-9548",
-      "schoolSlug": "creighton",
-      "school": "Creighton",
-      "schoolLongName": "Creighton University",
-      "name": "Luka Stojakovic",
-      "normalizedName": "luka stojakovic",
-      "compositeRole": "Rostered",
-      "role": "Hitter",
-      "position": "c",
-      "positionLong": "Catcher",
-      "classYear": "FR",
-      "handedness": "N/A",
-      "jersey": "30",
-      "hometown": "Park Ridge, Ill.",
-      "highSchool": "Maine Sout",
-      "previousSchool": "",
-      "hometownHighSchool": "Park Ridge, Ill. / Maine Sout",
-      "profileUrl": "https://gocreighton.com/sports/baseball/roster/luka-stojakovic/9548",
-      "imageUrl": "https://gocreighton.com/images/2026/12/3/Luka_Stojakovic.jpg",
-      "espnAthleteId": "",
-      "espnSlug": "",
-      "espnDisplayHeight": "",
-      "espnDisplayWeight": "",
-      "espnBats": "",
-      "espnThrows": "",
-      "rosterBioId": "9548",
-      "sources": [
-        "Creighton Athletics roster"
-      ],
-      "hittingStats": null,
-      "pitchingStats": null,
-      "fieldingStats": null,
-      "evaluation": {
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "summary": "Luka Stojakovic gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "metaLine": "FR / N/A",
-        "detailBadges": [
-          "c",
-          "FR",
-          "N/A",
-          "Rostered"
-        ],
-        "sourceSummary": "Creighton Athletics roster"
-      }
-    },
-    {
       "id": "creighton-9465",
       "schoolSlug": "creighton",
       "school": "Creighton",
@@ -2288,7 +2200,7 @@ window.__BASEBALL_DATASETS__.creighton2026 = {
       "position": "RHP",
       "positionLong": "Right Handed Pitcher",
       "classYear": "5TH",
-      "handedness": "N/A",
+      "handedness": "R/R",
       "jersey": "32",
       "hometown": "Omaha, Neb.",
       "highSchool": "Millard West HS",
@@ -2354,11 +2266,11 @@ window.__BASEBALL_DATASETS__.creighton2026 = {
             "value": "0.0"
           }
         ],
-        "metaLine": "5TH / N/A",
+        "metaLine": "5TH / R/R",
         "detailBadges": [
           "RHP",
           "5TH",
-          "N/A",
+          "R/R",
           "Pitcher"
         ],
         "sourceSummary": "Creighton Athletics roster"
@@ -2640,7 +2552,7 @@ window.__BASEBALL_DATASETS__.creighton2026 = {
       "position": "RHP",
       "positionLong": "Right Handed Pitcher",
       "classYear": "FR",
-      "handedness": "N/A",
+      "handedness": "R/R",
       "jersey": "36",
       "hometown": "Omaha, Neb.",
       "highSchool": "Creighton Prep",
@@ -2706,11 +2618,11 @@ window.__BASEBALL_DATASETS__.creighton2026 = {
             "value": "0.0"
           }
         ],
-        "metaLine": "FR / N/A",
+        "metaLine": "FR / R/R",
         "detailBadges": [
           "RHP",
           "FR",
-          "N/A",
+          "R/R",
           "Pitcher"
         ],
         "sourceSummary": "Creighton Athletics roster"
@@ -2728,7 +2640,7 @@ window.__BASEBALL_DATASETS__.creighton2026 = {
       "position": "LHP",
       "positionLong": "Left Handed Pitcher",
       "classYear": "FR",
-      "handedness": "N/A",
+      "handedness": "L/L",
       "jersey": "37",
       "hometown": "Brownsburg, Ind.",
       "highSchool": "Brownsburg HS",
@@ -2794,11 +2706,11 @@ window.__BASEBALL_DATASETS__.creighton2026 = {
             "value": "0.0"
           }
         ],
-        "metaLine": "FR / N/A",
+        "metaLine": "FR / L/L",
         "detailBadges": [
           "LHP",
           "FR",
-          "N/A",
+          "L/L",
           "Pitcher"
         ],
         "sourceSummary": "Creighton Athletics roster"
@@ -2816,12 +2728,12 @@ window.__BASEBALL_DATASETS__.creighton2026 = {
       "position": "RHP",
       "positionLong": "Right Handed Pitcher",
       "classYear": "JR",
-      "handedness": "N/A",
+      "handedness": "R/R",
       "jersey": "38",
       "hometown": "Janesville, Wis.",
-      "highSchool": "Madison College",
-      "previousSchool": "",
-      "hometownHighSchool": "Janesville, Wis. / Madison College",
+      "highSchool": "Milton HS",
+      "previousSchool": "Madison College",
+      "hometownHighSchool": "Janesville, Wis. / Milton HS",
       "profileUrl": "https://gocreighton.com/sports/baseball/roster/broden-jackson/9551",
       "imageUrl": "https://gocreighton.com/images/2026/12/3/Broden_Jackson.jpg",
       "espnAthleteId": "",
@@ -2882,11 +2794,11 @@ window.__BASEBALL_DATASETS__.creighton2026 = {
             "value": "0.0"
           }
         ],
-        "metaLine": "JR / N/A",
+        "metaLine": "JR / R/R",
         "detailBadges": [
           "RHP",
           "JR",
-          "N/A",
+          "R/R",
           "Pitcher"
         ],
         "sourceSummary": "Creighton Athletics roster"
@@ -2904,12 +2816,12 @@ window.__BASEBALL_DATASETS__.creighton2026 = {
       "position": "RHP",
       "positionLong": "Right Handed Pitcher",
       "classYear": "JR",
-      "handedness": "N/A",
+      "handedness": "R/R",
       "jersey": "39",
       "hometown": "West Fargo, N.D.",
-      "highSchool": "Iowa Western C",
-      "previousSchool": "",
-      "hometownHighSchool": "West Fargo, N.D. / Iowa Western C",
+      "highSchool": "West Fargo HS",
+      "previousSchool": "Iowa Western CC",
+      "hometownHighSchool": "West Fargo, N.D. / West Fargo HS",
       "profileUrl": "https://gocreighton.com/sports/baseball/roster/caleb-anderson/9552",
       "imageUrl": "https://gocreighton.com/images/2026/12/3/Caleb_Anderson.jpg",
       "espnAthleteId": "",
@@ -2970,11 +2882,11 @@ window.__BASEBALL_DATASETS__.creighton2026 = {
             "value": "0.0"
           }
         ],
-        "metaLine": "JR / N/A",
+        "metaLine": "JR / R/R",
         "detailBadges": [
           "RHP",
           "JR",
-          "N/A",
+          "R/R",
           "Pitcher"
         ],
         "sourceSummary": "Creighton Athletics roster"
@@ -3080,7 +2992,7 @@ window.__BASEBALL_DATASETS__.creighton2026 = {
       "position": "INF",
       "positionLong": "Infielder",
       "classYear": "FR",
-      "handedness": "N/A",
+      "handedness": "L/R",
       "jersey": "44",
       "hometown": "Columbia, Ill",
       "highSchool": "Columbia HS",
@@ -3146,11 +3058,11 @@ window.__BASEBALL_DATASETS__.creighton2026 = {
             "value": "0"
           }
         ],
-        "metaLine": "FR / N/A",
+        "metaLine": "FR / L/R",
         "detailBadges": [
           "INF",
           "FR",
-          "N/A",
+          "L/R",
           "Rostered"
         ],
         "sourceSummary": "Creighton Athletics roster"
@@ -3248,9 +3160,9 @@ window.__BASEBALL_DATASETS__.creighton2026 = {
   "playerBoard": {
     "source": "Creighton Athletics roster + cumulative stats / ESPN roster",
     "note": "This Creighton-first dataset is built from public school-site roster and cumulative stats pages. ESPN was checked too, but Creighton's public ESPN roster feed did not line up cleanly with the current school-site roster.",
-    "totalPlayers": 35,
+    "totalPlayers": 34,
     "roleCounts": {
-      "Hitter": 18,
+      "Hitter": 17,
       "Pitcher": 17
     },
     "players": [
@@ -3329,7 +3241,7 @@ window.__BASEBALL_DATASETS__.creighton2026 = {
         "role": "Hitter",
         "position": "INF",
         "classYear": "FR",
-        "handedness": "N/A",
+        "handedness": "R/R",
         "score": 0,
         "fit": {
           "label": "Depth",
@@ -3374,11 +3286,11 @@ window.__BASEBALL_DATASETS__.creighton2026 = {
           "Discipline": 0,
           "Speed": 0
         },
-        "metaLine": "FR / N/A",
+        "metaLine": "FR / R/R",
         "detailBadges": [
           "INF",
           "FR",
-          "N/A",
+          "R/R",
           "Rostered"
         ],
         "leaderboards": [
@@ -3397,7 +3309,7 @@ window.__BASEBALL_DATASETS__.creighton2026 = {
         "role": "Hitter",
         "position": "INF",
         "classYear": "FR",
-        "handedness": "N/A",
+        "handedness": "R/R",
         "score": 0,
         "fit": {
           "label": "Depth",
@@ -3442,11 +3354,11 @@ window.__BASEBALL_DATASETS__.creighton2026 = {
           "Discipline": 0,
           "Speed": 0
         },
-        "metaLine": "FR / N/A",
+        "metaLine": "FR / R/R",
         "detailBadges": [
           "INF",
           "FR",
-          "N/A",
+          "R/R",
           "Rostered"
         ],
         "leaderboards": [
@@ -3465,7 +3377,7 @@ window.__BASEBALL_DATASETS__.creighton2026 = {
         "role": "Hitter",
         "position": "INF",
         "classYear": "JR",
-        "handedness": "N/A",
+        "handedness": "L/R",
         "score": 0,
         "fit": {
           "label": "Depth",
@@ -3510,11 +3422,11 @@ window.__BASEBALL_DATASETS__.creighton2026 = {
           "Discipline": 0,
           "Speed": 0
         },
-        "metaLine": "JR / N/A",
+        "metaLine": "JR / L/R",
         "detailBadges": [
           "INF",
           "JR",
-          "N/A",
+          "L/R",
           "Rostered"
         ],
         "leaderboards": [
@@ -3737,7 +3649,7 @@ window.__BASEBALL_DATASETS__.creighton2026 = {
         "role": "Hitter",
         "position": "OF",
         "classYear": "SR",
-        "handedness": "N/A",
+        "handedness": "L/L",
         "score": 0,
         "fit": {
           "label": "Depth",
@@ -3782,11 +3694,11 @@ window.__BASEBALL_DATASETS__.creighton2026 = {
           "Discipline": 0,
           "Speed": 0
         },
-        "metaLine": "SR / N/A",
+        "metaLine": "SR / L/L",
         "detailBadges": [
           "OF",
           "SR",
-          "N/A",
+          "L/L",
           "Rostered"
         ],
         "leaderboards": [
@@ -3941,7 +3853,7 @@ window.__BASEBALL_DATASETS__.creighton2026 = {
         "role": "Hitter",
         "position": "INF",
         "classYear": "SO",
-        "handedness": "N/A",
+        "handedness": "R/R",
         "score": 0,
         "fit": {
           "label": "Depth",
@@ -3986,11 +3898,11 @@ window.__BASEBALL_DATASETS__.creighton2026 = {
           "Discipline": 0,
           "Speed": 0
         },
-        "metaLine": "SO / N/A",
+        "metaLine": "SO / R/R",
         "detailBadges": [
           "INF",
           "SO",
-          "N/A",
+          "R/R",
           "Rostered"
         ],
         "leaderboards": [
@@ -4009,7 +3921,7 @@ window.__BASEBALL_DATASETS__.creighton2026 = {
         "role": "Pitcher",
         "position": "RHP",
         "classYear": "SR",
-        "handedness": "N/A",
+        "handedness": "R/R",
         "score": 0,
         "fit": {
           "label": "Depth",
@@ -4054,11 +3966,11 @@ window.__BASEBALL_DATASETS__.creighton2026 = {
           "Command": 0,
           "Damage suppression": 0
         },
-        "metaLine": "SR / N/A",
+        "metaLine": "SR / R/R",
         "detailBadges": [
           "RHP",
           "SR",
-          "N/A",
+          "R/R",
           "Pitcher"
         ],
         "leaderboards": [
@@ -4077,7 +3989,7 @@ window.__BASEBALL_DATASETS__.creighton2026 = {
         "role": "Hitter",
         "position": "OF",
         "classYear": "FR",
-        "handedness": "N/A",
+        "handedness": "R/L",
         "score": 0,
         "fit": {
           "label": "Depth",
@@ -4122,11 +4034,11 @@ window.__BASEBALL_DATASETS__.creighton2026 = {
           "Discipline": 0,
           "Speed": 0
         },
-        "metaLine": "FR / N/A",
+        "metaLine": "FR / R/L",
         "detailBadges": [
           "OF",
           "FR",
-          "N/A",
+          "R/L",
           "Rostered"
         ],
         "leaderboards": [
@@ -4145,7 +4057,7 @@ window.__BASEBALL_DATASETS__.creighton2026 = {
         "role": "Pitcher",
         "position": "RHP",
         "classYear": "FR",
-        "handedness": "N/A",
+        "handedness": "R/R",
         "score": 0,
         "fit": {
           "label": "Depth",
@@ -4190,11 +4102,11 @@ window.__BASEBALL_DATASETS__.creighton2026 = {
           "Command": 0,
           "Damage suppression": 0
         },
-        "metaLine": "FR / N/A",
+        "metaLine": "FR / R/R",
         "detailBadges": [
           "RHP",
           "FR",
-          "N/A",
+          "R/R",
           "Pitcher"
         ],
         "leaderboards": [
@@ -4213,7 +4125,7 @@ window.__BASEBALL_DATASETS__.creighton2026 = {
         "role": "Pitcher",
         "position": "RHP",
         "classYear": "FR",
-        "handedness": "N/A",
+        "handedness": "R/R",
         "score": 0,
         "fit": {
           "label": "Depth",
@@ -4258,11 +4170,11 @@ window.__BASEBALL_DATASETS__.creighton2026 = {
           "Command": 0,
           "Damage suppression": 0
         },
-        "metaLine": "FR / N/A",
+        "metaLine": "FR / R/R",
         "detailBadges": [
           "RHP",
           "FR",
-          "N/A",
+          "R/R",
           "Pitcher"
         ],
         "leaderboards": [
@@ -4349,7 +4261,7 @@ window.__BASEBALL_DATASETS__.creighton2026 = {
         "role": "Hitter",
         "position": "OF",
         "classYear": "GR",
-        "handedness": "N/A",
+        "handedness": "R/R",
         "score": 0,
         "fit": {
           "label": "Depth",
@@ -4394,11 +4306,11 @@ window.__BASEBALL_DATASETS__.creighton2026 = {
           "Discipline": 0,
           "Speed": 0
         },
-        "metaLine": "GR / N/A",
+        "metaLine": "GR / R/R",
         "detailBadges": [
           "OF",
           "GR",
-          "N/A",
+          "R/R",
           "Rostered"
         ],
         "leaderboards": [
@@ -4417,7 +4329,7 @@ window.__BASEBALL_DATASETS__.creighton2026 = {
         "role": "Pitcher",
         "position": "RHP",
         "classYear": "JR",
-        "handedness": "N/A",
+        "handedness": "R/R",
         "score": 0,
         "fit": {
           "label": "Depth",
@@ -4462,11 +4374,11 @@ window.__BASEBALL_DATASETS__.creighton2026 = {
           "Command": 0,
           "Damage suppression": 0
         },
-        "metaLine": "JR / N/A",
+        "metaLine": "JR / R/R",
         "detailBadges": [
           "RHP",
           "JR",
-          "N/A",
+          "R/R",
           "Pitcher"
         ],
         "leaderboards": [
@@ -4553,7 +4465,7 @@ window.__BASEBALL_DATASETS__.creighton2026 = {
         "role": "Hitter",
         "position": "OF",
         "classYear": "GR",
-        "handedness": "N/A",
+        "handedness": "R/R",
         "score": 0,
         "fit": {
           "label": "Depth",
@@ -4598,11 +4510,11 @@ window.__BASEBALL_DATASETS__.creighton2026 = {
           "Discipline": 0,
           "Speed": 0
         },
-        "metaLine": "GR / N/A",
+        "metaLine": "GR / R/R",
         "detailBadges": [
           "OF",
           "GR",
-          "N/A",
+          "R/R",
           "Rostered"
         ],
         "leaderboards": [
@@ -4689,7 +4601,7 @@ window.__BASEBALL_DATASETS__.creighton2026 = {
         "role": "Hitter",
         "position": "C",
         "classYear": "SO",
-        "handedness": "N/A",
+        "handedness": "R/R",
         "score": 0,
         "fit": {
           "label": "Depth",
@@ -4734,11 +4646,11 @@ window.__BASEBALL_DATASETS__.creighton2026 = {
           "Discipline": 0,
           "Speed": 0
         },
-        "metaLine": "SO / N/A",
+        "metaLine": "SO / R/R",
         "detailBadges": [
           "C",
           "SO",
-          "N/A",
+          "R/R",
           "Rostered"
         ],
         "leaderboards": [
@@ -4819,81 +4731,13 @@ window.__BASEBALL_DATASETS__.creighton2026 = {
         "espnAthleteId": ""
       },
       {
-        "id": "creighton-9548",
-        "name": "Luka Stojakovic",
-        "school": "Creighton",
-        "role": "Hitter",
-        "position": "c",
-        "classYear": "FR",
-        "handedness": "N/A",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Luka Stojakovic gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "FR / N/A",
-        "detailBadges": [
-          "c",
-          "FR",
-          "N/A",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Creighton Athletics roster"
-        ],
-        "sourceSummary": "Creighton Athletics roster",
-        "schoolSlug": "creighton",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://gocreighton.com/sports/baseball/roster/luka-stojakovic/9548",
-        "espnAthleteId": ""
-      },
-      {
         "id": "creighton-9465",
         "name": "Mason Koch",
         "school": "Creighton",
         "role": "Pitcher",
         "position": "RHP",
         "classYear": "5TH",
-        "handedness": "N/A",
+        "handedness": "R/R",
         "score": 0,
         "fit": {
           "label": "Depth",
@@ -4938,11 +4782,11 @@ window.__BASEBALL_DATASETS__.creighton2026 = {
           "Command": 0,
           "Damage suppression": 0
         },
-        "metaLine": "5TH / N/A",
+        "metaLine": "5TH / R/R",
         "detailBadges": [
           "RHP",
           "5TH",
-          "N/A",
+          "R/R",
           "Pitcher"
         ],
         "leaderboards": [
@@ -5165,7 +5009,7 @@ window.__BASEBALL_DATASETS__.creighton2026 = {
         "role": "Pitcher",
         "position": "RHP",
         "classYear": "FR",
-        "handedness": "N/A",
+        "handedness": "R/R",
         "score": 0,
         "fit": {
           "label": "Depth",
@@ -5210,11 +5054,11 @@ window.__BASEBALL_DATASETS__.creighton2026 = {
           "Command": 0,
           "Damage suppression": 0
         },
-        "metaLine": "FR / N/A",
+        "metaLine": "FR / R/R",
         "detailBadges": [
           "RHP",
           "FR",
-          "N/A",
+          "R/R",
           "Pitcher"
         ],
         "leaderboards": [
@@ -5233,7 +5077,7 @@ window.__BASEBALL_DATASETS__.creighton2026 = {
         "role": "Pitcher",
         "position": "LHP",
         "classYear": "FR",
-        "handedness": "N/A",
+        "handedness": "L/L",
         "score": 0,
         "fit": {
           "label": "Depth",
@@ -5278,11 +5122,11 @@ window.__BASEBALL_DATASETS__.creighton2026 = {
           "Command": 0,
           "Damage suppression": 0
         },
-        "metaLine": "FR / N/A",
+        "metaLine": "FR / L/L",
         "detailBadges": [
           "LHP",
           "FR",
-          "N/A",
+          "L/L",
           "Pitcher"
         ],
         "leaderboards": [
@@ -5301,7 +5145,7 @@ window.__BASEBALL_DATASETS__.creighton2026 = {
         "role": "Pitcher",
         "position": "RHP",
         "classYear": "JR",
-        "handedness": "N/A",
+        "handedness": "R/R",
         "score": 0,
         "fit": {
           "label": "Depth",
@@ -5346,11 +5190,11 @@ window.__BASEBALL_DATASETS__.creighton2026 = {
           "Command": 0,
           "Damage suppression": 0
         },
-        "metaLine": "JR / N/A",
+        "metaLine": "JR / R/R",
         "detailBadges": [
           "RHP",
           "JR",
-          "N/A",
+          "R/R",
           "Pitcher"
         ],
         "leaderboards": [
@@ -5369,7 +5213,7 @@ window.__BASEBALL_DATASETS__.creighton2026 = {
         "role": "Pitcher",
         "position": "RHP",
         "classYear": "JR",
-        "handedness": "N/A",
+        "handedness": "R/R",
         "score": 0,
         "fit": {
           "label": "Depth",
@@ -5414,11 +5258,11 @@ window.__BASEBALL_DATASETS__.creighton2026 = {
           "Command": 0,
           "Damage suppression": 0
         },
-        "metaLine": "JR / N/A",
+        "metaLine": "JR / R/R",
         "detailBadges": [
           "RHP",
           "JR",
-          "N/A",
+          "R/R",
           "Pitcher"
         ],
         "leaderboards": [
@@ -5505,7 +5349,7 @@ window.__BASEBALL_DATASETS__.creighton2026 = {
         "role": "Hitter",
         "position": "INF",
         "classYear": "FR",
-        "handedness": "N/A",
+        "handedness": "L/R",
         "score": 0,
         "fit": {
           "label": "Depth",
@@ -5550,11 +5394,11 @@ window.__BASEBALL_DATASETS__.creighton2026 = {
           "Discipline": 0,
           "Speed": 0
         },
-        "metaLine": "FR / N/A",
+        "metaLine": "FR / L/R",
         "detailBadges": [
           "INF",
           "FR",
-          "N/A",
+          "L/R",
           "Rostered"
         ],
         "leaderboards": [

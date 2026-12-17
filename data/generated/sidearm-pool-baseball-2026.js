@@ -1,6 +1,6 @@
 window.__BASEBALL_DATASETS__ = window.__BASEBALL_DATASETS__ || {};
 window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
-  "generatedAt": "2026-12-16T10:19:12.508Z",
+  "generatedAt": "2026-12-17T10:18:50.141Z",
   "season": 2026,
   "source": "Generated Sidearm baseball school-site pool",
   "note": "This generated free player pool combines verified public roster and cumulative stats pages from multiple Sidearm baseball programs. It is broader than Toledo alone, but still not a full every-school national directory yet.",
@@ -219,10 +219,10 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
       "name": "Creighton",
       "longName": "Creighton University",
       "record": "31-26, 13-8",
-      "totalPlayers": 35,
-      "hitters": 18,
+      "totalPlayers": 34,
+      "hitters": 17,
       "pitchers": 17,
-      "rosterPlayers": 35,
+      "rosterPlayers": 34,
       "playersWithAnyStats": 0,
       "statsUrl": "https://gocreighton.com/sports/baseball/stats/2026",
       "rosterUrl": "https://gocreighton.com/sports/baseball/roster"
@@ -853,17 +853,17 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
     }
   ],
   "coverage": {
-    "totalPlayers": 2504,
-    "totalHitters": 1146,
+    "totalPlayers": 2503,
+    "totalHitters": 1145,
     "totalPitchers": 1358,
     "schoolsCovered": 65
   },
   "playerBoard": {
     "source": "Generated Sidearm baseball school-site pool",
     "note": "This free generated pool comes from verified public school-site roster and cumulative stats pages across multiple Sidearm baseball programs.",
-    "totalPlayers": 2504,
+    "totalPlayers": 2503,
     "roleCounts": {
-      "Hitter": 1146,
+      "Hitter": 1145,
       "Pitcher": 1358
     },
     "players": [
@@ -42352,7 +42352,7 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
         "role": "Hitter",
         "position": "INF",
         "classYear": "FR",
-        "handedness": "N/A",
+        "handedness": "R/R",
         "score": 0,
         "fit": {
           "label": "Depth",
@@ -42397,11 +42397,11 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
           "Discipline": 0,
           "Speed": 0
         },
-        "metaLine": "FR / N/A",
+        "metaLine": "FR / R/R",
         "detailBadges": [
           "INF",
           "FR",
-          "N/A",
+          "R/R",
           "Rostered"
         ],
         "leaderboards": [
@@ -42420,7 +42420,7 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
         "role": "Hitter",
         "position": "INF",
         "classYear": "FR",
-        "handedness": "N/A",
+        "handedness": "R/R",
         "score": 0,
         "fit": {
           "label": "Depth",
@@ -42465,11 +42465,11 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
           "Discipline": 0,
           "Speed": 0
         },
-        "metaLine": "FR / N/A",
+        "metaLine": "FR / R/R",
         "detailBadges": [
           "INF",
           "FR",
-          "N/A",
+          "R/R",
           "Rostered"
         ],
         "leaderboards": [
@@ -42488,7 +42488,7 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
         "role": "Hitter",
         "position": "INF",
         "classYear": "JR",
-        "handedness": "N/A",
+        "handedness": "L/R",
         "score": 0,
         "fit": {
           "label": "Depth",
@@ -42533,11 +42533,11 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
           "Discipline": 0,
           "Speed": 0
         },
-        "metaLine": "JR / N/A",
+        "metaLine": "JR / L/R",
         "detailBadges": [
           "INF",
           "JR",
-          "N/A",
+          "L/R",
           "Rostered"
         ],
         "leaderboards": [
@@ -42760,7 +42760,7 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
         "role": "Hitter",
         "position": "OF",
         "classYear": "SR",
-        "handedness": "N/A",
+        "handedness": "L/L",
         "score": 0,
         "fit": {
           "label": "Depth",
@@ -42805,11 +42805,11 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
           "Discipline": 0,
           "Speed": 0
         },
-        "metaLine": "SR / N/A",
+        "metaLine": "SR / L/L",
         "detailBadges": [
           "OF",
           "SR",
-          "N/A",
+          "L/L",
           "Rostered"
         ],
         "leaderboards": [
@@ -42964,7 +42964,7 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
         "role": "Hitter",
         "position": "INF",
         "classYear": "SO",
-        "handedness": "N/A",
+        "handedness": "R/R",
         "score": 0,
         "fit": {
           "label": "Depth",
@@ -43009,11 +43009,11 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
           "Discipline": 0,
           "Speed": 0
         },
-        "metaLine": "SO / N/A",
+        "metaLine": "SO / R/R",
         "detailBadges": [
           "INF",
           "SO",
-          "N/A",
+          "R/R",
           "Rostered"
         ],
         "leaderboards": [
@@ -43032,7 +43032,7 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
         "role": "Pitcher",
         "position": "RHP",
         "classYear": "SR",
-        "handedness": "N/A",
+        "handedness": "R/R",
         "score": 0,
         "fit": {
           "label": "Depth",
@@ -43077,11 +43077,11 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
           "Command": 0,
           "Damage suppression": 0
         },
-        "metaLine": "SR / N/A",
+        "metaLine": "SR / R/R",
         "detailBadges": [
           "RHP",
           "SR",
-          "N/A",
+          "R/R",
           "Pitcher"
         ],
         "leaderboards": [
@@ -43100,7 +43100,7 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
         "role": "Hitter",
         "position": "OF",
         "classYear": "FR",
-        "handedness": "N/A",
+        "handedness": "R/L",
         "score": 0,
         "fit": {
           "label": "Depth",
@@ -43145,11 +43145,11 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
           "Discipline": 0,
           "Speed": 0
         },
-        "metaLine": "FR / N/A",
+        "metaLine": "FR / R/L",
         "detailBadges": [
           "OF",
           "FR",
-          "N/A",
+          "R/L",
           "Rostered"
         ],
         "leaderboards": [
@@ -43168,7 +43168,7 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
         "role": "Pitcher",
         "position": "RHP",
         "classYear": "FR",
-        "handedness": "N/A",
+        "handedness": "R/R",
         "score": 0,
         "fit": {
           "label": "Depth",
@@ -43213,11 +43213,11 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
           "Command": 0,
           "Damage suppression": 0
         },
-        "metaLine": "FR / N/A",
+        "metaLine": "FR / R/R",
         "detailBadges": [
           "RHP",
           "FR",
-          "N/A",
+          "R/R",
           "Pitcher"
         ],
         "leaderboards": [
@@ -43236,7 +43236,7 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
         "role": "Pitcher",
         "position": "RHP",
         "classYear": "FR",
-        "handedness": "N/A",
+        "handedness": "R/R",
         "score": 0,
         "fit": {
           "label": "Depth",
@@ -43281,11 +43281,11 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
           "Command": 0,
           "Damage suppression": 0
         },
-        "metaLine": "FR / N/A",
+        "metaLine": "FR / R/R",
         "detailBadges": [
           "RHP",
           "FR",
-          "N/A",
+          "R/R",
           "Pitcher"
         ],
         "leaderboards": [
@@ -43372,7 +43372,7 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
         "role": "Hitter",
         "position": "OF",
         "classYear": "GR",
-        "handedness": "N/A",
+        "handedness": "R/R",
         "score": 0,
         "fit": {
           "label": "Depth",
@@ -43417,11 +43417,11 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
           "Discipline": 0,
           "Speed": 0
         },
-        "metaLine": "GR / N/A",
+        "metaLine": "GR / R/R",
         "detailBadges": [
           "OF",
           "GR",
-          "N/A",
+          "R/R",
           "Rostered"
         ],
         "leaderboards": [
@@ -43440,7 +43440,7 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
         "role": "Pitcher",
         "position": "RHP",
         "classYear": "JR",
-        "handedness": "N/A",
+        "handedness": "R/R",
         "score": 0,
         "fit": {
           "label": "Depth",
@@ -43485,11 +43485,11 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
           "Command": 0,
           "Damage suppression": 0
         },
-        "metaLine": "JR / N/A",
+        "metaLine": "JR / R/R",
         "detailBadges": [
           "RHP",
           "JR",
-          "N/A",
+          "R/R",
           "Pitcher"
         ],
         "leaderboards": [
@@ -43576,7 +43576,7 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
         "role": "Hitter",
         "position": "OF",
         "classYear": "GR",
-        "handedness": "N/A",
+        "handedness": "R/R",
         "score": 0,
         "fit": {
           "label": "Depth",
@@ -43621,11 +43621,11 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
           "Discipline": 0,
           "Speed": 0
         },
-        "metaLine": "GR / N/A",
+        "metaLine": "GR / R/R",
         "detailBadges": [
           "OF",
           "GR",
-          "N/A",
+          "R/R",
           "Rostered"
         ],
         "leaderboards": [
@@ -43712,7 +43712,7 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
         "role": "Hitter",
         "position": "C",
         "classYear": "SO",
-        "handedness": "N/A",
+        "handedness": "R/R",
         "score": 0,
         "fit": {
           "label": "Depth",
@@ -43757,11 +43757,11 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
           "Discipline": 0,
           "Speed": 0
         },
-        "metaLine": "SO / N/A",
+        "metaLine": "SO / R/R",
         "detailBadges": [
           "C",
           "SO",
-          "N/A",
+          "R/R",
           "Rostered"
         ],
         "leaderboards": [
@@ -43842,81 +43842,13 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
         "espnAthleteId": ""
       },
       {
-        "id": "creighton-9548",
-        "name": "Luka Stojakovic",
-        "school": "Creighton",
-        "role": "Hitter",
-        "position": "c",
-        "classYear": "FR",
-        "handedness": "N/A",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Luka Stojakovic gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "FR / N/A",
-        "detailBadges": [
-          "c",
-          "FR",
-          "N/A",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Creighton Athletics roster"
-        ],
-        "sourceSummary": "Creighton Athletics roster",
-        "schoolSlug": "creighton",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://gocreighton.com/sports/baseball/roster/luka-stojakovic/9548",
-        "espnAthleteId": ""
-      },
-      {
         "id": "creighton-9465",
         "name": "Mason Koch",
         "school": "Creighton",
         "role": "Pitcher",
         "position": "RHP",
         "classYear": "5TH",
-        "handedness": "N/A",
+        "handedness": "R/R",
         "score": 0,
         "fit": {
           "label": "Depth",
@@ -43961,11 +43893,11 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
           "Command": 0,
           "Damage suppression": 0
         },
-        "metaLine": "5TH / N/A",
+        "metaLine": "5TH / R/R",
         "detailBadges": [
           "RHP",
           "5TH",
-          "N/A",
+          "R/R",
           "Pitcher"
         ],
         "leaderboards": [
@@ -44188,7 +44120,7 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
         "role": "Pitcher",
         "position": "RHP",
         "classYear": "FR",
-        "handedness": "N/A",
+        "handedness": "R/R",
         "score": 0,
         "fit": {
           "label": "Depth",
@@ -44233,11 +44165,11 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
           "Command": 0,
           "Damage suppression": 0
         },
-        "metaLine": "FR / N/A",
+        "metaLine": "FR / R/R",
         "detailBadges": [
           "RHP",
           "FR",
-          "N/A",
+          "R/R",
           "Pitcher"
         ],
         "leaderboards": [
@@ -44256,7 +44188,7 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
         "role": "Pitcher",
         "position": "LHP",
         "classYear": "FR",
-        "handedness": "N/A",
+        "handedness": "L/L",
         "score": 0,
         "fit": {
           "label": "Depth",
@@ -44301,11 +44233,11 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
           "Command": 0,
           "Damage suppression": 0
         },
-        "metaLine": "FR / N/A",
+        "metaLine": "FR / L/L",
         "detailBadges": [
           "LHP",
           "FR",
-          "N/A",
+          "L/L",
           "Pitcher"
         ],
         "leaderboards": [
@@ -44324,7 +44256,7 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
         "role": "Pitcher",
         "position": "RHP",
         "classYear": "JR",
-        "handedness": "N/A",
+        "handedness": "R/R",
         "score": 0,
         "fit": {
           "label": "Depth",
@@ -44369,11 +44301,11 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
           "Command": 0,
           "Damage suppression": 0
         },
-        "metaLine": "JR / N/A",
+        "metaLine": "JR / R/R",
         "detailBadges": [
           "RHP",
           "JR",
-          "N/A",
+          "R/R",
           "Pitcher"
         ],
         "leaderboards": [
@@ -44392,7 +44324,7 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
         "role": "Pitcher",
         "position": "RHP",
         "classYear": "JR",
-        "handedness": "N/A",
+        "handedness": "R/R",
         "score": 0,
         "fit": {
           "label": "Depth",
@@ -44437,11 +44369,11 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
           "Command": 0,
           "Damage suppression": 0
         },
-        "metaLine": "JR / N/A",
+        "metaLine": "JR / R/R",
         "detailBadges": [
           "RHP",
           "JR",
-          "N/A",
+          "R/R",
           "Pitcher"
         ],
         "leaderboards": [
@@ -44528,7 +44460,7 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
         "role": "Hitter",
         "position": "INF",
         "classYear": "FR",
-        "handedness": "N/A",
+        "handedness": "L/R",
         "score": 0,
         "fit": {
           "label": "Depth",
@@ -44573,11 +44505,11 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
           "Discipline": 0,
           "Speed": 0
         },
-        "metaLine": "FR / N/A",
+        "metaLine": "FR / L/R",
         "detailBadges": [
           "INF",
           "FR",
-          "N/A",
+          "L/R",
           "Rostered"
         ],
         "leaderboards": [
