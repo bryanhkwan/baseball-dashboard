@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T10:20:11.221Z",
+  "generatedAt": "2026-12-19T10:19:40.288Z",
   "season": 2026,
   "source": "Generated Sidearm baseball roster pool",
   "note": "This compact roster-only pool captures public school-site baseball rosters so non-appearing players can still enter coverage before they log a reachable NCAA boxscore.",
@@ -1259,18 +1259,18 @@
       "https://goblueraiders.com/sports/baseball/roster/alex-bedford/15438"
     ],
     [
-      "middle-tenn-15465",
+      "middle-tenn-15502",
       "middle-tenn",
-      "Chris Brown",
+      "Dean O'Neill",
       "Hitter",
       "C",
-      "FR",
+      "5TH",
       "",
       "12",
-      "Brentwood, Tenn.",
-      "Brentwood High School",
-      "",
-      "https://goblueraiders.com/sports/baseball/roster/chris-brown/15465"
+      "West Chester, Pa.",
+      "West Chester Henderson High School",
+      "Maine University",
+      "https://goblueraiders.com/sports/baseball/roster/dean-oneill/15502"
     ],
     [
       "middle-tenn-15439",
@@ -1397,6 +1397,20 @@
       "Fishers High School",
       "Illinois State",
       "https://goblueraiders.com/sports/baseball/roster/kyle-manship/15464"
+    ],
+    [
+      "middle-tenn-15465",
+      "middle-tenn",
+      "Chris Brown",
+      "Hitter",
+      "C",
+      "FR",
+      "",
+      "22",
+      "Brentwood, Tenn.",
+      "Brentwood High School",
+      "",
+      "https://goblueraiders.com/sports/baseball/roster/chris-brown/15465"
     ],
     [
       "middle-tenn-15466",
@@ -1635,20 +1649,6 @@
       "Hueytown High School",
       "Shelton State CC",
       "https://goblueraiders.com/sports/baseball/roster/john-michael-pickens/15450"
-    ],
-    [
-      "middle-tenn-15502",
-      "middle-tenn",
-      "Dean O'Neill",
-      "Hitter",
-      "C",
-      "5TH",
-      "",
-      "",
-      "West Chester, Pa.",
-      "West Chester Henderson High School",
-      "Maine University",
-      "https://goblueraiders.com/sports/baseball/roster/dean-oneill/15502"
     ],
     [
       "sam-houston-st-12201",
@@ -30015,18 +30015,18 @@
       "https://tommiesports.com/sports/baseball/roster/chris-petersen/12295"
     ],
     [
-      "st-thomas-mn-11610",
+      "st-thomas-mn-12323",
       "st-thomas-mn",
       "Nathan Thode",
       "Pitcher",
       "RHP",
-      "RS",
+      "1ST",
       "R/R",
       "31",
       "Hutchinson, Minn.",
       "Hutchinson",
       "",
-      "https://tommiesports.com/sports/baseball/roster/nathan-thode/11610"
+      "https://tommiesports.com/sports/baseball/roster/nathan-thode/12323"
     ],
     [
       "st-thomas-mn-12277",

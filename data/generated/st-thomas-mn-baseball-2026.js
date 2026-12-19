@@ -1,6 +1,6 @@
 window.__BASEBALL_DATASETS__ = window.__BASEBALL_DATASETS__ || {};
 window.__BASEBALL_DATASETS__.st-thomas-mn2026 = {
-  "generatedAt": "2026-12-18T10:18:40.794Z",
+  "generatedAt": "2026-12-19T10:19:06.179Z",
   "season": 2026,
   "school": {
     "slug": "st-thomas-mn",
@@ -2532,7 +2532,7 @@ window.__BASEBALL_DATASETS__.st-thomas-mn2026 = {
       }
     },
     {
-      "id": "st-thomas-mn-11610",
+      "id": "st-thomas-mn-12323",
       "schoolSlug": "st-thomas-mn",
       "school": "St. Thomas (MN)",
       "schoolLongName": "University of St. Thomas (Minn.)",
@@ -2542,14 +2542,14 @@ window.__BASEBALL_DATASETS__.st-thomas-mn2026 = {
       "role": "Pitcher",
       "position": "RHP",
       "positionLong": "Pitcher",
-      "classYear": "RS",
+      "classYear": "1ST",
       "handedness": "R/R",
       "jersey": "31",
       "hometown": "Hutchinson, Minn.",
       "highSchool": "Hutchinson",
       "previousSchool": "",
       "hometownHighSchool": "Hutchinson, Minn. / Hutchinson",
-      "profileUrl": "https://tommiesports.com/sports/baseball/roster/nathan-thode/11610",
+      "profileUrl": "https://tommiesports.com/sports/baseball/roster/nathan-thode/12323",
       "imageUrl": "",
       "espnAthleteId": "",
       "espnSlug": "",
@@ -2557,7 +2557,7 @@ window.__BASEBALL_DATASETS__.st-thomas-mn2026 = {
       "espnDisplayWeight": "",
       "espnBats": "",
       "espnThrows": "",
-      "rosterBioId": "11610",
+      "rosterBioId": "12323",
       "sources": [
         "St. Thomas (MN) Athletics roster"
       ],
@@ -2609,10 +2609,10 @@ window.__BASEBALL_DATASETS__.st-thomas-mn2026 = {
             "value": "0.0"
           }
         ],
-        "metaLine": "RS / R/R",
+        "metaLine": "1ST / R/R",
         "detailBadges": [
           "RHP",
-          "RS",
+          "1ST",
           "R/R",
           "Pitcher"
         ],
@@ -5522,12 +5522,12 @@ window.__BASEBALL_DATASETS__.st-thomas-mn2026 = {
         "espnAthleteId": ""
       },
       {
-        "id": "st-thomas-mn-11610",
+        "id": "st-thomas-mn-12323",
         "name": "Nathan Thode",
         "school": "St. Thomas (MN)",
         "role": "Pitcher",
         "position": "RHP",
-        "classYear": "RS",
+        "classYear": "1ST",
         "handedness": "R/R",
         "score": 0,
         "fit": {
@@ -5573,10 +5573,10 @@ window.__BASEBALL_DATASETS__.st-thomas-mn2026 = {
           "Command": 0,
           "Damage suppression": 0
         },
-        "metaLine": "RS / R/R",
+        "metaLine": "1ST / R/R",
         "detailBadges": [
           "RHP",
-          "RS",
+          "1ST",
           "R/R",
           "Pitcher"
         ],
@@ -5586,7 +5586,7 @@ window.__BASEBALL_DATASETS__.st-thomas-mn2026 = {
         "sourceSummary": "St. Thomas (MN) Athletics roster",
         "schoolSlug": "st-thomas-mn",
         "compositeRole": "Pitcher",
-        "profileUrl": "https://tommiesports.com/sports/baseball/roster/nathan-thode/11610",
+        "profileUrl": "https://tommiesports.com/sports/baseball/roster/nathan-thode/12323",
         "espnAthleteId": ""
       },
       {
