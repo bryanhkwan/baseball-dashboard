@@ -1,6 +1,6 @@
 window.__BASEBALL_DATASETS__ = window.__BASEBALL_DATASETS__ || {};
 window.__BASEBALL_DATASETS__.abilene-christian2026 = {
-  "generatedAt": "2026-12-20T10:17:31.512Z",
+  "generatedAt": "2026-12-21T10:17:55.389Z",
   "season": 2026,
   "school": {
     "slug": "abilene-christian",

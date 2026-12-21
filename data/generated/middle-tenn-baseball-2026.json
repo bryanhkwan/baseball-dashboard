@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T10:17:30.069Z",
+  "generatedAt": "2026-12-21T10:17:47.287Z",
   "season": 2026,
   "school": {
     "slug": "middle-tenn",
@@ -1041,32 +1041,32 @@
       }
     },
     {
-      "id": "middle-tenn-15465",
+      "id": "middle-tenn-15502",
       "schoolSlug": "middle-tenn",
       "school": "Middle Tennessee",
       "schoolLongName": "Middle Tennessee State University",
-      "name": "Chris Brown",
-      "normalizedName": "chris brown",
+      "name": "Dean O'Neill",
+      "normalizedName": "dean o neill",
       "compositeRole": "Rostered",
       "role": "Hitter",
       "position": "C",
-      "positionLong": "Catcher",
-      "classYear": "FR",
+      "positionLong": "",
+      "classYear": "5TH",
       "handedness": "N/A",
       "jersey": "12",
-      "hometown": "Brentwood, Tenn.",
-      "highSchool": "Brentwood High School",
-      "previousSchool": "",
-      "hometownHighSchool": "Brentwood, Tenn. / Brentwood High School",
-      "profileUrl": "https://goblueraiders.com/sports/baseball/roster/chris-brown/15465",
-      "imageUrl": "https://goblueraiders.com/images/2026/9/22/Brown__Chris_Web.png",
+      "hometown": "West Chester, Pa.",
+      "highSchool": "West Chester Henderson High School",
+      "previousSchool": "Maine University",
+      "hometownHighSchool": "West Chester, Pa. / West Chester Henderson High School",
+      "profileUrl": "https://goblueraiders.com/sports/baseball/roster/dean-oneill/15502",
+      "imageUrl": "https://goblueraiders.com/images/2026/9/22/O_Neill__Dean_Web.png",
       "espnAthleteId": "",
       "espnSlug": "",
       "espnDisplayHeight": "",
       "espnDisplayWeight": "",
       "espnBats": "",
       "espnThrows": "",
-      "rosterBioId": "15465",
+      "rosterBioId": "15502",
       "sources": [
         "Middle Tennessee Athletics roster"
       ],
@@ -1086,7 +1086,7 @@
           "Discipline": 0,
           "Speed": 0
         },
-        "summary": "Chris Brown gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summary": "Dean O'Neill gives Toledo a live offensive snapshot from the public cumulative stats feed.",
         "summaryMetrics": [
           "AVG --",
           "OBP --",
@@ -1118,10 +1118,10 @@
             "value": "0"
           }
         ],
-        "metaLine": "FR / N/A",
+        "metaLine": "5TH / N/A",
         "detailBadges": [
           "C",
-          "FR",
+          "5TH",
           "N/A",
           "Rostered"
         ],
@@ -1916,6 +1916,94 @@
           "SR",
           "N/A",
           "Pitcher"
+        ],
+        "sourceSummary": "Middle Tennessee Athletics roster"
+      }
+    },
+    {
+      "id": "middle-tenn-15465",
+      "schoolSlug": "middle-tenn",
+      "school": "Middle Tennessee",
+      "schoolLongName": "Middle Tennessee State University",
+      "name": "Chris Brown",
+      "normalizedName": "chris brown",
+      "compositeRole": "Rostered",
+      "role": "Hitter",
+      "position": "C",
+      "positionLong": "Catcher",
+      "classYear": "FR",
+      "handedness": "N/A",
+      "jersey": "22",
+      "hometown": "Brentwood, Tenn.",
+      "highSchool": "Brentwood High School",
+      "previousSchool": "",
+      "hometownHighSchool": "Brentwood, Tenn. / Brentwood High School",
+      "profileUrl": "https://goblueraiders.com/sports/baseball/roster/chris-brown/15465",
+      "imageUrl": "https://goblueraiders.com/images/2026/9/22/Brown__Chris_Web.png",
+      "espnAthleteId": "",
+      "espnSlug": "",
+      "espnDisplayHeight": "",
+      "espnDisplayWeight": "",
+      "espnBats": "",
+      "espnThrows": "",
+      "rosterBioId": "15465",
+      "sources": [
+        "Middle Tennessee Athletics roster"
+      ],
+      "hittingStats": null,
+      "pitchingStats": null,
+      "fieldingStats": null,
+      "evaluation": {
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "summary": "Chris Brown gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "metaLine": "FR / N/A",
+        "detailBadges": [
+          "C",
+          "FR",
+          "N/A",
+          "Rostered"
         ],
         "sourceSummary": "Middle Tennessee Athletics roster"
       }
@@ -3415,94 +3503,6 @@
         ],
         "sourceSummary": "Middle Tennessee Athletics roster"
       }
-    },
-    {
-      "id": "middle-tenn-15502",
-      "schoolSlug": "middle-tenn",
-      "school": "Middle Tennessee",
-      "schoolLongName": "Middle Tennessee State University",
-      "name": "Dean O'Neill",
-      "normalizedName": "dean o neill",
-      "compositeRole": "Rostered",
-      "role": "Hitter",
-      "position": "C",
-      "positionLong": "",
-      "classYear": "5TH",
-      "handedness": "N/A",
-      "jersey": "",
-      "hometown": "West Chester, Pa.",
-      "highSchool": "West Chester Henderson High School",
-      "previousSchool": "Maine University",
-      "hometownHighSchool": "West Chester, Pa. / West Chester Henderson High School",
-      "profileUrl": "https://goblueraiders.com/sports/baseball/roster/dean-oneill/15502",
-      "imageUrl": "https://goblueraiders.com/images/2026/9/22/O_Neill__Dean_Web.png",
-      "espnAthleteId": "",
-      "espnSlug": "",
-      "espnDisplayHeight": "",
-      "espnDisplayWeight": "",
-      "espnBats": "",
-      "espnThrows": "",
-      "rosterBioId": "15502",
-      "sources": [
-        "Middle Tennessee Athletics roster"
-      ],
-      "hittingStats": null,
-      "pitchingStats": null,
-      "fieldingStats": null,
-      "evaluation": {
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "summary": "Dean O'Neill gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "metaLine": "5TH / N/A",
-        "detailBadges": [
-          "C",
-          "5TH",
-          "N/A",
-          "Rostered"
-        ],
-        "sourceSummary": "Middle Tennessee Athletics roster"
-      }
     }
   ],
   "playerBoard": {
@@ -4195,19 +4195,19 @@
         "espnAthleteId": ""
       },
       {
-        "id": "middle-tenn-15465",
-        "name": "Chris Brown",
+        "id": "middle-tenn-15502",
+        "name": "Dean O'Neill",
         "school": "Middle Tennessee",
         "role": "Hitter",
         "position": "C",
-        "classYear": "FR",
+        "classYear": "5TH",
         "handedness": "N/A",
         "score": 0,
         "fit": {
           "label": "Depth",
           "className": "fit-depth"
         },
-        "summary": "Chris Brown gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summary": "Dean O'Neill gives Toledo a live offensive snapshot from the public cumulative stats feed.",
         "summaryMetrics": [
           "AVG --",
           "OBP --",
@@ -4246,10 +4246,10 @@
           "Discipline": 0,
           "Speed": 0
         },
-        "metaLine": "FR / N/A",
+        "metaLine": "5TH / N/A",
         "detailBadges": [
           "C",
-          "FR",
+          "5TH",
           "N/A",
           "Rostered"
         ],
@@ -4259,7 +4259,7 @@
         "sourceSummary": "Middle Tennessee Athletics roster",
         "schoolSlug": "middle-tenn",
         "compositeRole": "Rostered",
-        "profileUrl": "https://goblueraiders.com/sports/baseball/roster/chris-brown/15465",
+        "profileUrl": "https://goblueraiders.com/sports/baseball/roster/dean-oneill/15502",
         "espnAthleteId": ""
       },
       {
@@ -4872,6 +4872,74 @@
         "schoolSlug": "middle-tenn",
         "compositeRole": "Pitcher",
         "profileUrl": "https://goblueraiders.com/sports/baseball/roster/kyle-manship/15464",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "middle-tenn-15465",
+        "name": "Chris Brown",
+        "school": "Middle Tennessee",
+        "role": "Hitter",
+        "position": "C",
+        "classYear": "FR",
+        "handedness": "N/A",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Chris Brown gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "FR / N/A",
+        "detailBadges": [
+          "C",
+          "FR",
+          "N/A",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Middle Tennessee Athletics roster"
+        ],
+        "sourceSummary": "Middle Tennessee Athletics roster",
+        "schoolSlug": "middle-tenn",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://goblueraiders.com/sports/baseball/roster/chris-brown/15465",
         "espnAthleteId": ""
       },
       {
@@ -6028,74 +6096,6 @@
         "schoolSlug": "middle-tenn",
         "compositeRole": "Pitcher",
         "profileUrl": "https://goblueraiders.com/sports/baseball/roster/john-michael-pickens/15450",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "middle-tenn-15502",
-        "name": "Dean O'Neill",
-        "school": "Middle Tennessee",
-        "role": "Hitter",
-        "position": "C",
-        "classYear": "5TH",
-        "handedness": "N/A",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Dean O'Neill gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "5TH / N/A",
-        "detailBadges": [
-          "C",
-          "5TH",
-          "N/A",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Middle Tennessee Athletics roster"
-        ],
-        "sourceSummary": "Middle Tennessee Athletics roster",
-        "schoolSlug": "middle-tenn",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://goblueraiders.com/sports/baseball/roster/dean-oneill/15502",
         "espnAthleteId": ""
       }
     ]
