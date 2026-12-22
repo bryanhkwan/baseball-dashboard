@@ -1,6 +1,6 @@
 window.__BASEBALL_DATASETS__ = window.__BASEBALL_DATASETS__ || {};
 window.__BASEBALL_DATASETS__.grand-canyon2026 = {
-  "generatedAt": "2026-12-20T10:17:56.984Z",
+  "generatedAt": "2026-12-22T10:18:56.752Z",
   "season": 2026,
   "school": {
     "slug": "grand-canyon",
@@ -25,7 +25,7 @@ window.__BASEBALL_DATASETS__.grand-canyon2026 = {
     "ncaa": "NCAA school index"
   },
   "coverage": {
-    "rosterPlayers": 41,
+    "rosterPlayers": 39,
     "espnRosterPlayers": 0,
     "playersWithHittingStats": 0,
     "playersWithPitchingStats": 0,
@@ -63,7 +63,8 @@ window.__BASEBALL_DATASETS__.grand-canyon2026 = {
         "Luke Moeller",
         "Jacob Limas",
         "Jace Smith",
-        "Landon Sloan"
+        "Landon Sloan",
+        "Andrew Cohen"
       ],
       "fielding": [
         "Max Charles",
@@ -1851,94 +1852,6 @@ window.__BASEBALL_DATASETS__.grand-canyon2026 = {
       }
     },
     {
-      "id": "grand-canyon-14835",
-      "schoolSlug": "grand-canyon",
-      "school": "Grand Canyon",
-      "schoolLongName": "Grand Canyon University",
-      "name": "Andrew Cohen",
-      "normalizedName": "andrew cohen",
-      "compositeRole": "Pitcher",
-      "role": "Pitcher",
-      "position": "RHP",
-      "positionLong": "Right-handed pitcher",
-      "classYear": "SO",
-      "handedness": "R/R",
-      "jersey": "27",
-      "hometown": "Studio City, Calif.",
-      "highSchool": "Loyola",
-      "previousSchool": "",
-      "hometownHighSchool": "Studio City, Calif. / Loyola",
-      "profileUrl": "https://gculopes.com/sports/baseball/roster/andrew-cohen/14835",
-      "imageUrl": "https://gculopes.com/images/2026/9/3/Cohen.jpg",
-      "espnAthleteId": "",
-      "espnSlug": "",
-      "espnDisplayHeight": "",
-      "espnDisplayWeight": "",
-      "espnBats": "",
-      "espnThrows": "",
-      "rosterBioId": "14835",
-      "sources": [
-        "Grand Canyon Athletics roster"
-      ],
-      "hittingStats": null,
-      "pitchingStats": null,
-      "fieldingStats": null,
-      "evaluation": {
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "summary": "Andrew Cohen looks like a RHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "metaLine": "SO / R/R",
-        "detailBadges": [
-          "RHP",
-          "SO",
-          "R/R",
-          "Pitcher"
-        ],
-        "sourceSummary": "Grand Canyon Athletics roster"
-      }
-    },
-    {
       "id": "grand-canyon-14834",
       "schoolSlug": "grand-canyon",
       "school": "Grand Canyon",
@@ -3083,94 +2996,6 @@ window.__BASEBALL_DATASETS__.grand-canyon2026 = {
       }
     },
     {
-      "id": "grand-canyon-14832",
-      "schoolSlug": "grand-canyon",
-      "school": "Grand Canyon",
-      "schoolLongName": "Grand Canyon University",
-      "name": "JT Lewis",
-      "normalizedName": "jt lewis",
-      "compositeRole": "Pitcher",
-      "role": "Pitcher",
-      "position": "LHP",
-      "positionLong": "Left-handed pitcher",
-      "classYear": "SO",
-      "handedness": "L/L",
-      "jersey": "44",
-      "hometown": "Huntington Beach, Calif.",
-      "highSchool": "Ocean View",
-      "previousSchool": "",
-      "hometownHighSchool": "Huntington Beach, Calif. / Ocean View",
-      "profileUrl": "https://gculopes.com/sports/baseball/roster/jt-lewis/14832",
-      "imageUrl": "https://gculopes.com/images/2026/9/3/Lewis.jpg",
-      "espnAthleteId": "",
-      "espnSlug": "",
-      "espnDisplayHeight": "",
-      "espnDisplayWeight": "",
-      "espnBats": "",
-      "espnThrows": "",
-      "rosterBioId": "14832",
-      "sources": [
-        "Grand Canyon Athletics roster"
-      ],
-      "hittingStats": null,
-      "pitchingStats": null,
-      "fieldingStats": null,
-      "evaluation": {
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "summary": "JT Lewis looks like a LHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "metaLine": "SO / L/L",
-        "detailBadges": [
-          "LHP",
-          "SO",
-          "L/L",
-          "Pitcher"
-        ],
-        "sourceSummary": "Grand Canyon Athletics roster"
-      }
-    },
-    {
       "id": "grand-canyon-14840",
       "schoolSlug": "grand-canyon",
       "school": "Grand Canyon",
@@ -3790,10 +3615,10 @@ window.__BASEBALL_DATASETS__.grand-canyon2026 = {
   "playerBoard": {
     "source": "Grand Canyon Athletics roster + cumulative stats / ESPN roster",
     "note": "This Grand Canyon-first dataset is built from public school-site roster and cumulative stats pages. ESPN was checked too, but Grand Canyon's public ESPN roster feed did not line up cleanly with the current school-site roster.",
-    "totalPlayers": 41,
+    "totalPlayers": 39,
     "roleCounts": {
       "Hitter": 21,
-      "Pitcher": 20
+      "Pitcher": 18
     },
     "players": [
       {
@@ -5089,74 +4914,6 @@ window.__BASEBALL_DATASETS__.grand-canyon2026 = {
         "espnAthleteId": ""
       },
       {
-        "id": "grand-canyon-14835",
-        "name": "Andrew Cohen",
-        "school": "Grand Canyon",
-        "role": "Pitcher",
-        "position": "RHP",
-        "classYear": "SO",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Andrew Cohen looks like a RHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "SO / R/R",
-        "detailBadges": [
-          "RHP",
-          "SO",
-          "R/R",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Grand Canyon Athletics roster"
-        ],
-        "sourceSummary": "Grand Canyon Athletics roster",
-        "schoolSlug": "grand-canyon",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://gculopes.com/sports/baseball/roster/andrew-cohen/14835",
-        "espnAthleteId": ""
-      },
-      {
         "id": "grand-canyon-14834",
         "name": "Tanner Johns",
         "school": "Grand Canyon",
@@ -6038,74 +5795,6 @@ window.__BASEBALL_DATASETS__.grand-canyon2026 = {
         "schoolSlug": "grand-canyon",
         "compositeRole": "Pitcher",
         "profileUrl": "https://gculopes.com/sports/baseball/roster/lj-drummond/14859",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "grand-canyon-14832",
-        "name": "JT Lewis",
-        "school": "Grand Canyon",
-        "role": "Pitcher",
-        "position": "LHP",
-        "classYear": "SO",
-        "handedness": "L/L",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "JT Lewis looks like a LHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "SO / L/L",
-        "detailBadges": [
-          "LHP",
-          "SO",
-          "L/L",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Grand Canyon Athletics roster"
-        ],
-        "sourceSummary": "Grand Canyon Athletics roster",
-        "schoolSlug": "grand-canyon",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://gculopes.com/sports/baseball/roster/jt-lewis/14832",
         "espnAthleteId": ""
       },
       {

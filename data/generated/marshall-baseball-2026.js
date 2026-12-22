@@ -1,6 +1,6 @@
 window.__BASEBALL_DATASETS__ = window.__BASEBALL_DATASETS__ || {};
 window.__BASEBALL_DATASETS__.marshall2026 = {
-  "generatedAt": "2026-12-21T10:19:31.775Z",
+  "generatedAt": "2026-12-22T10:19:04.083Z",
   "season": 2026,
   "school": {
     "slug": "marshall",
@@ -25,7 +25,7 @@ window.__BASEBALL_DATASETS__.marshall2026 = {
     "ncaa": "NCAA school index"
   },
   "coverage": {
-    "rosterPlayers": 35,
+    "rosterPlayers": 34,
     "espnRosterPlayers": 0,
     "playersWithHittingStats": 0,
     "playersWithPitchingStats": 0,
@@ -1557,94 +1557,6 @@ window.__BASEBALL_DATASETS__.marshall2026 = {
           "OF",
           "FR",
           "L/L",
-          "Rostered"
-        ],
-        "sourceSummary": "Marshall Athletics roster"
-      }
-    },
-    {
-      "id": "marshall-11562",
-      "schoolSlug": "marshall",
-      "school": "Marshall",
-      "schoolLongName": "Marshall University",
-      "name": "Nic Stumpf",
-      "normalizedName": "nic stumpf",
-      "compositeRole": "Rostered",
-      "role": "Hitter",
-      "position": "OF",
-      "positionLong": "",
-      "classYear": "FR",
-      "handedness": "R/R",
-      "jersey": "20",
-      "hometown": "Springfield, Ohio",
-      "highSchool": "Kenton Ridge",
-      "previousSchool": "",
-      "hometownHighSchool": "Springfield, Ohio / Kenton Ridge",
-      "profileUrl": "https://herdzone.com/sports/baseball/roster/nic-stumpf/11562",
-      "imageUrl": "https://herdzone.com/images/2026/9/15/Nic_Stumpf.jpg",
-      "espnAthleteId": "",
-      "espnSlug": "",
-      "espnDisplayHeight": "",
-      "espnDisplayWeight": "",
-      "espnBats": "",
-      "espnThrows": "",
-      "rosterBioId": "11562",
-      "sources": [
-        "Marshall Athletics roster"
-      ],
-      "hittingStats": null,
-      "pitchingStats": null,
-      "fieldingStats": null,
-      "evaluation": {
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "summary": "Nic Stumpf gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "metaLine": "FR / R/R",
-        "detailBadges": [
-          "OF",
-          "FR",
-          "R/R",
           "Rostered"
         ],
         "sourceSummary": "Marshall Athletics roster"
@@ -3238,9 +3150,9 @@ window.__BASEBALL_DATASETS__.marshall2026 = {
   "playerBoard": {
     "source": "Marshall Athletics roster + cumulative stats / ESPN roster",
     "note": "This Marshall-first dataset is built from public school-site roster and cumulative stats pages. ESPN was checked too, but Marshall's public ESPN roster feed did not line up cleanly with the current school-site roster.",
-    "totalPlayers": 35,
+    "totalPlayers": 34,
     "roleCounts": {
-      "Hitter": 17,
+      "Hitter": 16,
       "Pitcher": 18
     },
     "players": [
@@ -4330,74 +4242,6 @@ window.__BASEBALL_DATASETS__.marshall2026 = {
         "schoolSlug": "marshall",
         "compositeRole": "Rostered",
         "profileUrl": "https://herdzone.com/sports/baseball/roster/aidan-gorman/11561",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "marshall-11562",
-        "name": "Nic Stumpf",
-        "school": "Marshall",
-        "role": "Hitter",
-        "position": "OF",
-        "classYear": "FR",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Nic Stumpf gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "FR / R/R",
-        "detailBadges": [
-          "OF",
-          "FR",
-          "R/R",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Marshall Athletics roster"
-        ],
-        "sourceSummary": "Marshall Athletics roster",
-        "schoolSlug": "marshall",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://herdzone.com/sports/baseball/roster/nic-stumpf/11562",
         "espnAthleteId": ""
       },
       {

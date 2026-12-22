@@ -1,6 +1,6 @@
 window.__BASEBALL_DATASETS__ = window.__BASEBALL_DATASETS__ || {};
 window.__BASEBALL_DATASETS__.princeton2026 = {
-  "generatedAt": "2026-12-21T10:19:53.385Z",
+  "generatedAt": "2026-12-22T10:20:23.500Z",
   "season": 2026,
   "school": {
     "slug": "princeton",
@@ -25,17 +25,27 @@ window.__BASEBALL_DATASETS__.princeton2026 = {
     "ncaa": "NCAA school index"
   },
   "coverage": {
-    "rosterPlayers": 28,
+    "rosterPlayers": 32,
     "espnRosterPlayers": 0,
-    "playersWithHittingStats": 1,
-    "playersWithPitchingStats": 3,
-    "playersWithFieldingStats": 3,
-    "mergedPlayersWithAnyStats": 4,
+    "playersWithHittingStats": 0,
+    "playersWithPitchingStats": 0,
+    "playersWithFieldingStats": 0,
+    "mergedPlayersWithAnyStats": 0,
     "matchedEspnPlayers": 0,
     "unmatchedStatRows": {
-      "hitting": [],
-      "pitching": [],
-      "fielding": []
+      "hitting": [
+        "Jake Koonin"
+      ],
+      "pitching": [
+        "Justin Kim",
+        "Ethan Hsu",
+        "Will Sword"
+      ],
+      "fielding": [
+        "Jake Koonin",
+        "Justin Kim",
+        "Will Sword"
+      ]
     }
   },
   "teamSummary": {
@@ -134,7 +144,7 @@ window.__BASEBALL_DATASETS__.princeton2026 = {
       "role": "Hitter",
       "position": "INF",
       "positionLong": "",
-      "classYear": "SO",
+      "classYear": "JR",
       "handedness": "R/R",
       "jersey": "1",
       "hometown": "Stow, Mass.",
@@ -201,10 +211,10 @@ window.__BASEBALL_DATASETS__.princeton2026 = {
             "value": "0"
           }
         ],
-        "metaLine": "SO / R/R",
+        "metaLine": "JR / R/R",
         "detailBadges": [
           "INF",
-          "SO",
+          "JR",
           "R/R",
           "Rostered"
         ],
@@ -222,7 +232,7 @@ window.__BASEBALL_DATASETS__.princeton2026 = {
       "role": "Pitcher",
       "position": "P",
       "positionLong": "",
-      "classYear": "SO",
+      "classYear": "JR",
       "handedness": "R/R",
       "jersey": "2",
       "hometown": "Herndon, Va.",
@@ -289,159 +299,14 @@ window.__BASEBALL_DATASETS__.princeton2026 = {
             "value": "0.0"
           }
         ],
-        "metaLine": "SO / R/R",
+        "metaLine": "JR / R/R",
         "detailBadges": [
           "P",
-          "SO",
+          "JR",
           "R/R",
           "Pitcher"
         ],
         "sourceSummary": "Princeton Athletics roster"
-      }
-    },
-    {
-      "id": "princeton-24880",
-      "schoolSlug": "princeton",
-      "school": "Princeton",
-      "schoolLongName": "Princeton University",
-      "name": "Jake Koonin",
-      "normalizedName": "jake koonin",
-      "compositeRole": "Hitter",
-      "role": "Hitter",
-      "position": "INF",
-      "positionLong": "",
-      "classYear": "SR",
-      "handedness": "R/R",
-      "jersey": "3",
-      "hometown": "Winston Salem, N.C.",
-      "highSchool": "Mount Tabor",
-      "previousSchool": "",
-      "hometownHighSchool": "Winston Salem, N.C. / Mount Tabor",
-      "profileUrl": "https://goprincetontigers.com/sports/baseball/roster/jake-koonin/24880",
-      "imageUrl": "https://goprincetontigers.com/images/2026/2/7/26_Jake_Koonin_BSB_HSCropped.jpg",
-      "espnAthleteId": "",
-      "espnSlug": "",
-      "espnDisplayHeight": "",
-      "espnDisplayWeight": "",
-      "espnBats": "",
-      "espnThrows": "",
-      "rosterBioId": "24880",
-      "sources": [
-        "Princeton Athletics roster",
-        "Princeton cumulative stats"
-      ],
-      "hittingStats": {
-        "rosterBioId": "24880",
-        "name": "Jake Koonin",
-        "normalizedName": "jake koonin",
-        "jersey": "3",
-        "profileUrl": "https://goprincetontigers.com/sports/baseball/roster/jake-koonin/24880",
-        "imageUrl": "https://goprincetontigers.com/images/2026/2/7/26_Jake_Koonin_BSB_HSCropped.jpg",
-        "gamesPlayed": 42,
-        "gamesStarted": 42,
-        "battingAverage": 0.231,
-        "onBasePercentage": 0.341,
-        "sluggingPercentage": 0.385,
-        "ops": 0.726,
-        "atBats": 156,
-        "runs": 21,
-        "hits": 36,
-        "doubles": 9,
-        "triples": 0,
-        "homeRuns": 5,
-        "runsBattedIn": 24,
-        "totalBases": 60,
-        "walks": 17,
-        "hitByPitch": 10,
-        "strikeouts": 27,
-        "intentionalWalks": 0,
-        "groundedIntoDoublePlay": 1,
-        "sacrificeFlies": 2,
-        "sacrificeHits": 0,
-        "stolenBases": 10,
-        "stolenBasesAttempts": 12,
-        "putouts": 95,
-        "assists": 0,
-        "errors": 0,
-        "plateAppearances": 199,
-        "caughtStealing": 2,
-        "pickedOff": 1
-      },
-      "pitchingStats": null,
-      "fieldingStats": {
-        "rosterBioId": "24880",
-        "name": "Jake Koonin",
-        "normalizedName": "jake koonin",
-        "jersey": "3",
-        "profileUrl": "https://goprincetontigers.com/sports/baseball/roster/jake-koonin/24880",
-        "imageUrl": "https://goprincetontigers.com/images/2026/2/7/26_Jake_Koonin_BSB_HSCropped.jpg",
-        "gamesPlayed": 37,
-        "gamesStarted": 37,
-        "putouts": 95,
-        "assists": 17,
-        "errors": 0,
-        "fieldingPercentage": 1,
-        "doublePlays": 4,
-        "stolenBasesAgainst": 0,
-        "caughtStealingBy": 0,
-        "stolenBasesPercentage": null,
-        "passedBalls": 0,
-        "catchersInterference": 0,
-        "totalChances": 112
-      },
-      "evaluation": {
-        "score": 27,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "components": {
-          "On-base": 33.88888888888889,
-          "Power": 17.10526315789474,
-          "Contact": 6.875000000000006,
-          "Discipline": 47.736625514403286,
-          "Speed": 33.33333333333333
-        },
-        "summary": "Jake Koonin profiles as a INF piece who adds running-game pressure.",
-        "summaryMetrics": [
-          "AVG .231",
-          "OBP .341",
-          "SLG .385"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": ".231"
-          },
-          {
-            "label": "OBP",
-            "value": ".341"
-          },
-          {
-            "label": "SLG",
-            "value": ".385"
-          },
-          {
-            "label": "HR",
-            "value": "5"
-          },
-          {
-            "label": "RBI",
-            "value": "24"
-          },
-          {
-            "label": "SB",
-            "value": "10"
-          }
-        ],
-        "metaLine": "SR / R/R",
-        "detailBadges": [
-          "INF",
-          "SR",
-          "R/R",
-          "Hitter"
-        ],
-        "sourceSummary": "Princeton Athletics roster + Princeton cumulative stats"
       }
     },
     {
@@ -455,7 +320,7 @@ window.__BASEBALL_DATASETS__.princeton2026 = {
       "role": "Hitter",
       "position": "INF",
       "positionLong": "",
-      "classYear": "SO",
+      "classYear": "JR",
       "handedness": "R/R",
       "jersey": "4",
       "hometown": "Sterling, Va.",
@@ -522,10 +387,10 @@ window.__BASEBALL_DATASETS__.princeton2026 = {
             "value": "0"
           }
         ],
-        "metaLine": "SO / R/R",
+        "metaLine": "JR / R/R",
         "detailBadges": [
           "INF",
-          "SO",
+          "JR",
           "R/R",
           "Rostered"
         ],
@@ -543,7 +408,7 @@ window.__BASEBALL_DATASETS__.princeton2026 = {
       "role": "Hitter",
       "position": "OF",
       "positionLong": "",
-      "classYear": "JR",
+      "classYear": "SR",
       "handedness": "R/R",
       "jersey": "5",
       "hometown": "Seattle, Wash.",
@@ -610,156 +475,14 @@ window.__BASEBALL_DATASETS__.princeton2026 = {
             "value": "0"
           }
         ],
-        "metaLine": "JR / R/R",
+        "metaLine": "SR / R/R",
         "detailBadges": [
           "OF",
-          "JR",
+          "SR",
           "R/R",
           "Rostered"
         ],
         "sourceSummary": "Princeton Athletics roster"
-      }
-    },
-    {
-      "id": "princeton-24878",
-      "schoolSlug": "princeton",
-      "school": "Princeton",
-      "schoolLongName": "Princeton University",
-      "name": "Justin Kim",
-      "normalizedName": "justin kim",
-      "compositeRole": "Pitcher",
-      "role": "Pitcher",
-      "position": "P",
-      "positionLong": "",
-      "classYear": "SR",
-      "handedness": "R/R",
-      "jersey": "6",
-      "hometown": "Cypress, Texas",
-      "highSchool": "Bridgeland",
-      "previousSchool": "",
-      "hometownHighSchool": "Cypress, Texas / Bridgeland",
-      "profileUrl": "https://goprincetontigers.com/sports/baseball/roster/justin-kim/24878",
-      "imageUrl": "https://goprincetontigers.com/images/2026/2/7/26_Justin_Kim_BSB_HSCropped.jpg",
-      "espnAthleteId": "",
-      "espnSlug": "",
-      "espnDisplayHeight": "",
-      "espnDisplayWeight": "",
-      "espnBats": "",
-      "espnThrows": "",
-      "rosterBioId": "24878",
-      "sources": [
-        "Princeton Athletics roster",
-        "Princeton cumulative stats"
-      ],
-      "hittingStats": null,
-      "pitchingStats": {
-        "rosterBioId": "24878",
-        "name": "Justin Kim",
-        "normalizedName": "justin kim",
-        "jersey": "6",
-        "profileUrl": "https://goprincetontigers.com/sports/baseball/roster/justin-kim/24878",
-        "imageUrl": "https://goprincetontigers.com/images/2026/2/7/26_Justin_Kim_BSB_HSCropped.jpg",
-        "gamesPlayed": 13,
-        "gamesStarted": 11,
-        "appearances": 13,
-        "gamesCompleted": 1,
-        "earnedRunAverage": 4.65,
-        "whip": 1.42,
-        "wins": 4,
-        "losses": 5,
-        "saves": 0,
-        "shutouts": 1,
-        "inningsPitched": 60,
-        "inningsPitchedDisplay": "60.0",
-        "hitsAllowed": 59,
-        "runsAllowed": 34,
-        "earnedRunsAllowed": 31,
-        "walksAllowed": 26,
-        "strikeouts": 55,
-        "doublesAllowed": 14,
-        "triplesAllowed": 0,
-        "homeRunsAllowed": 8,
-        "opponentsAtBats": 238,
-        "wildPitches": 4,
-        "hitBatters": 5,
-        "balks": 1,
-        "opponentsBattingAverage": 0.248,
-        "walksHits": 0
-      },
-      "fieldingStats": {
-        "rosterBioId": "24878",
-        "name": "Justin Kim",
-        "normalizedName": "justin kim",
-        "jersey": "6",
-        "profileUrl": "https://goprincetontigers.com/sports/baseball/roster/justin-kim/24878",
-        "imageUrl": "https://goprincetontigers.com/images/2026/2/7/26_Justin_Kim_BSB_HSCropped.jpg",
-        "gamesPlayed": 10,
-        "gamesStarted": 9,
-        "putouts": 2,
-        "assists": 8,
-        "errors": 1,
-        "fieldingPercentage": 0.909,
-        "doublePlays": 0,
-        "stolenBasesAgainst": 2,
-        "caughtStealingBy": 0,
-        "stolenBasesPercentage": null,
-        "passedBalls": 0,
-        "catchersInterference": 0,
-        "totalChances": 11
-      },
-      "evaluation": {
-        "score": 11,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 38.63636363636363,
-          "Command": 22.30769230769231,
-          "Damage suppression": 0
-        },
-        "summary": "Justin Kim gives Toledo a live pitching snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "ERA 4.65",
-          "WHIP 1.42",
-          "K/9 8.3"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "4.65"
-          },
-          {
-            "label": "WHIP",
-            "value": "1.42"
-          },
-          {
-            "label": "K/9",
-            "value": "8.3"
-          },
-          {
-            "label": "BB/9",
-            "value": "3.9"
-          },
-          {
-            "label": "HR/9",
-            "value": "1.20"
-          },
-          {
-            "label": "IP",
-            "value": "60.0"
-          }
-        ],
-        "metaLine": "SR / R/R",
-        "detailBadges": [
-          "P",
-          "SR",
-          "R/R",
-          "Pitcher"
-        ],
-        "sourceSummary": "Princeton Athletics roster + Princeton cumulative stats"
       }
     },
     {
@@ -773,7 +496,7 @@ window.__BASEBALL_DATASETS__.princeton2026 = {
       "role": "Hitter",
       "position": "INF",
       "positionLong": "",
-      "classYear": "JR",
+      "classYear": "SR",
       "handedness": "R/R",
       "jersey": "7",
       "hometown": "Cincinnati, Ohio",
@@ -840,10 +563,10 @@ window.__BASEBALL_DATASETS__.princeton2026 = {
             "value": "0"
           }
         ],
-        "metaLine": "JR / R/R",
+        "metaLine": "SR / R/R",
         "detailBadges": [
           "INF",
-          "JR",
+          "SR",
           "R/R",
           "Rostered"
         ],
@@ -861,7 +584,7 @@ window.__BASEBALL_DATASETS__.princeton2026 = {
       "role": "Pitcher",
       "position": "P",
       "positionLong": "",
-      "classYear": "JR",
+      "classYear": "SR",
       "handedness": "R/R",
       "jersey": "8",
       "hometown": "Chicago, Ill.",
@@ -928,10 +651,10 @@ window.__BASEBALL_DATASETS__.princeton2026 = {
             "value": "0.0"
           }
         ],
-        "metaLine": "JR / R/R",
+        "metaLine": "SR / R/R",
         "detailBadges": [
           "P",
-          "JR",
+          "SR",
           "R/R",
           "Pitcher"
         ],
@@ -949,7 +672,7 @@ window.__BASEBALL_DATASETS__.princeton2026 = {
       "role": "Hitter",
       "position": "OF",
       "positionLong": "",
-      "classYear": "FR",
+      "classYear": "SO",
       "handedness": "R/R",
       "jersey": "9",
       "hometown": "Wesley Chapel, Fla.",
@@ -1016,10 +739,10 @@ window.__BASEBALL_DATASETS__.princeton2026 = {
             "value": "0"
           }
         ],
-        "metaLine": "FR / R/R",
+        "metaLine": "SO / R/R",
         "detailBadges": [
           "OF",
-          "FR",
+          "SO",
           "R/R",
           "Rostered"
         ],
@@ -1037,7 +760,7 @@ window.__BASEBALL_DATASETS__.princeton2026 = {
       "role": "Pitcher",
       "position": "P/UTL",
       "positionLong": "",
-      "classYear": "FR",
+      "classYear": "SO",
       "handedness": "R/R",
       "jersey": "10",
       "hometown": "Dresden, Ohio",
@@ -1104,10 +827,10 @@ window.__BASEBALL_DATASETS__.princeton2026 = {
             "value": "0.0"
           }
         ],
-        "metaLine": "FR / R/R",
+        "metaLine": "SO / R/R",
         "detailBadges": [
           "P/UTL",
-          "FR",
+          "SO",
           "R/R",
           "Pitcher"
         ],
@@ -1125,7 +848,7 @@ window.__BASEBALL_DATASETS__.princeton2026 = {
       "role": "Hitter",
       "position": "C/UTL",
       "positionLong": "",
-      "classYear": "JR",
+      "classYear": "SR",
       "handedness": "R/R",
       "jersey": "11",
       "hometown": "San Gabriel, Calif.",
@@ -1192,156 +915,14 @@ window.__BASEBALL_DATASETS__.princeton2026 = {
             "value": "0"
           }
         ],
-        "metaLine": "JR / R/R",
+        "metaLine": "SR / R/R",
         "detailBadges": [
           "C/UTL",
-          "JR",
+          "SR",
           "R/R",
           "Rostered"
         ],
         "sourceSummary": "Princeton Athletics roster"
-      }
-    },
-    {
-      "id": "princeton-24885",
-      "schoolSlug": "princeton",
-      "school": "Princeton",
-      "schoolLongName": "Princeton University",
-      "name": "Will Sword",
-      "normalizedName": "will sword",
-      "compositeRole": "Pitcher",
-      "role": "Pitcher",
-      "position": "P",
-      "positionLong": "",
-      "classYear": "SR",
-      "handedness": "R/R",
-      "jersey": "13",
-      "hometown": "Cary, N.C.",
-      "highSchool": "Thales Academy",
-      "previousSchool": "",
-      "hometownHighSchool": "Cary, N.C. / Thales Academy",
-      "profileUrl": "https://goprincetontigers.com/sports/baseball/roster/will-sword/24885",
-      "imageUrl": "https://goprincetontigers.com/images/2026/2/7/26_Will_Sword_BSB_HSCropped.jpg",
-      "espnAthleteId": "",
-      "espnSlug": "",
-      "espnDisplayHeight": "",
-      "espnDisplayWeight": "",
-      "espnBats": "",
-      "espnThrows": "",
-      "rosterBioId": "24885",
-      "sources": [
-        "Princeton Athletics roster",
-        "Princeton cumulative stats"
-      ],
-      "hittingStats": null,
-      "pitchingStats": {
-        "rosterBioId": "24885",
-        "name": "Will Sword",
-        "normalizedName": "will sword",
-        "jersey": "13",
-        "profileUrl": "https://goprincetontigers.com/sports/baseball/roster/will-sword/24885",
-        "imageUrl": "https://goprincetontigers.com/images/2026/2/7/26_Will_Sword_BSB_HSCropped.jpg",
-        "gamesPlayed": 13,
-        "gamesStarted": 1,
-        "appearances": 13,
-        "gamesCompleted": 0,
-        "earnedRunAverage": 8.7,
-        "whip": 2,
-        "wins": 1,
-        "losses": 2,
-        "saves": 1,
-        "shutouts": 0,
-        "inningsPitched": 30,
-        "inningsPitchedDisplay": "30.0",
-        "hitsAllowed": 43,
-        "runsAllowed": 33,
-        "earnedRunsAllowed": 29,
-        "walksAllowed": 17,
-        "strikeouts": 27,
-        "doublesAllowed": 8,
-        "triplesAllowed": 0,
-        "homeRunsAllowed": 3,
-        "opponentsAtBats": 122,
-        "wildPitches": 5,
-        "hitBatters": 11,
-        "balks": 0,
-        "opponentsBattingAverage": 0.352,
-        "walksHits": 0
-      },
-      "fieldingStats": {
-        "rosterBioId": "24885",
-        "name": "Will Sword",
-        "normalizedName": "will sword",
-        "jersey": "13",
-        "profileUrl": "https://goprincetontigers.com/sports/baseball/roster/will-sword/24885",
-        "imageUrl": "https://goprincetontigers.com/images/2026/2/7/26_Will_Sword_BSB_HSCropped.jpg",
-        "gamesPlayed": 7,
-        "gamesStarted": 1,
-        "putouts": 3,
-        "assists": 0,
-        "errors": 3,
-        "fieldingPercentage": 0.5,
-        "doublePlays": 0,
-        "stolenBasesAgainst": 3,
-        "caughtStealingBy": 1,
-        "stolenBasesPercentage": null,
-        "passedBalls": 0,
-        "catchersInterference": 0,
-        "totalChances": 6
-      },
-      "evaluation": {
-        "score": 9,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 37.272727272727266,
-          "Command": 11.764705882352944,
-          "Damage suppression": 0
-        },
-        "summary": "Will Sword gives Toledo a live pitching snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "ERA 8.70",
-          "WHIP 2.00",
-          "K/9 8.1"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "8.70"
-          },
-          {
-            "label": "WHIP",
-            "value": "2.00"
-          },
-          {
-            "label": "K/9",
-            "value": "8.1"
-          },
-          {
-            "label": "BB/9",
-            "value": "5.1"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.90"
-          },
-          {
-            "label": "IP",
-            "value": "30.0"
-          }
-        ],
-        "metaLine": "SR / R/R",
-        "detailBadges": [
-          "P",
-          "SR",
-          "R/R",
-          "Pitcher"
-        ],
-        "sourceSummary": "Princeton Athletics roster + Princeton cumulative stats"
       }
     },
     {
@@ -1355,7 +936,7 @@ window.__BASEBALL_DATASETS__.princeton2026 = {
       "role": "Hitter",
       "position": "INF",
       "positionLong": "",
-      "classYear": "FR",
+      "classYear": "SO",
       "handedness": "R/R",
       "jersey": "14",
       "hometown": "Cheshire, Conn.",
@@ -1422,10 +1003,10 @@ window.__BASEBALL_DATASETS__.princeton2026 = {
             "value": "0"
           }
         ],
-        "metaLine": "FR / R/R",
+        "metaLine": "SO / R/R",
         "detailBadges": [
           "INF",
-          "FR",
+          "SO",
           "R/R",
           "Rostered"
         ],
@@ -1443,7 +1024,7 @@ window.__BASEBALL_DATASETS__.princeton2026 = {
       "role": "Pitcher",
       "position": "P",
       "positionLong": "",
-      "classYear": "JR",
+      "classYear": "SR",
       "handedness": "R/R",
       "jersey": "15",
       "hometown": "Staten Island, N.Y.",
@@ -1510,10 +1091,10 @@ window.__BASEBALL_DATASETS__.princeton2026 = {
             "value": "0.0"
           }
         ],
-        "metaLine": "JR / R/R",
+        "metaLine": "SR / R/R",
         "detailBadges": [
           "P",
-          "JR",
+          "SR",
           "R/R",
           "Pitcher"
         ],
@@ -1531,7 +1112,7 @@ window.__BASEBALL_DATASETS__.princeton2026 = {
       "role": "Hitter",
       "position": "1B/OF",
       "positionLong": "",
-      "classYear": "FR",
+      "classYear": "SO",
       "handedness": "L/L",
       "jersey": "16",
       "hometown": "Yorba Linda, Calif.",
@@ -1598,10 +1179,10 @@ window.__BASEBALL_DATASETS__.princeton2026 = {
             "value": "0"
           }
         ],
-        "metaLine": "FR / L/L",
+        "metaLine": "SO / L/L",
         "detailBadges": [
           "1B/OF",
-          "FR",
+          "SO",
           "L/L",
           "Rostered"
         ],
@@ -1619,7 +1200,7 @@ window.__BASEBALL_DATASETS__.princeton2026 = {
       "role": "Hitter",
       "position": "INF",
       "positionLong": "",
-      "classYear": "SO",
+      "classYear": "JR",
       "handedness": "R/R",
       "jersey": "17",
       "hometown": "Studio City, Calif.",
@@ -1686,10 +1267,10 @@ window.__BASEBALL_DATASETS__.princeton2026 = {
             "value": "0"
           }
         ],
-        "metaLine": "SO / R/R",
+        "metaLine": "JR / R/R",
         "detailBadges": [
           "INF",
-          "SO",
+          "JR",
           "R/R",
           "Rostered"
         ],
@@ -1707,7 +1288,7 @@ window.__BASEBALL_DATASETS__.princeton2026 = {
       "role": "Hitter",
       "position": "UTL",
       "positionLong": "",
-      "classYear": "SO",
+      "classYear": "JR",
       "handedness": "L/R",
       "jersey": "18",
       "hometown": "Birmingham, Mich.",
@@ -1774,10 +1355,10 @@ window.__BASEBALL_DATASETS__.princeton2026 = {
             "value": "0"
           }
         ],
-        "metaLine": "SO / L/R",
+        "metaLine": "JR / L/R",
         "detailBadges": [
           "UTL",
-          "SO",
+          "JR",
           "L/R",
           "Rostered"
         ],
@@ -1795,7 +1376,7 @@ window.__BASEBALL_DATASETS__.princeton2026 = {
       "role": "Pitcher",
       "position": "P",
       "positionLong": "",
-      "classYear": "JR",
+      "classYear": "SR",
       "handedness": "L/L",
       "jersey": "20",
       "hometown": "McLean, Va.",
@@ -1862,10 +1443,10 @@ window.__BASEBALL_DATASETS__.princeton2026 = {
             "value": "0.0"
           }
         ],
-        "metaLine": "JR / L/L",
+        "metaLine": "SR / L/L",
         "detailBadges": [
           "P",
-          "JR",
+          "SR",
           "L/L",
           "Pitcher"
         ],
@@ -1883,7 +1464,7 @@ window.__BASEBALL_DATASETS__.princeton2026 = {
       "role": "Hitter",
       "position": "OF",
       "positionLong": "",
-      "classYear": "JR",
+      "classYear": "SR",
       "handedness": "L/R",
       "jersey": "22",
       "hometown": "Lake Tapps, Wash.",
@@ -1950,10 +1531,10 @@ window.__BASEBALL_DATASETS__.princeton2026 = {
             "value": "0"
           }
         ],
-        "metaLine": "JR / L/R",
+        "metaLine": "SR / L/R",
         "detailBadges": [
           "OF",
-          "JR",
+          "SR",
           "L/R",
           "Rostered"
         ],
@@ -1971,7 +1552,7 @@ window.__BASEBALL_DATASETS__.princeton2026 = {
       "role": "Pitcher",
       "position": "P",
       "positionLong": "",
-      "classYear": "SO",
+      "classYear": "JR",
       "handedness": "R/R",
       "jersey": "23",
       "hometown": "Lexington, Mass.",
@@ -2038,10 +1619,10 @@ window.__BASEBALL_DATASETS__.princeton2026 = {
             "value": "0.0"
           }
         ],
-        "metaLine": "SO / R/R",
+        "metaLine": "JR / R/R",
         "detailBadges": [
           "P",
-          "SO",
+          "JR",
           "R/R",
           "Pitcher"
         ],
@@ -2059,7 +1640,7 @@ window.__BASEBALL_DATASETS__.princeton2026 = {
       "role": "Hitter",
       "position": "C",
       "positionLong": "",
-      "classYear": "SO",
+      "classYear": "JR",
       "handedness": "R/R",
       "jersey": "24",
       "hometown": "Hillsborough, Calif.",
@@ -2126,10 +1707,10 @@ window.__BASEBALL_DATASETS__.princeton2026 = {
             "value": "0"
           }
         ],
-        "metaLine": "SO / R/R",
+        "metaLine": "JR / R/R",
         "detailBadges": [
           "C",
-          "SO",
+          "JR",
           "R/R",
           "Rostered"
         ],
@@ -2147,7 +1728,7 @@ window.__BASEBALL_DATASETS__.princeton2026 = {
       "role": "Pitcher",
       "position": "P",
       "positionLong": "",
-      "classYear": "FR",
+      "classYear": "SO",
       "handedness": "R/R",
       "jersey": "25",
       "hometown": "Virginia Beach, Va.",
@@ -2214,10 +1795,10 @@ window.__BASEBALL_DATASETS__.princeton2026 = {
             "value": "0.0"
           }
         ],
-        "metaLine": "FR / R/R",
+        "metaLine": "SO / R/R",
         "detailBadges": [
           "P",
-          "FR",
+          "SO",
           "R/R",
           "Pitcher"
         ],
@@ -2235,7 +1816,7 @@ window.__BASEBALL_DATASETS__.princeton2026 = {
       "role": "Pitcher",
       "position": "P",
       "positionLong": "",
-      "classYear": "FR",
+      "classYear": "SO",
       "handedness": "R/R",
       "jersey": "26",
       "hometown": "Newport Beach, Calif.",
@@ -2302,136 +1883,14 @@ window.__BASEBALL_DATASETS__.princeton2026 = {
             "value": "0.0"
           }
         ],
-        "metaLine": "FR / R/R",
+        "metaLine": "SO / R/R",
         "detailBadges": [
           "P",
-          "FR",
+          "SO",
           "R/R",
           "Pitcher"
         ],
         "sourceSummary": "Princeton Athletics roster"
-      }
-    },
-    {
-      "id": "princeton-24876",
-      "schoolSlug": "princeton",
-      "school": "Princeton",
-      "schoolLongName": "Princeton University",
-      "name": "Ethan Hsu",
-      "normalizedName": "ethan hsu",
-      "compositeRole": "Pitcher",
-      "role": "Pitcher",
-      "position": "P",
-      "positionLong": "",
-      "classYear": "SR",
-      "handedness": "R/R",
-      "jersey": "30",
-      "hometown": "San Ramon Calif.",
-      "highSchool": "Dougherty Valley",
-      "previousSchool": "",
-      "hometownHighSchool": "San Ramon Calif. / Dougherty Valley",
-      "profileUrl": "https://goprincetontigers.com/sports/baseball/roster/ethan-hsu/24876",
-      "imageUrl": "https://goprincetontigers.com/images/2026/2/7/26_Ethan_Hsu_BSB_HSCropped.jpg",
-      "espnAthleteId": "",
-      "espnSlug": "",
-      "espnDisplayHeight": "",
-      "espnDisplayWeight": "",
-      "espnBats": "",
-      "espnThrows": "",
-      "rosterBioId": "24876",
-      "sources": [
-        "Princeton Athletics roster",
-        "Princeton cumulative stats"
-      ],
-      "hittingStats": null,
-      "pitchingStats": {
-        "rosterBioId": "24876",
-        "name": "Ethan Hsu",
-        "normalizedName": "ethan hsu",
-        "jersey": "30",
-        "profileUrl": "https://goprincetontigers.com/sports/baseball/roster/ethan-hsu/24876",
-        "imageUrl": "https://goprincetontigers.com/images/2026/2/7/26_Ethan_Hsu_BSB_HSCropped.jpg",
-        "gamesPlayed": 3,
-        "gamesStarted": 0,
-        "appearances": 3,
-        "gamesCompleted": 0,
-        "earnedRunAverage": 6,
-        "whip": 1.33,
-        "wins": 0,
-        "losses": 0,
-        "saves": 0,
-        "shutouts": 0,
-        "inningsPitched": 3,
-        "inningsPitchedDisplay": "3.0",
-        "hitsAllowed": 1,
-        "runsAllowed": 2,
-        "earnedRunsAllowed": 2,
-        "walksAllowed": 3,
-        "strikeouts": 2,
-        "doublesAllowed": 0,
-        "triplesAllowed": 0,
-        "homeRunsAllowed": 0,
-        "opponentsAtBats": 8,
-        "wildPitches": 1,
-        "hitBatters": 2,
-        "balks": 0,
-        "opponentsBattingAverage": 0.125,
-        "walksHits": 0
-      },
-      "fieldingStats": null,
-      "evaluation": {
-        "score": 4,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 18.181818181818183,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "summary": "Ethan Hsu gives Toledo a live pitching snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "ERA 6.00",
-          "WHIP 1.33",
-          "K/9 6.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "6.00"
-          },
-          {
-            "label": "WHIP",
-            "value": "1.33"
-          },
-          {
-            "label": "K/9",
-            "value": "6.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "9.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "3.0"
-          }
-        ],
-        "metaLine": "SR / R/R",
-        "detailBadges": [
-          "P",
-          "SR",
-          "R/R",
-          "Pitcher"
-        ],
-        "sourceSummary": "Princeton Athletics roster + Princeton cumulative stats"
       }
     },
     {
@@ -2445,7 +1904,7 @@ window.__BASEBALL_DATASETS__.princeton2026 = {
       "role": "Pitcher",
       "position": "P",
       "positionLong": "",
-      "classYear": "JR",
+      "classYear": "SR",
       "handedness": "R/R",
       "jersey": "33",
       "hometown": "Washington, D.C.",
@@ -2512,10 +1971,10 @@ window.__BASEBALL_DATASETS__.princeton2026 = {
             "value": "0.0"
           }
         ],
-        "metaLine": "JR / R/R",
+        "metaLine": "SR / R/R",
         "detailBadges": [
           "P",
-          "JR",
+          "SR",
           "R/R",
           "Pitcher"
         ],
@@ -2533,7 +1992,7 @@ window.__BASEBALL_DATASETS__.princeton2026 = {
       "role": "Hitter",
       "position": "INF",
       "positionLong": "",
-      "classYear": "JR",
+      "classYear": "SR",
       "handedness": "R/R",
       "jersey": "34",
       "hometown": "Charlotte, N.C.",
@@ -2600,10 +2059,10 @@ window.__BASEBALL_DATASETS__.princeton2026 = {
             "value": "0"
           }
         ],
-        "metaLine": "JR / R/R",
+        "metaLine": "SR / R/R",
         "detailBadges": [
           "INF",
-          "JR",
+          "SR",
           "R/R",
           "Rostered"
         ],
@@ -2621,7 +2080,7 @@ window.__BASEBALL_DATASETS__.princeton2026 = {
       "role": "Hitter",
       "position": "UTL",
       "positionLong": "",
-      "classYear": "FR",
+      "classYear": "SO",
       "handedness": "L/R",
       "jersey": "35",
       "hometown": "Brookhaven, Ga.",
@@ -2688,10 +2147,10 @@ window.__BASEBALL_DATASETS__.princeton2026 = {
             "value": "0"
           }
         ],
-        "metaLine": "FR / L/R",
+        "metaLine": "SO / L/R",
         "detailBadges": [
           "UTL",
-          "FR",
+          "SO",
           "L/R",
           "Rostered"
         ],
@@ -2709,7 +2168,7 @@ window.__BASEBALL_DATASETS__.princeton2026 = {
       "role": "Pitcher",
       "position": "P",
       "positionLong": "",
-      "classYear": "FR",
+      "classYear": "SO",
       "handedness": "R/R",
       "jersey": "45",
       "hometown": "Scottsdale, Ariz.",
@@ -2776,6 +2235,94 @@ window.__BASEBALL_DATASETS__.princeton2026 = {
             "value": "0.0"
           }
         ],
+        "metaLine": "SO / R/R",
+        "detailBadges": [
+          "P",
+          "SO",
+          "R/R",
+          "Pitcher"
+        ],
+        "sourceSummary": "Princeton Athletics roster"
+      }
+    },
+    {
+      "id": "princeton-26368",
+      "schoolSlug": "princeton",
+      "school": "Princeton",
+      "schoolLongName": "Princeton University",
+      "name": "Jackson Beasley",
+      "normalizedName": "jackson beasley",
+      "compositeRole": "Pitcher",
+      "role": "Pitcher",
+      "position": "P",
+      "positionLong": "R/R",
+      "classYear": "FR",
+      "handedness": "R/R",
+      "jersey": "",
+      "hometown": "Herndon, Va.",
+      "highSchool": "Herndon High School",
+      "previousSchool": "",
+      "hometownHighSchool": "Herndon, Va. / Herndon High School",
+      "profileUrl": "https://goprincetontigers.com/sports/baseball/roster/jackson-beasley/26368",
+      "imageUrl": "",
+      "espnAthleteId": "",
+      "espnSlug": "",
+      "espnDisplayHeight": "",
+      "espnDisplayWeight": "",
+      "espnBats": "",
+      "espnThrows": "",
+      "rosterBioId": "26368",
+      "sources": [
+        "Princeton Athletics roster"
+      ],
+      "hittingStats": null,
+      "pitchingStats": null,
+      "fieldingStats": null,
+      "evaluation": {
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "summary": "Jackson Beasley looks like a P option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
         "metaLine": "FR / R/R",
         "detailBadges": [
           "P",
@@ -2785,15 +2332,631 @@ window.__BASEBALL_DATASETS__.princeton2026 = {
         ],
         "sourceSummary": "Princeton Athletics roster"
       }
+    },
+    {
+      "id": "princeton-26369",
+      "schoolSlug": "princeton",
+      "school": "Princeton",
+      "schoolLongName": "Princeton University",
+      "name": "Ryan Castetter",
+      "normalizedName": "ryan castetter",
+      "compositeRole": "Pitcher",
+      "role": "Pitcher",
+      "position": "P",
+      "positionLong": "",
+      "classYear": "FR",
+      "handedness": "R/R",
+      "jersey": "",
+      "hometown": "Zionsville, Ind.",
+      "highSchool": "University High School of Indiana",
+      "previousSchool": "",
+      "hometownHighSchool": "Zionsville, Ind. / University High School of Indiana",
+      "profileUrl": "https://goprincetontigers.com/sports/baseball/roster/ryan-castetter/26369",
+      "imageUrl": "",
+      "espnAthleteId": "",
+      "espnSlug": "",
+      "espnDisplayHeight": "",
+      "espnDisplayWeight": "",
+      "espnBats": "",
+      "espnThrows": "",
+      "rosterBioId": "26369",
+      "sources": [
+        "Princeton Athletics roster"
+      ],
+      "hittingStats": null,
+      "pitchingStats": null,
+      "fieldingStats": null,
+      "evaluation": {
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "summary": "Ryan Castetter looks like a P option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "metaLine": "FR / R/R",
+        "detailBadges": [
+          "P",
+          "FR",
+          "R/R",
+          "Pitcher"
+        ],
+        "sourceSummary": "Princeton Athletics roster"
+      }
+    },
+    {
+      "id": "princeton-26370",
+      "schoolSlug": "princeton",
+      "school": "Princeton",
+      "schoolLongName": "Princeton University",
+      "name": "Drew Kostich",
+      "normalizedName": "drew kostich",
+      "compositeRole": "Pitcher",
+      "role": "Pitcher",
+      "position": "P/INF",
+      "positionLong": "",
+      "classYear": "FR",
+      "handedness": "R/R",
+      "jersey": "",
+      "hometown": "Calabasas, Calif.",
+      "highSchool": "Chaminade College Preparatory",
+      "previousSchool": "",
+      "hometownHighSchool": "Calabasas, Calif. / Chaminade College Preparatory",
+      "profileUrl": "https://goprincetontigers.com/sports/baseball/roster/drew-kostich/26370",
+      "imageUrl": "",
+      "espnAthleteId": "",
+      "espnSlug": "",
+      "espnDisplayHeight": "",
+      "espnDisplayWeight": "",
+      "espnBats": "",
+      "espnThrows": "",
+      "rosterBioId": "26370",
+      "sources": [
+        "Princeton Athletics roster"
+      ],
+      "hittingStats": null,
+      "pitchingStats": null,
+      "fieldingStats": null,
+      "evaluation": {
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "summary": "Drew Kostich looks like a P/INF option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "metaLine": "FR / R/R",
+        "detailBadges": [
+          "P/INF",
+          "FR",
+          "R/R",
+          "Pitcher"
+        ],
+        "sourceSummary": "Princeton Athletics roster"
+      }
+    },
+    {
+      "id": "princeton-26375",
+      "schoolSlug": "princeton",
+      "school": "Princeton",
+      "schoolLongName": "Princeton University",
+      "name": "Trey Kotsay",
+      "normalizedName": "trey kotsay",
+      "compositeRole": "Rostered",
+      "role": "Hitter",
+      "position": "INF/UTL",
+      "positionLong": "",
+      "classYear": "FR",
+      "handedness": "R/R",
+      "jersey": "",
+      "hometown": "Solana Beach, Calif.",
+      "highSchool": "Cathedral Catholic",
+      "previousSchool": "",
+      "hometownHighSchool": "Solana Beach, Calif. / Cathedral Catholic",
+      "profileUrl": "https://goprincetontigers.com/sports/baseball/roster/trey-kotsay/26375",
+      "imageUrl": "",
+      "espnAthleteId": "",
+      "espnSlug": "",
+      "espnDisplayHeight": "",
+      "espnDisplayWeight": "",
+      "espnBats": "",
+      "espnThrows": "",
+      "rosterBioId": "26375",
+      "sources": [
+        "Princeton Athletics roster"
+      ],
+      "hittingStats": null,
+      "pitchingStats": null,
+      "fieldingStats": null,
+      "evaluation": {
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "summary": "Trey Kotsay gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "metaLine": "FR / R/R",
+        "detailBadges": [
+          "INF/UTL",
+          "FR",
+          "R/R",
+          "Rostered"
+        ],
+        "sourceSummary": "Princeton Athletics roster"
+      }
+    },
+    {
+      "id": "princeton-26371",
+      "schoolSlug": "princeton",
+      "school": "Princeton",
+      "schoolLongName": "Princeton University",
+      "name": "Adrian Núñez",
+      "normalizedName": "adrian nunez",
+      "compositeRole": "Pitcher",
+      "role": "Pitcher",
+      "position": "P",
+      "positionLong": "",
+      "classYear": "FR",
+      "handedness": "R/R",
+      "jersey": "",
+      "hometown": "Miami, F.L.",
+      "highSchool": "Coral Reef Senior High",
+      "previousSchool": "",
+      "hometownHighSchool": "Miami, F.L. / Coral Reef Senior High",
+      "profileUrl": "https://goprincetontigers.com/sports/baseball/roster/adrian-nez/26371",
+      "imageUrl": "",
+      "espnAthleteId": "",
+      "espnSlug": "",
+      "espnDisplayHeight": "",
+      "espnDisplayWeight": "",
+      "espnBats": "",
+      "espnThrows": "",
+      "rosterBioId": "26371",
+      "sources": [
+        "Princeton Athletics roster"
+      ],
+      "hittingStats": null,
+      "pitchingStats": null,
+      "fieldingStats": null,
+      "evaluation": {
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "summary": "Adrian Núñez looks like a P option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "metaLine": "FR / R/R",
+        "detailBadges": [
+          "P",
+          "FR",
+          "R/R",
+          "Pitcher"
+        ],
+        "sourceSummary": "Princeton Athletics roster"
+      }
+    },
+    {
+      "id": "princeton-26372",
+      "schoolSlug": "princeton",
+      "school": "Princeton",
+      "schoolLongName": "Princeton University",
+      "name": "Luke Puls",
+      "normalizedName": "luke puls",
+      "compositeRole": "Rostered",
+      "role": "Hitter",
+      "position": "1B/OF",
+      "positionLong": "",
+      "classYear": "FR",
+      "handedness": "L/L",
+      "jersey": "",
+      "hometown": "Thousand Oaks, Calif.",
+      "highSchool": "Oaks Christian School",
+      "previousSchool": "",
+      "hometownHighSchool": "Thousand Oaks, Calif. / Oaks Christian School",
+      "profileUrl": "https://goprincetontigers.com/sports/baseball/roster/luke-puls/26372",
+      "imageUrl": "",
+      "espnAthleteId": "",
+      "espnSlug": "",
+      "espnDisplayHeight": "",
+      "espnDisplayWeight": "",
+      "espnBats": "",
+      "espnThrows": "",
+      "rosterBioId": "26372",
+      "sources": [
+        "Princeton Athletics roster"
+      ],
+      "hittingStats": null,
+      "pitchingStats": null,
+      "fieldingStats": null,
+      "evaluation": {
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "summary": "Luke Puls gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "metaLine": "FR / L/L",
+        "detailBadges": [
+          "1B/OF",
+          "FR",
+          "L/L",
+          "Rostered"
+        ],
+        "sourceSummary": "Princeton Athletics roster"
+      }
+    },
+    {
+      "id": "princeton-26373",
+      "schoolSlug": "princeton",
+      "school": "Princeton",
+      "schoolLongName": "Princeton University",
+      "name": "Matt Ulicny",
+      "normalizedName": "matt ulicny",
+      "compositeRole": "Pitcher",
+      "role": "Pitcher",
+      "position": "C/P/UTL",
+      "positionLong": "",
+      "classYear": "FR",
+      "handedness": "R/R",
+      "jersey": "",
+      "hometown": "Raleigh, N.C.",
+      "highSchool": "Phillips Andover Academy",
+      "previousSchool": "",
+      "hometownHighSchool": "Raleigh, N.C. / Phillips Andover Academy",
+      "profileUrl": "https://goprincetontigers.com/sports/baseball/roster/matt-ulicny/26373",
+      "imageUrl": "",
+      "espnAthleteId": "",
+      "espnSlug": "",
+      "espnDisplayHeight": "",
+      "espnDisplayWeight": "",
+      "espnBats": "",
+      "espnThrows": "",
+      "rosterBioId": "26373",
+      "sources": [
+        "Princeton Athletics roster"
+      ],
+      "hittingStats": null,
+      "pitchingStats": null,
+      "fieldingStats": null,
+      "evaluation": {
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "summary": "Matt Ulicny looks like a C/P/UTL option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "metaLine": "FR / R/R",
+        "detailBadges": [
+          "C/P/UTL",
+          "FR",
+          "R/R",
+          "Pitcher"
+        ],
+        "sourceSummary": "Princeton Athletics roster"
+      }
+    },
+    {
+      "id": "princeton-26374",
+      "schoolSlug": "princeton",
+      "school": "Princeton",
+      "schoolLongName": "Princeton University",
+      "name": "Patrick Weaving",
+      "normalizedName": "patrick weaving",
+      "compositeRole": "Pitcher",
+      "role": "Pitcher",
+      "position": "P",
+      "positionLong": "",
+      "classYear": "FR",
+      "handedness": "L/L",
+      "jersey": "",
+      "hometown": "Roxbury, C.T.",
+      "highSchool": "Canterbury School",
+      "previousSchool": "",
+      "hometownHighSchool": "Roxbury, C.T. / Canterbury School",
+      "profileUrl": "https://goprincetontigers.com/sports/baseball/roster/patrick-weaving/26374",
+      "imageUrl": "",
+      "espnAthleteId": "",
+      "espnSlug": "",
+      "espnDisplayHeight": "",
+      "espnDisplayWeight": "",
+      "espnBats": "",
+      "espnThrows": "",
+      "rosterBioId": "26374",
+      "sources": [
+        "Princeton Athletics roster"
+      ],
+      "hittingStats": null,
+      "pitchingStats": null,
+      "fieldingStats": null,
+      "evaluation": {
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "summary": "Patrick Weaving looks like a P option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "metaLine": "FR / L/L",
+        "detailBadges": [
+          "P",
+          "FR",
+          "L/L",
+          "Pitcher"
+        ],
+        "sourceSummary": "Princeton Athletics roster"
+      }
     }
   ],
   "playerBoard": {
     "source": "Princeton Athletics roster + cumulative stats / ESPN roster",
     "note": "This Princeton-first dataset is built from public school-site roster and cumulative stats pages. ESPN was checked too, but Princeton's public ESPN roster feed did not line up cleanly with the current school-site roster.",
-    "totalPlayers": 28,
+    "totalPlayers": 32,
     "roleCounts": {
-      "Hitter": 15,
-      "Pitcher": 13
+      "Hitter": 16,
+      "Pitcher": 16
     },
     "players": [
       {
@@ -2802,7 +2965,7 @@ window.__BASEBALL_DATASETS__.princeton2026 = {
         "school": "Princeton",
         "role": "Hitter",
         "position": "INF",
-        "classYear": "SO",
+        "classYear": "JR",
         "handedness": "R/R",
         "score": 0,
         "fit": {
@@ -2848,10 +3011,10 @@ window.__BASEBALL_DATASETS__.princeton2026 = {
           "Discipline": 0,
           "Speed": 0
         },
-        "metaLine": "SO / R/R",
+        "metaLine": "JR / R/R",
         "detailBadges": [
           "INF",
-          "SO",
+          "JR",
           "R/R",
           "Rostered"
         ],
@@ -2870,7 +3033,7 @@ window.__BASEBALL_DATASETS__.princeton2026 = {
         "school": "Princeton",
         "role": "Pitcher",
         "position": "P",
-        "classYear": "SO",
+        "classYear": "JR",
         "handedness": "R/R",
         "score": 0,
         "fit": {
@@ -2916,10 +3079,10 @@ window.__BASEBALL_DATASETS__.princeton2026 = {
           "Command": 0,
           "Damage suppression": 0
         },
-        "metaLine": "SO / R/R",
+        "metaLine": "JR / R/R",
         "detailBadges": [
           "P",
-          "SO",
+          "JR",
           "R/R",
           "Pitcher"
         ],
@@ -2933,81 +3096,12 @@ window.__BASEBALL_DATASETS__.princeton2026 = {
         "espnAthleteId": ""
       },
       {
-        "id": "princeton-24880",
-        "name": "Jake Koonin",
-        "school": "Princeton",
-        "role": "Hitter",
-        "position": "INF",
-        "classYear": "SR",
-        "handedness": "R/R",
-        "score": 27,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Jake Koonin profiles as a INF piece who adds running-game pressure.",
-        "summaryMetrics": [
-          "AVG .231",
-          "OBP .341",
-          "SLG .385"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": ".231"
-          },
-          {
-            "label": "OBP",
-            "value": ".341"
-          },
-          {
-            "label": "SLG",
-            "value": ".385"
-          },
-          {
-            "label": "HR",
-            "value": "5"
-          },
-          {
-            "label": "RBI",
-            "value": "24"
-          },
-          {
-            "label": "SB",
-            "value": "10"
-          }
-        ],
-        "components": {
-          "On-base": 33.88888888888889,
-          "Power": 17.10526315789474,
-          "Contact": 6.875000000000006,
-          "Discipline": 47.736625514403286,
-          "Speed": 33.33333333333333
-        },
-        "metaLine": "SR / R/R",
-        "detailBadges": [
-          "INF",
-          "SR",
-          "R/R",
-          "Hitter"
-        ],
-        "leaderboards": [
-          "Princeton Athletics roster",
-          "Princeton cumulative stats"
-        ],
-        "sourceSummary": "Princeton Athletics roster + Princeton cumulative stats",
-        "schoolSlug": "princeton",
-        "compositeRole": "Hitter",
-        "profileUrl": "https://goprincetontigers.com/sports/baseball/roster/jake-koonin/24880",
-        "espnAthleteId": ""
-      },
-      {
         "id": "princeton-25561",
         "name": "Joseph Zorc",
         "school": "Princeton",
         "role": "Hitter",
         "position": "INF",
-        "classYear": "SO",
+        "classYear": "JR",
         "handedness": "R/R",
         "score": 0,
         "fit": {
@@ -3053,10 +3147,10 @@ window.__BASEBALL_DATASETS__.princeton2026 = {
           "Discipline": 0,
           "Speed": 0
         },
-        "metaLine": "SO / R/R",
+        "metaLine": "JR / R/R",
         "detailBadges": [
           "INF",
-          "SO",
+          "JR",
           "R/R",
           "Rostered"
         ],
@@ -3075,7 +3169,7 @@ window.__BASEBALL_DATASETS__.princeton2026 = {
         "school": "Princeton",
         "role": "Hitter",
         "position": "OF",
-        "classYear": "JR",
+        "classYear": "SR",
         "handedness": "R/R",
         "score": 0,
         "fit": {
@@ -3121,10 +3215,10 @@ window.__BASEBALL_DATASETS__.princeton2026 = {
           "Discipline": 0,
           "Speed": 0
         },
-        "metaLine": "JR / R/R",
+        "metaLine": "SR / R/R",
         "detailBadges": [
           "OF",
-          "JR",
+          "SR",
           "R/R",
           "Rostered"
         ],
@@ -3138,81 +3232,12 @@ window.__BASEBALL_DATASETS__.princeton2026 = {
         "espnAthleteId": ""
       },
       {
-        "id": "princeton-24878",
-        "name": "Justin Kim",
-        "school": "Princeton",
-        "role": "Pitcher",
-        "position": "P",
-        "classYear": "SR",
-        "handedness": "R/R",
-        "score": 11,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Justin Kim gives Toledo a live pitching snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "ERA 4.65",
-          "WHIP 1.42",
-          "K/9 8.3"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "4.65"
-          },
-          {
-            "label": "WHIP",
-            "value": "1.42"
-          },
-          {
-            "label": "K/9",
-            "value": "8.3"
-          },
-          {
-            "label": "BB/9",
-            "value": "3.9"
-          },
-          {
-            "label": "HR/9",
-            "value": "1.20"
-          },
-          {
-            "label": "IP",
-            "value": "60.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 38.63636363636363,
-          "Command": 22.30769230769231,
-          "Damage suppression": 0
-        },
-        "metaLine": "SR / R/R",
-        "detailBadges": [
-          "P",
-          "SR",
-          "R/R",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Princeton Athletics roster",
-          "Princeton cumulative stats"
-        ],
-        "sourceSummary": "Princeton Athletics roster + Princeton cumulative stats",
-        "schoolSlug": "princeton",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://goprincetontigers.com/sports/baseball/roster/justin-kim/24878",
-        "espnAthleteId": ""
-      },
-      {
         "id": "princeton-25547",
         "name": "Tommy Googins",
         "school": "Princeton",
         "role": "Hitter",
         "position": "INF",
-        "classYear": "JR",
+        "classYear": "SR",
         "handedness": "R/R",
         "score": 0,
         "fit": {
@@ -3258,10 +3283,10 @@ window.__BASEBALL_DATASETS__.princeton2026 = {
           "Discipline": 0,
           "Speed": 0
         },
-        "metaLine": "JR / R/R",
+        "metaLine": "SR / R/R",
         "detailBadges": [
           "INF",
-          "JR",
+          "SR",
           "R/R",
           "Rostered"
         ],
@@ -3280,7 +3305,7 @@ window.__BASEBALL_DATASETS__.princeton2026 = {
         "school": "Princeton",
         "role": "Pitcher",
         "position": "P",
-        "classYear": "JR",
+        "classYear": "SR",
         "handedness": "R/R",
         "score": 0,
         "fit": {
@@ -3326,10 +3351,10 @@ window.__BASEBALL_DATASETS__.princeton2026 = {
           "Command": 0,
           "Damage suppression": 0
         },
-        "metaLine": "JR / R/R",
+        "metaLine": "SR / R/R",
         "detailBadges": [
           "P",
-          "JR",
+          "SR",
           "R/R",
           "Pitcher"
         ],
@@ -3348,7 +3373,7 @@ window.__BASEBALL_DATASETS__.princeton2026 = {
         "school": "Princeton",
         "role": "Hitter",
         "position": "OF",
-        "classYear": "FR",
+        "classYear": "SO",
         "handedness": "R/R",
         "score": 0,
         "fit": {
@@ -3394,10 +3419,10 @@ window.__BASEBALL_DATASETS__.princeton2026 = {
           "Discipline": 0,
           "Speed": 0
         },
-        "metaLine": "FR / R/R",
+        "metaLine": "SO / R/R",
         "detailBadges": [
           "OF",
-          "FR",
+          "SO",
           "R/R",
           "Rostered"
         ],
@@ -3416,7 +3441,7 @@ window.__BASEBALL_DATASETS__.princeton2026 = {
         "school": "Princeton",
         "role": "Pitcher",
         "position": "P/UTL",
-        "classYear": "FR",
+        "classYear": "SO",
         "handedness": "R/R",
         "score": 0,
         "fit": {
@@ -3462,10 +3487,10 @@ window.__BASEBALL_DATASETS__.princeton2026 = {
           "Command": 0,
           "Damage suppression": 0
         },
-        "metaLine": "FR / R/R",
+        "metaLine": "SO / R/R",
         "detailBadges": [
           "P/UTL",
-          "FR",
+          "SO",
           "R/R",
           "Pitcher"
         ],
@@ -3484,7 +3509,7 @@ window.__BASEBALL_DATASETS__.princeton2026 = {
         "school": "Princeton",
         "role": "Hitter",
         "position": "C/UTL",
-        "classYear": "JR",
+        "classYear": "SR",
         "handedness": "R/R",
         "score": 0,
         "fit": {
@@ -3530,10 +3555,10 @@ window.__BASEBALL_DATASETS__.princeton2026 = {
           "Discipline": 0,
           "Speed": 0
         },
-        "metaLine": "JR / R/R",
+        "metaLine": "SR / R/R",
         "detailBadges": [
           "C/UTL",
-          "JR",
+          "SR",
           "R/R",
           "Rostered"
         ],
@@ -3547,281 +3572,8 @@ window.__BASEBALL_DATASETS__.princeton2026 = {
         "espnAthleteId": ""
       },
       {
-        "id": "princeton-24885",
-        "name": "Will Sword",
-        "school": "Princeton",
-        "role": "Pitcher",
-        "position": "P",
-        "classYear": "SR",
-        "handedness": "R/R",
-        "score": 9,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Will Sword gives Toledo a live pitching snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "ERA 8.70",
-          "WHIP 2.00",
-          "K/9 8.1"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "8.70"
-          },
-          {
-            "label": "WHIP",
-            "value": "2.00"
-          },
-          {
-            "label": "K/9",
-            "value": "8.1"
-          },
-          {
-            "label": "BB/9",
-            "value": "5.1"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.90"
-          },
-          {
-            "label": "IP",
-            "value": "30.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 37.272727272727266,
-          "Command": 11.764705882352944,
-          "Damage suppression": 0
-        },
-        "metaLine": "SR / R/R",
-        "detailBadges": [
-          "P",
-          "SR",
-          "R/R",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Princeton Athletics roster",
-          "Princeton cumulative stats"
-        ],
-        "sourceSummary": "Princeton Athletics roster + Princeton cumulative stats",
-        "schoolSlug": "princeton",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://goprincetontigers.com/sports/baseball/roster/will-sword/24885",
-        "espnAthleteId": ""
-      },
-      {
         "id": "princeton-25543",
         "name": "Bennett Crerar",
-        "school": "Princeton",
-        "role": "Hitter",
-        "position": "INF",
-        "classYear": "FR",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Bennett Crerar gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "FR / R/R",
-        "detailBadges": [
-          "INF",
-          "FR",
-          "R/R",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Princeton Athletics roster"
-        ],
-        "sourceSummary": "Princeton Athletics roster",
-        "schoolSlug": "princeton",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://goprincetontigers.com/sports/baseball/roster/bennett-crerar/25543",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "princeton-25546",
-        "name": "Kasey Gilman",
-        "school": "Princeton",
-        "role": "Pitcher",
-        "position": "P",
-        "classYear": "JR",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Kasey Gilman looks like a P option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "JR / R/R",
-        "detailBadges": [
-          "P",
-          "JR",
-          "R/R",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Princeton Athletics roster"
-        ],
-        "sourceSummary": "Princeton Athletics roster",
-        "schoolSlug": "princeton",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://goprincetontigers.com/sports/baseball/roster/kasey-gilman/25546",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "princeton-25540",
-        "name": "Tomas Cernius",
-        "school": "Princeton",
-        "role": "Hitter",
-        "position": "1B/OF",
-        "classYear": "FR",
-        "handedness": "L/L",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Tomas Cernius gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "FR / L/L",
-        "detailBadges": [
-          "1B/OF",
-          "FR",
-          "L/L",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Princeton Athletics roster"
-        ],
-        "sourceSummary": "Princeton Athletics roster",
-        "schoolSlug": "princeton",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://goprincetontigers.com/sports/baseball/roster/tomas-cernius/25540",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "princeton-25558",
-        "name": "Grant Werdesheim",
         "school": "Princeton",
         "role": "Hitter",
         "position": "INF",
@@ -3832,7 +3584,7 @@ window.__BASEBALL_DATASETS__.princeton2026 = {
           "label": "Depth",
           "className": "fit-depth"
         },
-        "summary": "Grant Werdesheim gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summary": "Bennett Crerar gives Toledo a live offensive snapshot from the public cumulative stats feed.",
         "summaryMetrics": [
           "AVG --",
           "OBP --",
@@ -3884,12 +3636,828 @@ window.__BASEBALL_DATASETS__.princeton2026 = {
         "sourceSummary": "Princeton Athletics roster",
         "schoolSlug": "princeton",
         "compositeRole": "Rostered",
+        "profileUrl": "https://goprincetontigers.com/sports/baseball/roster/bennett-crerar/25543",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "princeton-25546",
+        "name": "Kasey Gilman",
+        "school": "Princeton",
+        "role": "Pitcher",
+        "position": "P",
+        "classYear": "SR",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Kasey Gilman looks like a P option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "SR / R/R",
+        "detailBadges": [
+          "P",
+          "SR",
+          "R/R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Princeton Athletics roster"
+        ],
+        "sourceSummary": "Princeton Athletics roster",
+        "schoolSlug": "princeton",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://goprincetontigers.com/sports/baseball/roster/kasey-gilman/25546",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "princeton-25540",
+        "name": "Tomas Cernius",
+        "school": "Princeton",
+        "role": "Hitter",
+        "position": "1B/OF",
+        "classYear": "SO",
+        "handedness": "L/L",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Tomas Cernius gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "SO / L/L",
+        "detailBadges": [
+          "1B/OF",
+          "SO",
+          "L/L",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Princeton Athletics roster"
+        ],
+        "sourceSummary": "Princeton Athletics roster",
+        "schoolSlug": "princeton",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://goprincetontigers.com/sports/baseball/roster/tomas-cernius/25540",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "princeton-25558",
+        "name": "Grant Werdesheim",
+        "school": "Princeton",
+        "role": "Hitter",
+        "position": "INF",
+        "classYear": "JR",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Grant Werdesheim gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "JR / R/R",
+        "detailBadges": [
+          "INF",
+          "JR",
+          "R/R",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Princeton Athletics roster"
+        ],
+        "sourceSummary": "Princeton Athletics roster",
+        "schoolSlug": "princeton",
+        "compositeRole": "Rostered",
         "profileUrl": "https://goprincetontigers.com/sports/baseball/roster/grant-werdesheim/25558",
         "espnAthleteId": ""
       },
       {
         "id": "princeton-25557",
         "name": "Nick Shenefelt",
+        "school": "Princeton",
+        "role": "Hitter",
+        "position": "UTL",
+        "classYear": "JR",
+        "handedness": "L/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Nick Shenefelt gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "JR / L/R",
+        "detailBadges": [
+          "UTL",
+          "JR",
+          "L/R",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Princeton Athletics roster"
+        ],
+        "sourceSummary": "Princeton Athletics roster",
+        "schoolSlug": "princeton",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://goprincetontigers.com/sports/baseball/roster/nick-shenefelt/25557",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "princeton-25538",
+        "name": "Jackson Baldrate",
+        "school": "Princeton",
+        "role": "Pitcher",
+        "position": "P",
+        "classYear": "SR",
+        "handedness": "L/L",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Jackson Baldrate looks like a P option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "SR / L/L",
+        "detailBadges": [
+          "P",
+          "SR",
+          "L/L",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Princeton Athletics roster"
+        ],
+        "sourceSummary": "Princeton Athletics roster",
+        "schoolSlug": "princeton",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://goprincetontigers.com/sports/baseball/roster/jackson-baldrate/25538",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "princeton-25553",
+        "name": "Jay Mentink",
+        "school": "Princeton",
+        "role": "Hitter",
+        "position": "OF",
+        "classYear": "SR",
+        "handedness": "L/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Jay Mentink gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "SR / L/R",
+        "detailBadges": [
+          "OF",
+          "SR",
+          "L/R",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Princeton Athletics roster"
+        ],
+        "sourceSummary": "Princeton Athletics roster",
+        "schoolSlug": "princeton",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://goprincetontigers.com/sports/baseball/roster/jay-mentink/25553",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "princeton-25550",
+        "name": "Liam Kinneen",
+        "school": "Princeton",
+        "role": "Pitcher",
+        "position": "P",
+        "classYear": "JR",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Liam Kinneen looks like a P option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "JR / R/R",
+        "detailBadges": [
+          "P",
+          "JR",
+          "R/R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Princeton Athletics roster"
+        ],
+        "sourceSummary": "Princeton Athletics roster",
+        "schoolSlug": "princeton",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://goprincetontigers.com/sports/baseball/roster/liam-kinneen/25550",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "princeton-25556",
+        "name": "Will Robbins",
+        "school": "Princeton",
+        "role": "Hitter",
+        "position": "C",
+        "classYear": "JR",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Will Robbins gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "JR / R/R",
+        "detailBadges": [
+          "C",
+          "JR",
+          "R/R",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Princeton Athletics roster"
+        ],
+        "sourceSummary": "Princeton Athletics roster",
+        "schoolSlug": "princeton",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://goprincetontigers.com/sports/baseball/roster/will-robbins/25556",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "princeton-25542",
+        "name": "Parker Codington",
+        "school": "Princeton",
+        "role": "Pitcher",
+        "position": "P",
+        "classYear": "SO",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Parker Codington looks like a P option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "SO / R/R",
+        "detailBadges": [
+          "P",
+          "SO",
+          "R/R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Princeton Athletics roster"
+        ],
+        "sourceSummary": "Princeton Athletics roster",
+        "schoolSlug": "princeton",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://goprincetontigers.com/sports/baseball/roster/parker-codington/25542",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "princeton-25552",
+        "name": "Vince Menard",
+        "school": "Princeton",
+        "role": "Pitcher",
+        "position": "P",
+        "classYear": "SO",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Vince Menard looks like a P option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "SO / R/R",
+        "detailBadges": [
+          "P",
+          "SO",
+          "R/R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Princeton Athletics roster"
+        ],
+        "sourceSummary": "Princeton Athletics roster",
+        "schoolSlug": "princeton",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://goprincetontigers.com/sports/baseball/roster/vince-menard/25552",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "princeton-25544",
+        "name": "Elliott Eaton",
+        "school": "Princeton",
+        "role": "Pitcher",
+        "position": "P",
+        "classYear": "SR",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Elliott Eaton looks like a P option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "SR / R/R",
+        "detailBadges": [
+          "P",
+          "SR",
+          "R/R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Princeton Athletics roster"
+        ],
+        "sourceSummary": "Princeton Athletics roster",
+        "schoolSlug": "princeton",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://goprincetontigers.com/sports/baseball/roster/elliott-eaton/25544",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "princeton-25549",
+        "name": "Jake Kernodle",
+        "school": "Princeton",
+        "role": "Hitter",
+        "position": "INF",
+        "classYear": "SR",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Jake Kernodle gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "SR / R/R",
+        "detailBadges": [
+          "INF",
+          "SR",
+          "R/R",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Princeton Athletics roster"
+        ],
+        "sourceSummary": "Princeton Athletics roster",
+        "schoolSlug": "princeton",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://goprincetontigers.com/sports/baseball/roster/jake-kernodle/25549",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "princeton-25554",
+        "name": "Joe Montembeau",
         "school": "Princeton",
         "role": "Hitter",
         "position": "UTL",
@@ -3900,7 +4468,7 @@ window.__BASEBALL_DATASETS__.princeton2026 = {
           "label": "Depth",
           "className": "fit-depth"
         },
-        "summary": "Nick Shenefelt gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summary": "Joe Montembeau gives Toledo a live offensive snapshot from the public cumulative stats feed.",
         "summaryMetrics": [
           "AVG --",
           "OBP --",
@@ -3952,687 +4520,6 @@ window.__BASEBALL_DATASETS__.princeton2026 = {
         "sourceSummary": "Princeton Athletics roster",
         "schoolSlug": "princeton",
         "compositeRole": "Rostered",
-        "profileUrl": "https://goprincetontigers.com/sports/baseball/roster/nick-shenefelt/25557",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "princeton-25538",
-        "name": "Jackson Baldrate",
-        "school": "Princeton",
-        "role": "Pitcher",
-        "position": "P",
-        "classYear": "JR",
-        "handedness": "L/L",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Jackson Baldrate looks like a P option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "JR / L/L",
-        "detailBadges": [
-          "P",
-          "JR",
-          "L/L",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Princeton Athletics roster"
-        ],
-        "sourceSummary": "Princeton Athletics roster",
-        "schoolSlug": "princeton",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://goprincetontigers.com/sports/baseball/roster/jackson-baldrate/25538",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "princeton-25553",
-        "name": "Jay Mentink",
-        "school": "Princeton",
-        "role": "Hitter",
-        "position": "OF",
-        "classYear": "JR",
-        "handedness": "L/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Jay Mentink gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "JR / L/R",
-        "detailBadges": [
-          "OF",
-          "JR",
-          "L/R",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Princeton Athletics roster"
-        ],
-        "sourceSummary": "Princeton Athletics roster",
-        "schoolSlug": "princeton",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://goprincetontigers.com/sports/baseball/roster/jay-mentink/25553",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "princeton-25550",
-        "name": "Liam Kinneen",
-        "school": "Princeton",
-        "role": "Pitcher",
-        "position": "P",
-        "classYear": "SO",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Liam Kinneen looks like a P option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "SO / R/R",
-        "detailBadges": [
-          "P",
-          "SO",
-          "R/R",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Princeton Athletics roster"
-        ],
-        "sourceSummary": "Princeton Athletics roster",
-        "schoolSlug": "princeton",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://goprincetontigers.com/sports/baseball/roster/liam-kinneen/25550",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "princeton-25556",
-        "name": "Will Robbins",
-        "school": "Princeton",
-        "role": "Hitter",
-        "position": "C",
-        "classYear": "SO",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Will Robbins gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "SO / R/R",
-        "detailBadges": [
-          "C",
-          "SO",
-          "R/R",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Princeton Athletics roster"
-        ],
-        "sourceSummary": "Princeton Athletics roster",
-        "schoolSlug": "princeton",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://goprincetontigers.com/sports/baseball/roster/will-robbins/25556",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "princeton-25542",
-        "name": "Parker Codington",
-        "school": "Princeton",
-        "role": "Pitcher",
-        "position": "P",
-        "classYear": "FR",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Parker Codington looks like a P option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "FR / R/R",
-        "detailBadges": [
-          "P",
-          "FR",
-          "R/R",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Princeton Athletics roster"
-        ],
-        "sourceSummary": "Princeton Athletics roster",
-        "schoolSlug": "princeton",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://goprincetontigers.com/sports/baseball/roster/parker-codington/25542",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "princeton-25552",
-        "name": "Vince Menard",
-        "school": "Princeton",
-        "role": "Pitcher",
-        "position": "P",
-        "classYear": "FR",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Vince Menard looks like a P option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "FR / R/R",
-        "detailBadges": [
-          "P",
-          "FR",
-          "R/R",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Princeton Athletics roster"
-        ],
-        "sourceSummary": "Princeton Athletics roster",
-        "schoolSlug": "princeton",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://goprincetontigers.com/sports/baseball/roster/vince-menard/25552",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "princeton-24876",
-        "name": "Ethan Hsu",
-        "school": "Princeton",
-        "role": "Pitcher",
-        "position": "P",
-        "classYear": "SR",
-        "handedness": "R/R",
-        "score": 4,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Ethan Hsu gives Toledo a live pitching snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "ERA 6.00",
-          "WHIP 1.33",
-          "K/9 6.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "6.00"
-          },
-          {
-            "label": "WHIP",
-            "value": "1.33"
-          },
-          {
-            "label": "K/9",
-            "value": "6.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "9.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "3.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 18.181818181818183,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "SR / R/R",
-        "detailBadges": [
-          "P",
-          "SR",
-          "R/R",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Princeton Athletics roster",
-          "Princeton cumulative stats"
-        ],
-        "sourceSummary": "Princeton Athletics roster + Princeton cumulative stats",
-        "schoolSlug": "princeton",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://goprincetontigers.com/sports/baseball/roster/ethan-hsu/24876",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "princeton-25544",
-        "name": "Elliott Eaton",
-        "school": "Princeton",
-        "role": "Pitcher",
-        "position": "P",
-        "classYear": "JR",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Elliott Eaton looks like a P option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "JR / R/R",
-        "detailBadges": [
-          "P",
-          "JR",
-          "R/R",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Princeton Athletics roster"
-        ],
-        "sourceSummary": "Princeton Athletics roster",
-        "schoolSlug": "princeton",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://goprincetontigers.com/sports/baseball/roster/elliott-eaton/25544",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "princeton-25549",
-        "name": "Jake Kernodle",
-        "school": "Princeton",
-        "role": "Hitter",
-        "position": "INF",
-        "classYear": "JR",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Jake Kernodle gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "JR / R/R",
-        "detailBadges": [
-          "INF",
-          "JR",
-          "R/R",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Princeton Athletics roster"
-        ],
-        "sourceSummary": "Princeton Athletics roster",
-        "schoolSlug": "princeton",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://goprincetontigers.com/sports/baseball/roster/jake-kernodle/25549",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "princeton-25554",
-        "name": "Joe Montembeau",
-        "school": "Princeton",
-        "role": "Hitter",
-        "position": "UTL",
-        "classYear": "FR",
-        "handedness": "L/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Joe Montembeau gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "FR / L/R",
-        "detailBadges": [
-          "UTL",
-          "FR",
-          "L/R",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Princeton Athletics roster"
-        ],
-        "sourceSummary": "Princeton Athletics roster",
-        "schoolSlug": "princeton",
-        "compositeRole": "Rostered",
         "profileUrl": "https://goprincetontigers.com/sports/baseball/roster/joe-montembeau/25554",
         "espnAthleteId": ""
       },
@@ -4642,7 +4529,7 @@ window.__BASEBALL_DATASETS__.princeton2026 = {
         "school": "Princeton",
         "role": "Pitcher",
         "position": "P",
-        "classYear": "FR",
+        "classYear": "SO",
         "handedness": "R/R",
         "score": 0,
         "fit": {
@@ -4688,6 +4575,74 @@ window.__BASEBALL_DATASETS__.princeton2026 = {
           "Command": 0,
           "Damage suppression": 0
         },
+        "metaLine": "SO / R/R",
+        "detailBadges": [
+          "P",
+          "SO",
+          "R/R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Princeton Athletics roster"
+        ],
+        "sourceSummary": "Princeton Athletics roster",
+        "schoolSlug": "princeton",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://goprincetontigers.com/sports/baseball/roster/ryan-penney/25555",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "princeton-26368",
+        "name": "Jackson Beasley",
+        "school": "Princeton",
+        "role": "Pitcher",
+        "position": "P",
+        "classYear": "FR",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Jackson Beasley looks like a P option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
         "metaLine": "FR / R/R",
         "detailBadges": [
           "P",
@@ -4701,7 +4656,483 @@ window.__BASEBALL_DATASETS__.princeton2026 = {
         "sourceSummary": "Princeton Athletics roster",
         "schoolSlug": "princeton",
         "compositeRole": "Pitcher",
-        "profileUrl": "https://goprincetontigers.com/sports/baseball/roster/ryan-penney/25555",
+        "profileUrl": "https://goprincetontigers.com/sports/baseball/roster/jackson-beasley/26368",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "princeton-26369",
+        "name": "Ryan Castetter",
+        "school": "Princeton",
+        "role": "Pitcher",
+        "position": "P",
+        "classYear": "FR",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Ryan Castetter looks like a P option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "FR / R/R",
+        "detailBadges": [
+          "P",
+          "FR",
+          "R/R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Princeton Athletics roster"
+        ],
+        "sourceSummary": "Princeton Athletics roster",
+        "schoolSlug": "princeton",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://goprincetontigers.com/sports/baseball/roster/ryan-castetter/26369",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "princeton-26370",
+        "name": "Drew Kostich",
+        "school": "Princeton",
+        "role": "Pitcher",
+        "position": "P/INF",
+        "classYear": "FR",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Drew Kostich looks like a P/INF option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "FR / R/R",
+        "detailBadges": [
+          "P/INF",
+          "FR",
+          "R/R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Princeton Athletics roster"
+        ],
+        "sourceSummary": "Princeton Athletics roster",
+        "schoolSlug": "princeton",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://goprincetontigers.com/sports/baseball/roster/drew-kostich/26370",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "princeton-26375",
+        "name": "Trey Kotsay",
+        "school": "Princeton",
+        "role": "Hitter",
+        "position": "INF/UTL",
+        "classYear": "FR",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Trey Kotsay gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "FR / R/R",
+        "detailBadges": [
+          "INF/UTL",
+          "FR",
+          "R/R",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Princeton Athletics roster"
+        ],
+        "sourceSummary": "Princeton Athletics roster",
+        "schoolSlug": "princeton",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://goprincetontigers.com/sports/baseball/roster/trey-kotsay/26375",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "princeton-26371",
+        "name": "Adrian Núñez",
+        "school": "Princeton",
+        "role": "Pitcher",
+        "position": "P",
+        "classYear": "FR",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Adrian Núñez looks like a P option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "FR / R/R",
+        "detailBadges": [
+          "P",
+          "FR",
+          "R/R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Princeton Athletics roster"
+        ],
+        "sourceSummary": "Princeton Athletics roster",
+        "schoolSlug": "princeton",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://goprincetontigers.com/sports/baseball/roster/adrian-nez/26371",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "princeton-26372",
+        "name": "Luke Puls",
+        "school": "Princeton",
+        "role": "Hitter",
+        "position": "1B/OF",
+        "classYear": "FR",
+        "handedness": "L/L",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Luke Puls gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "FR / L/L",
+        "detailBadges": [
+          "1B/OF",
+          "FR",
+          "L/L",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Princeton Athletics roster"
+        ],
+        "sourceSummary": "Princeton Athletics roster",
+        "schoolSlug": "princeton",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://goprincetontigers.com/sports/baseball/roster/luke-puls/26372",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "princeton-26373",
+        "name": "Matt Ulicny",
+        "school": "Princeton",
+        "role": "Pitcher",
+        "position": "C/P/UTL",
+        "classYear": "FR",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Matt Ulicny looks like a C/P/UTL option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "FR / R/R",
+        "detailBadges": [
+          "C/P/UTL",
+          "FR",
+          "R/R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Princeton Athletics roster"
+        ],
+        "sourceSummary": "Princeton Athletics roster",
+        "schoolSlug": "princeton",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://goprincetontigers.com/sports/baseball/roster/matt-ulicny/26373",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "princeton-26374",
+        "name": "Patrick Weaving",
+        "school": "Princeton",
+        "role": "Pitcher",
+        "position": "P",
+        "classYear": "FR",
+        "handedness": "L/L",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Patrick Weaving looks like a P option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "FR / L/L",
+        "detailBadges": [
+          "P",
+          "FR",
+          "L/L",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Princeton Athletics roster"
+        ],
+        "sourceSummary": "Princeton Athletics roster",
+        "schoolSlug": "princeton",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://goprincetontigers.com/sports/baseball/roster/patrick-weaving/26374",
         "espnAthleteId": ""
       }
     ]
