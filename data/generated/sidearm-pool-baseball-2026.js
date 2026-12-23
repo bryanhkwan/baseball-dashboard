@@ -1,10 +1,10 @@
 window.__BASEBALL_DATASETS__ = window.__BASEBALL_DATASETS__ || {};
 window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
-  "generatedAt": "2026-12-22T10:20:51.038Z",
+  "generatedAt": "2026-12-23T10:20:11.107Z",
   "season": 2026,
   "source": "Generated Sidearm baseball school-site pool",
   "note": "This generated free player pool combines verified public roster and cumulative stats pages from multiple Sidearm baseball programs. It is broader than Toledo alone, but still not a full every-school national directory yet.",
-  "schoolCount": 65,
+  "schoolCount": 66,
   "schools": [
     {
       "slug": "houston",
@@ -553,6 +553,19 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
       "rosterUrl": "https://unfospreys.com/sports/baseball/roster"
     },
     {
+      "slug": "oklahoma",
+      "name": "Oklahoma",
+      "longName": "University of Oklahoma",
+      "record": "43-23, 14-16",
+      "totalPlayers": 40,
+      "hitters": 19,
+      "pitchers": 21,
+      "rosterPlayers": 40,
+      "playersWithAnyStats": 0,
+      "statsUrl": "https://soonersports.com/sports/baseball/stats/2026",
+      "rosterUrl": "https://soonersports.com/sports/baseball/roster"
+    },
+    {
       "slug": "pepperdine",
       "name": "Pepperdine",
       "longName": "Pepperdine University",
@@ -584,8 +597,8 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
       "longName": "Princeton University",
       "record": "15-27, 8-13",
       "totalPlayers": 32,
-      "hitters": 16,
-      "pitchers": 16,
+      "hitters": 18,
+      "pitchers": 14,
       "rosterPlayers": 32,
       "playersWithAnyStats": 0,
       "statsUrl": "https://goprincetontigers.com/sports/baseball/stats/2026",
@@ -853,18 +866,18 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
     }
   ],
   "coverage": {
-    "totalPlayers": 2502,
-    "totalHitters": 1145,
-    "totalPitchers": 1357,
-    "schoolsCovered": 65
+    "totalPlayers": 2542,
+    "totalHitters": 1166,
+    "totalPitchers": 1376,
+    "schoolsCovered": 66
   },
   "playerBoard": {
     "source": "Generated Sidearm baseball school-site pool",
     "note": "This free generated pool comes from verified public school-site roster and cumulative stats pages across multiple Sidearm baseball programs.",
-    "totalPlayers": 2502,
+    "totalPlayers": 2542,
     "roleCounts": {
-      "Hitter": 1145,
-      "Pitcher": 1357
+      "Hitter": 1166,
+      "Pitcher": 1376
     },
     "players": [
       {
@@ -111366,6 +111379,2726 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
         "espnAthleteId": ""
       },
       {
+        "id": "oklahoma-21048",
+        "name": "Jason Walk",
+        "school": "Oklahoma",
+        "role": "Hitter",
+        "position": "OF",
+        "classYear": "SR",
+        "handedness": "S/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Jason Walk gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "SR / S/R",
+        "detailBadges": [
+          "OF",
+          "SR",
+          "S/R",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Oklahoma Athletics roster"
+        ],
+        "sourceSummary": "Oklahoma Athletics roster",
+        "schoolSlug": "oklahoma",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://soonersports.com/sports/baseball/roster/jason-walk/21048",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "oklahoma-21051",
+        "name": "Carson Brumbaugh",
+        "school": "Oklahoma",
+        "role": "Pitcher",
+        "position": "INF/RHP",
+        "classYear": "SO",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Carson Brumbaugh looks like a INF/RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "SO / R/R",
+        "detailBadges": [
+          "INF/RHP",
+          "SO",
+          "R/R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Oklahoma Athletics roster"
+        ],
+        "sourceSummary": "Oklahoma Athletics roster",
+        "schoolSlug": "oklahoma",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://soonersports.com/sports/baseball/roster/carson-brumbaugh/21051",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "oklahoma-21052",
+        "name": "Jason Amalbert",
+        "school": "Oklahoma",
+        "role": "Hitter",
+        "position": "UTL",
+        "classYear": "FR",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Jason Amalbert gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "FR / R/R",
+        "detailBadges": [
+          "UTL",
+          "FR",
+          "R/R",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Oklahoma Athletics roster"
+        ],
+        "sourceSummary": "Oklahoma Athletics roster",
+        "schoolSlug": "oklahoma",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://soonersports.com/sports/baseball/roster/jason-amalbert/21052",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "oklahoma-21053",
+        "name": "Anthony Quigley",
+        "school": "Oklahoma",
+        "role": "Hitter",
+        "position": "INF",
+        "classYear": "JR",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Anthony Quigley gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "JR / R/R",
+        "detailBadges": [
+          "INF",
+          "JR",
+          "R/R",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Oklahoma Athletics roster"
+        ],
+        "sourceSummary": "Oklahoma Athletics roster",
+        "schoolSlug": "oklahoma",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://soonersports.com/sports/baseball/roster/anthony-quigley/21053",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "oklahoma-21039",
+        "name": "Gunnar Dillard",
+        "school": "Oklahoma",
+        "role": "Hitter",
+        "position": "C",
+        "classYear": "SO",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Gunnar Dillard gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "SO / R/R",
+        "detailBadges": [
+          "C",
+          "SO",
+          "R/R",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Oklahoma Athletics roster"
+        ],
+        "sourceSummary": "Oklahoma Athletics roster",
+        "schoolSlug": "oklahoma",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://soonersports.com/sports/baseball/roster/gunnar-dillard/21039",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "oklahoma-21038",
+        "name": "Kyle Branch",
+        "school": "Oklahoma",
+        "role": "Hitter",
+        "position": "INF",
+        "classYear": "JR",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Kyle Branch gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "JR / R/R",
+        "detailBadges": [
+          "INF",
+          "JR",
+          "R/R",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Oklahoma Athletics roster"
+        ],
+        "sourceSummary": "Oklahoma Athletics roster",
+        "schoolSlug": "oklahoma",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://soonersports.com/sports/baseball/roster/kyle-branch/21038",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "oklahoma-21054",
+        "name": "Vaughn Coleman",
+        "school": "Oklahoma",
+        "role": "Hitter",
+        "position": "OF",
+        "classYear": "SO",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Vaughn Coleman gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "SO / R/R",
+        "detailBadges": [
+          "OF",
+          "SO",
+          "R/R",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Oklahoma Athletics roster"
+        ],
+        "sourceSummary": "Oklahoma Athletics roster",
+        "schoolSlug": "oklahoma",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://soonersports.com/sports/baseball/roster/vaughn-coleman/21054",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "oklahoma-21055",
+        "name": "Sawyer Farr",
+        "school": "Oklahoma",
+        "role": "Hitter",
+        "position": "INF",
+        "classYear": "JR",
+        "handedness": "S/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Sawyer Farr gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "JR / S/R",
+        "detailBadges": [
+          "INF",
+          "JR",
+          "S/R",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Oklahoma Athletics roster"
+        ],
+        "sourceSummary": "Oklahoma Athletics roster",
+        "schoolSlug": "oklahoma",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://soonersports.com/sports/baseball/roster/sawyer-farr/21055",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "oklahoma-21056",
+        "name": "Caylon Dygert",
+        "school": "Oklahoma",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "SR",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Caylon Dygert looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "SR / R/R",
+        "detailBadges": [
+          "RHP",
+          "SR",
+          "R/R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Oklahoma Athletics roster"
+        ],
+        "sourceSummary": "Oklahoma Athletics roster",
+        "schoolSlug": "oklahoma",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://soonersports.com/sports/baseball/roster/caylon-dygert/21056",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "oklahoma-21057",
+        "name": "Sebastian Pisacreta",
+        "school": "Oklahoma",
+        "role": "Hitter",
+        "position": "C",
+        "classYear": "SR",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Sebastian Pisacreta gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "SR / R/R",
+        "detailBadges": [
+          "C",
+          "SR",
+          "R/R",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Oklahoma Athletics roster"
+        ],
+        "sourceSummary": "Oklahoma Athletics roster",
+        "schoolSlug": "oklahoma",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://soonersports.com/sports/baseball/roster/sebastian-pisacreta/21057",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "oklahoma-21058",
+        "name": "Anthony Del Angel",
+        "school": "Oklahoma",
+        "role": "Hitter",
+        "position": "UTL",
+        "classYear": "FR",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Anthony Del Angel gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "FR / R/R",
+        "detailBadges": [
+          "UTL",
+          "FR",
+          "R/R",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Oklahoma Athletics roster"
+        ],
+        "sourceSummary": "Oklahoma Athletics roster",
+        "schoolSlug": "oklahoma",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://soonersports.com/sports/baseball/roster/anthony-del-angel/21058",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "oklahoma-21043",
+        "name": "Kadyn Leon",
+        "school": "Oklahoma",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "JR",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Kadyn Leon looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "JR / R/R",
+        "detailBadges": [
+          "RHP",
+          "JR",
+          "R/R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Oklahoma Athletics roster"
+        ],
+        "sourceSummary": "Oklahoma Athletics roster",
+        "schoolSlug": "oklahoma",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://soonersports.com/sports/baseball/roster/kadyn-leon/21043",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "oklahoma-21042",
+        "name": "Connor Larkin",
+        "school": "Oklahoma",
+        "role": "Hitter",
+        "position": "INF",
+        "classYear": "SO",
+        "handedness": "L/L",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Connor Larkin gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "SO / L/L",
+        "detailBadges": [
+          "INF",
+          "SO",
+          "L/L",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Oklahoma Athletics roster"
+        ],
+        "sourceSummary": "Oklahoma Athletics roster",
+        "schoolSlug": "oklahoma",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://soonersports.com/sports/baseball/roster/connor-larkin/21042",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "oklahoma-21049",
+        "name": "Nick Wesloski",
+        "school": "Oklahoma",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "SO",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Nick Wesloski looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "SO / R/R",
+        "detailBadges": [
+          "RHP",
+          "SO",
+          "R/R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Oklahoma Athletics roster"
+        ],
+        "sourceSummary": "Oklahoma Athletics roster",
+        "schoolSlug": "oklahoma",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://soonersports.com/sports/baseball/roster/nick-wesloski/21049",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "oklahoma-21047",
+        "name": "Dayton Tockey",
+        "school": "Oklahoma",
+        "role": "Hitter",
+        "position": "INF",
+        "classYear": "5TH",
+        "handedness": "L/L",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Dayton Tockey gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "5TH / L/L",
+        "detailBadges": [
+          "INF",
+          "5TH",
+          "L/L",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Oklahoma Athletics roster"
+        ],
+        "sourceSummary": "Oklahoma Athletics roster",
+        "schoolSlug": "oklahoma",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://soonersports.com/sports/baseball/roster/dayton-tockey/21047",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "oklahoma-21040",
+        "name": "Dasan Harris",
+        "school": "Oklahoma",
+        "role": "Hitter",
+        "position": "OF",
+        "classYear": "SR",
+        "handedness": "L/L",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Dasan Harris gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "SR / L/L",
+        "detailBadges": [
+          "OF",
+          "SR",
+          "L/L",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Oklahoma Athletics roster"
+        ],
+        "sourceSummary": "Oklahoma Athletics roster",
+        "schoolSlug": "oklahoma",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://soonersports.com/sports/baseball/roster/dasan-harris/21040",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "oklahoma-21041",
+        "name": "Gavyn Jones",
+        "school": "Oklahoma",
+        "role": "Pitcher",
+        "position": "LHP",
+        "classYear": "SR",
+        "handedness": "L/L",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Gavyn Jones looks like a LHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "SR / L/L",
+        "detailBadges": [
+          "LHP",
+          "SR",
+          "L/L",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Oklahoma Athletics roster"
+        ],
+        "sourceSummary": "Oklahoma Athletics roster",
+        "schoolSlug": "oklahoma",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://soonersports.com/sports/baseball/roster/gavyn-jones/21041",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "oklahoma-21059",
+        "name": "Jax LeGrand",
+        "school": "Oklahoma",
+        "role": "Hitter",
+        "position": "UTL",
+        "classYear": "JR",
+        "handedness": "L/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Jax LeGrand gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "JR / L/R",
+        "detailBadges": [
+          "UTL",
+          "JR",
+          "L/R",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Oklahoma Athletics roster"
+        ],
+        "sourceSummary": "Oklahoma Athletics roster",
+        "schoolSlug": "oklahoma",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://soonersports.com/sports/baseball/roster/jax-legrand/21059",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "oklahoma-21330",
+        "name": "Trey Gambill",
+        "school": "Oklahoma",
+        "role": "Hitter",
+        "position": "OF",
+        "classYear": "5TH",
+        "handedness": "N/A",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Trey Gambill gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "5TH / N/A",
+        "detailBadges": [
+          "OF",
+          "5TH",
+          "N/A",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Oklahoma Athletics roster"
+        ],
+        "sourceSummary": "Oklahoma Athletics roster",
+        "schoolSlug": "oklahoma",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://soonersports.com/sports/baseball/roster/trey-gambill/21330",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "oklahoma-21061",
+        "name": "Grayson Childers",
+        "school": "Oklahoma",
+        "role": "Hitter",
+        "position": "INF",
+        "classYear": "SR",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Grayson Childers gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "SR / R/R",
+        "detailBadges": [
+          "INF",
+          "SR",
+          "R/R",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Oklahoma Athletics roster"
+        ],
+        "sourceSummary": "Oklahoma Athletics roster",
+        "schoolSlug": "oklahoma",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://soonersports.com/sports/baseball/roster/grayson-childers/21061",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "oklahoma-21062",
+        "name": "Jay Abernathy",
+        "school": "Oklahoma",
+        "role": "Hitter",
+        "position": "OF",
+        "classYear": "JR",
+        "handedness": "L/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Jay Abernathy gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "JR / L/R",
+        "detailBadges": [
+          "OF",
+          "JR",
+          "L/R",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Oklahoma Athletics roster"
+        ],
+        "sourceSummary": "Oklahoma Athletics roster",
+        "schoolSlug": "oklahoma",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://soonersports.com/sports/baseball/roster/jay-abernathy/21062",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "oklahoma-21044",
+        "name": "Xander Mercurius",
+        "school": "Oklahoma",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "SO",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Xander Mercurius looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "SO / R/R",
+        "detailBadges": [
+          "RHP",
+          "SO",
+          "R/R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Oklahoma Athletics roster"
+        ],
+        "sourceSummary": "Oklahoma Athletics roster",
+        "schoolSlug": "oklahoma",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://soonersports.com/sports/baseball/roster/xander-mercurius/21044",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "oklahoma-21063",
+        "name": "Chance Acord",
+        "school": "Oklahoma",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "JR",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Chance Acord looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "JR / R/R",
+        "detailBadges": [
+          "RHP",
+          "JR",
+          "R/R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Oklahoma Athletics roster"
+        ],
+        "sourceSummary": "Oklahoma Athletics roster",
+        "schoolSlug": "oklahoma",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://soonersports.com/sports/baseball/roster/chance-acord/21063",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "oklahoma-21064",
+        "name": "Hudson Melaerts",
+        "school": "Oklahoma",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "JR",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Hudson Melaerts looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "JR / R/R",
+        "detailBadges": [
+          "RHP",
+          "JR",
+          "R/R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Oklahoma Athletics roster"
+        ],
+        "sourceSummary": "Oklahoma Athletics roster",
+        "schoolSlug": "oklahoma",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://soonersports.com/sports/baseball/roster/hudson-melaerts/21064",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "oklahoma-21065",
+        "name": "Dylan Champagne",
+        "school": "Oklahoma",
+        "role": "Hitter",
+        "position": "UTL",
+        "classYear": "SO",
+        "handedness": "L/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Dylan Champagne gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "SO / L/R",
+        "detailBadges": [
+          "UTL",
+          "SO",
+          "L/R",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Oklahoma Athletics roster"
+        ],
+        "sourceSummary": "Oklahoma Athletics roster",
+        "schoolSlug": "oklahoma",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://soonersports.com/sports/baseball/roster/dylan-champagne/21065",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "oklahoma-21066",
+        "name": "Parker Ishee",
+        "school": "Oklahoma",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "JR",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Parker Ishee looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "JR / R/R",
+        "detailBadges": [
+          "RHP",
+          "JR",
+          "R/R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Oklahoma Athletics roster"
+        ],
+        "sourceSummary": "Oklahoma Athletics roster",
+        "schoolSlug": "oklahoma",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://soonersports.com/sports/baseball/roster/parker-ishee/21066",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "oklahoma-21036",
+        "name": "Jaden Barfield",
+        "school": "Oklahoma",
+        "role": "Pitcher",
+        "position": "LHP",
+        "classYear": "JR",
+        "handedness": "L/L",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Jaden Barfield looks like a LHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "JR / L/L",
+        "detailBadges": [
+          "LHP",
+          "JR",
+          "L/L",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Oklahoma Athletics roster"
+        ],
+        "sourceSummary": "Oklahoma Athletics roster",
+        "schoolSlug": "oklahoma",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://soonersports.com/sports/baseball/roster/jaden-barfield/21036",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "oklahoma-21067",
+        "name": "Noah Bentley",
+        "school": "Oklahoma",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "SR",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Noah Bentley looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "SR / R/R",
+        "detailBadges": [
+          "RHP",
+          "SR",
+          "R/R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Oklahoma Athletics roster"
+        ],
+        "sourceSummary": "Oklahoma Athletics roster",
+        "schoolSlug": "oklahoma",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://soonersports.com/sports/baseball/roster/noah-bentley/21067",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "oklahoma-21068",
+        "name": "Jace Trull",
+        "school": "Oklahoma",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "SO",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Jace Trull looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "SO / R/R",
+        "detailBadges": [
+          "RHP",
+          "SO",
+          "R/R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Oklahoma Athletics roster"
+        ],
+        "sourceSummary": "Oklahoma Athletics roster",
+        "schoolSlug": "oklahoma",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://soonersports.com/sports/baseball/roster/jace-trull/21068",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "oklahoma-21046",
+        "name": "Brisco Smith",
+        "school": "Oklahoma",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "SO",
+        "handedness": "S/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Brisco Smith looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "SO / S/R",
+        "detailBadges": [
+          "RHP",
+          "SO",
+          "S/R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Oklahoma Athletics roster"
+        ],
+        "sourceSummary": "Oklahoma Athletics roster",
+        "schoolSlug": "oklahoma",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://soonersports.com/sports/baseball/roster/brisco-smith/21046",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "oklahoma-21069",
+        "name": "Hayes Melville",
+        "school": "Oklahoma",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "JR",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Hayes Melville looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "JR / R/R",
+        "detailBadges": [
+          "RHP",
+          "JR",
+          "R/R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Oklahoma Athletics roster"
+        ],
+        "sourceSummary": "Oklahoma Athletics roster",
+        "schoolSlug": "oklahoma",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://soonersports.com/sports/baseball/roster/hayes-melville/21069",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "oklahoma-21070",
+        "name": "Kameron Yearsley",
+        "school": "Oklahoma",
+        "role": "Hitter",
+        "position": "OF",
+        "classYear": "JR",
+        "handedness": "L/L",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Kameron Yearsley gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "JR / L/L",
+        "detailBadges": [
+          "OF",
+          "JR",
+          "L/L",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Oklahoma Athletics roster"
+        ],
+        "sourceSummary": "Oklahoma Athletics roster",
+        "schoolSlug": "oklahoma",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://soonersports.com/sports/baseball/roster/kameron-yearsley/21070",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "oklahoma-21037",
+        "name": "Jason Bodin",
+        "school": "Oklahoma",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "SR",
+        "handedness": "L/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Jason Bodin looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "SR / L/R",
+        "detailBadges": [
+          "RHP",
+          "SR",
+          "L/R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Oklahoma Athletics roster"
+        ],
+        "sourceSummary": "Oklahoma Athletics roster",
+        "schoolSlug": "oklahoma",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://soonersports.com/sports/baseball/roster/jason-bodin/21037",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "oklahoma-21071",
+        "name": "Jenker Romero",
+        "school": "Oklahoma",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "FR",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Jenker Romero looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "FR / R/R",
+        "detailBadges": [
+          "RHP",
+          "FR",
+          "R/R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Oklahoma Athletics roster"
+        ],
+        "sourceSummary": "Oklahoma Athletics roster",
+        "schoolSlug": "oklahoma",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://soonersports.com/sports/baseball/roster/jenker-romero/21071",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "oklahoma-21072",
+        "name": "Hunter Watson",
+        "school": "Oklahoma",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "FR",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Hunter Watson looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "FR / R/R",
+        "detailBadges": [
+          "RHP",
+          "FR",
+          "R/R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Oklahoma Athletics roster"
+        ],
+        "sourceSummary": "Oklahoma Athletics roster",
+        "schoolSlug": "oklahoma",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://soonersports.com/sports/baseball/roster/hunter-watson/21072",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "oklahoma-21073",
+        "name": "Chris Wrench",
+        "school": "Oklahoma",
+        "role": "Pitcher",
+        "position": "LHP",
+        "classYear": "JR",
+        "handedness": "L/L",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Chris Wrench looks like a LHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "JR / L/L",
+        "detailBadges": [
+          "LHP",
+          "JR",
+          "L/L",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Oklahoma Athletics roster"
+        ],
+        "sourceSummary": "Oklahoma Athletics roster",
+        "schoolSlug": "oklahoma",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://soonersports.com/sports/baseball/roster/chris-wrench/21073",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "oklahoma-21074",
+        "name": "Finn Breitenbach",
+        "school": "Oklahoma",
+        "role": "Pitcher",
+        "position": "LHP",
+        "classYear": "FR",
+        "handedness": "L/L",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Finn Breitenbach looks like a LHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "FR / L/L",
+        "detailBadges": [
+          "LHP",
+          "FR",
+          "L/L",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Oklahoma Athletics roster"
+        ],
+        "sourceSummary": "Oklahoma Athletics roster",
+        "schoolSlug": "oklahoma",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://soonersports.com/sports/baseball/roster/finn-breitenbach/21074",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "oklahoma-21075",
+        "name": "Cameron Jackson",
+        "school": "Oklahoma",
+        "role": "Hitter",
+        "position": "INF",
+        "classYear": "FR",
+        "handedness": "S/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Cameron Jackson gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "FR / S/R",
+        "detailBadges": [
+          "INF",
+          "FR",
+          "S/R",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Oklahoma Athletics roster"
+        ],
+        "sourceSummary": "Oklahoma Athletics roster",
+        "schoolSlug": "oklahoma",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://soonersports.com/sports/baseball/roster/cameron-jackson/21075",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "oklahoma-21060",
+        "name": "AJ Grizzaffi",
+        "school": "Oklahoma",
+        "role": "Pitcher",
+        "position": "LHP",
+        "classYear": "SO",
+        "handedness": "L/L",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "AJ Grizzaffi looks like a LHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "SO / L/L",
+        "detailBadges": [
+          "LHP",
+          "SO",
+          "L/L",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Oklahoma Athletics roster"
+        ],
+        "sourceSummary": "Oklahoma Athletics roster",
+        "schoolSlug": "oklahoma",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://soonersports.com/sports/baseball/roster/aj-grizzaffi/21060",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "oklahoma-21045",
+        "name": "Cord Rager",
+        "school": "Oklahoma",
+        "role": "Pitcher",
+        "position": "LHP",
+        "classYear": "SO",
+        "handedness": "L/L",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Cord Rager looks like a LHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "SO / L/L",
+        "detailBadges": [
+          "LHP",
+          "SO",
+          "L/L",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Oklahoma Athletics roster"
+        ],
+        "sourceSummary": "Oklahoma Athletics roster",
+        "schoolSlug": "oklahoma",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://soonersports.com/sports/baseball/roster/cord-rager/21045",
+        "espnAthleteId": ""
+      },
+      {
         "id": "pepperdine-5937",
         "name": "Dylan Osborne",
         "school": "Pepperdine",
@@ -116534,6 +119267,74 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
         "espnAthleteId": ""
       },
       {
+        "id": "princeton-26372",
+        "name": "Luke Puls",
+        "school": "Princeton",
+        "role": "Hitter",
+        "position": "OF/INF",
+        "classYear": "FR",
+        "handedness": "L/L",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Luke Puls gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "FR / L/L",
+        "detailBadges": [
+          "OF/INF",
+          "FR",
+          "L/L",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Princeton Athletics roster"
+        ],
+        "sourceSummary": "Princeton Athletics roster",
+        "schoolSlug": "princeton",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://goprincetontigers.com/sports/baseball/roster/luke-puls/26372",
+        "espnAthleteId": ""
+      },
+      {
         "id": "princeton-25561",
         "name": "Joseph Zorc",
         "school": "Princeton",
@@ -116667,6 +119468,74 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
         "schoolSlug": "princeton",
         "compositeRole": "Rostered",
         "profileUrl": "https://goprincetontigers.com/sports/baseball/roster/bryce-gayan/25545",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "princeton-26369",
+        "name": "Ryan Castetter",
+        "school": "Princeton",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "FR",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Ryan Castetter looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "FR / R/R",
+        "detailBadges": [
+          "RHP",
+          "FR",
+          "R/R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Princeton Athletics roster"
+        ],
+        "sourceSummary": "Princeton Athletics roster",
+        "schoolSlug": "princeton",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://goprincetontigers.com/sports/baseball/roster/ryan-castetter/26369",
         "espnAthleteId": ""
       },
       {
@@ -117010,6 +119879,142 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
         "espnAthleteId": ""
       },
       {
+        "id": "princeton-26370",
+        "name": "Drew Kostich",
+        "school": "Princeton",
+        "role": "Hitter",
+        "position": "INF",
+        "classYear": "FR",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Drew Kostich gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "FR / R/R",
+        "detailBadges": [
+          "INF",
+          "FR",
+          "R/R",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Princeton Athletics roster"
+        ],
+        "sourceSummary": "Princeton Athletics roster",
+        "schoolSlug": "princeton",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://goprincetontigers.com/sports/baseball/roster/drew-kostich/26370",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "princeton-26374",
+        "name": "Patrick Weaving",
+        "school": "Princeton",
+        "role": "Pitcher",
+        "position": "P/INF",
+        "classYear": "FR",
+        "handedness": "L/L",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Patrick Weaving looks like a P/INF option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "FR / L/L",
+        "detailBadges": [
+          "P/INF",
+          "FR",
+          "L/L",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Princeton Athletics roster"
+        ],
+        "sourceSummary": "Princeton Athletics roster",
+        "schoolSlug": "princeton",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://goprincetontigers.com/sports/baseball/roster/patrick-weaving/26374",
+        "espnAthleteId": ""
+      },
+      {
         "id": "princeton-25543",
         "name": "Bennett Crerar",
         "school": "Princeton",
@@ -117347,6 +120352,74 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
         "schoolSlug": "princeton",
         "compositeRole": "Rostered",
         "profileUrl": "https://goprincetontigers.com/sports/baseball/roster/nick-shenefelt/25557",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "princeton-26371",
+        "name": "Adrian Núñez",
+        "school": "Princeton",
+        "role": "Pitcher",
+        "position": "P",
+        "classYear": "FR",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Adrian Núñez looks like a P option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "FR / R/R",
+        "detailBadges": [
+          "P",
+          "FR",
+          "R/R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Princeton Athletics roster"
+        ],
+        "sourceSummary": "Princeton Athletics roster",
+        "schoolSlug": "princeton",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://goprincetontigers.com/sports/baseball/roster/adrian-nez/26371",
         "espnAthleteId": ""
       },
       {
@@ -117758,6 +120831,142 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
         "espnAthleteId": ""
       },
       {
+        "id": "princeton-26375",
+        "name": "Trey Kotsay",
+        "school": "Princeton",
+        "role": "Hitter",
+        "position": "INF",
+        "classYear": "FR",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Trey Kotsay gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "FR / R/R",
+        "detailBadges": [
+          "INF",
+          "FR",
+          "R/R",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Princeton Athletics roster"
+        ],
+        "sourceSummary": "Princeton Athletics roster",
+        "schoolSlug": "princeton",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://goprincetontigers.com/sports/baseball/roster/trey-kotsay/26375",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "princeton-26373",
+        "name": "Matt Ulicny",
+        "school": "Princeton",
+        "role": "Hitter",
+        "position": "C",
+        "classYear": "FR",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Matt Ulicny gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "FR / R/R",
+        "detailBadges": [
+          "C",
+          "FR",
+          "R/R",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Princeton Athletics roster"
+        ],
+        "sourceSummary": "Princeton Athletics roster",
+        "schoolSlug": "princeton",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://goprincetontigers.com/sports/baseball/roster/matt-ulicny/26373",
+        "espnAthleteId": ""
+      },
+      {
         "id": "princeton-25544",
         "name": "Elliott Eaton",
         "school": "Princeton",
@@ -117962,74 +121171,6 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
         "espnAthleteId": ""
       },
       {
-        "id": "princeton-25555",
-        "name": "Ryan Penney",
-        "school": "Princeton",
-        "role": "Pitcher",
-        "position": "P",
-        "classYear": "SO",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Ryan Penney looks like a P option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "SO / R/R",
-        "detailBadges": [
-          "P",
-          "SO",
-          "R/R",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Princeton Athletics roster"
-        ],
-        "sourceSummary": "Princeton Athletics roster",
-        "schoolSlug": "princeton",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://goprincetontigers.com/sports/baseball/roster/ryan-penney/25555",
-        "espnAthleteId": ""
-      },
-      {
         "id": "princeton-26368",
         "name": "Jackson Beasley",
         "school": "Princeton",
@@ -118098,19 +121239,19 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
         "espnAthleteId": ""
       },
       {
-        "id": "princeton-26369",
-        "name": "Ryan Castetter",
+        "id": "princeton-25555",
+        "name": "Ryan Penney",
         "school": "Princeton",
         "role": "Pitcher",
         "position": "P",
-        "classYear": "FR",
+        "classYear": "SO",
         "handedness": "R/R",
         "score": 0,
         "fit": {
           "label": "Depth",
           "className": "fit-depth"
         },
-        "summary": "Ryan Castetter looks like a P option who throws enough strikes.",
+        "summary": "Ryan Penney looks like a P option who throws enough strikes.",
         "summaryMetrics": [
           "ERA --",
           "WHIP --",
@@ -118149,10 +121290,10 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
           "Command": 0,
           "Damage suppression": 0
         },
-        "metaLine": "FR / R/R",
+        "metaLine": "SO / R/R",
         "detailBadges": [
           "P",
-          "FR",
+          "SO",
           "R/R",
           "Pitcher"
         ],
@@ -118162,415 +121303,7 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
         "sourceSummary": "Princeton Athletics roster",
         "schoolSlug": "princeton",
         "compositeRole": "Pitcher",
-        "profileUrl": "https://goprincetontigers.com/sports/baseball/roster/ryan-castetter/26369",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "princeton-26370",
-        "name": "Drew Kostich",
-        "school": "Princeton",
-        "role": "Pitcher",
-        "position": "P/INF",
-        "classYear": "FR",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Drew Kostich looks like a P/INF option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "FR / R/R",
-        "detailBadges": [
-          "P/INF",
-          "FR",
-          "R/R",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Princeton Athletics roster"
-        ],
-        "sourceSummary": "Princeton Athletics roster",
-        "schoolSlug": "princeton",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://goprincetontigers.com/sports/baseball/roster/drew-kostich/26370",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "princeton-26375",
-        "name": "Trey Kotsay",
-        "school": "Princeton",
-        "role": "Hitter",
-        "position": "INF/UTL",
-        "classYear": "FR",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Trey Kotsay gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "FR / R/R",
-        "detailBadges": [
-          "INF/UTL",
-          "FR",
-          "R/R",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Princeton Athletics roster"
-        ],
-        "sourceSummary": "Princeton Athletics roster",
-        "schoolSlug": "princeton",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://goprincetontigers.com/sports/baseball/roster/trey-kotsay/26375",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "princeton-26371",
-        "name": "Adrian Núñez",
-        "school": "Princeton",
-        "role": "Pitcher",
-        "position": "P",
-        "classYear": "FR",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Adrian Núñez looks like a P option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "FR / R/R",
-        "detailBadges": [
-          "P",
-          "FR",
-          "R/R",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Princeton Athletics roster"
-        ],
-        "sourceSummary": "Princeton Athletics roster",
-        "schoolSlug": "princeton",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://goprincetontigers.com/sports/baseball/roster/adrian-nez/26371",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "princeton-26372",
-        "name": "Luke Puls",
-        "school": "Princeton",
-        "role": "Hitter",
-        "position": "1B/OF",
-        "classYear": "FR",
-        "handedness": "L/L",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Luke Puls gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "FR / L/L",
-        "detailBadges": [
-          "1B/OF",
-          "FR",
-          "L/L",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Princeton Athletics roster"
-        ],
-        "sourceSummary": "Princeton Athletics roster",
-        "schoolSlug": "princeton",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://goprincetontigers.com/sports/baseball/roster/luke-puls/26372",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "princeton-26373",
-        "name": "Matt Ulicny",
-        "school": "Princeton",
-        "role": "Pitcher",
-        "position": "C/P/UTL",
-        "classYear": "FR",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Matt Ulicny looks like a C/P/UTL option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "FR / R/R",
-        "detailBadges": [
-          "C/P/UTL",
-          "FR",
-          "R/R",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Princeton Athletics roster"
-        ],
-        "sourceSummary": "Princeton Athletics roster",
-        "schoolSlug": "princeton",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://goprincetontigers.com/sports/baseball/roster/matt-ulicny/26373",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "princeton-26374",
-        "name": "Patrick Weaving",
-        "school": "Princeton",
-        "role": "Pitcher",
-        "position": "P",
-        "classYear": "FR",
-        "handedness": "L/L",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Patrick Weaving looks like a P option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "FR / L/L",
-        "detailBadges": [
-          "P",
-          "FR",
-          "L/L",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Princeton Athletics roster"
-        ],
-        "sourceSummary": "Princeton Athletics roster",
-        "schoolSlug": "princeton",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://goprincetontigers.com/sports/baseball/roster/patrick-weaving/26374",
+        "profileUrl": "https://goprincetontigers.com/sports/baseball/roster/ryan-penney/25555",
         "espnAthleteId": ""
       },
       {
