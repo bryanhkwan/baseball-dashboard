@@ -1,6 +1,6 @@
 window.__BASEBALL_DATASETS__ = window.__BASEBALL_DATASETS__ || {};
 window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
-  "generatedAt": "2026-12-24T10:19:22.537Z",
+  "generatedAt": "2026-12-25T10:18:51.272Z",
   "season": 2026,
   "source": "Generated Sidearm baseball school-site pool",
   "note": "This generated free player pool combines verified public roster and cumulative stats pages from multiple Sidearm baseball programs. It is broader than Toledo alone, but still not a full every-school national directory yet.",
@@ -153450,7 +153450,7 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
       },
       {
         "id": "texas-tech-14643",
-        "name": "Tatum Reeves",
+        "name": "Taytum Reeves",
         "school": "Texas Tech",
         "role": "Hitter",
         "position": "C/INF",
@@ -153461,7 +153461,7 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
           "label": "Depth",
           "className": "fit-depth"
         },
-        "summary": "Tatum Reeves gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summary": "Taytum Reeves gives Toledo a live offensive snapshot from the public cumulative stats feed.",
         "summaryMetrics": [
           "AVG --",
           "OBP --",
@@ -153513,7 +153513,7 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
         "sourceSummary": "Texas Tech Athletics roster",
         "schoolSlug": "texas-tech",
         "compositeRole": "Rostered",
-        "profileUrl": "https://texastech.com/sports/baseball/roster/tatum-reeves/14643",
+        "profileUrl": "https://texastech.com/sports/baseball/roster/taytum-reeves/14643",
         "espnAthleteId": ""
       },
       {

@@ -1,6 +1,6 @@
 window.__BASEBALL_DATASETS__ = window.__BASEBALL_DATASETS__ || {};
 window.__BASEBALL_DATASETS__.north-carolina2026 = {
-  "generatedAt": "2026-12-24T10:18:42.786Z",
+  "generatedAt": "2026-12-25T10:18:17.533Z",
   "season": 2026,
   "school": {
     "slug": "north-carolina",
