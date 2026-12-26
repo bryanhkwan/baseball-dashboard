@@ -1,6 +1,6 @@
 window.__BASEBALL_DATASETS__ = window.__BASEBALL_DATASETS__ || {};
 window.__BASEBALL_DATASETS__.indiana2026 = {
-  "generatedAt": "2026-12-25T10:17:59.480Z",
+  "generatedAt": "2026-12-26T10:18:59.336Z",
   "season": 2026,
   "school": {
     "slug": "indiana",
@@ -25,7 +25,7 @@ window.__BASEBALL_DATASETS__.indiana2026 = {
     "ncaa": "NCAA school index"
   },
   "coverage": {
-    "rosterPlayers": 39,
+    "rosterPlayers": 38,
     "espnRosterPlayers": 0,
     "playersWithHittingStats": 0,
     "playersWithPitchingStats": 0,
@@ -2896,94 +2896,6 @@ window.__BASEBALL_DATASETS__.indiana2026 = {
       }
     },
     {
-      "id": "indiana-21408",
-      "schoolSlug": "indiana",
-      "school": "Indiana",
-      "schoolLongName": "Indiana University, Bloomington",
-      "name": "Bryce Pauly",
-      "normalizedName": "bryce pauly",
-      "compositeRole": "Rostered",
-      "role": "Hitter",
-      "position": "INF",
-      "positionLong": "",
-      "classYear": "FR",
-      "handedness": "R/R",
-      "jersey": "37",
-      "hometown": "Davenport, Iowa",
-      "highSchool": "Davenport North",
-      "previousSchool": "",
-      "hometownHighSchool": "Davenport, Iowa / Davenport North",
-      "profileUrl": "https://iuhoosiers.com/sports/baseball/roster/bryce-pauly/21408",
-      "imageUrl": "https://iuhoosiers.com/images/2026/12/15/37-Pauly.jpg",
-      "espnAthleteId": "",
-      "espnSlug": "",
-      "espnDisplayHeight": "",
-      "espnDisplayWeight": "",
-      "espnBats": "",
-      "espnThrows": "",
-      "rosterBioId": "21408",
-      "sources": [
-        "Indiana Athletics roster"
-      ],
-      "hittingStats": null,
-      "pitchingStats": null,
-      "fieldingStats": null,
-      "evaluation": {
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "summary": "Bryce Pauly gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "metaLine": "FR / R/R",
-        "detailBadges": [
-          "INF",
-          "FR",
-          "R/R",
-          "Rostered"
-        ],
-        "sourceSummary": "Indiana Athletics roster"
-      }
-    },
-    {
       "id": "indiana-21389",
       "schoolSlug": "indiana",
       "school": "Indiana",
@@ -3603,9 +3515,9 @@ window.__BASEBALL_DATASETS__.indiana2026 = {
   "playerBoard": {
     "source": "Indiana Athletics roster + cumulative stats / ESPN roster",
     "note": "This Indiana-first dataset is built from public school-site roster and cumulative stats pages. ESPN was checked too, but Indiana's public ESPN roster feed did not line up cleanly with the current school-site roster.",
-    "totalPlayers": 39,
+    "totalPlayers": 38,
     "roleCounts": {
-      "Hitter": 19,
+      "Hitter": 18,
       "Pitcher": 20
     },
     "players": [
@@ -5715,74 +5627,6 @@ window.__BASEBALL_DATASETS__.indiana2026 = {
         "schoolSlug": "indiana",
         "compositeRole": "Rostered",
         "profileUrl": "https://iuhoosiers.com/sports/baseball/roster/miles-mador/21380",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "indiana-21408",
-        "name": "Bryce Pauly",
-        "school": "Indiana",
-        "role": "Hitter",
-        "position": "INF",
-        "classYear": "FR",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Bryce Pauly gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "FR / R/R",
-        "detailBadges": [
-          "INF",
-          "FR",
-          "R/R",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Indiana Athletics roster"
-        ],
-        "sourceSummary": "Indiana Athletics roster",
-        "schoolSlug": "indiana",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://iuhoosiers.com/sports/baseball/roster/bryce-pauly/21408",
         "espnAthleteId": ""
       },
       {

@@ -1,6 +1,6 @@
 window.__BASEBALL_DATASETS__ = window.__BASEBALL_DATASETS__ || {};
 window.__BASEBALL_DATASETS__.texas-tech2026 = {
-  "generatedAt": "2026-12-25T10:18:41.975Z",
+  "generatedAt": "2026-12-26T10:19:38.319Z",
   "season": 2026,
   "school": {
     "slug": "texas-tech",
@@ -3004,9 +3004,9 @@ window.__BASEBALL_DATASETS__.texas-tech2026 = {
       "handedness": "L/L",
       "jersey": "40",
       "hometown": "Grove, Okla.",
-      "highSchool": "Grovs HS",
+      "highSchool": "Grove HS",
       "previousSchool": "Central Oklahoma",
-      "hometownHighSchool": "Grove, Okla. / Grovs HS",
+      "hometownHighSchool": "Grove, Okla. / Grove HS",
       "profileUrl": "https://texastech.com/sports/baseball/roster/hagen-hacker/14665",
       "imageUrl": "https://texastech.com/images/2026/10/19/Hacker_Hagen_Cropped.png",
       "espnAthleteId": "",
