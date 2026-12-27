@@ -1,6 +1,6 @@
 window.__BASEBALL_DATASETS__ = window.__BASEBALL_DATASETS__ || {};
 window.__BASEBALL_DATASETS__.bowling-green2026 = {
-  "generatedAt": "2026-12-26T10:17:40.750Z",
+  "generatedAt": "2026-12-27T10:17:43.290Z",
   "season": 2026,
   "school": {
     "slug": "bowling-green",

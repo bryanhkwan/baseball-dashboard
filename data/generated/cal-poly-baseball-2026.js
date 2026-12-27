@@ -1,6 +1,6 @@
 window.__BASEBALL_DATASETS__ = window.__BASEBALL_DATASETS__ || {};
 window.__BASEBALL_DATASETS__.cal-poly2026 = {
-  "generatedAt": "2026-12-26T10:17:43.451Z",
+  "generatedAt": "2026-12-27T10:17:47.322Z",
   "season": 2026,
   "school": {
     "slug": "cal-poly",
