@@ -1,6 +1,6 @@
 window.__BASEBALL_DATASETS__ = window.__BASEBALL_DATASETS__ || {};
 window.__BASEBALL_DATASETS__.texas-tech2026 = {
-  "generatedAt": "2026-12-28T10:20:45.007Z",
+  "generatedAt": "2026-12-29T10:22:06.634Z",
   "season": 2026,
   "school": {
     "slug": "texas-tech",
@@ -25,7 +25,7 @@ window.__BASEBALL_DATASETS__.texas-tech2026 = {
     "ncaa": "NCAA school index"
   },
   "coverage": {
-    "rosterPlayers": 40,
+    "rosterPlayers": 41,
     "espnRosterPlayers": 0,
     "playersWithHittingStats": 0,
     "playersWithPitchingStats": 0,
@@ -36,7 +36,6 @@ window.__BASEBALL_DATASETS__.texas-tech2026 = {
       "hitting": [
         "Logan Hughes",
         "Caden Ferraro",
-        "Tracer Lopez",
         "Kyeler Thompson",
         "Connor Shouse",
         "Robin Villeneuve",
@@ -76,7 +75,6 @@ window.__BASEBALL_DATASETS__.texas-tech2026 = {
         "Robin Villeneuve",
         "Matt Quintanar",
         "Kyeler Thompson",
-        "Tracer Lopez",
         "Davis Rivers",
         "Linkin Garcia",
         "Coleman Ryan",
@@ -344,6 +342,94 @@ window.__BASEBALL_DATASETS__.texas-tech2026 = {
           "INF",
           "JR",
           "R/R",
+          "Rostered"
+        ],
+        "sourceSummary": "Texas Tech Athletics roster"
+      }
+    },
+    {
+      "id": "texas-tech-14633",
+      "schoolSlug": "texas-tech",
+      "school": "Texas Tech",
+      "schoolLongName": "Texas Tech University",
+      "name": "Tracer Lopez",
+      "normalizedName": "tracer lopez",
+      "compositeRole": "Rostered",
+      "role": "Hitter",
+      "position": "SS/2B",
+      "positionLong": "",
+      "classYear": "GR",
+      "handedness": "L/R",
+      "jersey": "3",
+      "hometown": "Rosebud, Texas",
+      "highSchool": "C.H. Yoe",
+      "previousSchool": "",
+      "hometownHighSchool": "Rosebud, Texas / C.H. Yoe",
+      "profileUrl": "https://texastech.com/sports/baseball/roster/tracer-lopez/14633",
+      "imageUrl": "",
+      "espnAthleteId": "",
+      "espnSlug": "",
+      "espnDisplayHeight": "",
+      "espnDisplayWeight": "",
+      "espnBats": "",
+      "espnThrows": "",
+      "rosterBioId": "14633",
+      "sources": [
+        "Texas Tech Athletics roster"
+      ],
+      "hittingStats": null,
+      "pitchingStats": null,
+      "fieldingStats": null,
+      "evaluation": {
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "summary": "Tracer Lopez gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "metaLine": "GR / L/R",
+        "detailBadges": [
+          "SS/2B",
+          "GR",
+          "L/R",
           "Rostered"
         ],
         "sourceSummary": "Texas Tech Athletics roster"
@@ -3697,9 +3783,9 @@ window.__BASEBALL_DATASETS__.texas-tech2026 = {
   "playerBoard": {
     "source": "Texas Tech Athletics roster + cumulative stats / ESPN roster",
     "note": "This Texas Tech-first dataset is built from public school-site roster and cumulative stats pages. ESPN was checked too, but Texas Tech's public ESPN roster feed did not line up cleanly with the current school-site roster.",
-    "totalPlayers": 40,
+    "totalPlayers": 41,
     "roleCounts": {
-      "Hitter": 13,
+      "Hitter": 14,
       "Pitcher": 27
     },
     "players": [
@@ -3837,6 +3923,74 @@ window.__BASEBALL_DATASETS__.texas-tech2026 = {
         "schoolSlug": "texas-tech",
         "compositeRole": "Rostered",
         "profileUrl": "https://texastech.com/sports/baseball/roster/kj-scobey/14639",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "texas-tech-14633",
+        "name": "Tracer Lopez",
+        "school": "Texas Tech",
+        "role": "Hitter",
+        "position": "SS/2B",
+        "classYear": "GR",
+        "handedness": "L/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Tracer Lopez gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "GR / L/R",
+        "detailBadges": [
+          "SS/2B",
+          "GR",
+          "L/R",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Texas Tech Athletics roster"
+        ],
+        "sourceSummary": "Texas Tech Athletics roster",
+        "schoolSlug": "texas-tech",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://texastech.com/sports/baseball/roster/tracer-lopez/14633",
         "espnAthleteId": ""
       },
       {
