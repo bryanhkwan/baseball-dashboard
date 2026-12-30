@@ -1,6 +1,6 @@
 window.__BASEBALL_DATASETS__ = window.__BASEBALL_DATASETS__ || {};
 window.__BASEBALL_DATASETS__.seton-hall2026 = {
-  "generatedAt": "2026-12-29T10:21:57.828Z",
+  "generatedAt": "2026-12-30T10:20:54.109Z",
   "season": 2026,
   "school": {
     "slug": "seton-hall",

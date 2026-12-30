@@ -1,10 +1,10 @@
 window.__BASEBALL_DATASETS__ = window.__BASEBALL_DATASETS__ || {};
 window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
-  "generatedAt": "2026-12-29T10:22:17.206Z",
+  "generatedAt": "2026-12-30T10:21:15.301Z",
   "season": 2026,
   "source": "Generated Sidearm baseball school-site pool",
   "note": "This generated free player pool combines verified public roster and cumulative stats pages from multiple Sidearm baseball programs. It is broader than Toledo alone, but still not a full every-school national directory yet.",
-  "schoolCount": 62,
+  "schoolCount": 63,
   "schools": [
     {
       "slug": "houston",
@@ -83,19 +83,6 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
       "playersWithAnyStats": 0,
       "statsUrl": "https://acusports.com/sports/baseball/stats/2026",
       "rosterUrl": "https://acusports.com/sports/baseball/roster"
-    },
-    {
-      "slug": "akron",
-      "name": "Akron",
-      "longName": "University of Akron",
-      "record": "21-34, 11-22",
-      "totalPlayers": 39,
-      "hitters": 18,
-      "pitchers": 21,
-      "rosterPlayers": 39,
-      "playersWithAnyStats": 0,
-      "statsUrl": "https://gozips.com/sports/baseball/stats/2026",
-      "rosterUrl": "https://gozips.com/sports/baseball/roster"
     },
     {
       "slug": "baylor",
@@ -330,6 +317,19 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
       "playersWithAnyStats": 0,
       "statsUrl": "https://gculopes.com/sports/baseball/stats/2026",
       "rosterUrl": "https://gculopes.com/sports/baseball/roster"
+    },
+    {
+      "slug": "indiana",
+      "name": "Indiana",
+      "longName": "Indiana University, Bloomington",
+      "record": "23-31, 9-21",
+      "totalPlayers": 38,
+      "hitters": 18,
+      "pitchers": 20,
+      "rosterPlayers": 38,
+      "playersWithAnyStats": 0,
+      "statsUrl": "https://iuhoosiers.com/sports/baseball/stats/2026",
+      "rosterUrl": "https://iuhoosiers.com/sports/baseball/roster"
     },
     {
       "slug": "james-madison",
@@ -592,6 +592,19 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
       "rosterUrl": "https://riceowls.com/sports/baseball/roster"
     },
     {
+      "slug": "richmond",
+      "name": "Richmond",
+      "longName": "University of Richmond",
+      "record": "33-24, 20-10",
+      "totalPlayers": 40,
+      "hitters": 16,
+      "pitchers": 24,
+      "rosterPlayers": 40,
+      "playersWithAnyStats": 37,
+      "statsUrl": "https://richmondspiders.com/sports/baseball/stats/2026",
+      "rosterUrl": "https://richmondspiders.com/sports/baseball/roster"
+    },
+    {
       "slug": "rutgers",
       "name": "Rutgers",
       "longName": "Rutgers University",
@@ -814,18 +827,18 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
     }
   ],
   "coverage": {
-    "totalPlayers": 2384,
-    "totalHitters": 1097,
-    "totalPitchers": 1287,
-    "schoolsCovered": 62
+    "totalPlayers": 2423,
+    "totalHitters": 1113,
+    "totalPitchers": 1310,
+    "schoolsCovered": 63
   },
   "playerBoard": {
     "source": "Generated Sidearm baseball school-site pool",
     "note": "This free generated pool comes from verified public school-site roster and cumulative stats pages across multiple Sidearm baseball programs.",
-    "totalPlayers": 2384,
+    "totalPlayers": 2423,
     "roleCounts": {
-      "Hitter": 1097,
-      "Pitcher": 1287
+      "Hitter": 1113,
+      "Pitcher": 1310
     },
     "players": [
       {
@@ -16058,2658 +16071,6 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
         "schoolSlug": "abilene-christian",
         "compositeRole": "Pitcher",
         "profileUrl": "https://acusports.com/sports/baseball/roster/nick-julian/16313",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "akron-10286",
-        "name": "Parker Munday",
-        "school": "Akron",
-        "role": "Pitcher",
-        "position": "LHP",
-        "classYear": "R-JR",
-        "handedness": "L/L",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Parker Munday looks like a LHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "R-JR / L/L",
-        "detailBadges": [
-          "LHP",
-          "R-JR",
-          "L/L",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Akron Athletics roster"
-        ],
-        "sourceSummary": "Akron Athletics roster",
-        "schoolSlug": "akron",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://gozips.com/sports/baseball/roster/parker-munday/10286",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "akron-10282",
-        "name": "Austin Lafferty",
-        "school": "Akron",
-        "role": "Hitter",
-        "position": "OF",
-        "classYear": "SR",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Austin Lafferty gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "SR / R/R",
-        "detailBadges": [
-          "OF",
-          "SR",
-          "R/R",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Akron Athletics roster"
-        ],
-        "sourceSummary": "Akron Athletics roster",
-        "schoolSlug": "akron",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://gozips.com/sports/baseball/roster/austin-lafferty/10282",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "akron-10290",
-        "name": "Ben Winge",
-        "school": "Akron",
-        "role": "Hitter",
-        "position": "INF",
-        "classYear": "SO",
-        "handedness": "L/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Ben Winge gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "SO / L/R",
-        "detailBadges": [
-          "INF",
-          "SO",
-          "L/R",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Akron Athletics roster"
-        ],
-        "sourceSummary": "Akron Athletics roster",
-        "schoolSlug": "akron",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://gozips.com/sports/baseball/roster/ben-winge/10290",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "akron-10284",
-        "name": "Gio Melchione",
-        "school": "Akron",
-        "role": "Hitter",
-        "position": "C",
-        "classYear": "R-JR",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Gio Melchione gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "R-JR / R/R",
-        "detailBadges": [
-          "C",
-          "R-JR",
-          "R/R",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Akron Athletics roster"
-        ],
-        "sourceSummary": "Akron Athletics roster",
-        "schoolSlug": "akron",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://gozips.com/sports/baseball/roster/gio-melchione/10284",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "akron-10468",
-        "name": "Drake Sauber",
-        "school": "Akron",
-        "role": "Hitter",
-        "position": "OF",
-        "classYear": "FR",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Drake Sauber gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "FR / R/R",
-        "detailBadges": [
-          "OF",
-          "FR",
-          "R/R",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Akron Athletics roster"
-        ],
-        "sourceSummary": "Akron Athletics roster",
-        "schoolSlug": "akron",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://gozips.com/sports/baseball/roster/drake-sauber/10468",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "akron-10469",
-        "name": "Parker Corbin",
-        "school": "Akron",
-        "role": "Hitter",
-        "position": "INF",
-        "classYear": "JR",
-        "handedness": "L/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Parker Corbin gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "JR / L/R",
-        "detailBadges": [
-          "INF",
-          "JR",
-          "L/R",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Akron Athletics roster"
-        ],
-        "sourceSummary": "Akron Athletics roster",
-        "schoolSlug": "akron",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://gozips.com/sports/baseball/roster/parker-corbin/10469",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "akron-10289",
-        "name": "Landon Vandegrift",
-        "school": "Akron",
-        "role": "Pitcher",
-        "position": "RHP",
-        "classYear": "JR",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Landon Vandegrift looks like a RHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "JR / R/R",
-        "detailBadges": [
-          "RHP",
-          "JR",
-          "R/R",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Akron Athletics roster"
-        ],
-        "sourceSummary": "Akron Athletics roster",
-        "schoolSlug": "akron",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://gozips.com/sports/baseball/roster/landon-vandegrift/10289",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "akron-10470",
-        "name": "Aamir Mitchell",
-        "school": "Akron",
-        "role": "Hitter",
-        "position": "OF",
-        "classYear": "SR",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Aamir Mitchell gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "SR / R/R",
-        "detailBadges": [
-          "OF",
-          "SR",
-          "R/R",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Akron Athletics roster"
-        ],
-        "sourceSummary": "Akron Athletics roster",
-        "schoolSlug": "akron",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://gozips.com/sports/baseball/roster/aamir-mitchell/10470",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "akron-10274",
-        "name": "Nathan Currah",
-        "school": "Akron",
-        "role": "Pitcher",
-        "position": "LHP",
-        "classYear": "JR",
-        "handedness": "L/L",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Nathan Currah looks like a LHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "JR / L/L",
-        "detailBadges": [
-          "LHP",
-          "JR",
-          "L/L",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Akron Athletics roster"
-        ],
-        "sourceSummary": "Akron Athletics roster",
-        "schoolSlug": "akron",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://gozips.com/sports/baseball/roster/nathan-currah/10274",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "akron-10276",
-        "name": "Jack Fenton",
-        "school": "Akron",
-        "role": "Pitcher",
-        "position": "RHP",
-        "classYear": "GR",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Jack Fenton looks like a RHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "GR / R/R",
-        "detailBadges": [
-          "RHP",
-          "GR",
-          "R/R",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Akron Athletics roster"
-        ],
-        "sourceSummary": "Akron Athletics roster",
-        "schoolSlug": "akron",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://gozips.com/sports/baseball/roster/jack-fenton/10276",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "akron-10471",
-        "name": "Kenyon Oakes",
-        "school": "Akron",
-        "role": "Pitcher",
-        "position": "LHP/OF",
-        "classYear": "FR",
-        "handedness": "L/L",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Kenyon Oakes looks like a LHP/OF option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "FR / L/L",
-        "detailBadges": [
-          "LHP/OF",
-          "FR",
-          "L/L",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Akron Athletics roster"
-        ],
-        "sourceSummary": "Akron Athletics roster",
-        "schoolSlug": "akron",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://gozips.com/sports/baseball/roster/kenyon-oakes/10471",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "akron-10472",
-        "name": "Kyle Dobos",
-        "school": "Akron",
-        "role": "Hitter",
-        "position": "INF",
-        "classYear": "SR",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Kyle Dobos gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "SR / R/R",
-        "detailBadges": [
-          "INF",
-          "SR",
-          "R/R",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Akron Athletics roster"
-        ],
-        "sourceSummary": "Akron Athletics roster",
-        "schoolSlug": "akron",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://gozips.com/sports/baseball/roster/kyle-dobos/10472",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "akron-10271",
-        "name": "Carter Beck",
-        "school": "Akron",
-        "role": "Pitcher",
-        "position": "LHP",
-        "classYear": "SO",
-        "handedness": "L/L",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Carter Beck looks like a LHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "SO / L/L",
-        "detailBadges": [
-          "LHP",
-          "SO",
-          "L/L",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Akron Athletics roster"
-        ],
-        "sourceSummary": "Akron Athletics roster",
-        "schoolSlug": "akron",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://gozips.com/sports/baseball/roster/carter-beck/10271",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "akron-10281",
-        "name": "Ryan Jones",
-        "school": "Akron",
-        "role": "Hitter",
-        "position": "C",
-        "classYear": "JR",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Ryan Jones gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "JR / R/R",
-        "detailBadges": [
-          "C",
-          "JR",
-          "R/R",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Akron Athletics roster"
-        ],
-        "sourceSummary": "Akron Athletics roster",
-        "schoolSlug": "akron",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://gozips.com/sports/baseball/roster/ryan-jones/10281",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "akron-10473",
-        "name": "Jackson Anthony",
-        "school": "Akron",
-        "role": "Hitter",
-        "position": "OF",
-        "classYear": "FR",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Jackson Anthony gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "FR / R/R",
-        "detailBadges": [
-          "OF",
-          "FR",
-          "R/R",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Akron Athletics roster"
-        ],
-        "sourceSummary": "Akron Athletics roster",
-        "schoolSlug": "akron",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://gozips.com/sports/baseball/roster/jackson-anthony/10473",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "akron-10474",
-        "name": "Omar Cisneros",
-        "school": "Akron",
-        "role": "Hitter",
-        "position": "INF",
-        "classYear": "R-JR",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Omar Cisneros gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "R-JR / R/R",
-        "detailBadges": [
-          "INF",
-          "R-JR",
-          "R/R",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Akron Athletics roster"
-        ],
-        "sourceSummary": "Akron Athletics roster",
-        "schoolSlug": "akron",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://gozips.com/sports/baseball/roster/omar-cisneros/10474",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "akron-10475",
-        "name": "Anden Bender",
-        "school": "Akron",
-        "role": "Hitter",
-        "position": "INF",
-        "classYear": "FR",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Anden Bender gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "FR / R/R",
-        "detailBadges": [
-          "INF",
-          "FR",
-          "R/R",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Akron Athletics roster"
-        ],
-        "sourceSummary": "Akron Athletics roster",
-        "schoolSlug": "akron",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://gozips.com/sports/baseball/roster/anden-bender/10475",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "akron-10283",
-        "name": "Floyd McKenna",
-        "school": "Akron",
-        "role": "Pitcher",
-        "position": "LHP",
-        "classYear": "SR",
-        "handedness": "L/L",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Floyd McKenna looks like a LHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "SR / L/L",
-        "detailBadges": [
-          "LHP",
-          "SR",
-          "L/L",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Akron Athletics roster"
-        ],
-        "sourceSummary": "Akron Athletics roster",
-        "schoolSlug": "akron",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://gozips.com/sports/baseball/roster/floyd-mckenna/10283",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "akron-10278",
-        "name": "Samuel Guadamuz",
-        "school": "Akron",
-        "role": "Pitcher",
-        "position": "RHP",
-        "classYear": "5TH",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Samuel Guadamuz looks like a RHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "5TH / R/R",
-        "detailBadges": [
-          "RHP",
-          "5TH",
-          "R/R",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Akron Athletics roster"
-        ],
-        "sourceSummary": "Akron Athletics roster",
-        "schoolSlug": "akron",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://gozips.com/sports/baseball/roster/samuel-guadamuz/10278",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "akron-10277",
-        "name": "Garrett Groce",
-        "school": "Akron",
-        "role": "Pitcher",
-        "position": "RHP",
-        "classYear": "SO",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Garrett Groce looks like a RHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "SO / R/R",
-        "detailBadges": [
-          "RHP",
-          "SO",
-          "R/R",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Akron Athletics roster"
-        ],
-        "sourceSummary": "Akron Athletics roster",
-        "schoolSlug": "akron",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://gozips.com/sports/baseball/roster/garrett-groce/10277",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "akron-10476",
-        "name": "Michael Bruckner",
-        "school": "Akron",
-        "role": "Pitcher",
-        "position": "INF/RHP",
-        "classYear": "FR",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Michael Bruckner looks like a INF/RHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "FR / R/R",
-        "detailBadges": [
-          "INF/RHP",
-          "FR",
-          "R/R",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Akron Athletics roster"
-        ],
-        "sourceSummary": "Akron Athletics roster",
-        "schoolSlug": "akron",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://gozips.com/sports/baseball/roster/michael-bruckner/10476",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "akron-10272",
-        "name": "Taylor Bednar",
-        "school": "Akron",
-        "role": "Pitcher",
-        "position": "RHP",
-        "classYear": "JR",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Taylor Bednar looks like a RHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "JR / R/R",
-        "detailBadges": [
-          "RHP",
-          "JR",
-          "R/R",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Akron Athletics roster"
-        ],
-        "sourceSummary": "Akron Athletics roster",
-        "schoolSlug": "akron",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://gozips.com/sports/baseball/roster/taylor-bednar/10272",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "akron-10477",
-        "name": "Michael Rodda",
-        "school": "Akron",
-        "role": "Hitter",
-        "position": "INF",
-        "classYear": "SR",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Michael Rodda gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "SR / R/R",
-        "detailBadges": [
-          "INF",
-          "SR",
-          "R/R",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Akron Athletics roster"
-        ],
-        "sourceSummary": "Akron Athletics roster",
-        "schoolSlug": "akron",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://gozips.com/sports/baseball/roster/michael-rodda/10477",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "akron-10275",
-        "name": "Prince DeBoskie",
-        "school": "Akron",
-        "role": "Hitter",
-        "position": "OF",
-        "classYear": "R-SR",
-        "handedness": "S/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Prince DeBoskie gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "R-SR / S/R",
-        "detailBadges": [
-          "OF",
-          "R-SR",
-          "S/R",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Akron Athletics roster"
-        ],
-        "sourceSummary": "Akron Athletics roster",
-        "schoolSlug": "akron",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://gozips.com/sports/baseball/roster/prince-deboskie/10275",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "akron-10279",
-        "name": "Cy Herchelroath",
-        "school": "Akron",
-        "role": "Pitcher",
-        "position": "LHP/1B",
-        "classYear": "SO",
-        "handedness": "L/L",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Cy Herchelroath looks like a LHP/1B option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "SO / L/L",
-        "detailBadges": [
-          "LHP/1B",
-          "SO",
-          "L/L",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Akron Athletics roster"
-        ],
-        "sourceSummary": "Akron Athletics roster",
-        "schoolSlug": "akron",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://gozips.com/sports/baseball/roster/cy-herchelroath/10279",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "akron-10288",
-        "name": "Mitchel Szymczak",
-        "school": "Akron",
-        "role": "Hitter",
-        "position": "C",
-        "classYear": "R-SR",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Mitchel Szymczak gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "R-SR / R/R",
-        "detailBadges": [
-          "C",
-          "R-SR",
-          "R/R",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Akron Athletics roster"
-        ],
-        "sourceSummary": "Akron Athletics roster",
-        "schoolSlug": "akron",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://gozips.com/sports/baseball/roster/mitchel-szymczak/10288",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "akron-10478",
-        "name": "Dylan Mares",
-        "school": "Akron",
-        "role": "Hitter",
-        "position": "1B",
-        "classYear": "JR",
-        "handedness": "L/L",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Dylan Mares gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "JR / L/L",
-        "detailBadges": [
-          "1B",
-          "JR",
-          "L/L",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Akron Athletics roster"
-        ],
-        "sourceSummary": "Akron Athletics roster",
-        "schoolSlug": "akron",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://gozips.com/sports/baseball/roster/dylan-mares/10478",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "akron-10479",
-        "name": "Alex Rossetti",
-        "school": "Akron",
-        "role": "Hitter",
-        "position": "INF",
-        "classYear": "FR",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Alex Rossetti gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "FR / R/R",
-        "detailBadges": [
-          "INF",
-          "FR",
-          "R/R",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Akron Athletics roster"
-        ],
-        "sourceSummary": "Akron Athletics roster",
-        "schoolSlug": "akron",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://gozips.com/sports/baseball/roster/alex-rossetti/10479",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "akron-10480",
-        "name": "Carson Smith",
-        "school": "Akron",
-        "role": "Hitter",
-        "position": "C",
-        "classYear": "FR",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Carson Smith gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "FR / R/R",
-        "detailBadges": [
-          "C",
-          "FR",
-          "R/R",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Akron Athletics roster"
-        ],
-        "sourceSummary": "Akron Athletics roster",
-        "schoolSlug": "akron",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://gozips.com/sports/baseball/roster/carson-smith/10480",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "akron-10481",
-        "name": "Ben Thompson",
-        "school": "Akron",
-        "role": "Pitcher",
-        "position": "RHP",
-        "classYear": "SR",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Ben Thompson looks like a RHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "SR / R/R",
-        "detailBadges": [
-          "RHP",
-          "SR",
-          "R/R",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Akron Athletics roster"
-        ],
-        "sourceSummary": "Akron Athletics roster",
-        "schoolSlug": "akron",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://gozips.com/sports/baseball/roster/ben-thompson/10481",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "akron-10280",
-        "name": "Atticus Huffstutler",
-        "school": "Akron",
-        "role": "Hitter",
-        "position": "C",
-        "classYear": "R-SO",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Atticus Huffstutler gives Toledo a live offensive snapshot from the public cumulative stats feed.",
-        "summaryMetrics": [
-          "AVG --",
-          "OBP --",
-          "SLG --"
-        ],
-        "statCards": [
-          {
-            "label": "AVG",
-            "value": "--"
-          },
-          {
-            "label": "OBP",
-            "value": "--"
-          },
-          {
-            "label": "SLG",
-            "value": "--"
-          },
-          {
-            "label": "HR",
-            "value": "0"
-          },
-          {
-            "label": "RBI",
-            "value": "0"
-          },
-          {
-            "label": "SB",
-            "value": "0"
-          }
-        ],
-        "components": {
-          "On-base": 0,
-          "Power": 0,
-          "Contact": 0,
-          "Discipline": 0,
-          "Speed": 0
-        },
-        "metaLine": "R-SO / R/R",
-        "detailBadges": [
-          "C",
-          "R-SO",
-          "R/R",
-          "Rostered"
-        ],
-        "leaderboards": [
-          "Akron Athletics roster"
-        ],
-        "sourceSummary": "Akron Athletics roster",
-        "schoolSlug": "akron",
-        "compositeRole": "Rostered",
-        "profileUrl": "https://gozips.com/sports/baseball/roster/atticus-huffstutler/10280",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "akron-10482",
-        "name": "Nate Ciemny",
-        "school": "Akron",
-        "role": "Pitcher",
-        "position": "RHP",
-        "classYear": "SR",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Nate Ciemny looks like a RHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "SR / R/R",
-        "detailBadges": [
-          "RHP",
-          "SR",
-          "R/R",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Akron Athletics roster"
-        ],
-        "sourceSummary": "Akron Athletics roster",
-        "schoolSlug": "akron",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://gozips.com/sports/baseball/roster/nate-ciemny/10482",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "akron-10483",
-        "name": "Jack Castillo",
-        "school": "Akron",
-        "role": "Pitcher",
-        "position": "RHP",
-        "classYear": "SR",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Jack Castillo looks like a RHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "SR / R/R",
-        "detailBadges": [
-          "RHP",
-          "SR",
-          "R/R",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Akron Athletics roster"
-        ],
-        "sourceSummary": "Akron Athletics roster",
-        "schoolSlug": "akron",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://gozips.com/sports/baseball/roster/jack-castillo/10483",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "akron-10484",
-        "name": "Griffin Paumier",
-        "school": "Akron",
-        "role": "Pitcher",
-        "position": "RHP",
-        "classYear": "FR",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Griffin Paumier looks like a RHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "FR / R/R",
-        "detailBadges": [
-          "RHP",
-          "FR",
-          "R/R",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Akron Athletics roster"
-        ],
-        "sourceSummary": "Akron Athletics roster",
-        "schoolSlug": "akron",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://gozips.com/sports/baseball/roster/griffin-paumier/10484",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "akron-10273",
-        "name": "Matt Brown",
-        "school": "Akron",
-        "role": "Pitcher",
-        "position": "RHP",
-        "classYear": "GR",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Matt Brown looks like a RHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "GR / R/R",
-        "detailBadges": [
-          "RHP",
-          "GR",
-          "R/R",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Akron Athletics roster"
-        ],
-        "sourceSummary": "Akron Athletics roster",
-        "schoolSlug": "akron",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://gozips.com/sports/baseball/roster/matt-brown/10273",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "akron-10485",
-        "name": "Brayden Cover",
-        "school": "Akron",
-        "role": "Pitcher",
-        "position": "RHP",
-        "classYear": "FR",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Brayden Cover looks like a RHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "FR / R/R",
-        "detailBadges": [
-          "RHP",
-          "FR",
-          "R/R",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Akron Athletics roster"
-        ],
-        "sourceSummary": "Akron Athletics roster",
-        "schoolSlug": "akron",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://gozips.com/sports/baseball/roster/brayden-cover/10485",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "akron-10486",
-        "name": "Jon Stoeckle",
-        "school": "Akron",
-        "role": "Pitcher",
-        "position": "RHP",
-        "classYear": "JR",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Jon Stoeckle looks like a RHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "JR / R/R",
-        "detailBadges": [
-          "RHP",
-          "JR",
-          "R/R",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Akron Athletics roster"
-        ],
-        "sourceSummary": "Akron Athletics roster",
-        "schoolSlug": "akron",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://gozips.com/sports/baseball/roster/jon-stoeckle/10486",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "akron-10487",
-        "name": "Cole Aney",
-        "school": "Akron",
-        "role": "Pitcher",
-        "position": "RHP",
-        "classYear": "JR",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Cole Aney looks like a RHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "JR / R/R",
-        "detailBadges": [
-          "RHP",
-          "JR",
-          "R/R",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Akron Athletics roster"
-        ],
-        "sourceSummary": "Akron Athletics roster",
-        "schoolSlug": "akron",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://gozips.com/sports/baseball/roster/cole-aney/10487",
-        "espnAthleteId": ""
-      },
-      {
-        "id": "akron-10488",
-        "name": "Ty Dennison",
-        "school": "Akron",
-        "role": "Pitcher",
-        "position": "RHP",
-        "classYear": "SR",
-        "handedness": "R/R",
-        "score": 0,
-        "fit": {
-          "label": "Depth",
-          "className": "fit-depth"
-        },
-        "summary": "Ty Dennison looks like a RHP option who throws enough strikes.",
-        "summaryMetrics": [
-          "ERA --",
-          "WHIP --",
-          "K/9 0.0"
-        ],
-        "statCards": [
-          {
-            "label": "ERA",
-            "value": "--"
-          },
-          {
-            "label": "WHIP",
-            "value": "--"
-          },
-          {
-            "label": "K/9",
-            "value": "0.0"
-          },
-          {
-            "label": "BB/9",
-            "value": "0.0"
-          },
-          {
-            "label": "HR/9",
-            "value": "0.00"
-          },
-          {
-            "label": "IP",
-            "value": "0.0"
-          }
-        ],
-        "components": {
-          "Run prevention": 0,
-          "Traffic control": 0,
-          "Miss bats": 0,
-          "Command": 0,
-          "Damage suppression": 0
-        },
-        "metaLine": "SR / R/R",
-        "detailBadges": [
-          "RHP",
-          "SR",
-          "R/R",
-          "Pitcher"
-        ],
-        "leaderboards": [
-          "Akron Athletics roster"
-        ],
-        "sourceSummary": "Akron Athletics roster",
-        "schoolSlug": "akron",
-        "compositeRole": "Pitcher",
-        "profileUrl": "https://gozips.com/sports/baseball/roster/ty-dennison/10488",
         "espnAthleteId": ""
       },
       {
@@ -66133,6 +63494,2590 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
         "schoolSlug": "grand-canyon",
         "compositeRole": "Pitcher",
         "profileUrl": "https://gculopes.com/sports/baseball/roster/dillon-despain/14860",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "indiana-21376",
+        "name": "Hogan Denny",
+        "school": "Indiana",
+        "role": "Hitter",
+        "position": "C/OF",
+        "classYear": "JR",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Hogan Denny gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "JR / R/R",
+        "detailBadges": [
+          "C/OF",
+          "JR",
+          "R/R",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Indiana Athletics roster"
+        ],
+        "sourceSummary": "Indiana Athletics roster",
+        "schoolSlug": "indiana",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://iuhoosiers.com/sports/baseball/roster/hogan-denny/21376",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "indiana-21379",
+        "name": "Cal Gates",
+        "school": "Indiana",
+        "role": "Hitter",
+        "position": "OF",
+        "classYear": "SO",
+        "handedness": "L/L",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Cal Gates gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "SO / L/L",
+        "detailBadges": [
+          "OF",
+          "SO",
+          "L/L",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Indiana Athletics roster"
+        ],
+        "sourceSummary": "Indiana Athletics roster",
+        "schoolSlug": "indiana",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://iuhoosiers.com/sports/baseball/roster/cal-gates/21379",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "indiana-21383",
+        "name": "Will Moore",
+        "school": "Indiana",
+        "role": "Hitter",
+        "position": "INF",
+        "classYear": "JR",
+        "handedness": "L/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Will Moore gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "JR / L/R",
+        "detailBadges": [
+          "INF",
+          "JR",
+          "L/R",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Indiana Athletics roster"
+        ],
+        "sourceSummary": "Indiana Athletics roster",
+        "schoolSlug": "indiana",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://iuhoosiers.com/sports/baseball/roster/will-moore/21383",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "indiana-21390",
+        "name": "Luke Crighton",
+        "school": "Indiana",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "FR",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Luke Crighton looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "FR / R/R",
+        "detailBadges": [
+          "RHP",
+          "FR",
+          "R/R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Indiana Athletics roster"
+        ],
+        "sourceSummary": "Indiana Athletics roster",
+        "schoolSlug": "indiana",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://iuhoosiers.com/sports/baseball/roster/luke-crighton/21390",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "indiana-21388",
+        "name": "Eli Walker",
+        "school": "Indiana",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "6TH",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Eli Walker looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "6TH / R/R",
+        "detailBadges": [
+          "RHP",
+          "6TH",
+          "R/R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Indiana Athletics roster"
+        ],
+        "sourceSummary": "Indiana Athletics roster",
+        "schoolSlug": "indiana",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://iuhoosiers.com/sports/baseball/roster/eli-walker/21388",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "indiana-21391",
+        "name": "Jayden Parker",
+        "school": "Indiana",
+        "role": "Hitter",
+        "position": "INF",
+        "classYear": "FR",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Jayden Parker gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "FR / R/R",
+        "detailBadges": [
+          "INF",
+          "FR",
+          "R/R",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Indiana Athletics roster"
+        ],
+        "sourceSummary": "Indiana Athletics roster",
+        "schoolSlug": "indiana",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://iuhoosiers.com/sports/baseball/roster/jayden-parker/21391",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "indiana-21392",
+        "name": "Aiden Reynolds",
+        "school": "Indiana",
+        "role": "Hitter",
+        "position": "INF",
+        "classYear": "FR",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Aiden Reynolds gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "FR / R/R",
+        "detailBadges": [
+          "INF",
+          "FR",
+          "R/R",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Indiana Athletics roster"
+        ],
+        "sourceSummary": "Indiana Athletics roster",
+        "schoolSlug": "indiana",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://iuhoosiers.com/sports/baseball/roster/aiden-reynolds/21392",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "indiana-21393",
+        "name": "Kelvyn Paulino Jr.",
+        "school": "Indiana",
+        "role": "Hitter",
+        "position": "INF",
+        "classYear": "SO",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Kelvyn Paulino Jr. gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "SO / R/R",
+        "detailBadges": [
+          "INF",
+          "SO",
+          "R/R",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Indiana Athletics roster"
+        ],
+        "sourceSummary": "Indiana Athletics roster",
+        "schoolSlug": "indiana",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://iuhoosiers.com/sports/baseball/roster/kelvyn-paulino-jr/21393",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "indiana-21394",
+        "name": "Nate Eisfelder",
+        "school": "Indiana",
+        "role": "Hitter",
+        "position": "OF",
+        "classYear": "SO",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Nate Eisfelder gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "SO / R/R",
+        "detailBadges": [
+          "OF",
+          "SO",
+          "R/R",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Indiana Athletics roster"
+        ],
+        "sourceSummary": "Indiana Athletics roster",
+        "schoolSlug": "indiana",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://iuhoosiers.com/sports/baseball/roster/nate-eisfelder/21394",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "indiana-21395",
+        "name": "Branson Crawford",
+        "school": "Indiana",
+        "role": "Hitter",
+        "position": "C",
+        "classYear": "FR",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Branson Crawford gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "FR / R/R",
+        "detailBadges": [
+          "C",
+          "FR",
+          "R/R",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Indiana Athletics roster"
+        ],
+        "sourceSummary": "Indiana Athletics roster",
+        "schoolSlug": "indiana",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://iuhoosiers.com/sports/baseball/roster/branson-crawford/21395",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "indiana-21396",
+        "name": "Ryan Maggy",
+        "school": "Indiana",
+        "role": "Hitter",
+        "position": "INF",
+        "classYear": "R-SO",
+        "handedness": "L/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Ryan Maggy gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "R-SO / L/R",
+        "detailBadges": [
+          "INF",
+          "R-SO",
+          "L/R",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Indiana Athletics roster"
+        ],
+        "sourceSummary": "Indiana Athletics roster",
+        "schoolSlug": "indiana",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://iuhoosiers.com/sports/baseball/roster/ryan-maggy/21396",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "indiana-21385",
+        "name": "Brayton Thomas",
+        "school": "Indiana",
+        "role": "Pitcher",
+        "position": "LHP",
+        "classYear": "JR",
+        "handedness": "L/L",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Brayton Thomas looks like a LHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "JR / L/L",
+        "detailBadges": [
+          "LHP",
+          "JR",
+          "L/L",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Indiana Athletics roster"
+        ],
+        "sourceSummary": "Indiana Athletics roster",
+        "schoolSlug": "indiana",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://iuhoosiers.com/sports/baseball/roster/brayton-thomas/21385",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "indiana-21397",
+        "name": "Ethan Lyke",
+        "school": "Indiana",
+        "role": "Pitcher",
+        "position": "LHP",
+        "classYear": "GR",
+        "handedness": "L/L",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Ethan Lyke looks like a LHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "GR / L/L",
+        "detailBadges": [
+          "LHP",
+          "GR",
+          "L/L",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Indiana Athletics roster"
+        ],
+        "sourceSummary": "Indiana Athletics roster",
+        "schoolSlug": "indiana",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://iuhoosiers.com/sports/baseball/roster/ethan-lyke/21397",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "indiana-21398",
+        "name": "Peter Dubie",
+        "school": "Indiana",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "GR",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Peter Dubie looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "GR / R/R",
+        "detailBadges": [
+          "RHP",
+          "GR",
+          "R/R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Indiana Athletics roster"
+        ],
+        "sourceSummary": "Indiana Athletics roster",
+        "schoolSlug": "indiana",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://iuhoosiers.com/sports/baseball/roster/peter-dubie/21398",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "indiana-21399",
+        "name": "Owen Sullivan",
+        "school": "Indiana",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "SR",
+        "handedness": "L/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Owen Sullivan looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "SR / L/R",
+        "detailBadges": [
+          "RHP",
+          "SR",
+          "L/R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Indiana Athletics roster"
+        ],
+        "sourceSummary": "Indiana Athletics roster",
+        "schoolSlug": "indiana",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://iuhoosiers.com/sports/baseball/roster/owen-sullivan/21399",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "indiana-21381",
+        "name": "Ivan Mastalski",
+        "school": "Indiana",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "SO",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Ivan Mastalski looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "SO / R/R",
+        "detailBadges": [
+          "RHP",
+          "SO",
+          "R/R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Indiana Athletics roster"
+        ],
+        "sourceSummary": "Indiana Athletics roster",
+        "schoolSlug": "indiana",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://iuhoosiers.com/sports/baseball/roster/ivan-mastalski/21381",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "indiana-21375",
+        "name": "Cole Decker",
+        "school": "Indiana",
+        "role": "Hitter",
+        "position": "OF",
+        "classYear": "JR",
+        "handedness": "L/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Cole Decker gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "JR / L/R",
+        "detailBadges": [
+          "OF",
+          "JR",
+          "L/R",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Indiana Athletics roster"
+        ],
+        "sourceSummary": "Indiana Athletics roster",
+        "schoolSlug": "indiana",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://iuhoosiers.com/sports/baseball/roster/cole-decker/21375",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "indiana-21374",
+        "name": "Logan Cotton",
+        "school": "Indiana",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "R-FR",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Logan Cotton looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "R-FR / R/R",
+        "detailBadges": [
+          "RHP",
+          "R-FR",
+          "R/R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Indiana Athletics roster"
+        ],
+        "sourceSummary": "Indiana Athletics roster",
+        "schoolSlug": "indiana",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://iuhoosiers.com/sports/baseball/roster/logan-cotton/21374",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "indiana-21386",
+        "name": "Jacob Vogel",
+        "school": "Indiana",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "R-SR",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Jacob Vogel looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "R-SR / R/R",
+        "detailBadges": [
+          "RHP",
+          "R-SR",
+          "R/R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Indiana Athletics roster"
+        ],
+        "sourceSummary": "Indiana Athletics roster",
+        "schoolSlug": "indiana",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://iuhoosiers.com/sports/baseball/roster/jacob-vogel/21386",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "indiana-21400",
+        "name": "Johnson DuBose",
+        "school": "Indiana",
+        "role": "Hitter",
+        "position": "INF",
+        "classYear": "FR",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Johnson DuBose gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "FR / R/R",
+        "detailBadges": [
+          "INF",
+          "FR",
+          "R/R",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Indiana Athletics roster"
+        ],
+        "sourceSummary": "Indiana Athletics roster",
+        "schoolSlug": "indiana",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://iuhoosiers.com/sports/baseball/roster/johnson-dubose/21400",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "indiana-21401",
+        "name": "Luke Teschke",
+        "school": "Indiana",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "R-SO",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Luke Teschke looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "R-SO / R/R",
+        "detailBadges": [
+          "RHP",
+          "R-SO",
+          "R/R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Indiana Athletics roster"
+        ],
+        "sourceSummary": "Indiana Athletics roster",
+        "schoolSlug": "indiana",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://iuhoosiers.com/sports/baseball/roster/luke-teschke/21401",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "indiana-21378",
+        "name": "Landen Fry",
+        "school": "Indiana",
+        "role": "Hitter",
+        "position": "INF",
+        "classYear": "SO",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Landen Fry gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "SO / R/R",
+        "detailBadges": [
+          "INF",
+          "SO",
+          "R/R",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Indiana Athletics roster"
+        ],
+        "sourceSummary": "Indiana Athletics roster",
+        "schoolSlug": "indiana",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://iuhoosiers.com/sports/baseball/roster/landen-fry/21378",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "indiana-21384",
+        "name": "Owen ten Oever",
+        "school": "Indiana",
+        "role": "Hitter",
+        "position": "C",
+        "classYear": "SO",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Owen ten Oever gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "SO / R/R",
+        "detailBadges": [
+          "C",
+          "SO",
+          "R/R",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Indiana Athletics roster"
+        ],
+        "sourceSummary": "Indiana Athletics roster",
+        "schoolSlug": "indiana",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://iuhoosiers.com/sports/baseball/roster/owen-ten-oever/21384",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "indiana-21402",
+        "name": "Cade Pilgrim",
+        "school": "Indiana",
+        "role": "Pitcher",
+        "position": "LHP",
+        "classYear": "JR",
+        "handedness": "R/L",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Cade Pilgrim looks like a LHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "JR / R/L",
+        "detailBadges": [
+          "LHP",
+          "JR",
+          "R/L",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Indiana Athletics roster"
+        ],
+        "sourceSummary": "Indiana Athletics roster",
+        "schoolSlug": "indiana",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://iuhoosiers.com/sports/baseball/roster/cade-pilgrim/21402",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "indiana-21403",
+        "name": "Kadyn Armitage",
+        "school": "Indiana",
+        "role": "Hitter",
+        "position": "INF",
+        "classYear": "FR",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Kadyn Armitage gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "FR / R/R",
+        "detailBadges": [
+          "INF",
+          "FR",
+          "R/R",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Indiana Athletics roster"
+        ],
+        "sourceSummary": "Indiana Athletics roster",
+        "schoolSlug": "indiana",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://iuhoosiers.com/sports/baseball/roster/kadyn-armitage/21403",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "indiana-21382",
+        "name": "Blane Metz",
+        "school": "Indiana",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "R-FR",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Blane Metz looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "R-FR / R/R",
+        "detailBadges": [
+          "RHP",
+          "R-FR",
+          "R/R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Indiana Athletics roster"
+        ],
+        "sourceSummary": "Indiana Athletics roster",
+        "schoolSlug": "indiana",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://iuhoosiers.com/sports/baseball/roster/blane-metz/21382",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "indiana-21404",
+        "name": "Jake Winger",
+        "school": "Indiana",
+        "role": "Hitter",
+        "position": "INF",
+        "classYear": "FR",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Jake Winger gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "FR / R/R",
+        "detailBadges": [
+          "INF",
+          "FR",
+          "R/R",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Indiana Athletics roster"
+        ],
+        "sourceSummary": "Indiana Athletics roster",
+        "schoolSlug": "indiana",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://iuhoosiers.com/sports/baseball/roster/jake-winger/21404",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "indiana-21405",
+        "name": "Collin Marcum",
+        "school": "Indiana",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "FR",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Collin Marcum looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "FR / R/R",
+        "detailBadges": [
+          "RHP",
+          "FR",
+          "R/R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Indiana Athletics roster"
+        ],
+        "sourceSummary": "Indiana Athletics roster",
+        "schoolSlug": "indiana",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://iuhoosiers.com/sports/baseball/roster/collin-marcum/21405",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "indiana-21406",
+        "name": "Jaxon Lueken",
+        "school": "Indiana",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "FR",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Jaxon Lueken looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "FR / R/R",
+        "detailBadges": [
+          "RHP",
+          "FR",
+          "R/R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Indiana Athletics roster"
+        ],
+        "sourceSummary": "Indiana Athletics roster",
+        "schoolSlug": "indiana",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://iuhoosiers.com/sports/baseball/roster/jaxon-lueken/21406",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "indiana-21407",
+        "name": "Dylan Kassab",
+        "school": "Indiana",
+        "role": "Hitter",
+        "position": "C",
+        "classYear": "FR",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Dylan Kassab gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "FR / R/R",
+        "detailBadges": [
+          "C",
+          "FR",
+          "R/R",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Indiana Athletics roster"
+        ],
+        "sourceSummary": "Indiana Athletics roster",
+        "schoolSlug": "indiana",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://iuhoosiers.com/sports/baseball/roster/dylan-kassab/21407",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "indiana-21380",
+        "name": "Miles Mador",
+        "school": "Indiana",
+        "role": "Hitter",
+        "position": "C",
+        "classYear": "SO",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Miles Mador gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "SO / R/R",
+        "detailBadges": [
+          "C",
+          "SO",
+          "R/R",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Indiana Athletics roster"
+        ],
+        "sourceSummary": "Indiana Athletics roster",
+        "schoolSlug": "indiana",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://iuhoosiers.com/sports/baseball/roster/miles-mador/21380",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "indiana-21389",
+        "name": "Jackson Yarberry",
+        "school": "Indiana",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "SR",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Jackson Yarberry looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "SR / R/R",
+        "detailBadges": [
+          "RHP",
+          "SR",
+          "R/R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Indiana Athletics roster"
+        ],
+        "sourceSummary": "Indiana Athletics roster",
+        "schoolSlug": "indiana",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://iuhoosiers.com/sports/baseball/roster/jackson-yarberry/21389",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "indiana-21387",
+        "name": "Nash Wagner",
+        "school": "Indiana",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "R-SO",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Nash Wagner looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "R-SO / R/R",
+        "detailBadges": [
+          "RHP",
+          "R-SO",
+          "R/R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Indiana Athletics roster"
+        ],
+        "sourceSummary": "Indiana Athletics roster",
+        "schoolSlug": "indiana",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://iuhoosiers.com/sports/baseball/roster/nash-wagner/21387",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "indiana-21634",
+        "name": "Aiden Choslovsky",
+        "school": "Indiana",
+        "role": "Pitcher",
+        "position": "LHP",
+        "classYear": "SR",
+        "handedness": "L/L",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Aiden Choslovsky looks like a LHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "SR / L/L",
+        "detailBadges": [
+          "LHP",
+          "SR",
+          "L/L",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Indiana Athletics roster"
+        ],
+        "sourceSummary": "Indiana Athletics roster",
+        "schoolSlug": "indiana",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://iuhoosiers.com/sports/baseball/roster/aiden-choslovsky/21634",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "indiana-21410",
+        "name": "Finn Hoeschen",
+        "school": "Indiana",
+        "role": "Hitter",
+        "position": "OF",
+        "classYear": "FR",
+        "handedness": "L/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Finn Hoeschen gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG --",
+          "OBP --",
+          "SLG --"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": "--"
+          },
+          {
+            "label": "OBP",
+            "value": "--"
+          },
+          {
+            "label": "SLG",
+            "value": "--"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "FR / L/R",
+        "detailBadges": [
+          "OF",
+          "FR",
+          "L/R",
+          "Rostered"
+        ],
+        "leaderboards": [
+          "Indiana Athletics roster"
+        ],
+        "sourceSummary": "Indiana Athletics roster",
+        "schoolSlug": "indiana",
+        "compositeRole": "Rostered",
+        "profileUrl": "https://iuhoosiers.com/sports/baseball/roster/finn-hoeschen/21410",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "indiana-21411",
+        "name": "Liam Amoriello",
+        "school": "Indiana",
+        "role": "Pitcher",
+        "position": "LHP",
+        "classYear": "FR",
+        "handedness": "L/L",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Liam Amoriello looks like a LHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "FR / L/L",
+        "detailBadges": [
+          "LHP",
+          "FR",
+          "L/L",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Indiana Athletics roster"
+        ],
+        "sourceSummary": "Indiana Athletics roster",
+        "schoolSlug": "indiana",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://iuhoosiers.com/sports/baseball/roster/liam-amoriello/21411",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "indiana-21413",
+        "name": "Logan Johnston",
+        "school": "Indiana",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "FR",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Logan Johnston looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "FR / R/R",
+        "detailBadges": [
+          "RHP",
+          "FR",
+          "R/R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Indiana Athletics roster"
+        ],
+        "sourceSummary": "Indiana Athletics roster",
+        "schoolSlug": "indiana",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://iuhoosiers.com/sports/baseball/roster/logan-johnston/21413",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "indiana-21377",
+        "name": "Kellen English",
+        "school": "Indiana",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "SO",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Kellen English looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "SO / R/R",
+        "detailBadges": [
+          "RHP",
+          "SO",
+          "R/R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Indiana Athletics roster"
+        ],
+        "sourceSummary": "Indiana Athletics roster",
+        "schoolSlug": "indiana",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://iuhoosiers.com/sports/baseball/roster/kellen-english/21377",
         "espnAthleteId": ""
       },
       {
@@ -118429,6 +118374,2763 @@ window.__BASEBALL_DATASETS__.generatedSidearmPool2026 = {
         "schoolSlug": "rice",
         "compositeRole": "Pitcher",
         "profileUrl": "https://riceowls.com/sports/baseball/roster/jackson-blank/11099",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "richmond-7808",
+        "name": "PJ Hughes",
+        "school": "Richmond",
+        "role": "Hitter",
+        "position": "INF",
+        "classYear": "JR",
+        "handedness": "R/R",
+        "score": 3,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "PJ Hughes gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG .167",
+          "OBP .286",
+          "SLG .167"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": ".167"
+          },
+          {
+            "label": "OBP",
+            "value": ".286"
+          },
+          {
+            "label": "SLG",
+            "value": ".167"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 3.3333333333333055,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 14.814814814814808,
+          "Speed": 0
+        },
+        "metaLine": "JR / R/R",
+        "detailBadges": [
+          "INF",
+          "JR",
+          "R/R",
+          "Hitter"
+        ],
+        "leaderboards": [
+          "Richmond Athletics roster",
+          "Richmond cumulative stats"
+        ],
+        "sourceSummary": "Richmond Athletics roster + Richmond cumulative stats",
+        "schoolSlug": "richmond",
+        "compositeRole": "Hitter",
+        "profileUrl": "https://richmondspiders.com/sports/baseball/roster/pj-hughes/7808",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "richmond-7812",
+        "name": "Aidan O'Keefe",
+        "school": "Richmond",
+        "role": "Hitter",
+        "position": "INF",
+        "classYear": "R-JR",
+        "handedness": "R/R",
+        "score": 36,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Aidan O'Keefe profiles as a INF piece who controls at-bats.",
+        "summaryMetrics": [
+          "AVG .248",
+          "OBP .379",
+          "SLG .344"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": ".248"
+          },
+          {
+            "label": "OBP",
+            "value": ".379"
+          },
+          {
+            "label": "SLG",
+            "value": ".344"
+          },
+          {
+            "label": "HR",
+            "value": "3"
+          },
+          {
+            "label": "RBI",
+            "value": "17"
+          },
+          {
+            "label": "SB",
+            "value": "3"
+          }
+        ],
+        "components": {
+          "On-base": 54.99999999999999,
+          "Power": 6.315789473684203,
+          "Contact": 17.5,
+          "Discipline": 88.88888888888889,
+          "Speed": 10
+        },
+        "metaLine": "R-JR / R/R",
+        "detailBadges": [
+          "INF",
+          "R-JR",
+          "R/R",
+          "Hitter"
+        ],
+        "leaderboards": [
+          "Richmond Athletics roster",
+          "Richmond cumulative stats"
+        ],
+        "sourceSummary": "Richmond Athletics roster + Richmond cumulative stats",
+        "schoolSlug": "richmond",
+        "compositeRole": "Hitter",
+        "profileUrl": "https://richmondspiders.com/sports/baseball/roster/aidan-okeefe/7812",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "richmond-7802",
+        "name": "Michael Elko",
+        "school": "Richmond",
+        "role": "Hitter",
+        "position": "INF / C",
+        "classYear": "SR",
+        "handedness": "L/R",
+        "score": 76,
+        "fit": {
+          "label": "Pursue",
+          "className": "fit-pursue"
+        },
+        "summary": "Michael Elko profiles as a INF / C piece who gets on base at a high clip and adds running-game pressure.",
+        "summaryMetrics": [
+          "AVG .340",
+          "OBP .459",
+          "SLG .533"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": ".340"
+          },
+          {
+            "label": "OBP",
+            "value": ".459"
+          },
+          {
+            "label": "SLG",
+            "value": ".533"
+          },
+          {
+            "label": "HR",
+            "value": "7"
+          },
+          {
+            "label": "RBI",
+            "value": "38"
+          },
+          {
+            "label": "SB",
+            "value": "27"
+          }
+        ],
+        "components": {
+          "On-base": 99.44444444444444,
+          "Power": 56.052631578947384,
+          "Contact": 75.00000000000001,
+          "Discipline": 52.77777777777778,
+          "Speed": 90
+        },
+        "metaLine": "SR / L/R",
+        "detailBadges": [
+          "INF / C",
+          "SR",
+          "L/R",
+          "Hitter"
+        ],
+        "leaderboards": [
+          "Richmond Athletics roster",
+          "Richmond cumulative stats"
+        ],
+        "sourceSummary": "Richmond Athletics roster + Richmond cumulative stats",
+        "schoolSlug": "richmond",
+        "compositeRole": "Hitter",
+        "profileUrl": "https://richmondspiders.com/sports/baseball/roster/michael-elko/7802",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "richmond-8031",
+        "name": "RJ Johnson Jr.",
+        "school": "Richmond",
+        "role": "Hitter",
+        "position": "OF",
+        "classYear": "GR",
+        "handedness": "L/L",
+        "score": 66,
+        "fit": {
+          "label": "Monitor",
+          "className": "fit-monitor"
+        },
+        "summary": "RJ Johnson Jr. profiles as a OF piece who gets on base at a high clip and brings real extra-base damage.",
+        "summaryMetrics": [
+          "AVG .323",
+          "OBP .447",
+          "SLG .553"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": ".323"
+          },
+          {
+            "label": "OBP",
+            "value": ".447"
+          },
+          {
+            "label": "SLG",
+            "value": ".553"
+          },
+          {
+            "label": "HR",
+            "value": "8"
+          },
+          {
+            "label": "RBI",
+            "value": "42"
+          },
+          {
+            "label": "SB",
+            "value": "7"
+          }
+        ],
+        "components": {
+          "On-base": 92.77777777777777,
+          "Power": 61.315789473684234,
+          "Contact": 64.375,
+          "Discipline": 47.61904761904761,
+          "Speed": 23.333333333333332
+        },
+        "metaLine": "GR / L/L",
+        "detailBadges": [
+          "OF",
+          "GR",
+          "L/L",
+          "Hitter"
+        ],
+        "leaderboards": [
+          "Richmond Athletics roster",
+          "Richmond cumulative stats"
+        ],
+        "sourceSummary": "Richmond Athletics roster + Richmond cumulative stats",
+        "schoolSlug": "richmond",
+        "compositeRole": "Hitter",
+        "profileUrl": "https://richmondspiders.com/sports/baseball/roster/rj-johnson-jr/8031",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "richmond-7801",
+        "name": "Trevor Dosenbach",
+        "school": "Richmond",
+        "role": "Hitter",
+        "position": "OF",
+        "classYear": "SO",
+        "handedness": "R/R",
+        "score": 9,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Trevor Dosenbach gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG .220",
+          "OBP .301",
+          "SLG .317"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": ".220"
+          },
+          {
+            "label": "OBP",
+            "value": ".301"
+          },
+          {
+            "label": "SLG",
+            "value": ".317"
+          },
+          {
+            "label": "HR",
+            "value": "1"
+          },
+          {
+            "label": "RBI",
+            "value": "12"
+          },
+          {
+            "label": "SB",
+            "value": "7"
+          }
+        ],
+        "components": {
+          "On-base": 11.666666666666647,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 22.22222222222222,
+          "Speed": 23.333333333333332
+        },
+        "metaLine": "SO / R/R",
+        "detailBadges": [
+          "OF",
+          "SO",
+          "R/R",
+          "Hitter"
+        ],
+        "leaderboards": [
+          "Richmond Athletics roster",
+          "Richmond cumulative stats"
+        ],
+        "sourceSummary": "Richmond Athletics roster + Richmond cumulative stats",
+        "schoolSlug": "richmond",
+        "compositeRole": "Hitter",
+        "profileUrl": "https://richmondspiders.com/sports/baseball/roster/trevor-dosenbach/7801",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "richmond-7810",
+        "name": "Jackson Kraemer",
+        "school": "Richmond",
+        "role": "Hitter",
+        "position": "OF",
+        "classYear": "R-JR",
+        "handedness": "R/R",
+        "score": 12,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Jackson Kraemer gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG .235",
+          "OBP .333",
+          "SLG .324"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": ".235"
+          },
+          {
+            "label": "OBP",
+            "value": ".333"
+          },
+          {
+            "label": "SLG",
+            "value": ".324"
+          },
+          {
+            "label": "HR",
+            "value": "1"
+          },
+          {
+            "label": "RBI",
+            "value": "4"
+          },
+          {
+            "label": "SB",
+            "value": "1"
+          }
+        ],
+        "components": {
+          "On-base": 29.44444444444444,
+          "Power": 1.0526315789473695,
+          "Contact": 9.374999999999991,
+          "Discipline": 1.5873015873015843,
+          "Speed": 3.3333333333333335
+        },
+        "metaLine": "R-JR / R/R",
+        "detailBadges": [
+          "OF",
+          "R-JR",
+          "R/R",
+          "Hitter"
+        ],
+        "leaderboards": [
+          "Richmond Athletics roster",
+          "Richmond cumulative stats"
+        ],
+        "sourceSummary": "Richmond Athletics roster + Richmond cumulative stats",
+        "schoolSlug": "richmond",
+        "compositeRole": "Hitter",
+        "profileUrl": "https://richmondspiders.com/sports/baseball/roster/jackson-kraemer/7810",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "richmond-7818",
+        "name": "Chase Topolski",
+        "school": "Richmond",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "SR",
+        "handedness": "R/R",
+        "score": 12,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Chase Topolski looks like a RHP option who limits runs and keeps traffic under control.",
+        "summaryMetrics": [
+          "ERA 3.51",
+          "WHIP 1.25",
+          "K/9 8.9"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "3.51"
+          },
+          {
+            "label": "WHIP",
+            "value": "1.25"
+          },
+          {
+            "label": "K/9",
+            "value": "8.9"
+          },
+          {
+            "label": "BB/9",
+            "value": "4.3"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.67"
+          },
+          {
+            "label": "IP",
+            "value": "66.7"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 44.63636363636363,
+          "Command": 21.250000000000007,
+          "Damage suppression": 0
+        },
+        "metaLine": "SR / R/R",
+        "detailBadges": [
+          "RHP",
+          "SR",
+          "R/R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Richmond Athletics roster",
+          "Richmond cumulative stats"
+        ],
+        "sourceSummary": "Richmond Athletics roster + Richmond cumulative stats",
+        "schoolSlug": "richmond",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://richmondspiders.com/sports/baseball/roster/chase-topolski/7818",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "richmond-7816",
+        "name": "Dylan Siesky",
+        "school": "Richmond",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "GR",
+        "handedness": "R/R",
+        "score": 6,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Dylan Siesky gives Toledo a live pitching snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "ERA 8.04",
+          "WHIP 1.60",
+          "K/9 6.9"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "8.04"
+          },
+          {
+            "label": "WHIP",
+            "value": "1.60"
+          },
+          {
+            "label": "K/9",
+            "value": "6.9"
+          },
+          {
+            "label": "BB/9",
+            "value": "5.7"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "15.7"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 26.305609284332693,
+          "Command": 4.0000000000000036,
+          "Damage suppression": 0
+        },
+        "metaLine": "GR / R/R",
+        "detailBadges": [
+          "RHP",
+          "GR",
+          "R/R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Richmond Athletics roster",
+          "Richmond cumulative stats"
+        ],
+        "sourceSummary": "Richmond Athletics roster + Richmond cumulative stats",
+        "schoolSlug": "richmond",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://richmondspiders.com/sports/baseball/roster/dylan-siesky/7816",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "richmond-7814",
+        "name": "Mauricio Rodriguez",
+        "school": "Richmond",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "GR",
+        "handedness": "R/R",
+        "score": 1,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Mauricio Rodriguez gives Toledo a live pitching snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "ERA 12.71",
+          "WHIP 2.82",
+          "K/9 4.8"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "12.71"
+          },
+          {
+            "label": "WHIP",
+            "value": "2.82"
+          },
+          {
+            "label": "K/9",
+            "value": "4.8"
+          },
+          {
+            "label": "BB/9",
+            "value": "19.1"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "5.7"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 6.951871657754011,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "GR / R/R",
+        "detailBadges": [
+          "RHP",
+          "GR",
+          "R/R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Richmond Athletics roster",
+          "Richmond cumulative stats"
+        ],
+        "sourceSummary": "Richmond Athletics roster + Richmond cumulative stats",
+        "schoolSlug": "richmond",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://richmondspiders.com/sports/baseball/roster/mauricio-rodriguez/7814",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "richmond-8042",
+        "name": "Noah Harvey",
+        "school": "Richmond",
+        "role": "Hitter",
+        "position": "INF",
+        "classYear": "FR",
+        "handedness": "R/R",
+        "score": 16,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Noah Harvey gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG .186",
+          "OBP .352",
+          "SLG .209"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": ".186"
+          },
+          {
+            "label": "OBP",
+            "value": ".352"
+          },
+          {
+            "label": "SLG",
+            "value": ".209"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "8"
+          },
+          {
+            "label": "SB",
+            "value": "1"
+          }
+        ],
+        "components": {
+          "On-base": 39.99999999999997,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 23.529411764705877,
+          "Speed": 3.3333333333333335
+        },
+        "metaLine": "FR / R/R",
+        "detailBadges": [
+          "INF",
+          "FR",
+          "R/R",
+          "Hitter"
+        ],
+        "leaderboards": [
+          "Richmond Athletics roster",
+          "Richmond cumulative stats"
+        ],
+        "sourceSummary": "Richmond Athletics roster + Richmond cumulative stats",
+        "schoolSlug": "richmond",
+        "compositeRole": "Hitter",
+        "profileUrl": "https://richmondspiders.com/sports/baseball/roster/noah-harvey/8042",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "richmond-8033",
+        "name": "Dylan Winebrenner",
+        "school": "Richmond",
+        "role": "Hitter",
+        "position": "C",
+        "classYear": "GR",
+        "handedness": "R/R",
+        "score": 79,
+        "fit": {
+          "label": "Pursue",
+          "className": "fit-pursue"
+        },
+        "summary": "Dylan Winebrenner profiles as a C piece who gets on base at a high clip and brings real extra-base damage and adds running-game pressure.",
+        "summaryMetrics": [
+          "AVG .359",
+          "OBP .470",
+          "SLG .645"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": ".359"
+          },
+          {
+            "label": "OBP",
+            "value": ".470"
+          },
+          {
+            "label": "SLG",
+            "value": ".645"
+          },
+          {
+            "label": "HR",
+            "value": "16"
+          },
+          {
+            "label": "RBI",
+            "value": "58"
+          },
+          {
+            "label": "SB",
+            "value": "9"
+          }
+        ],
+        "components": {
+          "On-base": 100,
+          "Power": 85.5263157894737,
+          "Contact": 86.87499999999999,
+          "Discipline": 44.96124031007751,
+          "Speed": 30
+        },
+        "metaLine": "GR / R/R",
+        "detailBadges": [
+          "C",
+          "GR",
+          "R/R",
+          "Hitter"
+        ],
+        "leaderboards": [
+          "Richmond Athletics roster",
+          "Richmond cumulative stats"
+        ],
+        "sourceSummary": "Richmond Athletics roster + Richmond cumulative stats",
+        "schoolSlug": "richmond",
+        "compositeRole": "Hitter",
+        "profileUrl": "https://richmondspiders.com/sports/baseball/roster/dylan-winebrenner/8033",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "richmond-8119",
+        "name": "Ryan Recio",
+        "school": "Richmond",
+        "role": "Hitter",
+        "position": "INF",
+        "classYear": "GR",
+        "handedness": "R/R",
+        "score": 39,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Ryan Recio gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG .244",
+          "OBP .369",
+          "SLG .528"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": ".244"
+          },
+          {
+            "label": "OBP",
+            "value": ".369"
+          },
+          {
+            "label": "SLG",
+            "value": ".528"
+          },
+          {
+            "label": "HR",
+            "value": "9"
+          },
+          {
+            "label": "RBI",
+            "value": "28"
+          },
+          {
+            "label": "SB",
+            "value": "4"
+          }
+        ],
+        "components": {
+          "On-base": 49.44444444444443,
+          "Power": 54.73684210526317,
+          "Contact": 14.999999999999996,
+          "Discipline": 36.25730994152046,
+          "Speed": 13.333333333333334
+        },
+        "metaLine": "GR / R/R",
+        "detailBadges": [
+          "INF",
+          "GR",
+          "R/R",
+          "Hitter"
+        ],
+        "leaderboards": [
+          "Richmond Athletics roster",
+          "Richmond cumulative stats"
+        ],
+        "sourceSummary": "Richmond Athletics roster + Richmond cumulative stats",
+        "schoolSlug": "richmond",
+        "compositeRole": "Hitter",
+        "profileUrl": "https://richmondspiders.com/sports/baseball/roster/ryan-recio/8119",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "richmond-8062",
+        "name": "Evan Wilson",
+        "school": "Richmond",
+        "role": "Pitcher",
+        "position": "RHP/INF",
+        "classYear": "FR",
+        "handedness": "L/R",
+        "score": 7,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Evan Wilson gives Toledo a live pitching snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "ERA 11.25",
+          "WHIP 1.88",
+          "K/9 6.8"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "11.25"
+          },
+          {
+            "label": "WHIP",
+            "value": "1.88"
+          },
+          {
+            "label": "K/9",
+            "value": "6.8"
+          },
+          {
+            "label": "BB/9",
+            "value": "4.5"
+          },
+          {
+            "label": "HR/9",
+            "value": "2.25"
+          },
+          {
+            "label": "IP",
+            "value": "8.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 25,
+          "Command": 10,
+          "Damage suppression": 0
+        },
+        "metaLine": "FR / L/R",
+        "detailBadges": [
+          "RHP/INF",
+          "FR",
+          "L/R",
+          "Two-Way"
+        ],
+        "leaderboards": [
+          "Richmond Athletics roster",
+          "Richmond cumulative stats"
+        ],
+        "sourceSummary": "Richmond Athletics roster + Richmond cumulative stats",
+        "schoolSlug": "richmond",
+        "compositeRole": "Two-Way",
+        "profileUrl": "https://richmondspiders.com/sports/baseball/roster/evan-wilson/8062",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "richmond-7813",
+        "name": "RJ Rickabaugh",
+        "school": "Richmond",
+        "role": "Hitter",
+        "position": "C",
+        "classYear": "R-JR",
+        "handedness": "L/R",
+        "score": 45,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "RJ Rickabaugh profiles as a C piece who gets on base at a high clip.",
+        "summaryMetrics": [
+          "AVG .266",
+          "OBP .421",
+          "SLG .404"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": ".266"
+          },
+          {
+            "label": "OBP",
+            "value": ".421"
+          },
+          {
+            "label": "SLG",
+            "value": ".404"
+          },
+          {
+            "label": "HR",
+            "value": "3"
+          },
+          {
+            "label": "RBI",
+            "value": "22"
+          },
+          {
+            "label": "SB",
+            "value": "3"
+          }
+        ],
+        "components": {
+          "On-base": 78.33333333333331,
+          "Power": 22.105263157894743,
+          "Contact": 28.750000000000007,
+          "Discipline": 60.215053763440864,
+          "Speed": 10
+        },
+        "metaLine": "R-JR / L/R",
+        "detailBadges": [
+          "C",
+          "R-JR",
+          "L/R",
+          "Hitter"
+        ],
+        "leaderboards": [
+          "Richmond Athletics roster",
+          "Richmond cumulative stats"
+        ],
+        "sourceSummary": "Richmond Athletics roster + Richmond cumulative stats",
+        "schoolSlug": "richmond",
+        "compositeRole": "Hitter",
+        "profileUrl": "https://richmondspiders.com/sports/baseball/roster/rj-rickabaugh/7813",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "richmond-8061",
+        "name": "Aaron Van Tuyle",
+        "school": "Richmond",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "FR",
+        "handedness": "R/R",
+        "score": 7,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Aaron Van Tuyle gives Toledo a live pitching snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "ERA 7.20",
+          "WHIP 1.60",
+          "K/9 7.2"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "7.20"
+          },
+          {
+            "label": "WHIP",
+            "value": "1.60"
+          },
+          {
+            "label": "K/9",
+            "value": "7.2"
+          },
+          {
+            "label": "BB/9",
+            "value": "5.4"
+          },
+          {
+            "label": "HR/9",
+            "value": "1.20"
+          },
+          {
+            "label": "IP",
+            "value": "15.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 29.090909090909093,
+          "Command": 6.666666666666665,
+          "Damage suppression": 0
+        },
+        "metaLine": "FR / R/R",
+        "detailBadges": [
+          "RHP",
+          "FR",
+          "R/R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Richmond Athletics roster",
+          "Richmond cumulative stats"
+        ],
+        "sourceSummary": "Richmond Athletics roster + Richmond cumulative stats",
+        "schoolSlug": "richmond",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://richmondspiders.com/sports/baseball/roster/aaron-van-tuyle/8061",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "richmond-7815",
+        "name": "Angel Santiago-Cruz",
+        "school": "Richmond",
+        "role": "Pitcher",
+        "position": "RHP/INF",
+        "classYear": "SO",
+        "handedness": "R/R",
+        "score": 12,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Angel Santiago-Cruz looks like a RHP/INF option who misses bats.",
+        "summaryMetrics": [
+          "ERA 7.97",
+          "WHIP 1.97",
+          "K/9 9.3"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "7.97"
+          },
+          {
+            "label": "WHIP",
+            "value": "1.97"
+          },
+          {
+            "label": "K/9",
+            "value": "9.3"
+          },
+          {
+            "label": "BB/9",
+            "value": "5.8"
+          },
+          {
+            "label": "HR/9",
+            "value": "2.21"
+          },
+          {
+            "label": "IP",
+            "value": "20.3"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 48.1371087928465,
+          "Command": 12.307692307692305,
+          "Damage suppression": 0
+        },
+        "metaLine": "SO / R/R",
+        "detailBadges": [
+          "RHP/INF",
+          "SO",
+          "R/R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Richmond Athletics roster",
+          "Richmond cumulative stats"
+        ],
+        "sourceSummary": "Richmond Athletics roster + Richmond cumulative stats",
+        "schoolSlug": "richmond",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://richmondspiders.com/sports/baseball/roster/angel-santiagocruz/7815",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "richmond-7806",
+        "name": "Kellan Heney",
+        "school": "Richmond",
+        "role": "Pitcher",
+        "position": "LHP",
+        "classYear": "JR",
+        "handedness": "L/L",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Kellan Heney gives Toledo a live pitching snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "ERA 27.00",
+          "WHIP 4.00",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "27.00"
+          },
+          {
+            "label": "WHIP",
+            "value": "4.00"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "27.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "9.00"
+          },
+          {
+            "label": "IP",
+            "value": "1.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "JR / L/L",
+        "detailBadges": [
+          "LHP",
+          "JR",
+          "L/L",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Richmond Athletics roster",
+          "Richmond cumulative stats"
+        ],
+        "sourceSummary": "Richmond Athletics roster + Richmond cumulative stats",
+        "schoolSlug": "richmond",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://richmondspiders.com/sports/baseball/roster/kellan-heney/7806",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "richmond-7809",
+        "name": "Grant Kennedy",
+        "school": "Richmond",
+        "role": "Hitter",
+        "position": "OF",
+        "classYear": "SO",
+        "handedness": "R/R",
+        "score": 25,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Grant Kennedy gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG .256",
+          "OBP .352",
+          "SLG .346"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": ".256"
+          },
+          {
+            "label": "OBP",
+            "value": ".352"
+          },
+          {
+            "label": "SLG",
+            "value": ".346"
+          },
+          {
+            "label": "HR",
+            "value": "1"
+          },
+          {
+            "label": "RBI",
+            "value": "10"
+          },
+          {
+            "label": "SB",
+            "value": "5"
+          }
+        ],
+        "components": {
+          "On-base": 39.99999999999997,
+          "Power": 6.842105263157887,
+          "Contact": 22.500000000000004,
+          "Discipline": 33.33333333333333,
+          "Speed": 16.666666666666664
+        },
+        "metaLine": "SO / R/R",
+        "detailBadges": [
+          "OF",
+          "SO",
+          "R/R",
+          "Hitter"
+        ],
+        "leaderboards": [
+          "Richmond Athletics roster",
+          "Richmond cumulative stats"
+        ],
+        "sourceSummary": "Richmond Athletics roster + Richmond cumulative stats",
+        "schoolSlug": "richmond",
+        "compositeRole": "Hitter",
+        "profileUrl": "https://richmondspiders.com/sports/baseball/roster/grant-kennedy/7809",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "richmond-8039",
+        "name": "Joe Crenshaw",
+        "school": "Richmond",
+        "role": "Hitter",
+        "position": "C",
+        "classYear": "FR",
+        "handedness": "R/R",
+        "score": 26,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Joe Crenshaw gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG .154",
+          "OBP .389",
+          "SLG .154"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": ".154"
+          },
+          {
+            "label": "OBP",
+            "value": ".389"
+          },
+          {
+            "label": "SLG",
+            "value": ".154"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "1"
+          },
+          {
+            "label": "SB",
+            "value": "2"
+          }
+        ],
+        "components": {
+          "On-base": 60.55555555555555,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 41.26984126984126,
+          "Speed": 6.666666666666667
+        },
+        "metaLine": "FR / R/R",
+        "detailBadges": [
+          "C",
+          "FR",
+          "R/R",
+          "Hitter"
+        ],
+        "leaderboards": [
+          "Richmond Athletics roster",
+          "Richmond cumulative stats"
+        ],
+        "sourceSummary": "Richmond Athletics roster + Richmond cumulative stats",
+        "schoolSlug": "richmond",
+        "compositeRole": "Hitter",
+        "profileUrl": "https://richmondspiders.com/sports/baseball/roster/joe-crenshaw/8039",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "richmond-8041",
+        "name": "Brenner Green",
+        "school": "Richmond",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "FR",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Brenner Green looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "FR / R/R",
+        "detailBadges": [
+          "RHP",
+          "FR",
+          "R/R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Richmond Athletics roster"
+        ],
+        "sourceSummary": "Richmond Athletics roster",
+        "schoolSlug": "richmond",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://richmondspiders.com/sports/baseball/roster/brenner-green/8041",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "richmond-8035",
+        "name": "Sean Scanlon",
+        "school": "Richmond",
+        "role": "Hitter",
+        "position": "INF",
+        "classYear": "GR",
+        "handedness": "L/R",
+        "score": 23,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Sean Scanlon gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG .211",
+          "OBP .344",
+          "SLG .414"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": ".211"
+          },
+          {
+            "label": "OBP",
+            "value": ".344"
+          },
+          {
+            "label": "SLG",
+            "value": ".414"
+          },
+          {
+            "label": "HR",
+            "value": "6"
+          },
+          {
+            "label": "RBI",
+            "value": "24"
+          },
+          {
+            "label": "SB",
+            "value": "3"
+          }
+        ],
+        "components": {
+          "On-base": 35.55555555555553,
+          "Power": 24.736842105263154,
+          "Contact": 0,
+          "Discipline": 28.82882882882883,
+          "Speed": 10
+        },
+        "metaLine": "GR / L/R",
+        "detailBadges": [
+          "INF",
+          "GR",
+          "L/R",
+          "Hitter"
+        ],
+        "leaderboards": [
+          "Richmond Athletics roster",
+          "Richmond cumulative stats"
+        ],
+        "sourceSummary": "Richmond Athletics roster + Richmond cumulative stats",
+        "schoolSlug": "richmond",
+        "compositeRole": "Hitter",
+        "profileUrl": "https://richmondspiders.com/sports/baseball/roster/sean-scanlon/8035",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "richmond-8044",
+        "name": "Keane Hyer",
+        "school": "Richmond",
+        "role": "Pitcher",
+        "position": "LHP",
+        "classYear": "FR",
+        "handedness": "L/L",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Keane Hyer gives Toledo a live pitching snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "ERA 10.80",
+          "WHIP 3.30",
+          "K/9 2.7"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "10.80"
+          },
+          {
+            "label": "WHIP",
+            "value": "3.30"
+          },
+          {
+            "label": "K/9",
+            "value": "2.7"
+          },
+          {
+            "label": "BB/9",
+            "value": "13.5"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "3.3"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "FR / L/L",
+        "detailBadges": [
+          "LHP",
+          "FR",
+          "L/L",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Richmond Athletics roster",
+          "Richmond cumulative stats"
+        ],
+        "sourceSummary": "Richmond Athletics roster + Richmond cumulative stats",
+        "schoolSlug": "richmond",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://richmondspiders.com/sports/baseball/roster/keane-hyer/8044",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "richmond-7805",
+        "name": "Chayse Gruber",
+        "school": "Richmond",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "SR",
+        "handedness": "R/R",
+        "score": 10,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Chayse Gruber looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA 4.35",
+          "WHIP 1.37",
+          "K/9 7.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "4.35"
+          },
+          {
+            "label": "WHIP",
+            "value": "1.37"
+          },
+          {
+            "label": "K/9",
+            "value": "7.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "2.8"
+          },
+          {
+            "label": "HR/9",
+            "value": "1.57"
+          },
+          {
+            "label": "IP",
+            "value": "51.7"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 26.97947214076246,
+          "Command": 30,
+          "Damage suppression": 0
+        },
+        "metaLine": "SR / R/R",
+        "detailBadges": [
+          "RHP",
+          "SR",
+          "R/R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Richmond Athletics roster",
+          "Richmond cumulative stats"
+        ],
+        "sourceSummary": "Richmond Athletics roster + Richmond cumulative stats",
+        "schoolSlug": "richmond",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://richmondspiders.com/sports/baseball/roster/chayse-gruber/7805",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "richmond-8036",
+        "name": "Khristopher Morris",
+        "school": "Richmond",
+        "role": "Pitcher",
+        "position": "RHP/INF",
+        "classYear": "GR",
+        "handedness": "R/R",
+        "score": 6,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Khristopher Morris gives Toledo a live pitching snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "ERA 9.49",
+          "WHIP 2.03",
+          "K/9 6.6"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "9.49"
+          },
+          {
+            "label": "WHIP",
+            "value": "2.03"
+          },
+          {
+            "label": "K/9",
+            "value": "6.6"
+          },
+          {
+            "label": "BB/9",
+            "value": "5.1"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.73"
+          },
+          {
+            "label": "IP",
+            "value": "12.3"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 23.34152334152334,
+          "Command": 5.714285714285716,
+          "Damage suppression": 0
+        },
+        "metaLine": "GR / R/R",
+        "detailBadges": [
+          "RHP/INF",
+          "GR",
+          "R/R",
+          "Two-Way"
+        ],
+        "leaderboards": [
+          "Richmond Athletics roster",
+          "Richmond cumulative stats"
+        ],
+        "sourceSummary": "Richmond Athletics roster + Richmond cumulative stats",
+        "schoolSlug": "richmond",
+        "compositeRole": "Two-Way",
+        "profileUrl": "https://richmondspiders.com/sports/baseball/roster/khristopher-morris/8036",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "richmond-8037",
+        "name": "Justin Gay",
+        "school": "Richmond",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "GR",
+        "handedness": "R/R",
+        "score": 22,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Justin Gay looks like a RHP option who limits runs and misses bats and throws enough strikes and keeps traffic under control.",
+        "summaryMetrics": [
+          "ERA 3.97",
+          "WHIP 1.00",
+          "K/9 9.3"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "3.97"
+          },
+          {
+            "label": "WHIP",
+            "value": "1.00"
+          },
+          {
+            "label": "K/9",
+            "value": "9.3"
+          },
+          {
+            "label": "BB/9",
+            "value": "1.9"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.79"
+          },
+          {
+            "label": "IP",
+            "value": "34.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 47.860962566844925,
+          "Command": 80,
+          "Damage suppression": 0
+        },
+        "metaLine": "GR / R/R",
+        "detailBadges": [
+          "RHP",
+          "GR",
+          "R/R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Richmond Athletics roster",
+          "Richmond cumulative stats"
+        ],
+        "sourceSummary": "Richmond Athletics roster + Richmond cumulative stats",
+        "schoolSlug": "richmond",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://richmondspiders.com/sports/baseball/roster/justin-gay/8037",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "richmond-8040",
+        "name": "Christian Dray",
+        "school": "Richmond",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "FR",
+        "handedness": "R/R",
+        "score": 10,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Christian Dray looks like a RHP option who misses bats.",
+        "summaryMetrics": [
+          "ERA 10.24",
+          "WHIP 1.76",
+          "K/9 9.3"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "10.24"
+          },
+          {
+            "label": "WHIP",
+            "value": "1.76"
+          },
+          {
+            "label": "K/9",
+            "value": "9.3"
+          },
+          {
+            "label": "BB/9",
+            "value": "8.4"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.93"
+          },
+          {
+            "label": "IP",
+            "value": "9.7"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 48.27586206896553,
+          "Command": 2.222222222222223,
+          "Damage suppression": 0
+        },
+        "metaLine": "FR / R/R",
+        "detailBadges": [
+          "RHP",
+          "FR",
+          "R/R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Richmond Athletics roster",
+          "Richmond cumulative stats"
+        ],
+        "sourceSummary": "Richmond Athletics roster + Richmond cumulative stats",
+        "schoolSlug": "richmond",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://richmondspiders.com/sports/baseball/roster/christian-dray/8040",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "richmond-7820",
+        "name": "Paul Witkop",
+        "school": "Richmond",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "SO",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Paul Witkop gives Toledo a live pitching snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "ERA 7.94",
+          "WHIP 2.29",
+          "K/9 3.2"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "7.94"
+          },
+          {
+            "label": "WHIP",
+            "value": "2.29"
+          },
+          {
+            "label": "K/9",
+            "value": "3.2"
+          },
+          {
+            "label": "BB/9",
+            "value": "3.2"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "5.7"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "SO / R/R",
+        "detailBadges": [
+          "RHP",
+          "SO",
+          "R/R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Richmond Athletics roster",
+          "Richmond cumulative stats"
+        ],
+        "sourceSummary": "Richmond Athletics roster + Richmond cumulative stats",
+        "schoolSlug": "richmond",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://richmondspiders.com/sports/baseball/roster/paul-witkop/7820",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "richmond-7807",
+        "name": "Jackson Hinchliffe",
+        "school": "Richmond",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "JR",
+        "handedness": "R/R",
+        "score": 8,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Jackson Hinchliffe looks like a RHP option who throws enough strikes and keeps traffic under control.",
+        "summaryMetrics": [
+          "ERA 4.08",
+          "WHIP 1.12",
+          "K/9 4.7"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "4.08"
+          },
+          {
+            "label": "WHIP",
+            "value": "1.12"
+          },
+          {
+            "label": "K/9",
+            "value": "4.7"
+          },
+          {
+            "label": "BB/9",
+            "value": "1.5"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.89"
+          },
+          {
+            "label": "IP",
+            "value": "70.7"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 6.475128644939962,
+          "Command": 41.66666666666667,
+          "Damage suppression": 0
+        },
+        "metaLine": "JR / R/R",
+        "detailBadges": [
+          "RHP",
+          "JR",
+          "R/R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Richmond Athletics roster",
+          "Richmond cumulative stats"
+        ],
+        "sourceSummary": "Richmond Athletics roster + Richmond cumulative stats",
+        "schoolSlug": "richmond",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://richmondspiders.com/sports/baseball/roster/jackson-hinchliffe/7807",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "richmond-8034",
+        "name": "Mateo Zeppieri",
+        "school": "Richmond",
+        "role": "Hitter",
+        "position": "OF",
+        "classYear": "GR",
+        "handedness": "L/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Mateo Zeppieri gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG .000",
+          "OBP .000",
+          "SLG .000"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": ".000"
+          },
+          {
+            "label": "OBP",
+            "value": ".000"
+          },
+          {
+            "label": "SLG",
+            "value": ".000"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "0"
+          },
+          {
+            "label": "SB",
+            "value": "0"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 0,
+          "Speed": 0
+        },
+        "metaLine": "GR / L/R",
+        "detailBadges": [
+          "OF",
+          "GR",
+          "L/R",
+          "Hitter"
+        ],
+        "leaderboards": [
+          "Richmond Athletics roster",
+          "Richmond cumulative stats"
+        ],
+        "sourceSummary": "Richmond Athletics roster + Richmond cumulative stats",
+        "schoolSlug": "richmond",
+        "compositeRole": "Hitter",
+        "profileUrl": "https://richmondspiders.com/sports/baseball/roster/mateo-zeppieri/8034",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "richmond-7817",
+        "name": "Glenn Smith",
+        "school": "Richmond",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "SO",
+        "handedness": "R/R",
+        "score": 4,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Glenn Smith gives Toledo a live pitching snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "ERA 9.61",
+          "WHIP 1.99",
+          "K/9 6.2"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "9.61"
+          },
+          {
+            "label": "WHIP",
+            "value": "1.99"
+          },
+          {
+            "label": "K/9",
+            "value": "6.2"
+          },
+          {
+            "label": "BB/9",
+            "value": "7.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "2.08"
+          },
+          {
+            "label": "IP",
+            "value": "34.7"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 20.27972027972028,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "SO / R/R",
+        "detailBadges": [
+          "RHP",
+          "SO",
+          "R/R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Richmond Athletics roster",
+          "Richmond cumulative stats"
+        ],
+        "sourceSummary": "Richmond Athletics roster + Richmond cumulative stats",
+        "schoolSlug": "richmond",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://richmondspiders.com/sports/baseball/roster/glenn-smith/7817",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "richmond-8060",
+        "name": "Chris Schaller",
+        "school": "Richmond",
+        "role": "Hitter",
+        "position": "OF",
+        "classYear": "FR",
+        "handedness": "R/R",
+        "score": 49,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Chris Schaller profiles as a OF piece who adds running-game pressure.",
+        "summaryMetrics": [
+          "AVG .315",
+          "OBP .393",
+          "SLG .525"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": ".315"
+          },
+          {
+            "label": "OBP",
+            "value": ".393"
+          },
+          {
+            "label": "SLG",
+            "value": ".525"
+          },
+          {
+            "label": "HR",
+            "value": "6"
+          },
+          {
+            "label": "RBI",
+            "value": "32"
+          },
+          {
+            "label": "SB",
+            "value": "14"
+          }
+        ],
+        "components": {
+          "On-base": 62.77777777777778,
+          "Power": 53.947368421052644,
+          "Contact": 59.375,
+          "Discipline": 0,
+          "Speed": 46.666666666666664
+        },
+        "metaLine": "FR / R/R",
+        "detailBadges": [
+          "OF",
+          "FR",
+          "R/R",
+          "Hitter"
+        ],
+        "leaderboards": [
+          "Richmond Athletics roster",
+          "Richmond cumulative stats"
+        ],
+        "sourceSummary": "Richmond Athletics roster + Richmond cumulative stats",
+        "schoolSlug": "richmond",
+        "compositeRole": "Hitter",
+        "profileUrl": "https://richmondspiders.com/sports/baseball/roster/chris-schaller/8060",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "richmond-8043",
+        "name": "Noah Haught",
+        "school": "Richmond",
+        "role": "Pitcher",
+        "position": "RHP/INF",
+        "classYear": "FR",
+        "handedness": "R/R",
+        "score": 3,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Noah Haught gives Toledo a live pitching snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "ERA 16.20",
+          "WHIP 2.80",
+          "K/9 5.4"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "16.20"
+          },
+          {
+            "label": "WHIP",
+            "value": "2.80"
+          },
+          {
+            "label": "K/9",
+            "value": "5.4"
+          },
+          {
+            "label": "BB/9",
+            "value": "9.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "5.40"
+          },
+          {
+            "label": "IP",
+            "value": "5.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 12.727272727272732,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "FR / R/R",
+        "detailBadges": [
+          "RHP/INF",
+          "FR",
+          "R/R",
+          "Two-Way"
+        ],
+        "leaderboards": [
+          "Richmond Athletics roster",
+          "Richmond cumulative stats"
+        ],
+        "sourceSummary": "Richmond Athletics roster + Richmond cumulative stats",
+        "schoolSlug": "richmond",
+        "compositeRole": "Two-Way",
+        "profileUrl": "https://richmondspiders.com/sports/baseball/roster/noah-haught/8043",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "richmond-8063",
+        "name": "Tripp Woytowicz",
+        "school": "Richmond",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "FR",
+        "handedness": "R/R",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Tripp Woytowicz looks like a RHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "FR / R/R",
+        "detailBadges": [
+          "RHP",
+          "FR",
+          "R/R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Richmond Athletics roster"
+        ],
+        "sourceSummary": "Richmond Athletics roster",
+        "schoolSlug": "richmond",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://richmondspiders.com/sports/baseball/roster/tripp-woytowicz/8063",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "richmond-8032",
+        "name": "Bijan Anvar",
+        "school": "Richmond",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "GR",
+        "handedness": "R/R",
+        "score": 11,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Bijan Anvar looks like a RHP option who limits runs.",
+        "summaryMetrics": [
+          "ERA 2.84",
+          "WHIP 1.38",
+          "K/9 8.5"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "2.84"
+          },
+          {
+            "label": "WHIP",
+            "value": "1.38"
+          },
+          {
+            "label": "K/9",
+            "value": "8.5"
+          },
+          {
+            "label": "BB/9",
+            "value": "4.6"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.71"
+          },
+          {
+            "label": "IP",
+            "value": "25.3"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 41.148325358851686,
+          "Command": 16.92307692307693,
+          "Damage suppression": 0
+        },
+        "metaLine": "GR / R/R",
+        "detailBadges": [
+          "RHP",
+          "GR",
+          "R/R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Richmond Athletics roster",
+          "Richmond cumulative stats"
+        ],
+        "sourceSummary": "Richmond Athletics roster + Richmond cumulative stats",
+        "schoolSlug": "richmond",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://richmondspiders.com/sports/baseball/roster/bijan-anvar/8032",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "richmond-8038",
+        "name": "Caden Blanck",
+        "school": "Richmond",
+        "role": "Pitcher",
+        "position": "LHP",
+        "classYear": "FR",
+        "handedness": "L/L",
+        "score": 0,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Caden Blanck looks like a LHP option who throws enough strikes.",
+        "summaryMetrics": [
+          "ERA --",
+          "WHIP --",
+          "K/9 0.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "--"
+          },
+          {
+            "label": "WHIP",
+            "value": "--"
+          },
+          {
+            "label": "K/9",
+            "value": "0.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "0.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "0.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 0,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "FR / L/L",
+        "detailBadges": [
+          "LHP",
+          "FR",
+          "L/L",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Richmond Athletics roster"
+        ],
+        "sourceSummary": "Richmond Athletics roster",
+        "schoolSlug": "richmond",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://richmondspiders.com/sports/baseball/roster/caden-blanck/8038",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "richmond-8064",
+        "name": "Reid Downs",
+        "school": "Richmond",
+        "role": "Hitter",
+        "position": "OF",
+        "classYear": "FR",
+        "handedness": "L/L",
+        "score": 10,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Reid Downs gives Toledo a live offensive snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "AVG .158",
+          "OBP .227",
+          "SLG .211"
+        ],
+        "statCards": [
+          {
+            "label": "AVG",
+            "value": ".158"
+          },
+          {
+            "label": "OBP",
+            "value": ".227"
+          },
+          {
+            "label": "SLG",
+            "value": ".211"
+          },
+          {
+            "label": "HR",
+            "value": "0"
+          },
+          {
+            "label": "RBI",
+            "value": "2"
+          },
+          {
+            "label": "SB",
+            "value": "7"
+          }
+        ],
+        "components": {
+          "On-base": 0,
+          "Power": 0,
+          "Contact": 0,
+          "Discipline": 51.85185185185184,
+          "Speed": 23.333333333333332
+        },
+        "metaLine": "FR / L/L",
+        "detailBadges": [
+          "OF",
+          "FR",
+          "L/L",
+          "Hitter"
+        ],
+        "leaderboards": [
+          "Richmond Athletics roster",
+          "Richmond cumulative stats"
+        ],
+        "sourceSummary": "Richmond Athletics roster + Richmond cumulative stats",
+        "schoolSlug": "richmond",
+        "compositeRole": "Hitter",
+        "profileUrl": "https://richmondspiders.com/sports/baseball/roster/reid-downs/8064",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "richmond-7804",
+        "name": "Joey Giordano",
+        "school": "Richmond",
+        "role": "Pitcher",
+        "position": "LHP",
+        "classYear": "SO",
+        "handedness": "L/L",
+        "score": 11,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Joey Giordano looks like a LHP option who limits runs and keeps traffic under control.",
+        "summaryMetrics": [
+          "ERA 3.35",
+          "WHIP 1.19",
+          "K/9 7.5"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "3.35"
+          },
+          {
+            "label": "WHIP",
+            "value": "1.19"
+          },
+          {
+            "label": "K/9",
+            "value": "7.5"
+          },
+          {
+            "label": "BB/9",
+            "value": "3.1"
+          },
+          {
+            "label": "HR/9",
+            "value": "1.31"
+          },
+          {
+            "label": "IP",
+            "value": "75.3"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 32.05953338696702,
+          "Command": 28.461538461538467,
+          "Damage suppression": 0
+        },
+        "metaLine": "SO / L/L",
+        "detailBadges": [
+          "LHP",
+          "SO",
+          "L/L",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Richmond Athletics roster",
+          "Richmond cumulative stats"
+        ],
+        "sourceSummary": "Richmond Athletics roster + Richmond cumulative stats",
+        "schoolSlug": "richmond",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://richmondspiders.com/sports/baseball/roster/joey-giordano/7804",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "richmond-7821",
+        "name": "Sam Young",
+        "school": "Richmond",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "SO",
+        "handedness": "R/R",
+        "score": 18,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Sam Young looks like a RHP option who misses bats.",
+        "summaryMetrics": [
+          "ERA 9.35",
+          "WHIP 2.31",
+          "K/9 13.5"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "9.35"
+          },
+          {
+            "label": "WHIP",
+            "value": "2.31"
+          },
+          {
+            "label": "K/9",
+            "value": "13.5"
+          },
+          {
+            "label": "BB/9",
+            "value": "11.4"
+          },
+          {
+            "label": "HR/9",
+            "value": "1.04"
+          },
+          {
+            "label": "IP",
+            "value": "8.7"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 86.36363636363637,
+          "Command": 3.6363636363636376,
+          "Damage suppression": 0
+        },
+        "metaLine": "SO / R/R",
+        "detailBadges": [
+          "RHP",
+          "SO",
+          "R/R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Richmond Athletics roster",
+          "Richmond cumulative stats"
+        ],
+        "sourceSummary": "Richmond Athletics roster + Richmond cumulative stats",
+        "schoolSlug": "richmond",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://richmondspiders.com/sports/baseball/roster/sam-young/7821",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "richmond-8054",
+        "name": "Chase Lawley",
+        "school": "Richmond",
+        "role": "Pitcher",
+        "position": "RHP",
+        "classYear": "FR",
+        "handedness": "R/R",
+        "score": 4,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Chase Lawley gives Toledo a live pitching snapshot from the public cumulative stats feed.",
+        "summaryMetrics": [
+          "ERA 15.00",
+          "WHIP 3.00",
+          "K/9 6.0"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "15.00"
+          },
+          {
+            "label": "WHIP",
+            "value": "3.00"
+          },
+          {
+            "label": "K/9",
+            "value": "6.0"
+          },
+          {
+            "label": "BB/9",
+            "value": "9.0"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.00"
+          },
+          {
+            "label": "IP",
+            "value": "3.0"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 18.181818181818183,
+          "Command": 0,
+          "Damage suppression": 0
+        },
+        "metaLine": "FR / R/R",
+        "detailBadges": [
+          "RHP",
+          "FR",
+          "R/R",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Richmond Athletics roster",
+          "Richmond cumulative stats"
+        ],
+        "sourceSummary": "Richmond Athletics roster + Richmond cumulative stats",
+        "schoolSlug": "richmond",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://richmondspiders.com/sports/baseball/roster/chase-lawley/8054",
+        "espnAthleteId": ""
+      },
+      {
+        "id": "richmond-8058",
+        "name": "Dom Ruggiero",
+        "school": "Richmond",
+        "role": "Pitcher",
+        "position": "LHP",
+        "classYear": "FR",
+        "handedness": "L/L",
+        "score": 13,
+        "fit": {
+          "label": "Depth",
+          "className": "fit-depth"
+        },
+        "summary": "Dom Ruggiero looks like a LHP option who limits runs and misses bats.",
+        "summaryMetrics": [
+          "ERA 3.76",
+          "WHIP 1.37",
+          "K/9 9.6"
+        ],
+        "statCards": [
+          {
+            "label": "ERA",
+            "value": "3.76"
+          },
+          {
+            "label": "WHIP",
+            "value": "1.37"
+          },
+          {
+            "label": "K/9",
+            "value": "9.6"
+          },
+          {
+            "label": "BB/9",
+            "value": "5.1"
+          },
+          {
+            "label": "HR/9",
+            "value": "0.68"
+          },
+          {
+            "label": "IP",
+            "value": "26.3"
+          }
+        ],
+        "components": {
+          "Run prevention": 0,
+          "Traffic control": 0,
+          "Miss bats": 50.63291139240508,
+          "Command": 17.333333333333336,
+          "Damage suppression": 0
+        },
+        "metaLine": "FR / L/L",
+        "detailBadges": [
+          "LHP",
+          "FR",
+          "L/L",
+          "Pitcher"
+        ],
+        "leaderboards": [
+          "Richmond Athletics roster",
+          "Richmond cumulative stats"
+        ],
+        "sourceSummary": "Richmond Athletics roster + Richmond cumulative stats",
+        "schoolSlug": "richmond",
+        "compositeRole": "Pitcher",
+        "profileUrl": "https://richmondspiders.com/sports/baseball/roster/dom-ruggiero/8058",
         "espnAthleteId": ""
       },
       {

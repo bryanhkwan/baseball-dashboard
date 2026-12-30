@@ -1,6 +1,6 @@
 window.__BASEBALL_DATASETS__ = window.__BASEBALL_DATASETS__ || {};
 window.__BASEBALL_DATASETS__.mercer2026 = {
-  "generatedAt": "2026-12-29T10:20:30.984Z",
+  "generatedAt": "2026-12-30T10:20:29.334Z",
   "season": 2026,
   "school": {
     "slug": "mercer",

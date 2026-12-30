@@ -1,6 +1,6 @@
 window.__BASEBALL_DATASETS__ = window.__BASEBALL_DATASETS__ || {};
 window.__BASEBALL_DATASETS__.minnesota2026 = {
-  "generatedAt": "2026-12-29T10:20:36.583Z",
+  "generatedAt": "2026-12-30T10:20:34.042Z",
   "season": 2026,
   "school": {
     "slug": "minnesota",
@@ -357,7 +357,7 @@ window.__BASEBALL_DATASETS__.minnesota2026 = {
       "positionLong": "Outfield",
       "classYear": "5TH",
       "handedness": "L/R",
-      "jersey": "2",
+      "jersey": "3",
       "hometown": "Honolulu, Hawai'i",
       "highSchool": "Iolani HS",
       "previousSchool": "Oral Roberts",
