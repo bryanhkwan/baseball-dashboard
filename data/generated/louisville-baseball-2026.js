@@ -1,6 +1,6 @@
 window.__BASEBALL_DATASETS__ = window.__BASEBALL_DATASETS__ || {};
 window.__BASEBALL_DATASETS__.louisville2026 = {
-  "generatedAt": "2026-12-30T10:20:24.923Z",
+  "generatedAt": "2026-12-31T10:17:57.387Z",
   "season": 2026,
   "school": {
     "slug": "louisville",

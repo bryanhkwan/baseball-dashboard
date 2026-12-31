@@ -1,6 +1,6 @@
 window.__BASEBALL_DATASETS__ = window.__BASEBALL_DATASETS__ || {};
 window.__BASEBALL_DATASETS__.wake-forest2026 = {
-  "generatedAt": "2026-12-30T10:17:48.406Z",
+  "generatedAt": "2026-12-31T10:17:34.770Z",
   "season": 2026,
   "school": {
     "slug": "wake-forest",
