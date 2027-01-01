@@ -1,6 +1,6 @@
 window.__BASEBALL_DATASETS__ = window.__BASEBALL_DATASETS__ || {};
 window.__BASEBALL_DATASETS__.pepperdine2026 = {
-  "generatedAt": "2026-12-31T10:18:08.908Z",
+  "generatedAt": "2027-01-01T10:20:26.767Z",
   "season": 2026,
   "school": {
     "slug": "pepperdine",

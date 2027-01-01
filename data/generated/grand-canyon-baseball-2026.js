@@ -1,6 +1,6 @@
 window.__BASEBALL_DATASETS__ = window.__BASEBALL_DATASETS__ || {};
 window.__BASEBALL_DATASETS__.grand-canyon2026 = {
-  "generatedAt": "2026-12-31T10:17:53.035Z",
+  "generatedAt": "2027-01-01T10:20:05.433Z",
   "season": 2026,
   "school": {
     "slug": "grand-canyon",
