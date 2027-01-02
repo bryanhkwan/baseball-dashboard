@@ -1,6 +1,6 @@
 window.__BASEBALL_DATASETS__ = window.__BASEBALL_DATASETS__ || {};
 window.__BASEBALL_DATASETS__.lehigh2026 = {
-  "generatedAt": "2027-01-01T10:20:10.050Z",
+  "generatedAt": "2027-01-02T16:54:37.202Z",
   "season": 2026,
   "school": {
     "slug": "lehigh",
